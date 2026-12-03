@@ -1,0 +1,5 @@
+Check,Count
+Redundant exact duplicates,0
+Rows involved in exact duplication,0
+Rows with identical inputs,0
+Rows with identical inputs but different outputs,0

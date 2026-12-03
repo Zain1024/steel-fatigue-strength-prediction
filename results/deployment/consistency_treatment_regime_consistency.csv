@@ -1,0 +1,4 @@
+Treatment_Regime,Observations,Composition_Groups,Predictions With Warnings,Individual Maximum Difference (MPa),Batch Maximum Difference (MPa),Shuffled Maximum Difference (MPa),Independent Maximum Difference (MPa),Verification
+None of four,9,9,9,0.0,0.0,0.0,6.934897101018578e-12,PASS
+TH + T,305,106,0,0.0,0.0,0.0,1.7962520360015333e-11,PASS
+C + D + T,36,9,36,0.0,0.0,0.0,7.275957614183426e-12,PASS

@@ -1,0 +1,13 @@
+Model,Execution Mode,Evaluations,Official New Fits,Warning Count,Total Fit Seconds
+Linear Regression,New fit,135,135,0,0.5523853999975472
+Ridge Regression,New fit,135,135,0,0.5465447000037784
+Random Forest,New fit,135,135,0,29.66851499999848
+XGBoost,New fit,135,135,0,21.552667399998427
+SVR,New fit,135,135,0,0.8632346000013058
+GPR,New fit,135,135,0,0.993454699994345
+Linear Regression,Reuse baseline,15,0,0,0.06444119999923714
+Ridge Regression,Reuse baseline,15,0,0,0.0377992999988237
+Random Forest,Reuse baseline,15,0,0,1.8650717999985318
+XGBoost,Reuse baseline,15,0,0,1.188497000001007
+SVR,Reuse baseline,15,0,0,0.06417810000129975
+GPR,Reuse baseline,15,0,0,0.07789899999988847

@@ -1,0 +1,2161 @@
+Source,Model,Configuration,Feature,Quantile,Reconciled Scope,Observation Weighting,Group Weighting,Support Counts
+Adaptive,GPR,Fold-adaptive,C,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,C,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,C,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,C,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,C,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,CT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,CT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,CT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,CT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,CT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Cr,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Cr,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Cr,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Cr,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Cr,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Ct,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Ct,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Ct,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Ct,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Ct,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Cu,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Cu,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Cu,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Cu,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Cu,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,DT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,DT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,DT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,DT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,DT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Dt,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Dt,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Dt,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Dt,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Dt,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Mn,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Mn,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Mn,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Mn,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Mn,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Mo,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Mo,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Mo,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Mo,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Mo,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,NT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,NT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,NT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,NT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,NT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Ni,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Ni,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Ni,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Ni,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Ni,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,P,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,P,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,P,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,P,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,P,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,QmT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,QmT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,QmT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,QmT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,QmT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,S,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,S,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,S,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,S,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,S,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Si,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Si,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Si,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Si,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Si,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,TCr,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,TCr,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,TCr,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,TCr,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,TCr,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,THQCr,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,THQCr,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,THQCr,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,THQCr,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,THQCr,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,THT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,THT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,THT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,THT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,THT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,THt,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,THt,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,THt,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,THt,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,THt,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,TT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,TT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,TT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,TT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,TT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Tt,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Tt,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Tt,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Tt,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Tt,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,C,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,C,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,C,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,C,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,C,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,CT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,CT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,CT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,CT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,CT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Cr,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Cr,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Cr,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Cr,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Cr,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Ct,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Ct,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Ct,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Ct,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Ct,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Cu,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Cu,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Cu,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Cu,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Cu,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,DT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,DT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,DT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,DT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,DT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Dt,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Dt,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Dt,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Dt,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Dt,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Mn,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Mn,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Mn,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Mn,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Mn,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Mo,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Mo,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Mo,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Mo,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Mo,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,NT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,NT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,NT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,NT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,NT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Ni,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Ni,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Ni,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Ni,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Ni,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,P,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,P,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,P,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,P,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,P,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,QmT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,QmT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,QmT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,QmT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,QmT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,S,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,S,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,S,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,S,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,S,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Si,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Si,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Si,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Si,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Si,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,TCr,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,TCr,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,TCr,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,TCr,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,TCr,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,THQCr,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,THQCr,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,THQCr,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,THQCr,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,THQCr,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,THT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,THT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,THT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,THT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,THT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,THt,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,THt,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,THt,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,THt,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,THt,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,TT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,TT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,TT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,TT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,TT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Tt,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Tt,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Tt,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Tt,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Tt,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,C,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,C,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,C,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,C,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,C,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,CT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,CT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,CT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,CT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,CT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Cr,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Cr,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Cr,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Cr,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Cr,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Ct,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Ct,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Ct,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Ct,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Ct,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Cu,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Cu,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Cu,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Cu,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Cu,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,DT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,DT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,DT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,DT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,DT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Dt,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Dt,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Dt,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Dt,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Dt,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Mn,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Mn,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Mn,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Mn,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Mn,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Mo,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Mo,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Mo,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Mo,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Mo,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,NT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,NT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,NT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,NT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,NT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Ni,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Ni,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Ni,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Ni,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Ni,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,P,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,P,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,P,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,P,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,P,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,QmT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,QmT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,QmT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,QmT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,QmT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,S,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,S,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,S,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,S,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,S,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Si,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Si,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Si,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Si,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Si,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,TCr,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,TCr,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,TCr,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,TCr,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,TCr,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,THQCr,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,THQCr,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,THQCr,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,THQCr,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,THQCr,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,THT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,THT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,THT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,THT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,THT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,THt,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,THt,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,THt,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,THt,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,THt,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,TT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,TT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,TT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,TT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,TT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Tt,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Tt,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Tt,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Tt,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Tt,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,C,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,C,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,C,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,C,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,C,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,CT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,CT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,CT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,CT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,CT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Cr,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Cr,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Cr,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Cr,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Cr,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Ct,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Ct,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Ct,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Ct,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Ct,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Cu,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Cu,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Cu,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Cu,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Cu,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,DT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,DT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,DT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,DT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,DT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Dt,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Dt,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Dt,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Dt,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Dt,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Mn,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Mn,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Mn,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Mn,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Mn,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Mo,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Mo,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Mo,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Mo,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Mo,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,NT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,NT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,NT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,NT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,NT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Ni,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Ni,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Ni,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Ni,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Ni,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,P,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,P,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,P,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,P,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,P,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,QmT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,QmT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,QmT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,QmT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,QmT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,S,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,S,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,S,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,S,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,S,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Si,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Si,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Si,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Si,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Si,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,TCr,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,TCr,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,TCr,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,TCr,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,TCr,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,THQCr,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,THQCr,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,THQCr,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,THQCr,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,THQCr,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,THT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,THT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,THT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,THT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,THT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,THt,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,THt,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,THt,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,THt,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,THt,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,TT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,TT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,TT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,TT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,TT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Tt,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Tt,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Tt,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Tt,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Tt,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,C,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,C,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,C,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,C,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,C,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,CT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,CT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,CT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,CT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,CT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Cr,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Cr,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Cr,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Cr,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Cr,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Ct,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Ct,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Ct,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Ct,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Ct,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Cu,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Cu,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Cu,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Cu,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Cu,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,DT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,DT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,DT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,DT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,DT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Dt,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Dt,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Dt,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Dt,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Dt,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Mn,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Mn,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Mn,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Mn,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Mn,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Mo,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Mo,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Mo,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Mo,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Mo,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,NT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,NT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,NT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,NT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,NT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Ni,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Ni,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Ni,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Ni,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Ni,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,P,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,P,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,P,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,P,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,P,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,QmT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,QmT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,QmT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,QmT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,QmT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,S,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,S,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,S,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,S,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,S,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Si,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Si,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Si,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Si,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Si,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,TCr,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,TCr,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,TCr,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,TCr,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,TCr,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,THQCr,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,THQCr,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,THQCr,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,THQCr,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,THQCr,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,THT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,THT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,THT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,THT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,THT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,THt,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,THt,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,THt,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,THt,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,THt,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,TT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,TT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,TT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,TT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,TT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Tt,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Tt,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Tt,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Tt,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Tt,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,C,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,C,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,C,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,C,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,C,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,CT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,CT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,CT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,CT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,CT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Cr,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Cr,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Cr,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Cr,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Cr,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Ct,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Ct,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Ct,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Ct,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Ct,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Cu,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Cu,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Cu,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Cu,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Cu,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,DT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,DT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,DT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,DT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,DT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Dt,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Dt,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Dt,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Dt,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Dt,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Mn,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Mn,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Mn,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Mn,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Mn,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Mo,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Mo,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Mo,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Mo,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Mo,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,NT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,NT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,NT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,NT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,NT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Ni,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Ni,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Ni,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Ni,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Ni,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,P,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,P,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,P,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,P,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,P,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,QmT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,QmT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,QmT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,QmT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,QmT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,S,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,S,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,S,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,S,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,S,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Si,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Si,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Si,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Si,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Si,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,TCr,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,TCr,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,TCr,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,TCr,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,TCr,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,THQCr,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,THQCr,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,THQCr,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,THQCr,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,THQCr,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,THT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,THT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,THT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,THT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,THT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,THt,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,THt,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,THt,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,THt,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,THt,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,TT,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,TT,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,TT,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,TT,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,TT,0.9,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Tt,0.1,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Tt,0.25,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Tt,0.5,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Tt,0.75,Outer folds,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Tt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,C,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,C,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,C,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,C,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,C,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Cr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Cr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Cr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Cr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Cr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Cu,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Cu,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Cu,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Cu,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Cu,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Mn,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Mn,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Mn,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Mn,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Mn,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Mo,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Mo,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Mo,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Mo,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Mo,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Ni,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Ni,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Ni,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Ni,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Ni,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,P,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,P,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,P,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,P,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,P,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,S,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,S,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,S,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,S,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,S,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Si,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Si,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Si,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Si,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Si,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,C,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,C,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,C,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,C,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,C,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,CT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,CT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,CT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,CT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,CT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Cr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Cr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Cr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Cr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Cr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Ct,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Ct,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Ct,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Ct,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Ct,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Cu,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Cu,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Cu,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Cu,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Cu,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,DT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,DT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,DT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,DT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,DT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Dt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Dt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Dt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Dt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Dt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Mn,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Mn,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Mn,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Mn,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Mn,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Mo,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Mo,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Mo,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Mo,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Mo,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,NT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,NT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,NT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,NT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,NT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Ni,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Ni,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Ni,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Ni,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Ni,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,P,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,P,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,P,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,P,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,P,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,QmT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,QmT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,QmT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,QmT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,QmT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,S,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,S,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,S,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,S,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,S,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Si,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Si,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Si,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Si,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Si,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,TCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,TCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,TCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,TCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,TCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,THQCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,THQCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,THQCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,THQCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,THQCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,THT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,THT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,THT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,THT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,THT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,THt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,THt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,THt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,THt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,THt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,TT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,TT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,TT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,TT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,TT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Tt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Tt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Tt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Tt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Tt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,C,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,C,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,C,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,C,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,C,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,CT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,CT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,CT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,CT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,CT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Cr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Cr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Cr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Cr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Cr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Ct,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Ct,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Ct,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Ct,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Ct,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Cu,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Cu,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Cu,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Cu,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Cu,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,DT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,DT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,DT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,DT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,DT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Dt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Dt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Dt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Dt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Dt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Mn,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Mn,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Mn,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Mn,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Mn,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Mo,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Mo,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Mo,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Mo,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Mo,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,NT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,NT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,NT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,NT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,NT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Ni,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Ni,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Ni,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Ni,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Ni,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,P,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,P,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,P,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,P,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,P,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,QmT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,QmT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,QmT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,QmT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,QmT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,S,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,S,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,S,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,S,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,S,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Si,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Si,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Si,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Si,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Si,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,TCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,TCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,TCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,TCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,TCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,THQCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,THQCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,THQCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,THQCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,THQCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,THT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,THT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,THT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,THT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,THT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,THt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,THt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,THt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,THt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,THt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,TT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,TT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,TT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,TT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,TT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Tt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Tt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Tt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Tt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Tt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,C,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,C,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,C,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,C,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,C,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Cr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Cr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Cr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Cr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Cr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Cu,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Cu,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Cu,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Cu,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Cu,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Mn,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Mn,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Mn,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Mn,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Mn,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Mo,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Mo,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Mo,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Mo,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Mo,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Ni,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Ni,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Ni,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Ni,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Ni,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,P,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,P,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,P,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,P,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,P,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,S,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,S,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,S,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,S,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,S,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Si,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Si,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Si,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Si,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Si,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,C,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,C,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,C,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,C,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,C,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,CT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,CT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,CT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,CT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,CT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Cr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Cr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Cr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Cr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Cr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Ct,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Ct,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Ct,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Ct,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Ct,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Cu,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Cu,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Cu,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Cu,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Cu,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,DT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,DT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,DT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,DT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,DT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Dt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Dt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Dt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Dt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Dt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Mn,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Mn,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Mn,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Mn,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Mn,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Mo,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Mo,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Mo,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Mo,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Mo,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,NT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,NT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,NT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,NT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,NT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Ni,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Ni,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Ni,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Ni,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Ni,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,P,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,P,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,P,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,P,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,P,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,QmT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,QmT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,QmT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,QmT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,QmT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,S,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,S,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,S,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,S,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,S,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Si,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Si,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Si,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Si,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Si,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,TCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,TCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,TCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,TCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,TCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,THQCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,THQCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,THQCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,THQCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,THQCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,THT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,THT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,THT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,THT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,THT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,THt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,THt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,THt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,THt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,THt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,TT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,TT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,TT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,TT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,TT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Tt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Tt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Tt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Tt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Tt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,C,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,C,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,C,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,C,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,C,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,CT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,CT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,CT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,CT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,CT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Cr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Cr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Cr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Cr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Cr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Ct,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Ct,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Ct,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Ct,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Ct,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Cu,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Cu,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Cu,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Cu,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Cu,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,DT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,DT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,DT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,DT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,DT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Dt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Dt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Dt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Dt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Dt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Mn,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Mn,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Mn,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Mn,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Mn,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Mo,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Mo,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Mo,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Mo,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Mo,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,NT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,NT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,NT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,NT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,NT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Ni,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Ni,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Ni,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Ni,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Ni,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,P,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,P,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,P,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,P,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,P,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,QmT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,QmT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,QmT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,QmT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,QmT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,S,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,S,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,S,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,S,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,S,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Si,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Si,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Si,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Si,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Si,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,TCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,TCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,TCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,TCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,TCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,THQCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,THQCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,THQCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,THQCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,THQCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,THT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,THT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,THT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,THT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,THT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,THt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,THt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,THt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,THt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,THt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,TT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,TT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,TT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,TT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,TT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Tt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Tt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Tt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Tt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Tt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,C,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,C,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,C,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,C,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,C,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Cr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Cr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Cr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Cr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Cr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Cu,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Cu,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Cu,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Cu,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Cu,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Mn,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Mn,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Mn,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Mn,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Mn,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Mo,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Mo,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Mo,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Mo,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Mo,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Ni,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Ni,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Ni,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Ni,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Ni,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,P,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,P,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,P,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,P,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,P,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,S,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,S,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,S,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,S,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,S,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Si,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Si,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Si,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Si,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Si,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,C,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,C,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,C,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,C,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,C,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,CT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,CT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,CT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,CT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,CT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Cr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Cr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Cr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Cr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Cr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Ct,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Ct,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Ct,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Ct,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Ct,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Cu,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Cu,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Cu,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Cu,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Cu,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,DT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,DT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,DT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,DT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,DT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Dt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Dt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Dt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Dt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Dt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Mn,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Mn,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Mn,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Mn,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Mn,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Mo,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Mo,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Mo,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Mo,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Mo,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,NT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,NT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,NT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,NT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,NT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Ni,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Ni,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Ni,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Ni,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Ni,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,P,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,P,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,P,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,P,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,P,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,QmT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,QmT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,QmT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,QmT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,QmT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,S,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,S,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,S,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,S,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,S,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Si,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Si,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Si,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Si,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Si,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,TCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,TCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,TCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,TCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,TCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,THQCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,THQCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,THQCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,THQCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,THQCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,THT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,THT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,THT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,THT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,THT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,THt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,THt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,THt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,THt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,THt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,TT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,TT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,TT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,TT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,TT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Tt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Tt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Tt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Tt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Tt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,C,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,C,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,C,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,C,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,C,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,CT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,CT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,CT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,CT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,CT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Cr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Cr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Cr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Cr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Cr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Ct,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Ct,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Ct,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Ct,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Ct,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Cu,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Cu,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Cu,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Cu,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Cu,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,DT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,DT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,DT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,DT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,DT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Dt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Dt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Dt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Dt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Dt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Mn,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Mn,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Mn,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Mn,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Mn,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Mo,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Mo,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Mo,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Mo,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Mo,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,NT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,NT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,NT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,NT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,NT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Ni,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Ni,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Ni,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Ni,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Ni,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,P,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,P,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,P,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,P,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,P,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,QmT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,QmT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,QmT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,QmT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,QmT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,S,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,S,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,S,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,S,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,S,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Si,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Si,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Si,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Si,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Si,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,TCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,TCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,TCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,TCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,TCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,THQCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,THQCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,THQCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,THQCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,THQCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,THT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,THT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,THT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,THT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,THT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,THt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,THt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,THt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,THt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,THt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,TT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,TT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,TT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,TT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,TT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Tt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Tt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Tt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Tt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Tt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,C,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,C,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,C,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,C,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,C,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Cr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Cr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Cr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Cr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Cr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Cu,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Cu,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Cu,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Cu,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Cu,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Mn,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Mn,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Mn,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Mn,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Mn,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Mo,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Mo,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Mo,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Mo,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Mo,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Ni,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Ni,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Ni,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Ni,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Ni,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,P,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,P,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,P,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,P,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,P,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,S,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,S,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,S,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,S,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,S,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Si,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Si,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Si,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Si,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Si,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,C,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,C,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,C,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,C,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,C,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,CT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,CT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,CT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,CT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,CT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Cr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Cr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Cr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Cr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Cr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Ct,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Ct,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Ct,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Ct,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Ct,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Cu,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Cu,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Cu,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Cu,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Cu,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,DT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,DT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,DT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,DT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,DT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Dt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Dt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Dt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Dt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Dt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Mn,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Mn,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Mn,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Mn,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Mn,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Mo,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Mo,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Mo,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Mo,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Mo,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,NT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,NT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,NT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,NT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,NT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Ni,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Ni,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Ni,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Ni,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Ni,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,P,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,P,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,P,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,P,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,P,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,QmT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,QmT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,QmT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,QmT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,QmT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,S,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,S,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,S,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,S,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,S,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Si,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Si,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Si,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Si,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Si,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,TCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,TCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,TCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,TCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,TCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,THQCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,THQCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,THQCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,THQCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,THQCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,THT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,THT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,THT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,THT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,THT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,THt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,THt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,THt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,THt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,THt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,TT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,TT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,TT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,TT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,TT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Tt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Tt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Tt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Tt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Tt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,C,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,C,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,C,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,C,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,C,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,CT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,CT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,CT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,CT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,CT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Cr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Cr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Cr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Cr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Cr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Ct,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Ct,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Ct,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Ct,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Ct,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Cu,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Cu,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Cu,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Cu,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Cu,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,DT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,DT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,DT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,DT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,DT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Dt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Dt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Dt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Dt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Dt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Mn,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Mn,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Mn,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Mn,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Mn,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Mo,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Mo,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Mo,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Mo,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Mo,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,NT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,NT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,NT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,NT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,NT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Ni,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Ni,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Ni,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Ni,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Ni,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,P,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,P,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,P,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,P,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,P,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,QmT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,QmT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,QmT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,QmT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,QmT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,S,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,S,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,S,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,S,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,S,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Si,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Si,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Si,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Si,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Si,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,TCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,TCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,TCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,TCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,TCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,THQCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,THQCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,THQCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,THQCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,THQCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,THT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,THT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,THT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,THT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,THT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,THt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,THt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,THt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,THt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,THt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,TT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,TT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,TT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,TT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,TT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Tt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Tt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Tt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Tt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Tt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,C,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,C,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,C,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,C,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,C,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Cr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Cr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Cr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Cr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Cr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Cu,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Cu,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Cu,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Cu,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Cu,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Mn,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Mn,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Mn,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Mn,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Mn,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Mo,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Mo,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Mo,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Mo,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Mo,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Ni,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Ni,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Ni,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Ni,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Ni,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,P,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,P,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,P,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,P,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,P,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,S,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,S,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,S,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,S,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,S,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Si,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Si,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Si,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Si,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Si,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,C,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,C,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,C,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,C,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,C,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,CT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,CT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,CT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,CT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,CT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Cr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Cr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Cr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Cr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Cr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Ct,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Ct,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Ct,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Ct,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Ct,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Cu,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Cu,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Cu,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Cu,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Cu,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,DT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,DT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,DT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,DT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,DT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Dt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Dt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Dt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Dt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Dt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Mn,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Mn,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Mn,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Mn,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Mn,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Mo,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Mo,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Mo,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Mo,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Mo,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,NT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,NT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,NT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,NT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,NT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Ni,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Ni,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Ni,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Ni,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Ni,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,P,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,P,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,P,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,P,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,P,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,QmT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,QmT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,QmT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,QmT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,QmT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,S,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,S,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,S,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,S,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,S,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Si,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Si,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Si,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Si,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Si,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,TCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,TCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,TCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,TCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,TCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,THQCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,THQCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,THQCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,THQCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,THQCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,THT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,THT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,THT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,THT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,THT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,THt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,THt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,THt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,THt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,THt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,TT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,TT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,TT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,TT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,TT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Tt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Tt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Tt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Tt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Tt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,C,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,C,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,C,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,C,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,C,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,CT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,CT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,CT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,CT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,CT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Cr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Cr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Cr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Cr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Cr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Ct,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Ct,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Ct,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Ct,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Ct,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Cu,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Cu,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Cu,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Cu,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Cu,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,DT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,DT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,DT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,DT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,DT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Dt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Dt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Dt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Dt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Dt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Mn,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Mn,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Mn,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Mn,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Mn,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Mo,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Mo,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Mo,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Mo,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Mo,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,NT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,NT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,NT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,NT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,NT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Ni,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Ni,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Ni,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Ni,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Ni,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,P,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,P,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,P,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,P,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,P,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,QmT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,QmT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,QmT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,QmT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,QmT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,S,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,S,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,S,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,S,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,S,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Si,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Si,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Si,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Si,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Si,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,TCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,TCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,TCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,TCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,TCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,THQCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,THQCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,THQCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,THQCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,THQCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,THT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,THT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,THT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,THT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,THT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,THt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,THt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,THt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,THt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,THt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,TT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,TT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,TT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,TT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,TT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Tt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Tt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Tt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Tt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Tt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,C,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,C,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,C,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,C,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,C,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Cr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Cr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Cr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Cr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Cr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Cu,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Cu,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Cu,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Cu,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Cu,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Mn,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Mn,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Mn,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Mn,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Mn,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Mo,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Mo,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Mo,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Mo,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Mo,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Ni,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Ni,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Ni,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Ni,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Ni,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,P,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,P,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,P,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,P,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,P,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,S,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,S,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,S,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,S,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,S,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Si,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Si,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Si,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Si,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Si,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,C,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,C,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,C,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,C,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,C,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,CT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,CT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,CT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,CT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,CT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Cr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Cr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Cr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Cr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Cr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Ct,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Ct,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Ct,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Ct,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Ct,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Cu,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Cu,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Cu,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Cu,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Cu,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,DT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,DT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,DT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,DT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,DT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Dt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Dt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Dt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Dt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Dt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Mn,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Mn,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Mn,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Mn,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Mn,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Mo,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Mo,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Mo,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Mo,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Mo,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,NT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,NT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,NT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,NT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,NT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Ni,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Ni,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Ni,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Ni,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Ni,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,P,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,P,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,P,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,P,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,P,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,QmT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,QmT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,QmT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,QmT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,QmT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,S,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,S,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,S,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,S,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,S,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Si,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Si,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Si,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Si,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Si,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,TCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,TCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,TCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,TCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,TCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,THQCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,THQCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,THQCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,THQCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,THQCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,THT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,THT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,THT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,THT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,THT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,THt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,THt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,THt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,THt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,THt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,TT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,TT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,TT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,TT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,TT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Tt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Tt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Tt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Tt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Tt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,C,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,C,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,C,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,C,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,C,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,CT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,CT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,CT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,CT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,CT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Cr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Cr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Cr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Cr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Cr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Ct,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Ct,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Ct,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Ct,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Ct,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Cu,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Cu,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Cu,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Cu,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Cu,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,DT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,DT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,DT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,DT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,DT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Dt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Dt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Dt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Dt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Dt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Mn,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Mn,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Mn,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Mn,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Mn,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Mo,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Mo,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Mo,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Mo,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Mo,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,NT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,NT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,NT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,NT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,NT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Ni,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Ni,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Ni,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Ni,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Ni,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,P,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,P,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,P,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,P,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,P,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,QmT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,QmT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,QmT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,QmT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,QmT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,S,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,S,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,S,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,S,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,S,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Si,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Si,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Si,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Si,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Si,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,TCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,TCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,TCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,TCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,TCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,THQCr,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,THQCr,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,THQCr,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,THQCr,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,THQCr,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,THT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,THT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,THT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,THT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,THT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,THt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,THt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,THt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,THt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,THt,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,TT,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,TT,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,TT,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,TT,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,TT,0.9,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Tt,0.1,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Tt,0.25,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Tt,0.5,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Tt,0.75,Outer folds,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Tt,0.9,Outer folds,PASS,PASS,PASS

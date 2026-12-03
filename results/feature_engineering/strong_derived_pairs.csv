@@ -1,0 +1,8 @@
+Feature A,Feature B,Pearson,Spearman,Involves Derived Feature,Maximum Absolute Correlation,Strong Correlation
+TT,Hollomon_Jaffe_Parameter,0.9746800323383273,1.0,True,1.0,True
+Carbon_Equivalent_CET,Martensite_Start_Temperature,-0.9807171649444654,-0.9699071168710487,True,0.9807171649444654,True
+C,Martensite_Start_Temperature,-0.9311187882543491,-0.8933195297457023,True,0.9311187882543491,True
+C,Carbon_Equivalent_CET,0.9200649074546395,0.8894764195835553,True,0.9200649074546395,True
+TCr,Hollomon_Jaffe_Parameter,0.9077422902734402,0.5932700374823832,True,0.9077422902734402,True
+THt,Hollomon_Jaffe_Parameter,0.9046806520233461,0.5923717562752191,True,0.9046806520233461,True
+THT,Hollomon_Jaffe_Parameter,0.9043093262094362,0.36427184308101096,True,0.9043093262094362,True

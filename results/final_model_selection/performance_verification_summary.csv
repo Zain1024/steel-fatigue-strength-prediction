@@ -1,0 +1,11 @@
+Scope,Metric,Status,Reconciliations,Maximum_Difference
+Outer fold,Group MAE,PASS,510,0.0
+Outer fold,Group RMSE,PASS,510,0.0
+Outer fold,MAE,PASS,510,0.0
+Outer fold,R2,PASS,510,0.0
+Outer fold,RMSE,PASS,510,0.0
+Pooled,Group MAE,PASS,102,1.0658141036401503e-14
+Pooled,Group RMSE,PASS,102,1.4210854715202004e-14
+Pooled,MAE,PASS,102,1.0658141036401503e-14
+Pooled,R2,PASS,102,1.1102230246251565e-16
+Pooled,RMSE,PASS,102,7.105427357601002e-15

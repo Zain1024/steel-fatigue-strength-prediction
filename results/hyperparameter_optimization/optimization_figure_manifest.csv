@@ -1,0 +1,10 @@
+File Name,Description,Width (px),Height (px),DPI,File Size (Bytes),SHA256
+optimization_oof_mae.png,Baseline and optimized MAE; common axis scales,3900,1440,300,114312,6140b58fc50a529f76c3c85fa14d0e2d5fc6435f1253775f5a2914117012ce31
+optimization_oof_rmse.png,Baseline and optimized RMSE; common axis scales,3900,1440,300,115798,1dbfc83229ec8604b55fcf828a6d2c3bce325b9107ba2ac548eb04f430fbfd09
+optimization_feature_effects.png,Feature contributions before and after tuning,3600,1440,300,139833,ef3c70063558b9a796622a59f62d173f35dcd75c6e5c15d52dab5f54167d61a4
+optimization_paired_fold_mae.png,All 90 paired fold MAE changes; descriptive,3000,1500,300,118293,f7a5bc772e2f98240e0b38fd167db38cc76bb5726c3b7bbb1a1f1c75013e7479
+optimization_actual_vs_predicted.png,All 6300 optimized OOF predictions; common axes and identity line,3600,5100,300,885358,5cbb9446b5b1bc7b6c798553e45afac8ffec589ef1a46e504310aaacf2ebe57e
+optimization_regime_mae.png,Optimized regime MAE across all combinations,3000,3300,300,230039,cd75fec4ccddfa521de1ce127edb14bc196f784f128fe8e6c81571a8e17dfb9d
+optimization_regime_tuning_effects.png,Baseline versus optimized MAE changes by regime,3000,3300,300,235972,5d8223d420158c704c1c00a89d9fce6a8a4ad616ebee142b0b560fc0086bb276
+optimization_parameter_stability.png,Modal candidate frequency; fixed LR excluded from color scale,2250,1620,300,117424,b131ac34f7e39d58238abcd134c74d225a4cf5d7dd737f96026a9c7be4cbb27b
+optimization_regime_error_shares.png,Optimized regime squared-error concentration,2700,2700,300,186357,5aa81889b8648663e9888a66381cd03de494c370f2c153ae0b40ff820e28140e

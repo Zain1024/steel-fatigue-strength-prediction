@@ -1,0 +1,13 @@
+Model,Nested Subset,Optimized Configuration,Reconciled Predictions,Maximum Absolute Difference,Status
+Linear Regression,A00,Composition and Heat Treatment,350,0.0,PASS
+Linear Regression,A15,Physics-Guided Augmented,350,0.0,PASS
+Ridge Regression,A00,Composition and Heat Treatment,350,0.0,PASS
+Ridge Regression,A15,Physics-Guided Augmented,350,0.0,PASS
+Random Forest,A00,Composition and Heat Treatment,350,0.0,PASS
+Random Forest,A15,Physics-Guided Augmented,350,0.0,PASS
+XGBoost,A00,Composition and Heat Treatment,350,0.0,PASS
+XGBoost,A15,Physics-Guided Augmented,350,0.0,PASS
+SVR,A00,Composition and Heat Treatment,350,0.0,PASS
+SVR,A15,Physics-Guided Augmented,350,0.0,PASS
+GPR,A00,Composition and Heat Treatment,350,0.0,PASS
+GPR,A15,Physics-Guided Augmented,350,0.0,PASS

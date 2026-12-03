@@ -1,0 +1,57 @@
+Integrity Check,Status,Details
+Archive version,PASS,Original partition archive
+Archived splits.csv fingerprint,PASS,data/splits.csv
+Archived split_config.json fingerprint,PASS,data/split_config.json
+Archived configuration consistency,PASS,
+Raw dataset fingerprint,PASS,
+Archived assignment consistency,PASS,
+Original input dimensions,PASS,"Observed dimensions: (437, 21)"
+Original input values preserved,PASS,
+Numerical input integrity,PASS,
+Target excluded from splitting inputs,PASS,
+Original composition group count,PASS,Observed groups: 155
+Composition identifier consistency,PASS,
+Revised partition schema,PASS,
+Complete observation coverage,PASS,
+Unique observation identifiers,PASS,
+Original observation order,PASS,
+Original composition identifiers preserved,PASS,
+Valid partition labels,PASS,
+Training assignment consistency,PASS,
+Testing assignment consistency,PASS,
+Training observation count,PASS,Observed: 350
+Testing observation count,PASS,Observed: 87
+Training composition group count,PASS,
+Testing composition group count,PASS,
+Training-test observation separation,PASS,Required overlap: 0
+Training-test composition separation,PASS,Required overlap: 0
+Complete observation identifier coverage,PASS,
+Complete composition group coverage,PASS,
+Composition groups remain intact,PASS,
+Non-negative treatment durations,PASS,
+Recognized treatment regimes,PASS,
+Treatment classification consistency,PASS,
+Composition-group regime consistency,PASS,
+Complete treatment regime distribution,PASS,All six regime-partition combinations
+Every regime represented in training and testing,PASS,
+Five-fold stratification feasibility,PASS,At least five training groups in every regime
+Approved groups transferred to testing,PASS,"[0, 7, 8]"
+Approved groups transferred to training,PASS,"[9, 15, 18]"
+Changed composition group count,PASS,
+Changed observation count,PASS,
+Through-hardened partitions unchanged,PASS,
+Original holdout observations retained,PASS,
+Previously explored test observations tracked,PASS,
+Original test observations entering training,PASS,
+Complete revised holdout provenance,PASS,
+Holdout provenance subsets do not overlap,PASS,
+Revision report schema,PASS,
+Revision report observation count,PASS,
+Revision report contains no missing values,PASS,
+Revision report: Row_ID,PASS,
+Revision report: Composition_Group,PASS,
+Revision report: Treatment_Regime,PASS,
+Revision report: Original_Partition,PASS,
+Revision report: Revised_Partition,PASS,
+Revision report: Partition_Changed,PASS,
+Revision report: Previously_In_Training_EDA,PASS,

@@ -1,0 +1,8 @@
+Parameter,Value
+kernel,rbf
+C,10.0
+epsilon,0.025
+gamma,0.01
+tol,0.001
+cache_size,200
+max_iter,-1

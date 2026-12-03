@@ -1,0 +1,438 @@
+Row_ID,Composition_Group,Treatment_Regime,Original_Partition,Revised_Partition,Partition_Changed,Previously_In_Training_EDA
+0,16,None of four,train,train,False,True
+1,15,None of four,test,train,True,False
+2,19,None of four,test,test,False,False
+3,18,None of four,test,train,True,False
+4,9,None of four,test,train,True,False
+5,17,None of four,train,train,False,True
+6,22,None of four,train,train,False,True
+7,21,None of four,train,train,False,True
+8,20,None of four,train,train,False,True
+9,10,None of four,train,train,False,True
+10,12,None of four,test,test,False,False
+11,40,TH + T,train,train,False,True
+12,47,TH + T,train,train,False,True
+13,38,TH + T,train,train,False,True
+14,49,TH + T,train,train,False,True
+15,32,TH + T,train,train,False,True
+16,64,TH + T,train,train,False,True
+17,33,TH + T,train,train,False,True
+18,28,TH + T,train,train,False,True
+19,56,TH + T,train,train,False,True
+20,44,TH + T,train,train,False,True
+21,55,TH + T,train,train,False,True
+22,26,TH + T,train,train,False,True
+23,40,TH + T,train,train,False,True
+24,47,TH + T,train,train,False,True
+25,38,TH + T,train,train,False,True
+26,49,TH + T,train,train,False,True
+27,32,TH + T,train,train,False,True
+28,64,TH + T,train,train,False,True
+29,33,TH + T,train,train,False,True
+30,28,TH + T,train,train,False,True
+31,56,TH + T,train,train,False,True
+32,44,TH + T,train,train,False,True
+33,55,TH + T,train,train,False,True
+34,26,TH + T,train,train,False,True
+35,40,TH + T,train,train,False,True
+36,47,TH + T,train,train,False,True
+37,38,TH + T,train,train,False,True
+38,49,TH + T,train,train,False,True
+39,32,TH + T,train,train,False,True
+40,64,TH + T,train,train,False,True
+41,33,TH + T,train,train,False,True
+42,28,TH + T,train,train,False,True
+43,56,TH + T,train,train,False,True
+44,44,TH + T,train,train,False,True
+45,55,TH + T,train,train,False,True
+46,26,TH + T,train,train,False,True
+47,121,TH + T,train,train,False,True
+48,122,TH + T,train,train,False,True
+49,119,TH + T,train,train,False,True
+50,115,TH + T,train,train,False,True
+51,98,TH + T,train,train,False,True
+52,129,TH + T,train,train,False,True
+53,126,TH + T,test,test,False,False
+54,109,TH + T,train,train,False,True
+55,130,TH + T,train,train,False,True
+56,120,TH + T,train,train,False,True
+57,102,TH + T,train,train,False,True
+58,121,TH + T,train,train,False,True
+59,122,TH + T,train,train,False,True
+60,119,TH + T,train,train,False,True
+61,115,TH + T,train,train,False,True
+62,98,TH + T,train,train,False,True
+63,129,TH + T,train,train,False,True
+64,126,TH + T,test,test,False,False
+65,109,TH + T,train,train,False,True
+66,130,TH + T,train,train,False,True
+67,120,TH + T,train,train,False,True
+68,102,TH + T,train,train,False,True
+69,121,TH + T,train,train,False,True
+70,122,TH + T,train,train,False,True
+71,119,TH + T,train,train,False,True
+72,115,TH + T,train,train,False,True
+73,98,TH + T,train,train,False,True
+74,129,TH + T,train,train,False,True
+75,126,TH + T,test,test,False,False
+76,109,TH + T,train,train,False,True
+77,130,TH + T,train,train,False,True
+78,120,TH + T,train,train,False,True
+79,102,TH + T,train,train,False,True
+80,144,TH + T,train,train,False,True
+81,141,TH + T,train,train,False,True
+82,133,TH + T,train,train,False,True
+83,146,TH + T,train,train,False,True
+84,140,TH + T,train,train,False,True
+85,147,TH + T,test,test,False,False
+86,134,TH + T,train,train,False,True
+87,148,TH + T,train,train,False,True
+88,145,TH + T,train,train,False,True
+89,132,TH + T,train,train,False,True
+90,142,TH + T,test,test,False,False
+91,144,TH + T,train,train,False,True
+92,141,TH + T,train,train,False,True
+93,133,TH + T,train,train,False,True
+94,146,TH + T,train,train,False,True
+95,140,TH + T,train,train,False,True
+96,147,TH + T,test,test,False,False
+97,134,TH + T,train,train,False,True
+98,148,TH + T,train,train,False,True
+99,145,TH + T,train,train,False,True
+100,132,TH + T,train,train,False,True
+101,142,TH + T,test,test,False,False
+102,144,TH + T,train,train,False,True
+103,141,TH + T,train,train,False,True
+104,133,TH + T,train,train,False,True
+105,146,TH + T,train,train,False,True
+106,140,TH + T,train,train,False,True
+107,147,TH + T,test,test,False,False
+108,134,TH + T,train,train,False,True
+109,148,TH + T,train,train,False,True
+110,145,TH + T,train,train,False,True
+111,132,TH + T,train,train,False,True
+112,142,TH + T,test,test,False,False
+113,110,TH + T,train,train,False,True
+114,104,TH + T,train,train,False,True
+115,84,TH + T,test,test,False,False
+116,97,TH + T,train,train,False,True
+117,69,TH + T,test,test,False,False
+118,108,TH + T,train,train,False,True
+119,103,TH + T,train,train,False,True
+120,85,TH + T,train,train,False,True
+121,110,TH + T,train,train,False,True
+122,104,TH + T,train,train,False,True
+123,84,TH + T,test,test,False,False
+124,97,TH + T,train,train,False,True
+125,69,TH + T,test,test,False,False
+126,108,TH + T,train,train,False,True
+127,103,TH + T,train,train,False,True
+128,85,TH + T,train,train,False,True
+129,110,TH + T,train,train,False,True
+130,104,TH + T,train,train,False,True
+131,84,TH + T,test,test,False,False
+132,97,TH + T,train,train,False,True
+133,69,TH + T,test,test,False,False
+134,108,TH + T,train,train,False,True
+135,103,TH + T,train,train,False,True
+136,85,TH + T,train,train,False,True
+137,51,TH + T,train,train,False,True
+138,46,TH + T,train,train,False,True
+139,50,TH + T,train,train,False,True
+140,48,TH + T,train,train,False,True
+141,36,TH + T,train,train,False,True
+142,52,TH + T,train,train,False,True
+143,53,TH + T,train,train,False,True
+144,43,TH + T,train,train,False,True
+145,42,TH + T,test,test,False,False
+146,34,TH + T,train,train,False,True
+147,41,TH + T,train,train,False,True
+148,57,TH + T,train,train,False,True
+149,62,TH + T,train,train,False,True
+150,39,TH + T,train,train,False,True
+151,51,TH + T,train,train,False,True
+152,46,TH + T,train,train,False,True
+153,50,TH + T,train,train,False,True
+154,48,TH + T,train,train,False,True
+155,36,TH + T,train,train,False,True
+156,52,TH + T,train,train,False,True
+157,53,TH + T,train,train,False,True
+158,43,TH + T,train,train,False,True
+159,42,TH + T,test,test,False,False
+160,34,TH + T,train,train,False,True
+161,41,TH + T,train,train,False,True
+162,57,TH + T,train,train,False,True
+163,62,TH + T,train,train,False,True
+164,39,TH + T,train,train,False,True
+165,51,TH + T,train,train,False,True
+166,46,TH + T,train,train,False,True
+167,50,TH + T,train,train,False,True
+168,48,TH + T,train,train,False,True
+169,36,TH + T,train,train,False,True
+170,52,TH + T,train,train,False,True
+171,53,TH + T,train,train,False,True
+172,43,TH + T,train,train,False,True
+173,42,TH + T,test,test,False,False
+174,34,TH + T,train,train,False,True
+175,41,TH + T,train,train,False,True
+176,57,TH + T,train,train,False,True
+177,62,TH + T,train,train,False,True
+178,39,TH + T,train,train,False,True
+179,89,TH + T,train,train,False,True
+180,70,TH + T,train,train,False,True
+181,112,TH + T,train,train,False,True
+182,82,TH + T,train,train,False,True
+183,90,TH + T,test,test,False,False
+184,92,TH + T,train,train,False,True
+185,71,TH + T,train,train,False,True
+186,54,TH + T,train,train,False,True
+187,106,TH + T,train,train,False,True
+188,105,TH + T,train,train,False,True
+189,81,TH + T,test,test,False,False
+190,77,TH + T,train,train,False,True
+191,72,TH + T,train,train,False,True
+192,76,TH + T,train,train,False,True
+193,117,TH + T,test,test,False,False
+194,89,TH + T,train,train,False,True
+195,70,TH + T,train,train,False,True
+196,112,TH + T,train,train,False,True
+197,82,TH + T,train,train,False,True
+198,90,TH + T,test,test,False,False
+199,92,TH + T,train,train,False,True
+200,71,TH + T,train,train,False,True
+201,54,TH + T,train,train,False,True
+202,106,TH + T,train,train,False,True
+203,105,TH + T,train,train,False,True
+204,81,TH + T,test,test,False,False
+205,77,TH + T,train,train,False,True
+206,72,TH + T,train,train,False,True
+207,76,TH + T,train,train,False,True
+208,117,TH + T,test,test,False,False
+209,89,TH + T,train,train,False,True
+210,70,TH + T,train,train,False,True
+211,112,TH + T,train,train,False,True
+212,82,TH + T,train,train,False,True
+213,90,TH + T,test,test,False,False
+214,92,TH + T,train,train,False,True
+215,71,TH + T,train,train,False,True
+216,54,TH + T,train,train,False,True
+217,106,TH + T,train,train,False,True
+218,105,TH + T,train,train,False,True
+219,81,TH + T,test,test,False,False
+220,77,TH + T,train,train,False,True
+221,72,TH + T,train,train,False,True
+222,76,TH + T,train,train,False,True
+223,117,TH + T,test,test,False,False
+224,67,TH + T,train,train,False,True
+225,63,TH + T,train,train,False,True
+226,78,TH + T,test,test,False,False
+227,73,TH + T,train,train,False,True
+228,91,TH + T,train,train,False,True
+229,59,TH + T,train,train,False,True
+230,79,TH + T,train,train,False,True
+231,67,TH + T,train,train,False,True
+232,63,TH + T,train,train,False,True
+233,78,TH + T,test,test,False,False
+234,73,TH + T,train,train,False,True
+235,91,TH + T,train,train,False,True
+236,59,TH + T,train,train,False,True
+237,79,TH + T,train,train,False,True
+238,67,TH + T,train,train,False,True
+239,63,TH + T,train,train,False,True
+240,78,TH + T,test,test,False,False
+241,73,TH + T,train,train,False,True
+242,91,TH + T,train,train,False,True
+243,59,TH + T,train,train,False,True
+244,79,TH + T,train,train,False,True
+245,99,TH + T,train,train,False,True
+246,114,TH + T,train,train,False,True
+247,96,TH + T,train,train,False,True
+248,100,TH + T,train,train,False,True
+249,95,TH + T,test,test,False,False
+250,123,TH + T,train,train,False,True
+251,94,TH + T,train,train,False,True
+252,80,TH + T,train,train,False,True
+253,87,TH + T,train,train,False,True
+254,124,TH + T,train,train,False,True
+255,113,TH + T,train,train,False,True
+256,88,TH + T,train,train,False,True
+257,99,TH + T,train,train,False,True
+258,114,TH + T,train,train,False,True
+259,96,TH + T,train,train,False,True
+260,100,TH + T,train,train,False,True
+261,95,TH + T,test,test,False,False
+262,123,TH + T,train,train,False,True
+263,94,TH + T,train,train,False,True
+264,80,TH + T,train,train,False,True
+265,87,TH + T,train,train,False,True
+266,124,TH + T,train,train,False,True
+267,113,TH + T,train,train,False,True
+268,88,TH + T,train,train,False,True
+269,99,TH + T,train,train,False,True
+270,114,TH + T,train,train,False,True
+271,96,TH + T,train,train,False,True
+272,100,TH + T,train,train,False,True
+273,95,TH + T,test,test,False,False
+274,123,TH + T,train,train,False,True
+275,94,TH + T,train,train,False,True
+276,80,TH + T,train,train,False,True
+277,87,TH + T,train,train,False,True
+278,124,TH + T,train,train,False,True
+279,113,TH + T,train,train,False,True
+280,88,TH + T,train,train,False,True
+281,30,TH + T,test,test,False,False
+282,27,TH + T,train,train,False,True
+283,29,TH + T,test,test,False,False
+284,45,TH + T,test,test,False,False
+285,25,TH + T,train,train,False,True
+286,35,TH + T,train,train,False,True
+287,23,TH + T,train,train,False,True
+288,37,TH + T,train,train,False,True
+289,24,TH + T,test,test,False,False
+290,31,TH + T,test,test,False,False
+291,30,TH + T,test,test,False,False
+292,27,TH + T,train,train,False,True
+293,29,TH + T,test,test,False,False
+294,45,TH + T,test,test,False,False
+295,25,TH + T,train,train,False,True
+296,35,TH + T,train,train,False,True
+297,23,TH + T,train,train,False,True
+298,37,TH + T,train,train,False,True
+299,24,TH + T,test,test,False,False
+300,31,TH + T,test,test,False,False
+301,30,TH + T,test,test,False,False
+302,27,TH + T,train,train,False,True
+303,29,TH + T,test,test,False,False
+304,45,TH + T,test,test,False,False
+305,25,TH + T,train,train,False,True
+306,35,TH + T,train,train,False,True
+307,23,TH + T,train,train,False,True
+308,37,TH + T,train,train,False,True
+309,24,TH + T,test,test,False,False
+310,31,TH + T,test,test,False,False
+311,66,TH + T,train,train,False,True
+312,74,TH + T,train,train,False,True
+313,83,TH + T,train,train,False,True
+314,75,TH + T,test,test,False,False
+315,61,TH + T,train,train,False,True
+316,86,TH + T,test,test,False,False
+317,101,TH + T,train,train,False,True
+318,60,TH + T,test,test,False,False
+319,93,TH + T,test,test,False,False
+320,68,TH + T,test,test,False,False
+321,65,TH + T,train,train,False,True
+322,107,TH + T,train,train,False,True
+323,58,TH + T,train,train,False,True
+324,111,TH + T,train,train,False,True
+325,66,TH + T,train,train,False,True
+326,74,TH + T,train,train,False,True
+327,83,TH + T,train,train,False,True
+328,75,TH + T,test,test,False,False
+329,61,TH + T,train,train,False,True
+330,86,TH + T,test,test,False,False
+331,101,TH + T,train,train,False,True
+332,60,TH + T,test,test,False,False
+333,93,TH + T,test,test,False,False
+334,68,TH + T,test,test,False,False
+335,65,TH + T,train,train,False,True
+336,107,TH + T,train,train,False,True
+337,58,TH + T,train,train,False,True
+338,111,TH + T,train,train,False,True
+339,66,TH + T,train,train,False,True
+340,74,TH + T,train,train,False,True
+341,83,TH + T,train,train,False,True
+342,75,TH + T,test,test,False,False
+343,61,TH + T,train,train,False,True
+344,86,TH + T,test,test,False,False
+345,101,TH + T,train,train,False,True
+346,60,TH + T,test,test,False,False
+347,93,TH + T,test,test,False,False
+348,68,TH + T,test,test,False,False
+349,65,TH + T,train,train,False,True
+350,107,TH + T,train,train,False,True
+351,58,TH + T,train,train,False,True
+352,111,TH + T,train,train,False,True
+353,127,TH + T,train,train,False,True
+354,125,TH + T,train,train,False,True
+355,116,TH + T,train,train,False,True
+356,118,TH + T,test,test,False,False
+357,128,TH + T,train,train,False,True
+358,131,TH + T,test,test,False,False
+359,127,TH + T,train,train,False,True
+360,125,TH + T,train,train,False,True
+361,116,TH + T,train,train,False,True
+362,118,TH + T,test,test,False,False
+363,128,TH + T,train,train,False,True
+364,131,TH + T,test,test,False,False
+365,127,TH + T,train,train,False,True
+366,125,TH + T,train,train,False,True
+367,116,TH + T,train,train,False,True
+368,118,TH + T,test,test,False,False
+369,128,TH + T,train,train,False,True
+370,131,TH + T,test,test,False,False
+371,150,TH + T,train,train,False,True
+372,149,TH + T,train,train,False,True
+373,152,TH + T,train,train,False,True
+374,150,TH + T,train,train,False,True
+375,149,TH + T,train,train,False,True
+376,152,TH + T,train,train,False,True
+377,151,TH + T,train,train,False,True
+378,154,TH + T,train,train,False,True
+379,153,TH + T,test,test,False,False
+380,151,TH + T,train,train,False,True
+381,154,TH + T,train,train,False,True
+382,153,TH + T,test,test,False,False
+383,137,TH + T,test,test,False,False
+384,135,TH + T,train,train,False,True
+385,139,TH + T,train,train,False,True
+386,143,TH + T,train,train,False,True
+387,136,TH + T,train,train,False,True
+388,138,TH + T,test,test,False,False
+389,6,C + D + T,train,train,False,True
+390,14,C + D + T,train,train,False,True
+391,0,C + D + T,train,test,True,True
+392,6,C + D + T,train,train,False,True
+393,14,C + D + T,train,train,False,True
+394,0,C + D + T,train,test,True,True
+395,6,C + D + T,train,train,False,True
+396,14,C + D + T,train,train,False,True
+397,0,C + D + T,train,test,True,True
+398,6,C + D + T,train,train,False,True
+399,14,C + D + T,train,train,False,True
+400,0,C + D + T,train,test,True,True
+401,4,C + D + T,train,train,False,True
+402,13,C + D + T,train,train,False,True
+403,2,C + D + T,train,train,False,True
+404,4,C + D + T,train,train,False,True
+405,13,C + D + T,train,train,False,True
+406,2,C + D + T,train,train,False,True
+407,4,C + D + T,train,train,False,True
+408,13,C + D + T,train,train,False,True
+409,2,C + D + T,train,train,False,True
+410,4,C + D + T,train,train,False,True
+411,13,C + D + T,train,train,False,True
+412,2,C + D + T,train,train,False,True
+413,7,C + D + T,train,test,True,True
+414,11,C + D + T,train,train,False,True
+415,3,C + D + T,train,train,False,True
+416,7,C + D + T,train,test,True,True
+417,11,C + D + T,train,train,False,True
+418,3,C + D + T,train,train,False,True
+419,7,C + D + T,train,test,True,True
+420,11,C + D + T,train,train,False,True
+421,3,C + D + T,train,train,False,True
+422,7,C + D + T,train,test,True,True
+423,11,C + D + T,train,train,False,True
+424,3,C + D + T,train,train,False,True
+425,8,C + D + T,train,test,True,True
+426,5,C + D + T,train,train,False,True
+427,1,C + D + T,train,train,False,True
+428,8,C + D + T,train,test,True,True
+429,5,C + D + T,train,train,False,True
+430,1,C + D + T,train,train,False,True
+431,8,C + D + T,train,test,True,True
+432,5,C + D + T,train,train,False,True
+433,1,C + D + T,train,train,False,True
+434,8,C + D + T,train,test,True,True
+435,5,C + D + T,train,train,False,True
+436,1,C + D + T,train,train,False,True

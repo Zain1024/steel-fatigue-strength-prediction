@@ -1,0 +1,7 @@
+Model,Unique_Reconstructions,Logical_Tasks,Total_Fit_Time_Seconds,Maximum_Prediction_Difference,Warnings
+GPR,19,20,0.10654019999947195,0.0,0
+Linear Regression,19,20,0.05907299999762472,0.0,0
+Random Forest,20,20,2.514999799997895,2.2737367544323206e-13,0
+Ridge Regression,18,20,0.038218299997424765,0.0,0
+SVR,19,20,0.10305350000089675,0.0,0
+XGBoost,18,20,3.0506471999979112,0.0,0

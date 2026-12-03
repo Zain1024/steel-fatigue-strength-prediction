@@ -1,0 +1,5 @@
+Test Case,Expected Issue,Observed Issue,Prediction Generated,Verification
+Prediction execution exception,PREDICTION_EXECUTION_FAILURE,PREDICTION_EXECUTION_FAILURE,False,PASS
+Unexpected prediction shape,INVALID_PREDICTION_SHAPE,INVALID_PREDICTION_SHAPE,False,PASS
+Nonfinite prediction,NONFINITE_PREDICTION,NONFINITE_PREDICTION,False,PASS
+Nonpositive prediction,NONPOSITIVE_PREDICTION,NONPOSITIVE_PREDICTION,False,PASS

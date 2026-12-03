@@ -1,0 +1,19 @@
+Model,Feature Configuration,Unique Row IDs,Composition Groups,Folds,Holdout Row Overlap,Negative Predictions,Status
+Linear Regression,Composition Only,350,124,5,0,0,PASS
+Linear Regression,Composition and Heat Treatment,350,124,5,0,0,PASS
+Linear Regression,Physics-Guided Augmented,350,124,5,0,0,PASS
+Ridge Regression,Composition Only,350,124,5,0,0,PASS
+Ridge Regression,Composition and Heat Treatment,350,124,5,0,0,PASS
+Ridge Regression,Physics-Guided Augmented,350,124,5,0,0,PASS
+Random Forest,Composition Only,350,124,5,0,0,PASS
+Random Forest,Composition and Heat Treatment,350,124,5,0,0,PASS
+Random Forest,Physics-Guided Augmented,350,124,5,0,0,PASS
+XGBoost,Composition Only,350,124,5,0,0,PASS
+XGBoost,Composition and Heat Treatment,350,124,5,0,0,PASS
+XGBoost,Physics-Guided Augmented,350,124,5,0,0,PASS
+SVR,Composition Only,350,124,5,0,0,PASS
+SVR,Composition and Heat Treatment,350,124,5,0,0,PASS
+SVR,Physics-Guided Augmented,350,124,5,0,0,PASS
+GPR,Composition Only,350,124,5,0,0,PASS
+GPR,Composition and Heat Treatment,350,124,5,0,0,PASS
+GPR,Physics-Guided Augmented,350,124,5,0,0,PASS

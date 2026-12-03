@@ -1,0 +1,1762 @@
+{
+    "schema_version": 1,
+    "optimization_version": "optimization_v1",
+    "baseline_version": "baseline_v1",
+    "feature_version": "fe_v1",
+    "split_version": "split_v2",
+    "raw_dataset_sha256": "b7438823ff6c03686d894e5d9e40cd4021abb30119599fdeac423e8f8e91fda4",
+    "partition_sha256": "5ed05c4a3b8eef5442a712ae82c6ba3827ece1158eb79d133c27cf281f3537fd",
+    "feature_config_sha256": "a49a2f64829fe7a3a7b6f78af5e35a03367dffa12de4c025075bfc01716ce48a",
+    "baseline_config_sha256": "8774a5700dc598da5673b8031f0e5807f362254824ec15820e93e8566607a439",
+    "training_file": "data/processed/train_augmented_split_v2.csv",
+    "partition_file": "data/splits.csv",
+    "feature_module": "src/physics_features.py",
+    "nested_assignment_file": "results/hyperparameter_optimization/nested_inner_assignments.csv",
+    "candidate_table_file": "results/hyperparameter_optimization/candidate_table.csv",
+    "target": "Fatigue",
+    "target_unit": "MPa",
+    "training_observations": 350,
+    "training_groups": 124,
+    "excluded_holdout_observations": 87,
+    "holdout_provenance": {
+        "original_archive": "archive/split_v1",
+        "original_split_sha256": "d1b76c07508490d263f65b36801ece20ecf05c5b4478e5d75b481db99ec9fe67",
+        "original_config_sha256": "25a3615abaacca32c6273d880bc3e404380469329ec2d67b6d7ec9c55f4234e8",
+        "groups_moved_to_test": [
+            0,
+            7,
+            8
+        ],
+        "groups_moved_to_train": [
+            9,
+            15,
+            18
+        ],
+        "retained_original_test_observations": 75,
+        "previously_explored_test_observations": 12,
+        "original_test_to_train_observations": 3,
+        "evaluation_type": "Revised internal holdout"
+    },
+    "feature_configurations": {
+        "Composition Only": [
+            "C",
+            "Si",
+            "Mn",
+            "P",
+            "S",
+            "Ni",
+            "Cr",
+            "Cu",
+            "Mo"
+        ],
+        "Composition and Heat Treatment": [
+            "C",
+            "Si",
+            "Mn",
+            "P",
+            "S",
+            "Ni",
+            "Cr",
+            "Cu",
+            "Mo",
+            "NT",
+            "THT",
+            "THt",
+            "THQCr",
+            "CT",
+            "Ct",
+            "DT",
+            "Dt",
+            "QmT",
+            "TT",
+            "Tt",
+            "TCr"
+        ],
+        "Physics-Guided Augmented": [
+            "C",
+            "Si",
+            "Mn",
+            "P",
+            "S",
+            "Ni",
+            "Cr",
+            "Cu",
+            "Mo",
+            "NT",
+            "THT",
+            "THt",
+            "THQCr",
+            "CT",
+            "Ct",
+            "DT",
+            "Dt",
+            "QmT",
+            "TT",
+            "Tt",
+            "TCr",
+            "Carbon_Equivalent_CET",
+            "Hollomon_Jaffe_Parameter",
+            "Martensite_Start_Temperature",
+            "Total_Recorded_Alloying_Content"
+        ]
+    },
+    "model_order": [
+        "Linear Regression",
+        "Ridge Regression",
+        "Random Forest",
+        "XGBoost",
+        "SVR",
+        "GPR"
+    ],
+    "model_specification": {
+        "random_state": 42,
+        "model_threads": 2,
+        "blas_threads": 2,
+        "outer_execution": "sequential",
+        "model_parameters": {
+            "Linear Regression": {
+                "fit_intercept": true
+            },
+            "Ridge Regression": {
+                "alpha": 1.0,
+                "fit_intercept": true,
+                "solver": "svd"
+            },
+            "Random Forest": {
+                "n_estimators": 200,
+                "max_depth": null,
+                "min_samples_split": 2,
+                "min_samples_leaf": 1,
+                "max_features": 1.0,
+                "bootstrap": true,
+                "criterion": "squared_error",
+                "random_state": 42,
+                "n_jobs": 2
+            },
+            "XGBoost": {
+                "objective": "reg:squarederror",
+                "n_estimators": 100,
+                "max_depth": 6,
+                "learning_rate": 0.1,
+                "subsample": 1.0,
+                "colsample_bytree": 1.0,
+                "min_child_weight": 1.0,
+                "gamma": 0.0,
+                "reg_alpha": 0.0,
+                "reg_lambda": 1.0,
+                "tree_method": "hist",
+                "device": "cpu",
+                "random_state": 42,
+                "n_jobs": 2,
+                "verbosity": 0
+            },
+            "SVR": {
+                "kernel": "rbf",
+                "C": 1.0,
+                "epsilon": 0.1,
+                "gamma": "scale",
+                "tol": 0.001,
+                "cache_size": 200,
+                "max_iter": -1
+            },
+            "GPR": {
+                "alpha": 1e-08,
+                "optimizer": null,
+                "n_restarts_optimizer": 0,
+                "normalize_y": true,
+                "random_state": 42
+            }
+        },
+        "gpr_kernel": {
+            "constant_value": 1.0,
+            "length_scale": 1.0,
+            "nu": 1.5,
+            "noise_level": 0.1,
+            "bounds": "fixed"
+        },
+        "input_standardization": {
+            "Linear Regression": true,
+            "Ridge Regression": true,
+            "Random Forest": false,
+            "XGBoost": false,
+            "SVR": true,
+            "GPR": true
+        },
+        "target_standardization": {
+            "Linear Regression": "None",
+            "Ridge Regression": "None",
+            "Random Forest": "None",
+            "XGBoost": "None",
+            "SVR": "StandardScaler via TransformedTargetRegressor",
+            "GPR": "Internal normalize_y"
+        },
+        "hyperparameter_optimization": false
+    },
+    "nested_cv": {
+        "outer_split_version": "split_v2",
+        "outer_folds": 5,
+        "inner_folds": 3,
+        "inner_method": "StratifiedKFold on sorted unique composition groups",
+        "stratification": "Treatment_Regime",
+        "inner_random_states": {
+            "1": 43,
+            "2": 44,
+            "3": 45,
+            "4": 46,
+            "5": 47
+        },
+        "index_convention": "Global development positions; use iloc",
+        "inner_assignment_sha256": "10c2a372d39871783df03e536124508ba008cfaecfcc486468627e4b048d5dcd"
+    },
+    "search_plan": {
+        "schema_version": 1,
+        "search_grids": {
+            "Linear Regression": {},
+            "Ridge Regression": {
+                "alpha": [
+                    0.0001,
+                    0.001,
+                    0.01,
+                    0.1,
+                    1.0,
+                    10.0,
+                    100.0,
+                    1000.0,
+                    10000.0
+                ]
+            },
+            "Random Forest": {
+                "n_estimators": [
+                    100,
+                    200,
+                    400
+                ],
+                "max_depth": [
+                    null,
+                    4,
+                    8,
+                    16
+                ],
+                "min_samples_leaf": [
+                    1,
+                    2,
+                    4
+                ],
+                "max_features": [
+                    0.5,
+                    0.75,
+                    1.0
+                ]
+            },
+            "XGBoost": {
+                "n_estimators": [
+                    100,
+                    200,
+                    300
+                ],
+                "max_depth": [
+                    2,
+                    3,
+                    4,
+                    6
+                ],
+                "learning_rate": [
+                    0.03,
+                    0.1
+                ],
+                "subsample": [
+                    0.8,
+                    1.0
+                ],
+                "colsample_bytree": [
+                    0.8,
+                    1.0
+                ],
+                "min_child_weight": [
+                    1.0,
+                    3.0
+                ],
+                "reg_alpha": [
+                    0.0,
+                    0.1
+                ],
+                "reg_lambda": [
+                    1.0,
+                    10.0
+                ]
+            },
+            "SVR": {
+                "C": [
+                    0.3,
+                    1.0,
+                    10.0,
+                    100.0
+                ],
+                "epsilon": [
+                    0.025,
+                    0.1,
+                    0.2
+                ],
+                "gamma": [
+                    "scale",
+                    0.01,
+                    0.1
+                ]
+            },
+            "GPR": {
+                "length_scale": [
+                    0.5,
+                    1.0,
+                    2.0,
+                    4.0,
+                    8.0,
+                    16.0
+                ],
+                "nu": [
+                    1.5,
+                    2.5
+                ],
+                "noise_level": [
+                    0.01,
+                    0.1,
+                    0.3
+                ]
+            }
+        },
+        "candidate_budgets": {
+            "Linear Regression": 1,
+            "Ridge Regression": 9,
+            "Random Forest": 25,
+            "XGBoost": 25,
+            "SVR": 36,
+            "GPR": 36
+        },
+        "sampling_seeds": {
+            "Random Forest": 143,
+            "XGBoost": 144
+        },
+        "candidate_sets": {
+            "Linear Regression": [
+                {
+                    "candidate_id": 0,
+                    "params": {}
+                }
+            ],
+            "Ridge Regression": [
+                {
+                    "candidate_id": 0,
+                    "params": {
+                        "alpha": 1.0
+                    }
+                },
+                {
+                    "candidate_id": 1,
+                    "params": {
+                        "alpha": 0.0001
+                    }
+                },
+                {
+                    "candidate_id": 2,
+                    "params": {
+                        "alpha": 0.001
+                    }
+                },
+                {
+                    "candidate_id": 3,
+                    "params": {
+                        "alpha": 0.01
+                    }
+                },
+                {
+                    "candidate_id": 4,
+                    "params": {
+                        "alpha": 0.1
+                    }
+                },
+                {
+                    "candidate_id": 5,
+                    "params": {
+                        "alpha": 10.0
+                    }
+                },
+                {
+                    "candidate_id": 6,
+                    "params": {
+                        "alpha": 100.0
+                    }
+                },
+                {
+                    "candidate_id": 7,
+                    "params": {
+                        "alpha": 1000.0
+                    }
+                },
+                {
+                    "candidate_id": 8,
+                    "params": {
+                        "alpha": 10000.0
+                    }
+                }
+            ],
+            "Random Forest": [
+                {
+                    "candidate_id": 0,
+                    "params": {
+                        "n_estimators": 200,
+                        "max_depth": null,
+                        "min_samples_leaf": 1,
+                        "max_features": 1.0
+                    }
+                },
+                {
+                    "candidate_id": 1,
+                    "params": {
+                        "max_depth": null,
+                        "max_features": 0.5,
+                        "min_samples_leaf": 1,
+                        "n_estimators": 100
+                    }
+                },
+                {
+                    "candidate_id": 2,
+                    "params": {
+                        "max_depth": null,
+                        "max_features": 0.5,
+                        "min_samples_leaf": 4,
+                        "n_estimators": 200
+                    }
+                },
+                {
+                    "candidate_id": 3,
+                    "params": {
+                        "max_depth": null,
+                        "max_features": 0.5,
+                        "min_samples_leaf": 4,
+                        "n_estimators": 400
+                    }
+                },
+                {
+                    "candidate_id": 4,
+                    "params": {
+                        "max_depth": null,
+                        "max_features": 0.75,
+                        "min_samples_leaf": 1,
+                        "n_estimators": 100
+                    }
+                },
+                {
+                    "candidate_id": 5,
+                    "params": {
+                        "max_depth": null,
+                        "max_features": 0.75,
+                        "min_samples_leaf": 1,
+                        "n_estimators": 400
+                    }
+                },
+                {
+                    "candidate_id": 6,
+                    "params": {
+                        "max_depth": null,
+                        "max_features": 0.75,
+                        "min_samples_leaf": 2,
+                        "n_estimators": 100
+                    }
+                },
+                {
+                    "candidate_id": 7,
+                    "params": {
+                        "max_depth": 4,
+                        "max_features": 0.75,
+                        "min_samples_leaf": 1,
+                        "n_estimators": 100
+                    }
+                },
+                {
+                    "candidate_id": 8,
+                    "params": {
+                        "max_depth": 4,
+                        "max_features": 0.75,
+                        "min_samples_leaf": 1,
+                        "n_estimators": 200
+                    }
+                },
+                {
+                    "candidate_id": 9,
+                    "params": {
+                        "max_depth": 4,
+                        "max_features": 0.75,
+                        "min_samples_leaf": 1,
+                        "n_estimators": 400
+                    }
+                },
+                {
+                    "candidate_id": 10,
+                    "params": {
+                        "max_depth": 4,
+                        "max_features": 0.75,
+                        "min_samples_leaf": 4,
+                        "n_estimators": 400
+                    }
+                },
+                {
+                    "candidate_id": 11,
+                    "params": {
+                        "max_depth": 4,
+                        "max_features": 1.0,
+                        "min_samples_leaf": 1,
+                        "n_estimators": 200
+                    }
+                },
+                {
+                    "candidate_id": 12,
+                    "params": {
+                        "max_depth": 8,
+                        "max_features": 0.5,
+                        "min_samples_leaf": 2,
+                        "n_estimators": 400
+                    }
+                },
+                {
+                    "candidate_id": 13,
+                    "params": {
+                        "max_depth": 8,
+                        "max_features": 0.5,
+                        "min_samples_leaf": 4,
+                        "n_estimators": 100
+                    }
+                },
+                {
+                    "candidate_id": 14,
+                    "params": {
+                        "max_depth": 8,
+                        "max_features": 0.75,
+                        "min_samples_leaf": 1,
+                        "n_estimators": 400
+                    }
+                },
+                {
+                    "candidate_id": 15,
+                    "params": {
+                        "max_depth": 8,
+                        "max_features": 0.75,
+                        "min_samples_leaf": 2,
+                        "n_estimators": 100
+                    }
+                },
+                {
+                    "candidate_id": 16,
+                    "params": {
+                        "max_depth": 8,
+                        "max_features": 1.0,
+                        "min_samples_leaf": 2,
+                        "n_estimators": 400
+                    }
+                },
+                {
+                    "candidate_id": 17,
+                    "params": {
+                        "max_depth": 8,
+                        "max_features": 1.0,
+                        "min_samples_leaf": 4,
+                        "n_estimators": 100
+                    }
+                },
+                {
+                    "candidate_id": 18,
+                    "params": {
+                        "max_depth": 16,
+                        "max_features": 0.5,
+                        "min_samples_leaf": 2,
+                        "n_estimators": 100
+                    }
+                },
+                {
+                    "candidate_id": 19,
+                    "params": {
+                        "max_depth": 16,
+                        "max_features": 0.5,
+                        "min_samples_leaf": 2,
+                        "n_estimators": 200
+                    }
+                },
+                {
+                    "candidate_id": 20,
+                    "params": {
+                        "max_depth": 16,
+                        "max_features": 0.5,
+                        "min_samples_leaf": 4,
+                        "n_estimators": 200
+                    }
+                },
+                {
+                    "candidate_id": 21,
+                    "params": {
+                        "max_depth": 16,
+                        "max_features": 0.75,
+                        "min_samples_leaf": 2,
+                        "n_estimators": 400
+                    }
+                },
+                {
+                    "candidate_id": 22,
+                    "params": {
+                        "max_depth": 16,
+                        "max_features": 1.0,
+                        "min_samples_leaf": 1,
+                        "n_estimators": 400
+                    }
+                },
+                {
+                    "candidate_id": 23,
+                    "params": {
+                        "max_depth": 16,
+                        "max_features": 1.0,
+                        "min_samples_leaf": 2,
+                        "n_estimators": 400
+                    }
+                },
+                {
+                    "candidate_id": 24,
+                    "params": {
+                        "max_depth": 16,
+                        "max_features": 1.0,
+                        "min_samples_leaf": 4,
+                        "n_estimators": 400
+                    }
+                }
+            ],
+            "XGBoost": [
+                {
+                    "candidate_id": 0,
+                    "params": {
+                        "n_estimators": 100,
+                        "max_depth": 6,
+                        "learning_rate": 0.1,
+                        "subsample": 1.0,
+                        "colsample_bytree": 1.0,
+                        "min_child_weight": 1.0,
+                        "reg_alpha": 0.0,
+                        "reg_lambda": 1.0
+                    }
+                },
+                {
+                    "candidate_id": 1,
+                    "params": {
+                        "colsample_bytree": 0.8,
+                        "learning_rate": 0.03,
+                        "max_depth": 2,
+                        "min_child_weight": 1.0,
+                        "n_estimators": 300,
+                        "reg_alpha": 0.1,
+                        "reg_lambda": 1.0,
+                        "subsample": 0.8
+                    }
+                },
+                {
+                    "candidate_id": 2,
+                    "params": {
+                        "colsample_bytree": 0.8,
+                        "learning_rate": 0.03,
+                        "max_depth": 2,
+                        "min_child_weight": 3.0,
+                        "n_estimators": 300,
+                        "reg_alpha": 0.1,
+                        "reg_lambda": 1.0,
+                        "subsample": 0.8
+                    }
+                },
+                {
+                    "candidate_id": 3,
+                    "params": {
+                        "colsample_bytree": 0.8,
+                        "learning_rate": 0.03,
+                        "max_depth": 3,
+                        "min_child_weight": 1.0,
+                        "n_estimators": 100,
+                        "reg_alpha": 0.1,
+                        "reg_lambda": 10.0,
+                        "subsample": 0.8
+                    }
+                },
+                {
+                    "candidate_id": 4,
+                    "params": {
+                        "colsample_bytree": 0.8,
+                        "learning_rate": 0.03,
+                        "max_depth": 3,
+                        "min_child_weight": 1.0,
+                        "n_estimators": 300,
+                        "reg_alpha": 0.1,
+                        "reg_lambda": 1.0,
+                        "subsample": 1.0
+                    }
+                },
+                {
+                    "candidate_id": 5,
+                    "params": {
+                        "colsample_bytree": 0.8,
+                        "learning_rate": 0.03,
+                        "max_depth": 4,
+                        "min_child_weight": 1.0,
+                        "n_estimators": 300,
+                        "reg_alpha": 0.1,
+                        "reg_lambda": 1.0,
+                        "subsample": 1.0
+                    }
+                },
+                {
+                    "candidate_id": 6,
+                    "params": {
+                        "colsample_bytree": 0.8,
+                        "learning_rate": 0.03,
+                        "max_depth": 4,
+                        "min_child_weight": 3.0,
+                        "n_estimators": 300,
+                        "reg_alpha": 0.1,
+                        "reg_lambda": 1.0,
+                        "subsample": 0.8
+                    }
+                },
+                {
+                    "candidate_id": 7,
+                    "params": {
+                        "colsample_bytree": 0.8,
+                        "learning_rate": 0.1,
+                        "max_depth": 2,
+                        "min_child_weight": 1.0,
+                        "n_estimators": 300,
+                        "reg_alpha": 0.1,
+                        "reg_lambda": 10.0,
+                        "subsample": 1.0
+                    }
+                },
+                {
+                    "candidate_id": 8,
+                    "params": {
+                        "colsample_bytree": 0.8,
+                        "learning_rate": 0.1,
+                        "max_depth": 2,
+                        "min_child_weight": 3.0,
+                        "n_estimators": 100,
+                        "reg_alpha": 0.1,
+                        "reg_lambda": 10.0,
+                        "subsample": 0.8
+                    }
+                },
+                {
+                    "candidate_id": 9,
+                    "params": {
+                        "colsample_bytree": 0.8,
+                        "learning_rate": 0.1,
+                        "max_depth": 2,
+                        "min_child_weight": 3.0,
+                        "n_estimators": 200,
+                        "reg_alpha": 0.0,
+                        "reg_lambda": 1.0,
+                        "subsample": 0.8
+                    }
+                },
+                {
+                    "candidate_id": 10,
+                    "params": {
+                        "colsample_bytree": 0.8,
+                        "learning_rate": 0.1,
+                        "max_depth": 2,
+                        "min_child_weight": 3.0,
+                        "n_estimators": 300,
+                        "reg_alpha": 0.0,
+                        "reg_lambda": 1.0,
+                        "subsample": 1.0
+                    }
+                },
+                {
+                    "candidate_id": 11,
+                    "params": {
+                        "colsample_bytree": 0.8,
+                        "learning_rate": 0.1,
+                        "max_depth": 2,
+                        "min_child_weight": 3.0,
+                        "n_estimators": 300,
+                        "reg_alpha": 0.0,
+                        "reg_lambda": 10.0,
+                        "subsample": 0.8
+                    }
+                },
+                {
+                    "candidate_id": 12,
+                    "params": {
+                        "colsample_bytree": 0.8,
+                        "learning_rate": 0.1,
+                        "max_depth": 4,
+                        "min_child_weight": 3.0,
+                        "n_estimators": 100,
+                        "reg_alpha": 0.0,
+                        "reg_lambda": 1.0,
+                        "subsample": 0.8
+                    }
+                },
+                {
+                    "candidate_id": 13,
+                    "params": {
+                        "colsample_bytree": 0.8,
+                        "learning_rate": 0.1,
+                        "max_depth": 4,
+                        "min_child_weight": 3.0,
+                        "n_estimators": 300,
+                        "reg_alpha": 0.1,
+                        "reg_lambda": 1.0,
+                        "subsample": 0.8
+                    }
+                },
+                {
+                    "candidate_id": 14,
+                    "params": {
+                        "colsample_bytree": 0.8,
+                        "learning_rate": 0.1,
+                        "max_depth": 6,
+                        "min_child_weight": 1.0,
+                        "n_estimators": 300,
+                        "reg_alpha": 0.0,
+                        "reg_lambda": 10.0,
+                        "subsample": 0.8
+                    }
+                },
+                {
+                    "candidate_id": 15,
+                    "params": {
+                        "colsample_bytree": 0.8,
+                        "learning_rate": 0.1,
+                        "max_depth": 6,
+                        "min_child_weight": 3.0,
+                        "n_estimators": 100,
+                        "reg_alpha": 0.0,
+                        "reg_lambda": 10.0,
+                        "subsample": 1.0
+                    }
+                },
+                {
+                    "candidate_id": 16,
+                    "params": {
+                        "colsample_bytree": 0.8,
+                        "learning_rate": 0.1,
+                        "max_depth": 6,
+                        "min_child_weight": 3.0,
+                        "n_estimators": 300,
+                        "reg_alpha": 0.0,
+                        "reg_lambda": 1.0,
+                        "subsample": 1.0
+                    }
+                },
+                {
+                    "candidate_id": 17,
+                    "params": {
+                        "colsample_bytree": 1.0,
+                        "learning_rate": 0.03,
+                        "max_depth": 2,
+                        "min_child_weight": 1.0,
+                        "n_estimators": 200,
+                        "reg_alpha": 0.0,
+                        "reg_lambda": 10.0,
+                        "subsample": 0.8
+                    }
+                },
+                {
+                    "candidate_id": 18,
+                    "params": {
+                        "colsample_bytree": 1.0,
+                        "learning_rate": 0.03,
+                        "max_depth": 2,
+                        "min_child_weight": 3.0,
+                        "n_estimators": 300,
+                        "reg_alpha": 0.1,
+                        "reg_lambda": 1.0,
+                        "subsample": 1.0
+                    }
+                },
+                {
+                    "candidate_id": 19,
+                    "params": {
+                        "colsample_bytree": 1.0,
+                        "learning_rate": 0.1,
+                        "max_depth": 2,
+                        "min_child_weight": 1.0,
+                        "n_estimators": 200,
+                        "reg_alpha": 0.1,
+                        "reg_lambda": 10.0,
+                        "subsample": 0.8
+                    }
+                },
+                {
+                    "candidate_id": 20,
+                    "params": {
+                        "colsample_bytree": 1.0,
+                        "learning_rate": 0.1,
+                        "max_depth": 3,
+                        "min_child_weight": 1.0,
+                        "n_estimators": 100,
+                        "reg_alpha": 0.0,
+                        "reg_lambda": 1.0,
+                        "subsample": 1.0
+                    }
+                },
+                {
+                    "candidate_id": 21,
+                    "params": {
+                        "colsample_bytree": 1.0,
+                        "learning_rate": 0.1,
+                        "max_depth": 4,
+                        "min_child_weight": 1.0,
+                        "n_estimators": 300,
+                        "reg_alpha": 0.0,
+                        "reg_lambda": 1.0,
+                        "subsample": 1.0
+                    }
+                },
+                {
+                    "candidate_id": 22,
+                    "params": {
+                        "colsample_bytree": 1.0,
+                        "learning_rate": 0.1,
+                        "max_depth": 4,
+                        "min_child_weight": 3.0,
+                        "n_estimators": 200,
+                        "reg_alpha": 0.1,
+                        "reg_lambda": 1.0,
+                        "subsample": 0.8
+                    }
+                },
+                {
+                    "candidate_id": 23,
+                    "params": {
+                        "colsample_bytree": 1.0,
+                        "learning_rate": 0.1,
+                        "max_depth": 4,
+                        "min_child_weight": 3.0,
+                        "n_estimators": 300,
+                        "reg_alpha": 0.0,
+                        "reg_lambda": 1.0,
+                        "subsample": 0.8
+                    }
+                },
+                {
+                    "candidate_id": 24,
+                    "params": {
+                        "colsample_bytree": 1.0,
+                        "learning_rate": 0.1,
+                        "max_depth": 4,
+                        "min_child_weight": 3.0,
+                        "n_estimators": 300,
+                        "reg_alpha": 0.1,
+                        "reg_lambda": 10.0,
+                        "subsample": 0.8
+                    }
+                }
+            ],
+            "SVR": [
+                {
+                    "candidate_id": 0,
+                    "params": {
+                        "C": 1.0,
+                        "epsilon": 0.1,
+                        "gamma": "scale"
+                    }
+                },
+                {
+                    "candidate_id": 1,
+                    "params": {
+                        "C": 0.3,
+                        "epsilon": 0.025,
+                        "gamma": "scale"
+                    }
+                },
+                {
+                    "candidate_id": 2,
+                    "params": {
+                        "C": 0.3,
+                        "epsilon": 0.025,
+                        "gamma": 0.01
+                    }
+                },
+                {
+                    "candidate_id": 3,
+                    "params": {
+                        "C": 0.3,
+                        "epsilon": 0.025,
+                        "gamma": 0.1
+                    }
+                },
+                {
+                    "candidate_id": 4,
+                    "params": {
+                        "C": 0.3,
+                        "epsilon": 0.1,
+                        "gamma": "scale"
+                    }
+                },
+                {
+                    "candidate_id": 5,
+                    "params": {
+                        "C": 0.3,
+                        "epsilon": 0.1,
+                        "gamma": 0.01
+                    }
+                },
+                {
+                    "candidate_id": 6,
+                    "params": {
+                        "C": 0.3,
+                        "epsilon": 0.1,
+                        "gamma": 0.1
+                    }
+                },
+                {
+                    "candidate_id": 7,
+                    "params": {
+                        "C": 0.3,
+                        "epsilon": 0.2,
+                        "gamma": "scale"
+                    }
+                },
+                {
+                    "candidate_id": 8,
+                    "params": {
+                        "C": 0.3,
+                        "epsilon": 0.2,
+                        "gamma": 0.01
+                    }
+                },
+                {
+                    "candidate_id": 9,
+                    "params": {
+                        "C": 0.3,
+                        "epsilon": 0.2,
+                        "gamma": 0.1
+                    }
+                },
+                {
+                    "candidate_id": 10,
+                    "params": {
+                        "C": 1.0,
+                        "epsilon": 0.025,
+                        "gamma": "scale"
+                    }
+                },
+                {
+                    "candidate_id": 11,
+                    "params": {
+                        "C": 1.0,
+                        "epsilon": 0.025,
+                        "gamma": 0.01
+                    }
+                },
+                {
+                    "candidate_id": 12,
+                    "params": {
+                        "C": 1.0,
+                        "epsilon": 0.025,
+                        "gamma": 0.1
+                    }
+                },
+                {
+                    "candidate_id": 13,
+                    "params": {
+                        "C": 1.0,
+                        "epsilon": 0.1,
+                        "gamma": 0.01
+                    }
+                },
+                {
+                    "candidate_id": 14,
+                    "params": {
+                        "C": 1.0,
+                        "epsilon": 0.1,
+                        "gamma": 0.1
+                    }
+                },
+                {
+                    "candidate_id": 15,
+                    "params": {
+                        "C": 1.0,
+                        "epsilon": 0.2,
+                        "gamma": "scale"
+                    }
+                },
+                {
+                    "candidate_id": 16,
+                    "params": {
+                        "C": 1.0,
+                        "epsilon": 0.2,
+                        "gamma": 0.01
+                    }
+                },
+                {
+                    "candidate_id": 17,
+                    "params": {
+                        "C": 1.0,
+                        "epsilon": 0.2,
+                        "gamma": 0.1
+                    }
+                },
+                {
+                    "candidate_id": 18,
+                    "params": {
+                        "C": 10.0,
+                        "epsilon": 0.025,
+                        "gamma": "scale"
+                    }
+                },
+                {
+                    "candidate_id": 19,
+                    "params": {
+                        "C": 10.0,
+                        "epsilon": 0.025,
+                        "gamma": 0.01
+                    }
+                },
+                {
+                    "candidate_id": 20,
+                    "params": {
+                        "C": 10.0,
+                        "epsilon": 0.025,
+                        "gamma": 0.1
+                    }
+                },
+                {
+                    "candidate_id": 21,
+                    "params": {
+                        "C": 10.0,
+                        "epsilon": 0.1,
+                        "gamma": "scale"
+                    }
+                },
+                {
+                    "candidate_id": 22,
+                    "params": {
+                        "C": 10.0,
+                        "epsilon": 0.1,
+                        "gamma": 0.01
+                    }
+                },
+                {
+                    "candidate_id": 23,
+                    "params": {
+                        "C": 10.0,
+                        "epsilon": 0.1,
+                        "gamma": 0.1
+                    }
+                },
+                {
+                    "candidate_id": 24,
+                    "params": {
+                        "C": 10.0,
+                        "epsilon": 0.2,
+                        "gamma": "scale"
+                    }
+                },
+                {
+                    "candidate_id": 25,
+                    "params": {
+                        "C": 10.0,
+                        "epsilon": 0.2,
+                        "gamma": 0.01
+                    }
+                },
+                {
+                    "candidate_id": 26,
+                    "params": {
+                        "C": 10.0,
+                        "epsilon": 0.2,
+                        "gamma": 0.1
+                    }
+                },
+                {
+                    "candidate_id": 27,
+                    "params": {
+                        "C": 100.0,
+                        "epsilon": 0.025,
+                        "gamma": "scale"
+                    }
+                },
+                {
+                    "candidate_id": 28,
+                    "params": {
+                        "C": 100.0,
+                        "epsilon": 0.025,
+                        "gamma": 0.01
+                    }
+                },
+                {
+                    "candidate_id": 29,
+                    "params": {
+                        "C": 100.0,
+                        "epsilon": 0.025,
+                        "gamma": 0.1
+                    }
+                },
+                {
+                    "candidate_id": 30,
+                    "params": {
+                        "C": 100.0,
+                        "epsilon": 0.1,
+                        "gamma": "scale"
+                    }
+                },
+                {
+                    "candidate_id": 31,
+                    "params": {
+                        "C": 100.0,
+                        "epsilon": 0.1,
+                        "gamma": 0.01
+                    }
+                },
+                {
+                    "candidate_id": 32,
+                    "params": {
+                        "C": 100.0,
+                        "epsilon": 0.1,
+                        "gamma": 0.1
+                    }
+                },
+                {
+                    "candidate_id": 33,
+                    "params": {
+                        "C": 100.0,
+                        "epsilon": 0.2,
+                        "gamma": "scale"
+                    }
+                },
+                {
+                    "candidate_id": 34,
+                    "params": {
+                        "C": 100.0,
+                        "epsilon": 0.2,
+                        "gamma": 0.01
+                    }
+                },
+                {
+                    "candidate_id": 35,
+                    "params": {
+                        "C": 100.0,
+                        "epsilon": 0.2,
+                        "gamma": 0.1
+                    }
+                }
+            ],
+            "GPR": [
+                {
+                    "candidate_id": 0,
+                    "params": {
+                        "length_scale": 1.0,
+                        "nu": 1.5,
+                        "noise_level": 0.1
+                    }
+                },
+                {
+                    "candidate_id": 1,
+                    "params": {
+                        "length_scale": 0.5,
+                        "noise_level": 0.01,
+                        "nu": 1.5
+                    }
+                },
+                {
+                    "candidate_id": 2,
+                    "params": {
+                        "length_scale": 0.5,
+                        "noise_level": 0.01,
+                        "nu": 2.5
+                    }
+                },
+                {
+                    "candidate_id": 3,
+                    "params": {
+                        "length_scale": 0.5,
+                        "noise_level": 0.1,
+                        "nu": 1.5
+                    }
+                },
+                {
+                    "candidate_id": 4,
+                    "params": {
+                        "length_scale": 0.5,
+                        "noise_level": 0.1,
+                        "nu": 2.5
+                    }
+                },
+                {
+                    "candidate_id": 5,
+                    "params": {
+                        "length_scale": 0.5,
+                        "noise_level": 0.3,
+                        "nu": 1.5
+                    }
+                },
+                {
+                    "candidate_id": 6,
+                    "params": {
+                        "length_scale": 0.5,
+                        "noise_level": 0.3,
+                        "nu": 2.5
+                    }
+                },
+                {
+                    "candidate_id": 7,
+                    "params": {
+                        "length_scale": 1.0,
+                        "noise_level": 0.01,
+                        "nu": 1.5
+                    }
+                },
+                {
+                    "candidate_id": 8,
+                    "params": {
+                        "length_scale": 1.0,
+                        "noise_level": 0.01,
+                        "nu": 2.5
+                    }
+                },
+                {
+                    "candidate_id": 9,
+                    "params": {
+                        "length_scale": 1.0,
+                        "noise_level": 0.1,
+                        "nu": 2.5
+                    }
+                },
+                {
+                    "candidate_id": 10,
+                    "params": {
+                        "length_scale": 1.0,
+                        "noise_level": 0.3,
+                        "nu": 1.5
+                    }
+                },
+                {
+                    "candidate_id": 11,
+                    "params": {
+                        "length_scale": 1.0,
+                        "noise_level": 0.3,
+                        "nu": 2.5
+                    }
+                },
+                {
+                    "candidate_id": 12,
+                    "params": {
+                        "length_scale": 2.0,
+                        "noise_level": 0.01,
+                        "nu": 1.5
+                    }
+                },
+                {
+                    "candidate_id": 13,
+                    "params": {
+                        "length_scale": 2.0,
+                        "noise_level": 0.01,
+                        "nu": 2.5
+                    }
+                },
+                {
+                    "candidate_id": 14,
+                    "params": {
+                        "length_scale": 2.0,
+                        "noise_level": 0.1,
+                        "nu": 1.5
+                    }
+                },
+                {
+                    "candidate_id": 15,
+                    "params": {
+                        "length_scale": 2.0,
+                        "noise_level": 0.1,
+                        "nu": 2.5
+                    }
+                },
+                {
+                    "candidate_id": 16,
+                    "params": {
+                        "length_scale": 2.0,
+                        "noise_level": 0.3,
+                        "nu": 1.5
+                    }
+                },
+                {
+                    "candidate_id": 17,
+                    "params": {
+                        "length_scale": 2.0,
+                        "noise_level": 0.3,
+                        "nu": 2.5
+                    }
+                },
+                {
+                    "candidate_id": 18,
+                    "params": {
+                        "length_scale": 4.0,
+                        "noise_level": 0.01,
+                        "nu": 1.5
+                    }
+                },
+                {
+                    "candidate_id": 19,
+                    "params": {
+                        "length_scale": 4.0,
+                        "noise_level": 0.01,
+                        "nu": 2.5
+                    }
+                },
+                {
+                    "candidate_id": 20,
+                    "params": {
+                        "length_scale": 4.0,
+                        "noise_level": 0.1,
+                        "nu": 1.5
+                    }
+                },
+                {
+                    "candidate_id": 21,
+                    "params": {
+                        "length_scale": 4.0,
+                        "noise_level": 0.1,
+                        "nu": 2.5
+                    }
+                },
+                {
+                    "candidate_id": 22,
+                    "params": {
+                        "length_scale": 4.0,
+                        "noise_level": 0.3,
+                        "nu": 1.5
+                    }
+                },
+                {
+                    "candidate_id": 23,
+                    "params": {
+                        "length_scale": 4.0,
+                        "noise_level": 0.3,
+                        "nu": 2.5
+                    }
+                },
+                {
+                    "candidate_id": 24,
+                    "params": {
+                        "length_scale": 8.0,
+                        "noise_level": 0.01,
+                        "nu": 1.5
+                    }
+                },
+                {
+                    "candidate_id": 25,
+                    "params": {
+                        "length_scale": 8.0,
+                        "noise_level": 0.01,
+                        "nu": 2.5
+                    }
+                },
+                {
+                    "candidate_id": 26,
+                    "params": {
+                        "length_scale": 8.0,
+                        "noise_level": 0.1,
+                        "nu": 1.5
+                    }
+                },
+                {
+                    "candidate_id": 27,
+                    "params": {
+                        "length_scale": 8.0,
+                        "noise_level": 0.1,
+                        "nu": 2.5
+                    }
+                },
+                {
+                    "candidate_id": 28,
+                    "params": {
+                        "length_scale": 8.0,
+                        "noise_level": 0.3,
+                        "nu": 1.5
+                    }
+                },
+                {
+                    "candidate_id": 29,
+                    "params": {
+                        "length_scale": 8.0,
+                        "noise_level": 0.3,
+                        "nu": 2.5
+                    }
+                },
+                {
+                    "candidate_id": 30,
+                    "params": {
+                        "length_scale": 16.0,
+                        "noise_level": 0.01,
+                        "nu": 1.5
+                    }
+                },
+                {
+                    "candidate_id": 31,
+                    "params": {
+                        "length_scale": 16.0,
+                        "noise_level": 0.01,
+                        "nu": 2.5
+                    }
+                },
+                {
+                    "candidate_id": 32,
+                    "params": {
+                        "length_scale": 16.0,
+                        "noise_level": 0.1,
+                        "nu": 1.5
+                    }
+                },
+                {
+                    "candidate_id": 33,
+                    "params": {
+                        "length_scale": 16.0,
+                        "noise_level": 0.1,
+                        "nu": 2.5
+                    }
+                },
+                {
+                    "candidate_id": 34,
+                    "params": {
+                        "length_scale": 16.0,
+                        "noise_level": 0.3,
+                        "nu": 1.5
+                    }
+                },
+                {
+                    "candidate_id": 35,
+                    "params": {
+                        "length_scale": 16.0,
+                        "noise_level": 0.3,
+                        "nu": 2.5
+                    }
+                }
+            ]
+        },
+        "candidate_table_sha256": "170712b25e5d1fd21afeabfaa0dbdfb6a3ffd6f6a260fd3f200fa6db6cf24820",
+        "inner_assignment_sha256": "10c2a372d39871783df03e536124508ba008cfaecfcc486468627e4b048d5dcd",
+        "selection_order": [
+            "Pooled Inner MAE",
+            "Pooled Inner RMSE",
+            "Candidate ID"
+        ],
+        "candidate_zero_is_baseline": true,
+        "planned_inner_fits": 5940,
+        "planned_outer_refits": 90,
+        "planned_total_fits": 6030,
+        "model_threads": 2,
+        "blas_threads": 2,
+        "outer_execution": "sequential"
+    },
+    "metrics": [
+        "MAE",
+        "RMSE",
+        "R2",
+        "Group MAE",
+        "Group RMSE"
+    ],
+    "primary_ranking_metric": "OOF MAE",
+    "secondary_ranking_metric": "OOF RMSE",
+    "completed_inner_fits": 5940,
+    "completed_candidate_evaluations": 1980,
+    "completed_outer_refits": 90,
+    "completed_total_fits": 6030,
+    "oof_predictions": 6300,
+    "baseline_candidate_selections": 21,
+    "warning_count": 0,
+    "run_seconds": 527.9233645999993,
+    "final_model_selected": false,
+    "software_versions": {
+        "python": "3.12.10",
+        "numpy": "2.5.5",
+        "pandas": "3.1.1",
+        "scipy": "1.18.1",
+        "scikit-learn": "1.9.1",
+        "xgboost": "3.4.1",
+        "matplotlib": "3.11.2",
+        "seaborn": "0.13.2",
+        "joblib": "1.6.0",
+        "threadpoolctl": "3.8.0",
+        "pillow": "13.0.0"
+    },
+    "report_row_counts": {
+        "nested_outer_summary.csv": 5,
+        "nested_inner_summary.csv": 15,
+        "nested_inner_regime_summary.csv": 45,
+        "nested_inner_assignments.csv": 1400,
+        "search_budget_summary.csv": 6,
+        "candidate_table.csv": 132,
+        "optimization_inner_metrics.csv": 5940,
+        "optimization_candidate_metrics.csv": 1980,
+        "optimized_fold_metrics.csv": 90,
+        "optimized_oof_predictions.csv": 6300,
+        "optimization_warning_log.csv": 0,
+        "optimization_candidate_verification.csv": 1980,
+        "optimization_selection_verification.csv": 90,
+        "optimized_oof_metric_verification.csv": 450,
+        "baseline_candidate_reproduction.csv": 21,
+        "optimized_pooled_metrics.csv": 18,
+        "optimized_oof_coverage_summary.csv": 18,
+        "optimized_cv_summary.csv": 18,
+        "optimized_comparison.csv": 18,
+        "optimization_effect_summary.csv": 18,
+        "optimization_paired_fold_comparisons.csv": 90,
+        "optimized_feature_effect_summary.csv": 12,
+        "optimized_paired_fold_comparisons.csv": 60,
+        "parameter_stability_summary.csv": 18,
+        "candidate_selection_frequency.csv": 396,
+        "parameter_value_frequency.csv": 112,
+        "selected_parameter_details.csv": 90,
+        "optimization_regime_error_summary.csv": 108,
+        "optimization_regime_reconciliation.csv": 36,
+        "optimization_regime_effects.csv": 54,
+        "optimized_regime_feature_effects.csv": 36,
+        "optimization_figure_manifest.csv": 9
+    },
+    "upstream_sha256": {
+        "data/raw/Fatigue-Dataset.csv": "b7438823ff6c03686d894e5d9e40cd4021abb30119599fdeac423e8f8e91fda4",
+        "data/splits.csv": "5ed05c4a3b8eef5442a712ae82c6ba3827ece1158eb79d133c27cf281f3537fd",
+        "data/split_config.json": "5389132d197255fc56d6a073d0230542be2a10ca2f4d7ccad226cbd313b088ed",
+        "results/eda/eda_file_inventory.csv": "a4accf2519bd548cd96b9c3ee30b9afedeb3534777e8014e08b57bc471e266bc",
+        "results/eda/eda_final_summary.csv": "04ff547e3451ab593d45c0e86c7d738b735bbabf01483ea08606a0fdafa231c4",
+        "documentation/eda_findings.md": "874ba26e75bae139d6348bbb9fcb51eb812282c04f0e2a9040576296890625fe",
+        "results/data_splitting/train_test_summary.csv": "82015153e75b2444afd281057e3dc4902a0adda19451c5da88a2858a98ac77f5",
+        "results/data_splitting/partition_integrity_report.csv": "cc5ed851774b33c8e62aab5d1efa494aec99d00968e87ac8705c58c8dc15e937",
+        "results/data_splitting/cross_validation_summary.csv": "1c76582ce83ab74ffc99813ddb2dadaf5730ea3503fe6a6f1e9194bacd24c4d1",
+        "results/data_splitting/treatment_regime_split_summary.csv": "2341b088675f64409f8a019402e9e1f400030ac805cd57aa1d9df41d118a9898",
+        "results/data_splitting/treatment_regime_cv_summary.csv": "ffc7da7de40c7676346a4c8e2748de113d036d7207fd5964b1639163facb7173",
+        "results/data_splitting/split_revision_report.csv": "7749f27ab764550fb01b41bec4b0cbaff65a2ab25e3a416cee6e77622f744e25",
+        "documentation/split_methodology.md": "ddb873709a397ade9c18f362e81493cd2da1c1d6ba91534b726b3c96a571273d",
+        "results/eda/descriptive_statistics.csv": "b1c795d6987e021296590f6a71ad936490671b50aa12742db45f3ed08e1ad53f",
+        "results/eda/composition_statistics.csv": "0910271cf338743142ef021d4af4be3aef188d88ab193b513068eb368e141404",
+        "results/eda/heat_treatment_statistics.csv": "ef98cc555780f678a4d18e276e00d77cfde5ddf932e128e16c1696672a540754",
+        "results/eda/fatigue_statistics.csv": "7c679c2b0669bfe3c2bbf1684fceab4357cec88a2e9b63e866d80d1924708f74",
+        "results/eda/fatigue_distribution_summary.csv": "2544f7dac95eb771b744b61f615c029a300bcee0091b4221f89b06df9d60a1f9",
+        "results/eda/composition_group_comparison.csv": "8d92295733bc85e2c7aecd5c5871489f3e84c21b94bbcf47e7e32dccacc822ce",
+        "results/eda/heat_treatment_applicability.csv": "e442e3357462a3edc3f64c9876f648e4880df1559aa5adc61787340a720f53a8",
+        "results/eda/active_treatment_statistics.csv": "5047bf7d15a55d81dcffbab8877034db6d95edd73bf801df3e49ef3f7468ec05",
+        "results/eda/pearson_correlation_matrix.csv": "73d4e8233987d783812323a78f8b6547f1497a66ad0461a821ef67a2f0052c97",
+        "results/eda/spearman_correlation_matrix.csv": "13d29d63dae70a191b9c2d751f23f184a45616250dd4e6337fa2773c52ed481f",
+        "results/eda/target_correlation_analysis.csv": "266823fb756d58ade10009cef1d8cdcf23e81db9cd3538a2f263bfa61c302cbe",
+        "results/eda/applicable_treatment_correlations.csv": "b2d845b535ca9bf48eb245cc6051da918ecde67a1a5e15c5114cc066b1b3c5c1",
+        "results/eda/input_pairwise_correlations.csv": "d43d91061bd79b4ee2689d75afe347104b75a7be61de5e7bb751182cc2c36857",
+        "results/eda/strong_correlation_pairs.csv": "e0e31120dcd2e29a9fc928ecc8b7f3a00d78abdd99bdf76bb02125460926ecf2",
+        "results/eda/variance_inflation_factors.csv": "be82ab214e13b63a5a054114cec21b4438d740182c9f2f28205ac7d5cadbeba2",
+        "results/eda/matrix_diagnostics.csv": "ff753ad5893adf69a8415750a4bdd21337d4022ef6f62530a9d9246481301bf4",
+        "results/eda/multicollinearity_summary.csv": "2c8ef953ec9de07a14f6221e9d4d2dc5e79e5624dc30fbbfa4e115e880c9450d",
+        "results/eda/statistical_outlier_summary.csv": "444f21f91d11288c72b5e42651abe702107cdec1aac0623fa870436683e1d5dc",
+        "results/eda/statistically_flagged_observations.csv": "d35253a427d8f7802555caa128fe99700b79ba283b0190a8a6e53508aca83670",
+        "results/eda/observation_outlier_summary.csv": "aafc56b83a8f2e7c257b9d490c97411533c05acb283cf9a6f328314000bc5813",
+        "results/eda/heat_treatment_regime_summary.csv": "b4c496ad4b367a459f74727c6ec52c297725f8cc427c52d58656f3d5deb35222",
+        "results/eda/observation_treatment_regimes.csv": "3cb650f4a7738ef0f821859fde04dba4787496c4e4da40a998acc823e32b6685",
+        "results/eda/treatment_regime_cv_distribution.csv": "642a2aafed9786c26e2cf64db78cb0df1477626626773f2b1ab40f0b6349108e",
+        "results/figures/eda/fatigue_strength_distribution.png": "1d80376466bc50879b24fb85931a1a9998ec15510764e0b9a8853518f2f1ff4f",
+        "results/figures/eda/chemical_composition_distributions.png": "5cabbec4ff1e1e62274cc04d242f997150a72b7010d6041bc7999d53952fcfcf",
+        "results/figures/eda/heat_treatment_distributions.png": "1e3ab4c17d9ab5e0d61689124255a04cdff955e5e3da452ef81f375723a9c2f4",
+        "results/figures/eda/heat_treatment_applicability.png": "52da83bcb8d4dab2e21952ef1fe7a24a2d64dff4ee32ff46a26b36f47afb3fa8",
+        "results/figures/eda/pearson_correlation_heatmap.png": "e68b2c865579f8f99e0b7de880026c1bd8480e7c2a96f6dc319e6adc01ea16c0",
+        "results/figures/eda/spearman_correlation_heatmap.png": "f8ba7b346888452f1072c7995d2b9c56400bc87a0ae03bca1e1209aaae7f5509",
+        "results/figures/eda/composition_vs_fatigue.png": "37fda746123058f8fe9876860cbb170d9d2fa611536b4656cb6a072a032f03b3",
+        "results/figures/eda/heat_treatment_vs_fatigue.png": "808dcf150f962473e0941faa0b1e1fbc76ddc5ef687148378a20252701cdebb5",
+        "results/figures/eda/heat_treatment_regime_analysis.png": "3088fb9497bd61c0a04f5d6dbdd3d7538b8eb998e64f3cdff33bdb6dba5a4fa1",
+        "data/processed/train_augmented_split_v2.csv": "f607b821dabdcdc49347c62aaba495cb76d1984398a2330fd602c7dd489c6b63",
+        "src/physics_features.py": "0583362c9f924ce26734f6588941e5bb81fd72df61309d4459203e7ddd1d0cf9",
+        "results/feature_engineering/feature_definitions.csv": "02379c0d8da0fee2d1acdb94398fcc0ba42f74dd1104aae61d5503c9695194ec",
+        "results/feature_engineering/equation_verification_summary.csv": "44a8d3a27b0627f52e9b1899114c70d4fd43c28fed2ee6f374563d6cbe75dc46",
+        "results/feature_engineering/feature_verification_report.csv": "2a3d372408fad716c9ad98a598a6378a22b862a1060ec25fc07c5848373f9c4b",
+        "results/feature_engineering/feature_applicability_flags.csv": "f5d2fe2de68a193dcf6fc926f1368eb003d366587dfd93847468dd0149b7c4f0",
+        "results/feature_engineering/composition_applicability_summary.csv": "b145c5851a727022645883603cf11c988ebdd9954f4364c3bb996cb32bdd34f1",
+        "results/feature_engineering/feature_applicability_summary.csv": "a6dcd6edf247ef115ac37e6d87cee062f795ff0def48e0146a778ee8c8d9fddd",
+        "results/feature_engineering/applicability_by_regime.csv": "b5a3703b4ecf0df89b4fca36aadbcfef3727f10cce1eedd266f185281820c7e2",
+        "results/feature_engineering/hjp_assumption_summary.csv": "0a822b6a19490db92e3c88774072a6d82c16db8746922c56e6915d7c1b5e0f84",
+        "results/feature_engineering/feature_limitations.csv": "8d05bb63afff57e30f9be7027cadc9c92b3dad5aae4a481b7fa76cf698b8aed5",
+        "results/feature_engineering/derived_distribution_summary.csv": "a0ce9ded2afe14e5022bbb3072214fdd300ca78667ebf203fe6c9920688beaa2",
+        "results/feature_engineering/derived_regime_summary.csv": "b3ff683803f4080566df212a01d0906e599c7773060cf39ff8c371974ab18b79",
+        "results/feature_engineering/derived_target_correlations.csv": "e307264019ed6e33637a1e3418ff340e428f162e180968354551ef1cc007bfdc",
+        "results/feature_engineering/matrix_diagnostics.csv": "5fc9bd2d55fb119461694216816759083da2fdca7e6f86c554894d6cc16d579d",
+        "results/feature_engineering/singular_values.csv": "3a281661b77cecf9a4ba355e801264e4573c5aa3bcfec152bbd0d65aa8df1d63",
+        "results/feature_engineering/variance_inflation_factors.csv": "87b9356497a8db3de6e71fc46afe0e657e43b6182d1e254b564629c52f8afa6e",
+        "results/feature_engineering/pearson_correlation_matrix.csv": "ffa20fad97f5f4128f4fbf86976da478a1d20b52f64f62d38b22da58e89b787b",
+        "results/feature_engineering/spearman_correlation_matrix.csv": "8333bd0c16dba4ea3807492377bd3f92eeafcd570c0a5760d2603b4f3c5506e9",
+        "results/feature_engineering/pairwise_correlations.csv": "e18c4b18bc253a3130dd038a2138e61dfcde2f0683e54fb6677ecf88f348a128",
+        "results/feature_engineering/strong_derived_pairs.csv": "a9ca280f570cb9608fa0bd59ead160d30dd837ccd5a8867a76b0f3d31f7ba6cd",
+        "results/feature_engineering/feature_redundancy_summary.csv": "7c0ee3e1fd08c950352b561ffa6bfe060d356dc0c104c443dddcbf0c3dd7886a",
+        "results/feature_engineering/multicollinearity_summary.csv": "aaca3da43bc2176e07ba5dc48a3b738f1dabfec44a20fff3cfcbce3d99b170dd",
+        "results/figures/feature_engineering/derived_feature_distributions.png": "a97b3ef42cc90652a2fa306b84c7defc60a45f6ca83fe179ffa0d1bd09e954b2",
+        "results/figures/feature_engineering/derived_features_vs_fatigue.png": "71997c07fac6c71f653b6daf0a23b5c10e6ec9f85ec5c60cc0e40d848bf50b02",
+        "documentation/feature_engineering.md": "beeae593b80b57c9cad228693a716bee0b402aa5633a69a999bf6668106c0832",
+        "data/feature_config.json": "a49a2f64829fe7a3a7b6f78af5e35a03367dffa12de4c025075bfc01716ce48a",
+        "results/baseline_models/cv_fold_summary.csv": "c2d17c6de0c07f6ca30558c052574dac81106762b5a6972dd136eaeb995019f9",
+        "results/baseline_models/cv_regime_summary.csv": "d28efbf4f91095c7716bb40caa68152581b1d8c7d4d5a672a79a95f9cf4088b4",
+        "results/baseline_models/baseline_model_summary.csv": "a9866bcd2a11021688b7be7e5d2b26a32a488f3b00ed94ce8094bd802bb5cd8a",
+        "results/baseline_models/baseline_fold_metrics.csv": "0a649694b0259ff43fb5afbb9aa33aa5c04016206fdeed4489d8e136f5576cdc",
+        "results/baseline_models/baseline_oof_predictions.csv": "ffa66813c15d627a6a665fd662804da31180ae5d1005938aac541067a2f8f509",
+        "results/baseline_models/baseline_warning_log.csv": "2d0711568620989ac20cb21b7c13473de7cdfd2cd5d6b4cb25578fa60d3eeee4",
+        "results/baseline_models/oof_coverage_summary.csv": "be60c3bbe2508d9c3a8747d31b859699a0887162d0980ba6ce099c7937370b84",
+        "results/baseline_models/oof_metric_verification.csv": "6577332bab41fd38349481d5b9c34d99bb5d2b1baf6ccec1adada860189555f8",
+        "results/baseline_models/baseline_pooled_metrics.csv": "447e464adce315a8e67d6dbf0c96f49841362e7702ab2e064bf01bf56927853e",
+        "results/baseline_models/baseline_cv_summary.csv": "ec67d23e714446368821db806dc7e96b86d5d0640d6f7cdecdf3be6587aeab9a",
+        "results/baseline_models/baseline_comparison.csv": "0e9c825ec82c7883e988baace9fed80c40a6d337e2314a020ccefa246b388d19",
+        "results/baseline_models/feature_effect_summary.csv": "4232e8a516f2a01d52f57aa14b37fede02db1a22ff5429875bd0415e16cba4ad",
+        "results/baseline_models/paired_fold_comparisons.csv": "9b17efaf30af0c2ac5a3482ddc234965770b2e610749e8fefbf55d53b8f3c052",
+        "results/baseline_models/linear_baseline_diagnostics.csv": "34b935e92611649bff6219a7e6604345639d6b3c2fb6aa42bf4cc00775fedf50",
+        "results/baseline_models/regime_error_summary.csv": "547f92f3a4ebb105ab54a5a5bc71a6b2c313670f79149c51deee0ee0291e276b",
+        "results/baseline_models/regime_metric_reconciliation.csv": "10bb9e6ace005b673217e11ff02424b85d30c920da79188dbdd15275bebcfc4a",
+        "results/baseline_models/regime_feature_effects.csv": "8a9a5b3f6069dfa259b816fc556aa5546e9c4d725af475e0e03cfa5bd4a1037a",
+        "results/baseline_models/baseline_figure_manifest.csv": "ddae1a65e7bf3269e55ec4d04ad29ba38d5347e4c41e020278ab80066392aef3",
+        "results/figures/baseline_models/baseline_oof_mae.png": "48c84d0c6d82aa495cca409a1960620febb16e011f029dff7eee274384885ba7",
+        "results/figures/baseline_models/baseline_oof_rmse.png": "ae1c8e7d00262cff3c7ab16d0f3c2ae4a77118c69c9ce71aad7a8606a484cdc4",
+        "results/figures/baseline_models/baseline_fold_mae_variability.png": "023682439225177c15335fea50b5cc3c2c17fd6c26f50bac5cad88088fa053fb",
+        "results/figures/baseline_models/baseline_feature_effects.png": "55145ea3afc21e97c3d6342ab40ed700cc3534a69c8c14609a173b496c8c3743",
+        "results/figures/baseline_models/baseline_mae_gap.png": "0979391e7003c285243d9ed9922aa1403941895e08e62708d097e52c2822dff1",
+        "results/figures/baseline_models/baseline_actual_vs_predicted.png": "7863dc32c8e1bd7ca7bc2e3522ab0c362ed1a0d7fb7d176508fd3230255bf1e7",
+        "results/figures/baseline_models/baseline_regime_mae.png": "7bda121f9f0e8a628022ecbeaf5724e5140a7552b7c23799914afcbfac31f923",
+        "results/figures/baseline_models/baseline_regime_error_shares.png": "63ebcb3043111259272ea7068a4b554cfe4a93ce1dfaf15c6e4f532ad5b041a6",
+        "documentation/baseline_model_training.md": "8318b050926b6778aecf5d7e44cc49953d9b34fc5b4fb29404424da15783545f",
+        "data/baseline_config.json": "8774a5700dc598da5673b8031f0e5807f362254824ec15820e93e8566607a439"
+    },
+    "output_sha256": {
+        "results/hyperparameter_optimization/nested_outer_summary.csv": "4d5faed42ca9bd5419a6230495a16f1ad75ca5823aeef05955c4e0e78d789696",
+        "results/hyperparameter_optimization/nested_inner_summary.csv": "03211e40682afe5c4bd72ea622baf0562f1bac91b5628604b86a130d6db33cdc",
+        "results/hyperparameter_optimization/nested_inner_regime_summary.csv": "b03c2e3948639428c62fcc3bb1abf172fc1cbdd8b49d18cb5cddb7c831abf173",
+        "results/hyperparameter_optimization/nested_inner_assignments.csv": "10c2a372d39871783df03e536124508ba008cfaecfcc486468627e4b048d5dcd",
+        "results/hyperparameter_optimization/search_budget_summary.csv": "16d5ededd0a2a9c01b0ca2a3268b6e2e1a7f35e6100807413eda2c00aad9f98c",
+        "results/hyperparameter_optimization/candidate_table.csv": "170712b25e5d1fd21afeabfaa0dbdfb6a3ffd6f6a260fd3f200fa6db6cf24820",
+        "results/hyperparameter_optimization/optimization_inner_metrics.csv": "799f01c488678d3cfdc398fef95fddbadae1330acfa5e12d5e357af71503f704",
+        "results/hyperparameter_optimization/optimization_candidate_metrics.csv": "b3b530e1c01d27ac87b11dd02be1bb7790cfc813d1b95333d48dadf203607521",
+        "results/hyperparameter_optimization/optimized_fold_metrics.csv": "f7fdde0c4ba1ad93a0b4b3192c511c7e6070ab1f39d02516b91db36803015859",
+        "results/hyperparameter_optimization/optimized_oof_predictions.csv": "d1d2382b828de75655177a288d1536e61958960cc38c517bcd3f7b556b73bb71",
+        "results/hyperparameter_optimization/optimization_warning_log.csv": "92f84c37ebc5b7cfb2cc3f9ffbec69ccf807084ba4c39254c2ae8dd0f795056f",
+        "results/hyperparameter_optimization/optimization_candidate_verification.csv": "5490d5c6bd845379e937d3283f639c08f2442bc7ad6b3a1f16a4b2a7c325759d",
+        "results/hyperparameter_optimization/optimization_selection_verification.csv": "3b11201936fcb42455ac2f07dd68ff023c7671bf1d95129bab3a49d2d04f682d",
+        "results/hyperparameter_optimization/optimized_oof_metric_verification.csv": "928fe109ac8a199421493806dee05b08ea9599500e2d10cda0b58dc8a3030ea9",
+        "results/hyperparameter_optimization/baseline_candidate_reproduction.csv": "59ffa5b0d7dd35efd6a2fbc5cebfc836e0a2a4ea3a22424e3e3d2d29c65ea40e",
+        "results/hyperparameter_optimization/optimized_pooled_metrics.csv": "c2572702d9e9eb78b0e5e379fc3c94cb377381c352296e7172ccec7766aa992c",
+        "results/hyperparameter_optimization/optimized_oof_coverage_summary.csv": "be60c3bbe2508d9c3a8747d31b859699a0887162d0980ba6ce099c7937370b84",
+        "results/hyperparameter_optimization/optimized_cv_summary.csv": "2983ae9d36837de97d9ea8804ec00e6e0caf6cdd4bf7fc924c6505b2e1805315",
+        "results/hyperparameter_optimization/optimized_comparison.csv": "727001e484d2d8ac8f4b5059da98f18faa7b59753676773de02614a84e388617",
+        "results/hyperparameter_optimization/optimization_effect_summary.csv": "95c920d0ddc2a7f459a2e6ab41e760cfafe1a588ca4d8084ee26df0cf630d0d1",
+        "results/hyperparameter_optimization/optimization_paired_fold_comparisons.csv": "70ec5214b985e01523350b02d8a6136fb1c08dec1ea9f93ceacc56e51c19f914",
+        "results/hyperparameter_optimization/optimized_feature_effect_summary.csv": "8d02251fec4a63d92e413ed128a12830284622a63c3bf9d20f553b528f52d4ae",
+        "results/hyperparameter_optimization/optimized_paired_fold_comparisons.csv": "b93bee4ad376cf7d03e887d07f61050062daddeaeaf3b390c12bb459e311e6c8",
+        "results/hyperparameter_optimization/parameter_stability_summary.csv": "387cf49fb309d9f99be529e96f5e98b37b710cbae1c7164abf74f66d98e520ed",
+        "results/hyperparameter_optimization/candidate_selection_frequency.csv": "fa94175ba2c379389ae33bcb43186978b90dbeb510daed4754c48e18902fbd76",
+        "results/hyperparameter_optimization/parameter_value_frequency.csv": "d4eceaf28c58d3413ca987a7c5572752a01c37c07397f3766553f46b73300a76",
+        "results/hyperparameter_optimization/selected_parameter_details.csv": "c0fa2c6878aeb2faadd55e56dcb96b5db00743d8d94ec28e39706042404fc8e6",
+        "results/hyperparameter_optimization/optimization_regime_error_summary.csv": "51a6ac4d03056b09c3c7fe614f5f245c3323d91dbac9d7ddc8c49aa2ef5afc8e",
+        "results/hyperparameter_optimization/optimization_regime_reconciliation.csv": "ca02d9b7cf1d6c756d63339ebde154ba6d74293f74324932cac29233bf6adc47",
+        "results/hyperparameter_optimization/optimization_regime_effects.csv": "befba211e585c57a25be658c0b1e03ed65cd9571e2b6811ececeee7d17acef51",
+        "results/hyperparameter_optimization/optimized_regime_feature_effects.csv": "c4acf63cd705cf3455e4ae9ddbcf296411b1aab54a424db97f19472c504eb726",
+        "results/hyperparameter_optimization/optimization_figure_manifest.csv": "ebae9d1c065d6e8bca80b2071086a340023894070b8ae736569d24413e390d3b",
+        "results/figures/hyperparameter_optimization/optimization_oof_mae.png": "6140b58fc50a529f76c3c85fa14d0e2d5fc6435f1253775f5a2914117012ce31",
+        "results/figures/hyperparameter_optimization/optimization_oof_rmse.png": "1dbfc83229ec8604b55fcf828a6d2c3bce325b9107ba2ac548eb04f430fbfd09",
+        "results/figures/hyperparameter_optimization/optimization_feature_effects.png": "ef3c70063558b9a796622a59f62d173f35dcd75c6e5c15d52dab5f54167d61a4",
+        "results/figures/hyperparameter_optimization/optimization_paired_fold_mae.png": "f7a5bc772e2f98240e0b38fd167db38cc76bb5726c3b7bbb1a1f1c75013e7479",
+        "results/figures/hyperparameter_optimization/optimization_actual_vs_predicted.png": "5cbb9446b5b1bc7b6c798553e45afac8ffec589ef1a46e504310aaacf2ebe57e",
+        "results/figures/hyperparameter_optimization/optimization_regime_mae.png": "cd75fec4ccddfa521de1ce127edb14bc196f784f128fe8e6c81571a8e17dfb9d",
+        "results/figures/hyperparameter_optimization/optimization_regime_tuning_effects.png": "5d8223d420158c704c1c00a89d9fce6a8a4ad616ebee142b0b560fc0086bb276",
+        "results/figures/hyperparameter_optimization/optimization_parameter_stability.png": "b131ac34f7e39d58238abcd134c74d225a4cf5d7dd737f96026a9c7be4cbb27b",
+        "results/figures/hyperparameter_optimization/optimization_regime_error_shares.png": "5aa81889b8648663e9888a66381cd03de494c370f2c153ae0b40ff820e28140e",
+        "documentation/hyperparameter_optimization.md": "456d73f8b65bed259506ce970ba2b8069ec07c85b6b2a77dd298255e14e9a1c0"
+    }
+}

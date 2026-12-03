@@ -1,0 +1,11 @@
+Diagnostic,Role
+Pooled OOF R2,Explained target variance
+Composition-group-balanced RMSE,Large errors across composition groups
+Treatment-regime sample support,Identify estimates based on few observations or composition groups
+Group bootstrap confidence intervals,Quantify uncertainty in development performance estimates
+Paired bootstrap comparisons,Compare supported pairs using shared composition-group resampling
+Applicability-domain analysis,Identify interpolation and extrapolation limitations
+Learning curves,Investigate sensitivity to development sample size
+SHAP importance and stability,Characterize model attribution where explainability coverage exists
+Group-aware permutation importance,Characterize model dependence on individual inputs and feature blocks
+Physics-guided sensitivity,Investigate supported model response to physical input perturbations

@@ -1,0 +1,10 @@
+Parameter,Original,Revised
+Training Observations,359.0,350.0
+Testing Observations,78.0,87.0
+Training Composition Groups,124.0,124.0
+Testing Composition Groups,31.0,31.0
+Training Observation Percentage,82.15102974828376,80.09153318077803
+Testing Observation Percentage,17.84897025171625,19.908466819221967
+Training Treatment Regimes,3.0,3.0
+Testing Treatment Regimes,2.0,3.0
+Overlapping Composition Groups,0.0,0.0

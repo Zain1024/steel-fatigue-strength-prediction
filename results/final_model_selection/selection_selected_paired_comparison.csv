@@ -1,0 +1,5 @@
+Reference Candidate ID,Comparison Candidate ID,Comparison Model,Comparison Configuration,Metric,Composition Groups,Repetitions,Point Improvement,Bootstrap Mean Improvement,Bootstrap SD,CI Lower,CI Upper,Interpretation,Multiplicity Adjustment
+FC076,FC014,SVR,Composition and Heat Treatment,MAE,124,2000,-0.02190797632133723,-0.021146869770748658,0.13368552904611175,-0.2851243487977541,0.23329512362431107,Interval includes zero,None
+FC076,FC014,SVR,Composition and Heat Treatment,RMSE,124,2000,0.20758793898130534,0.20154942595508699,0.13090618537215618,-0.0723097457054137,0.4390830307064504,Interval includes zero,None
+FC076,FC014,SVR,Composition and Heat Treatment,Group MAE,124,2000,0.0029294457266679785,0.005269200672588506,0.14504652000695317,-0.28242651353670184,0.28953919922229154,Interval includes zero,None
+FC076,FC014,SVR,Composition and Heat Treatment,Group RMSE,124,2000,0.26314089729105916,0.2570354636011286,0.17512306843816233,-0.0904392937060775,0.5963914967152323,Interval includes zero,None

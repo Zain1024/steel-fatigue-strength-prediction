@@ -1,0 +1,25 @@
+Test Category,Tests,Passed,Actual_Model_Calls,Synthetic_Model_Calls,Actual_Model_Evaluation_Rows,Failed,Verification
+Input container,11,11,0,0,0,0,PASS
+Missing feature,21,21,0,0,0,0,PASS
+Unknown feature,6,6,0,0,0,0,PASS
+Invalid numerical input,315,315,0,0,0,0,PASS
+Chemical composition boundary,36,36,0,0,0,0,PASS
+Chemical composition total,6,6,0,0,0,0,PASS
+Temperature boundary,18,18,0,0,0,0,PASS
+Duration boundary,12,12,0,0,0,0,PASS
+Cooling-rate boundary,4,4,0,0,0,0,PASS
+Numeric magnitude boundary,12,12,0,0,0,0,PASS
+Accepted numerical type,6,6,0,0,0,0,PASS
+Treatment activation pattern,16,16,0,0,0,0,PASS
+Conditional treatment recording,8,8,0,0,0,0,PASS
+Development range boundary,84,84,0,0,0,0,PASS
+Applicability distance boundary,7,7,0,0,0,0,PASS
+Prediction failure handling,8,8,0,8,0,0,PASS
+Integrated real-model prediction,3,3,3,0,3,0,PASS
+Feature order invariance,1,1,1,0,1,0,PASS
+Out-of-domain prediction,1,1,1,0,1,0,PASS
+Unsupported treatment prediction,1,1,0,1,0,0,PASS
+Explanation eligibility,4,4,0,0,0,0,PASS
+Integrated prediction and explanation,1,1,1,0,2112,0,PASS
+Structured output serialization,7,7,0,0,0,0,PASS
+Input and state isolation,1,1,0,1,0,0,PASS

@@ -1,0 +1,6 @@
+Descriptor,Limitation
+CET,"Welding-derived composition descriptor; V, Nb, Ti and B unrecorded. Within recorded limits does not establish complete applicability or fatigue validity."
+HJP,Fixed empirical constant 20; Tt interpreted as minutes; isothermal hold approximation; no complete thermal history. Zero is an inactive encoding. Alternative assumptions are diagnostic only.
+Ms,Andrews composition limits are from a published review; not an experimental Ms measurement. Carburized surface composition is unavailable; phase formation cannot be established.
+TRAC,Sum of nine recorded elements including P and S; not total non-iron content or a validated fatigue equation.
+All composition descriptors,Recorded composition interpreted as wt%; unit uncertainty remains documented. No applicability flags are model inputs.

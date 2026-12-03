@@ -1,0 +1,481 @@
+Source,Model,Configuration,Feature,Feature Type
+Optimized,Linear Regression,Composition Only,C,Chemical Composition
+Optimized,Linear Regression,Composition Only,Si,Chemical Composition
+Optimized,Linear Regression,Composition Only,Mn,Chemical Composition
+Optimized,Linear Regression,Composition Only,P,Chemical Composition
+Optimized,Linear Regression,Composition Only,S,Chemical Composition
+Optimized,Linear Regression,Composition Only,Ni,Chemical Composition
+Optimized,Linear Regression,Composition Only,Cr,Chemical Composition
+Optimized,Linear Regression,Composition Only,Cu,Chemical Composition
+Optimized,Linear Regression,Composition Only,Mo,Chemical Composition
+Optimized,Linear Regression,Composition and Heat Treatment,C,Chemical Composition
+Optimized,Linear Regression,Composition and Heat Treatment,Si,Chemical Composition
+Optimized,Linear Regression,Composition and Heat Treatment,Mn,Chemical Composition
+Optimized,Linear Regression,Composition and Heat Treatment,P,Chemical Composition
+Optimized,Linear Regression,Composition and Heat Treatment,S,Chemical Composition
+Optimized,Linear Regression,Composition and Heat Treatment,Ni,Chemical Composition
+Optimized,Linear Regression,Composition and Heat Treatment,Cr,Chemical Composition
+Optimized,Linear Regression,Composition and Heat Treatment,Cu,Chemical Composition
+Optimized,Linear Regression,Composition and Heat Treatment,Mo,Chemical Composition
+Optimized,Linear Regression,Composition and Heat Treatment,NT,Heat Treatment
+Optimized,Linear Regression,Composition and Heat Treatment,THT,Heat Treatment
+Optimized,Linear Regression,Composition and Heat Treatment,THt,Heat Treatment
+Optimized,Linear Regression,Composition and Heat Treatment,THQCr,Heat Treatment
+Optimized,Linear Regression,Composition and Heat Treatment,CT,Heat Treatment
+Optimized,Linear Regression,Composition and Heat Treatment,Ct,Heat Treatment
+Optimized,Linear Regression,Composition and Heat Treatment,DT,Heat Treatment
+Optimized,Linear Regression,Composition and Heat Treatment,Dt,Heat Treatment
+Optimized,Linear Regression,Composition and Heat Treatment,QmT,Heat Treatment
+Optimized,Linear Regression,Composition and Heat Treatment,TT,Heat Treatment
+Optimized,Linear Regression,Composition and Heat Treatment,Tt,Heat Treatment
+Optimized,Linear Regression,Composition and Heat Treatment,TCr,Heat Treatment
+Optimized,Linear Regression,Physics-Guided Augmented,C,Chemical Composition
+Optimized,Linear Regression,Physics-Guided Augmented,Si,Chemical Composition
+Optimized,Linear Regression,Physics-Guided Augmented,Mn,Chemical Composition
+Optimized,Linear Regression,Physics-Guided Augmented,P,Chemical Composition
+Optimized,Linear Regression,Physics-Guided Augmented,S,Chemical Composition
+Optimized,Linear Regression,Physics-Guided Augmented,Ni,Chemical Composition
+Optimized,Linear Regression,Physics-Guided Augmented,Cr,Chemical Composition
+Optimized,Linear Regression,Physics-Guided Augmented,Cu,Chemical Composition
+Optimized,Linear Regression,Physics-Guided Augmented,Mo,Chemical Composition
+Optimized,Linear Regression,Physics-Guided Augmented,NT,Heat Treatment
+Optimized,Linear Regression,Physics-Guided Augmented,THT,Heat Treatment
+Optimized,Linear Regression,Physics-Guided Augmented,THt,Heat Treatment
+Optimized,Linear Regression,Physics-Guided Augmented,THQCr,Heat Treatment
+Optimized,Linear Regression,Physics-Guided Augmented,CT,Heat Treatment
+Optimized,Linear Regression,Physics-Guided Augmented,Ct,Heat Treatment
+Optimized,Linear Regression,Physics-Guided Augmented,DT,Heat Treatment
+Optimized,Linear Regression,Physics-Guided Augmented,Dt,Heat Treatment
+Optimized,Linear Regression,Physics-Guided Augmented,QmT,Heat Treatment
+Optimized,Linear Regression,Physics-Guided Augmented,TT,Heat Treatment
+Optimized,Linear Regression,Physics-Guided Augmented,Tt,Heat Treatment
+Optimized,Linear Regression,Physics-Guided Augmented,TCr,Heat Treatment
+Optimized,Linear Regression,Physics-Guided Augmented,Carbon_Equivalent_CET,Physics-Guided Descriptor
+Optimized,Linear Regression,Physics-Guided Augmented,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor
+Optimized,Linear Regression,Physics-Guided Augmented,Martensite_Start_Temperature,Physics-Guided Descriptor
+Optimized,Linear Regression,Physics-Guided Augmented,Total_Recorded_Alloying_Content,Physics-Guided Descriptor
+Adaptive,Linear Regression,Fold-adaptive,C,Chemical Composition
+Adaptive,Linear Regression,Fold-adaptive,Si,Chemical Composition
+Adaptive,Linear Regression,Fold-adaptive,Mn,Chemical Composition
+Adaptive,Linear Regression,Fold-adaptive,P,Chemical Composition
+Adaptive,Linear Regression,Fold-adaptive,S,Chemical Composition
+Adaptive,Linear Regression,Fold-adaptive,Ni,Chemical Composition
+Adaptive,Linear Regression,Fold-adaptive,Cr,Chemical Composition
+Adaptive,Linear Regression,Fold-adaptive,Cu,Chemical Composition
+Adaptive,Linear Regression,Fold-adaptive,Mo,Chemical Composition
+Adaptive,Linear Regression,Fold-adaptive,NT,Heat Treatment
+Adaptive,Linear Regression,Fold-adaptive,THT,Heat Treatment
+Adaptive,Linear Regression,Fold-adaptive,THt,Heat Treatment
+Adaptive,Linear Regression,Fold-adaptive,THQCr,Heat Treatment
+Adaptive,Linear Regression,Fold-adaptive,CT,Heat Treatment
+Adaptive,Linear Regression,Fold-adaptive,Ct,Heat Treatment
+Adaptive,Linear Regression,Fold-adaptive,DT,Heat Treatment
+Adaptive,Linear Regression,Fold-adaptive,Dt,Heat Treatment
+Adaptive,Linear Regression,Fold-adaptive,QmT,Heat Treatment
+Adaptive,Linear Regression,Fold-adaptive,TT,Heat Treatment
+Adaptive,Linear Regression,Fold-adaptive,Tt,Heat Treatment
+Adaptive,Linear Regression,Fold-adaptive,TCr,Heat Treatment
+Adaptive,Linear Regression,Fold-adaptive,Carbon_Equivalent_CET,Physics-Guided Descriptor
+Adaptive,Linear Regression,Fold-adaptive,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor
+Adaptive,Linear Regression,Fold-adaptive,Martensite_Start_Temperature,Physics-Guided Descriptor
+Adaptive,Linear Regression,Fold-adaptive,Total_Recorded_Alloying_Content,Physics-Guided Descriptor
+Optimized,Ridge Regression,Composition Only,C,Chemical Composition
+Optimized,Ridge Regression,Composition Only,Si,Chemical Composition
+Optimized,Ridge Regression,Composition Only,Mn,Chemical Composition
+Optimized,Ridge Regression,Composition Only,P,Chemical Composition
+Optimized,Ridge Regression,Composition Only,S,Chemical Composition
+Optimized,Ridge Regression,Composition Only,Ni,Chemical Composition
+Optimized,Ridge Regression,Composition Only,Cr,Chemical Composition
+Optimized,Ridge Regression,Composition Only,Cu,Chemical Composition
+Optimized,Ridge Regression,Composition Only,Mo,Chemical Composition
+Optimized,Ridge Regression,Composition and Heat Treatment,C,Chemical Composition
+Optimized,Ridge Regression,Composition and Heat Treatment,Si,Chemical Composition
+Optimized,Ridge Regression,Composition and Heat Treatment,Mn,Chemical Composition
+Optimized,Ridge Regression,Composition and Heat Treatment,P,Chemical Composition
+Optimized,Ridge Regression,Composition and Heat Treatment,S,Chemical Composition
+Optimized,Ridge Regression,Composition and Heat Treatment,Ni,Chemical Composition
+Optimized,Ridge Regression,Composition and Heat Treatment,Cr,Chemical Composition
+Optimized,Ridge Regression,Composition and Heat Treatment,Cu,Chemical Composition
+Optimized,Ridge Regression,Composition and Heat Treatment,Mo,Chemical Composition
+Optimized,Ridge Regression,Composition and Heat Treatment,NT,Heat Treatment
+Optimized,Ridge Regression,Composition and Heat Treatment,THT,Heat Treatment
+Optimized,Ridge Regression,Composition and Heat Treatment,THt,Heat Treatment
+Optimized,Ridge Regression,Composition and Heat Treatment,THQCr,Heat Treatment
+Optimized,Ridge Regression,Composition and Heat Treatment,CT,Heat Treatment
+Optimized,Ridge Regression,Composition and Heat Treatment,Ct,Heat Treatment
+Optimized,Ridge Regression,Composition and Heat Treatment,DT,Heat Treatment
+Optimized,Ridge Regression,Composition and Heat Treatment,Dt,Heat Treatment
+Optimized,Ridge Regression,Composition and Heat Treatment,QmT,Heat Treatment
+Optimized,Ridge Regression,Composition and Heat Treatment,TT,Heat Treatment
+Optimized,Ridge Regression,Composition and Heat Treatment,Tt,Heat Treatment
+Optimized,Ridge Regression,Composition and Heat Treatment,TCr,Heat Treatment
+Adaptive,Ridge Regression,Fold-adaptive,C,Chemical Composition
+Adaptive,Ridge Regression,Fold-adaptive,Si,Chemical Composition
+Adaptive,Ridge Regression,Fold-adaptive,Mn,Chemical Composition
+Adaptive,Ridge Regression,Fold-adaptive,P,Chemical Composition
+Adaptive,Ridge Regression,Fold-adaptive,S,Chemical Composition
+Adaptive,Ridge Regression,Fold-adaptive,Ni,Chemical Composition
+Adaptive,Ridge Regression,Fold-adaptive,Cr,Chemical Composition
+Adaptive,Ridge Regression,Fold-adaptive,Cu,Chemical Composition
+Adaptive,Ridge Regression,Fold-adaptive,Mo,Chemical Composition
+Adaptive,Ridge Regression,Fold-adaptive,NT,Heat Treatment
+Adaptive,Ridge Regression,Fold-adaptive,THT,Heat Treatment
+Adaptive,Ridge Regression,Fold-adaptive,THt,Heat Treatment
+Adaptive,Ridge Regression,Fold-adaptive,THQCr,Heat Treatment
+Adaptive,Ridge Regression,Fold-adaptive,CT,Heat Treatment
+Adaptive,Ridge Regression,Fold-adaptive,Ct,Heat Treatment
+Adaptive,Ridge Regression,Fold-adaptive,DT,Heat Treatment
+Adaptive,Ridge Regression,Fold-adaptive,Dt,Heat Treatment
+Adaptive,Ridge Regression,Fold-adaptive,QmT,Heat Treatment
+Adaptive,Ridge Regression,Fold-adaptive,TT,Heat Treatment
+Adaptive,Ridge Regression,Fold-adaptive,Tt,Heat Treatment
+Adaptive,Ridge Regression,Fold-adaptive,TCr,Heat Treatment
+Adaptive,Ridge Regression,Fold-adaptive,Carbon_Equivalent_CET,Physics-Guided Descriptor
+Adaptive,Ridge Regression,Fold-adaptive,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor
+Adaptive,Ridge Regression,Fold-adaptive,Martensite_Start_Temperature,Physics-Guided Descriptor
+Adaptive,Ridge Regression,Fold-adaptive,Total_Recorded_Alloying_Content,Physics-Guided Descriptor
+Optimized,Ridge Regression,Physics-Guided Augmented,C,Chemical Composition
+Optimized,Ridge Regression,Physics-Guided Augmented,Si,Chemical Composition
+Optimized,Ridge Regression,Physics-Guided Augmented,Mn,Chemical Composition
+Optimized,Ridge Regression,Physics-Guided Augmented,P,Chemical Composition
+Optimized,Ridge Regression,Physics-Guided Augmented,S,Chemical Composition
+Optimized,Ridge Regression,Physics-Guided Augmented,Ni,Chemical Composition
+Optimized,Ridge Regression,Physics-Guided Augmented,Cr,Chemical Composition
+Optimized,Ridge Regression,Physics-Guided Augmented,Cu,Chemical Composition
+Optimized,Ridge Regression,Physics-Guided Augmented,Mo,Chemical Composition
+Optimized,Ridge Regression,Physics-Guided Augmented,NT,Heat Treatment
+Optimized,Ridge Regression,Physics-Guided Augmented,THT,Heat Treatment
+Optimized,Ridge Regression,Physics-Guided Augmented,THt,Heat Treatment
+Optimized,Ridge Regression,Physics-Guided Augmented,THQCr,Heat Treatment
+Optimized,Ridge Regression,Physics-Guided Augmented,CT,Heat Treatment
+Optimized,Ridge Regression,Physics-Guided Augmented,Ct,Heat Treatment
+Optimized,Ridge Regression,Physics-Guided Augmented,DT,Heat Treatment
+Optimized,Ridge Regression,Physics-Guided Augmented,Dt,Heat Treatment
+Optimized,Ridge Regression,Physics-Guided Augmented,QmT,Heat Treatment
+Optimized,Ridge Regression,Physics-Guided Augmented,TT,Heat Treatment
+Optimized,Ridge Regression,Physics-Guided Augmented,Tt,Heat Treatment
+Optimized,Ridge Regression,Physics-Guided Augmented,TCr,Heat Treatment
+Optimized,Ridge Regression,Physics-Guided Augmented,Carbon_Equivalent_CET,Physics-Guided Descriptor
+Optimized,Ridge Regression,Physics-Guided Augmented,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor
+Optimized,Ridge Regression,Physics-Guided Augmented,Martensite_Start_Temperature,Physics-Guided Descriptor
+Optimized,Ridge Regression,Physics-Guided Augmented,Total_Recorded_Alloying_Content,Physics-Guided Descriptor
+Optimized,Random Forest,Composition Only,C,Chemical Composition
+Optimized,Random Forest,Composition Only,Si,Chemical Composition
+Optimized,Random Forest,Composition Only,Mn,Chemical Composition
+Optimized,Random Forest,Composition Only,P,Chemical Composition
+Optimized,Random Forest,Composition Only,S,Chemical Composition
+Optimized,Random Forest,Composition Only,Ni,Chemical Composition
+Optimized,Random Forest,Composition Only,Cr,Chemical Composition
+Optimized,Random Forest,Composition Only,Cu,Chemical Composition
+Optimized,Random Forest,Composition Only,Mo,Chemical Composition
+Optimized,Random Forest,Composition and Heat Treatment,C,Chemical Composition
+Optimized,Random Forest,Composition and Heat Treatment,Si,Chemical Composition
+Optimized,Random Forest,Composition and Heat Treatment,Mn,Chemical Composition
+Optimized,Random Forest,Composition and Heat Treatment,P,Chemical Composition
+Optimized,Random Forest,Composition and Heat Treatment,S,Chemical Composition
+Optimized,Random Forest,Composition and Heat Treatment,Ni,Chemical Composition
+Optimized,Random Forest,Composition and Heat Treatment,Cr,Chemical Composition
+Optimized,Random Forest,Composition and Heat Treatment,Cu,Chemical Composition
+Optimized,Random Forest,Composition and Heat Treatment,Mo,Chemical Composition
+Optimized,Random Forest,Composition and Heat Treatment,NT,Heat Treatment
+Optimized,Random Forest,Composition and Heat Treatment,THT,Heat Treatment
+Optimized,Random Forest,Composition and Heat Treatment,THt,Heat Treatment
+Optimized,Random Forest,Composition and Heat Treatment,THQCr,Heat Treatment
+Optimized,Random Forest,Composition and Heat Treatment,CT,Heat Treatment
+Optimized,Random Forest,Composition and Heat Treatment,Ct,Heat Treatment
+Optimized,Random Forest,Composition and Heat Treatment,DT,Heat Treatment
+Optimized,Random Forest,Composition and Heat Treatment,Dt,Heat Treatment
+Optimized,Random Forest,Composition and Heat Treatment,QmT,Heat Treatment
+Optimized,Random Forest,Composition and Heat Treatment,TT,Heat Treatment
+Optimized,Random Forest,Composition and Heat Treatment,Tt,Heat Treatment
+Optimized,Random Forest,Composition and Heat Treatment,TCr,Heat Treatment
+Optimized,Random Forest,Physics-Guided Augmented,C,Chemical Composition
+Optimized,Random Forest,Physics-Guided Augmented,Si,Chemical Composition
+Optimized,Random Forest,Physics-Guided Augmented,Mn,Chemical Composition
+Optimized,Random Forest,Physics-Guided Augmented,P,Chemical Composition
+Optimized,Random Forest,Physics-Guided Augmented,S,Chemical Composition
+Optimized,Random Forest,Physics-Guided Augmented,Ni,Chemical Composition
+Optimized,Random Forest,Physics-Guided Augmented,Cr,Chemical Composition
+Optimized,Random Forest,Physics-Guided Augmented,Cu,Chemical Composition
+Optimized,Random Forest,Physics-Guided Augmented,Mo,Chemical Composition
+Optimized,Random Forest,Physics-Guided Augmented,NT,Heat Treatment
+Optimized,Random Forest,Physics-Guided Augmented,THT,Heat Treatment
+Optimized,Random Forest,Physics-Guided Augmented,THt,Heat Treatment
+Optimized,Random Forest,Physics-Guided Augmented,THQCr,Heat Treatment
+Optimized,Random Forest,Physics-Guided Augmented,CT,Heat Treatment
+Optimized,Random Forest,Physics-Guided Augmented,Ct,Heat Treatment
+Optimized,Random Forest,Physics-Guided Augmented,DT,Heat Treatment
+Optimized,Random Forest,Physics-Guided Augmented,Dt,Heat Treatment
+Optimized,Random Forest,Physics-Guided Augmented,QmT,Heat Treatment
+Optimized,Random Forest,Physics-Guided Augmented,TT,Heat Treatment
+Optimized,Random Forest,Physics-Guided Augmented,Tt,Heat Treatment
+Optimized,Random Forest,Physics-Guided Augmented,TCr,Heat Treatment
+Optimized,Random Forest,Physics-Guided Augmented,Carbon_Equivalent_CET,Physics-Guided Descriptor
+Optimized,Random Forest,Physics-Guided Augmented,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor
+Optimized,Random Forest,Physics-Guided Augmented,Martensite_Start_Temperature,Physics-Guided Descriptor
+Optimized,Random Forest,Physics-Guided Augmented,Total_Recorded_Alloying_Content,Physics-Guided Descriptor
+Optimized,XGBoost,Composition Only,C,Chemical Composition
+Optimized,XGBoost,Composition Only,Si,Chemical Composition
+Optimized,XGBoost,Composition Only,Mn,Chemical Composition
+Optimized,XGBoost,Composition Only,P,Chemical Composition
+Optimized,XGBoost,Composition Only,S,Chemical Composition
+Optimized,XGBoost,Composition Only,Ni,Chemical Composition
+Optimized,XGBoost,Composition Only,Cr,Chemical Composition
+Optimized,XGBoost,Composition Only,Cu,Chemical Composition
+Optimized,XGBoost,Composition Only,Mo,Chemical Composition
+Optimized,XGBoost,Composition and Heat Treatment,C,Chemical Composition
+Optimized,XGBoost,Composition and Heat Treatment,Si,Chemical Composition
+Optimized,XGBoost,Composition and Heat Treatment,Mn,Chemical Composition
+Optimized,XGBoost,Composition and Heat Treatment,P,Chemical Composition
+Optimized,XGBoost,Composition and Heat Treatment,S,Chemical Composition
+Optimized,XGBoost,Composition and Heat Treatment,Ni,Chemical Composition
+Optimized,XGBoost,Composition and Heat Treatment,Cr,Chemical Composition
+Optimized,XGBoost,Composition and Heat Treatment,Cu,Chemical Composition
+Optimized,XGBoost,Composition and Heat Treatment,Mo,Chemical Composition
+Optimized,XGBoost,Composition and Heat Treatment,NT,Heat Treatment
+Optimized,XGBoost,Composition and Heat Treatment,THT,Heat Treatment
+Optimized,XGBoost,Composition and Heat Treatment,THt,Heat Treatment
+Optimized,XGBoost,Composition and Heat Treatment,THQCr,Heat Treatment
+Optimized,XGBoost,Composition and Heat Treatment,CT,Heat Treatment
+Optimized,XGBoost,Composition and Heat Treatment,Ct,Heat Treatment
+Optimized,XGBoost,Composition and Heat Treatment,DT,Heat Treatment
+Optimized,XGBoost,Composition and Heat Treatment,Dt,Heat Treatment
+Optimized,XGBoost,Composition and Heat Treatment,QmT,Heat Treatment
+Optimized,XGBoost,Composition and Heat Treatment,TT,Heat Treatment
+Optimized,XGBoost,Composition and Heat Treatment,Tt,Heat Treatment
+Optimized,XGBoost,Composition and Heat Treatment,TCr,Heat Treatment
+Adaptive,XGBoost,Fold-adaptive,C,Chemical Composition
+Adaptive,XGBoost,Fold-adaptive,Si,Chemical Composition
+Adaptive,XGBoost,Fold-adaptive,Mn,Chemical Composition
+Adaptive,XGBoost,Fold-adaptive,P,Chemical Composition
+Adaptive,XGBoost,Fold-adaptive,S,Chemical Composition
+Adaptive,XGBoost,Fold-adaptive,Ni,Chemical Composition
+Adaptive,XGBoost,Fold-adaptive,Cr,Chemical Composition
+Adaptive,XGBoost,Fold-adaptive,Cu,Chemical Composition
+Adaptive,XGBoost,Fold-adaptive,Mo,Chemical Composition
+Adaptive,XGBoost,Fold-adaptive,NT,Heat Treatment
+Adaptive,XGBoost,Fold-adaptive,THT,Heat Treatment
+Adaptive,XGBoost,Fold-adaptive,THt,Heat Treatment
+Adaptive,XGBoost,Fold-adaptive,THQCr,Heat Treatment
+Adaptive,XGBoost,Fold-adaptive,CT,Heat Treatment
+Adaptive,XGBoost,Fold-adaptive,Ct,Heat Treatment
+Adaptive,XGBoost,Fold-adaptive,DT,Heat Treatment
+Adaptive,XGBoost,Fold-adaptive,Dt,Heat Treatment
+Adaptive,XGBoost,Fold-adaptive,QmT,Heat Treatment
+Adaptive,XGBoost,Fold-adaptive,TT,Heat Treatment
+Adaptive,XGBoost,Fold-adaptive,Tt,Heat Treatment
+Adaptive,XGBoost,Fold-adaptive,TCr,Heat Treatment
+Adaptive,XGBoost,Fold-adaptive,Carbon_Equivalent_CET,Physics-Guided Descriptor
+Adaptive,XGBoost,Fold-adaptive,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor
+Adaptive,XGBoost,Fold-adaptive,Martensite_Start_Temperature,Physics-Guided Descriptor
+Adaptive,XGBoost,Fold-adaptive,Total_Recorded_Alloying_Content,Physics-Guided Descriptor
+Optimized,XGBoost,Physics-Guided Augmented,C,Chemical Composition
+Optimized,XGBoost,Physics-Guided Augmented,Si,Chemical Composition
+Optimized,XGBoost,Physics-Guided Augmented,Mn,Chemical Composition
+Optimized,XGBoost,Physics-Guided Augmented,P,Chemical Composition
+Optimized,XGBoost,Physics-Guided Augmented,S,Chemical Composition
+Optimized,XGBoost,Physics-Guided Augmented,Ni,Chemical Composition
+Optimized,XGBoost,Physics-Guided Augmented,Cr,Chemical Composition
+Optimized,XGBoost,Physics-Guided Augmented,Cu,Chemical Composition
+Optimized,XGBoost,Physics-Guided Augmented,Mo,Chemical Composition
+Optimized,XGBoost,Physics-Guided Augmented,NT,Heat Treatment
+Optimized,XGBoost,Physics-Guided Augmented,THT,Heat Treatment
+Optimized,XGBoost,Physics-Guided Augmented,THt,Heat Treatment
+Optimized,XGBoost,Physics-Guided Augmented,THQCr,Heat Treatment
+Optimized,XGBoost,Physics-Guided Augmented,CT,Heat Treatment
+Optimized,XGBoost,Physics-Guided Augmented,Ct,Heat Treatment
+Optimized,XGBoost,Physics-Guided Augmented,DT,Heat Treatment
+Optimized,XGBoost,Physics-Guided Augmented,Dt,Heat Treatment
+Optimized,XGBoost,Physics-Guided Augmented,QmT,Heat Treatment
+Optimized,XGBoost,Physics-Guided Augmented,TT,Heat Treatment
+Optimized,XGBoost,Physics-Guided Augmented,Tt,Heat Treatment
+Optimized,XGBoost,Physics-Guided Augmented,TCr,Heat Treatment
+Optimized,XGBoost,Physics-Guided Augmented,Carbon_Equivalent_CET,Physics-Guided Descriptor
+Optimized,XGBoost,Physics-Guided Augmented,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor
+Optimized,XGBoost,Physics-Guided Augmented,Martensite_Start_Temperature,Physics-Guided Descriptor
+Optimized,XGBoost,Physics-Guided Augmented,Total_Recorded_Alloying_Content,Physics-Guided Descriptor
+Optimized,SVR,Composition Only,C,Chemical Composition
+Optimized,SVR,Composition Only,Si,Chemical Composition
+Optimized,SVR,Composition Only,Mn,Chemical Composition
+Optimized,SVR,Composition Only,P,Chemical Composition
+Optimized,SVR,Composition Only,S,Chemical Composition
+Optimized,SVR,Composition Only,Ni,Chemical Composition
+Optimized,SVR,Composition Only,Cr,Chemical Composition
+Optimized,SVR,Composition Only,Cu,Chemical Composition
+Optimized,SVR,Composition Only,Mo,Chemical Composition
+Optimized,SVR,Composition and Heat Treatment,C,Chemical Composition
+Optimized,SVR,Composition and Heat Treatment,Si,Chemical Composition
+Optimized,SVR,Composition and Heat Treatment,Mn,Chemical Composition
+Optimized,SVR,Composition and Heat Treatment,P,Chemical Composition
+Optimized,SVR,Composition and Heat Treatment,S,Chemical Composition
+Optimized,SVR,Composition and Heat Treatment,Ni,Chemical Composition
+Optimized,SVR,Composition and Heat Treatment,Cr,Chemical Composition
+Optimized,SVR,Composition and Heat Treatment,Cu,Chemical Composition
+Optimized,SVR,Composition and Heat Treatment,Mo,Chemical Composition
+Optimized,SVR,Composition and Heat Treatment,NT,Heat Treatment
+Optimized,SVR,Composition and Heat Treatment,THT,Heat Treatment
+Optimized,SVR,Composition and Heat Treatment,THt,Heat Treatment
+Optimized,SVR,Composition and Heat Treatment,THQCr,Heat Treatment
+Optimized,SVR,Composition and Heat Treatment,CT,Heat Treatment
+Optimized,SVR,Composition and Heat Treatment,Ct,Heat Treatment
+Optimized,SVR,Composition and Heat Treatment,DT,Heat Treatment
+Optimized,SVR,Composition and Heat Treatment,Dt,Heat Treatment
+Optimized,SVR,Composition and Heat Treatment,QmT,Heat Treatment
+Optimized,SVR,Composition and Heat Treatment,TT,Heat Treatment
+Optimized,SVR,Composition and Heat Treatment,Tt,Heat Treatment
+Optimized,SVR,Composition and Heat Treatment,TCr,Heat Treatment
+Optimized,SVR,Physics-Guided Augmented,C,Chemical Composition
+Optimized,SVR,Physics-Guided Augmented,Si,Chemical Composition
+Optimized,SVR,Physics-Guided Augmented,Mn,Chemical Composition
+Optimized,SVR,Physics-Guided Augmented,P,Chemical Composition
+Optimized,SVR,Physics-Guided Augmented,S,Chemical Composition
+Optimized,SVR,Physics-Guided Augmented,Ni,Chemical Composition
+Optimized,SVR,Physics-Guided Augmented,Cr,Chemical Composition
+Optimized,SVR,Physics-Guided Augmented,Cu,Chemical Composition
+Optimized,SVR,Physics-Guided Augmented,Mo,Chemical Composition
+Optimized,SVR,Physics-Guided Augmented,NT,Heat Treatment
+Optimized,SVR,Physics-Guided Augmented,THT,Heat Treatment
+Optimized,SVR,Physics-Guided Augmented,THt,Heat Treatment
+Optimized,SVR,Physics-Guided Augmented,THQCr,Heat Treatment
+Optimized,SVR,Physics-Guided Augmented,CT,Heat Treatment
+Optimized,SVR,Physics-Guided Augmented,Ct,Heat Treatment
+Optimized,SVR,Physics-Guided Augmented,DT,Heat Treatment
+Optimized,SVR,Physics-Guided Augmented,Dt,Heat Treatment
+Optimized,SVR,Physics-Guided Augmented,QmT,Heat Treatment
+Optimized,SVR,Physics-Guided Augmented,TT,Heat Treatment
+Optimized,SVR,Physics-Guided Augmented,Tt,Heat Treatment
+Optimized,SVR,Physics-Guided Augmented,TCr,Heat Treatment
+Optimized,SVR,Physics-Guided Augmented,Carbon_Equivalent_CET,Physics-Guided Descriptor
+Optimized,SVR,Physics-Guided Augmented,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor
+Optimized,SVR,Physics-Guided Augmented,Martensite_Start_Temperature,Physics-Guided Descriptor
+Optimized,SVR,Physics-Guided Augmented,Total_Recorded_Alloying_Content,Physics-Guided Descriptor
+Adaptive,SVR,Fold-adaptive,C,Chemical Composition
+Adaptive,SVR,Fold-adaptive,Si,Chemical Composition
+Adaptive,SVR,Fold-adaptive,Mn,Chemical Composition
+Adaptive,SVR,Fold-adaptive,P,Chemical Composition
+Adaptive,SVR,Fold-adaptive,S,Chemical Composition
+Adaptive,SVR,Fold-adaptive,Ni,Chemical Composition
+Adaptive,SVR,Fold-adaptive,Cr,Chemical Composition
+Adaptive,SVR,Fold-adaptive,Cu,Chemical Composition
+Adaptive,SVR,Fold-adaptive,Mo,Chemical Composition
+Adaptive,SVR,Fold-adaptive,NT,Heat Treatment
+Adaptive,SVR,Fold-adaptive,THT,Heat Treatment
+Adaptive,SVR,Fold-adaptive,THt,Heat Treatment
+Adaptive,SVR,Fold-adaptive,THQCr,Heat Treatment
+Adaptive,SVR,Fold-adaptive,CT,Heat Treatment
+Adaptive,SVR,Fold-adaptive,Ct,Heat Treatment
+Adaptive,SVR,Fold-adaptive,DT,Heat Treatment
+Adaptive,SVR,Fold-adaptive,Dt,Heat Treatment
+Adaptive,SVR,Fold-adaptive,QmT,Heat Treatment
+Adaptive,SVR,Fold-adaptive,TT,Heat Treatment
+Adaptive,SVR,Fold-adaptive,Tt,Heat Treatment
+Adaptive,SVR,Fold-adaptive,TCr,Heat Treatment
+Adaptive,SVR,Fold-adaptive,Carbon_Equivalent_CET,Physics-Guided Descriptor
+Adaptive,SVR,Fold-adaptive,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor
+Adaptive,SVR,Fold-adaptive,Martensite_Start_Temperature,Physics-Guided Descriptor
+Adaptive,SVR,Fold-adaptive,Total_Recorded_Alloying_Content,Physics-Guided Descriptor
+Optimized,GPR,Composition Only,C,Chemical Composition
+Optimized,GPR,Composition Only,Si,Chemical Composition
+Optimized,GPR,Composition Only,Mn,Chemical Composition
+Optimized,GPR,Composition Only,P,Chemical Composition
+Optimized,GPR,Composition Only,S,Chemical Composition
+Optimized,GPR,Composition Only,Ni,Chemical Composition
+Optimized,GPR,Composition Only,Cr,Chemical Composition
+Optimized,GPR,Composition Only,Cu,Chemical Composition
+Optimized,GPR,Composition Only,Mo,Chemical Composition
+Optimized,GPR,Composition and Heat Treatment,C,Chemical Composition
+Optimized,GPR,Composition and Heat Treatment,Si,Chemical Composition
+Optimized,GPR,Composition and Heat Treatment,Mn,Chemical Composition
+Optimized,GPR,Composition and Heat Treatment,P,Chemical Composition
+Optimized,GPR,Composition and Heat Treatment,S,Chemical Composition
+Optimized,GPR,Composition and Heat Treatment,Ni,Chemical Composition
+Optimized,GPR,Composition and Heat Treatment,Cr,Chemical Composition
+Optimized,GPR,Composition and Heat Treatment,Cu,Chemical Composition
+Optimized,GPR,Composition and Heat Treatment,Mo,Chemical Composition
+Optimized,GPR,Composition and Heat Treatment,NT,Heat Treatment
+Optimized,GPR,Composition and Heat Treatment,THT,Heat Treatment
+Optimized,GPR,Composition and Heat Treatment,THt,Heat Treatment
+Optimized,GPR,Composition and Heat Treatment,THQCr,Heat Treatment
+Optimized,GPR,Composition and Heat Treatment,CT,Heat Treatment
+Optimized,GPR,Composition and Heat Treatment,Ct,Heat Treatment
+Optimized,GPR,Composition and Heat Treatment,DT,Heat Treatment
+Optimized,GPR,Composition and Heat Treatment,Dt,Heat Treatment
+Optimized,GPR,Composition and Heat Treatment,QmT,Heat Treatment
+Optimized,GPR,Composition and Heat Treatment,TT,Heat Treatment
+Optimized,GPR,Composition and Heat Treatment,Tt,Heat Treatment
+Optimized,GPR,Composition and Heat Treatment,TCr,Heat Treatment
+Optimized,GPR,Physics-Guided Augmented,C,Chemical Composition
+Optimized,GPR,Physics-Guided Augmented,Si,Chemical Composition
+Optimized,GPR,Physics-Guided Augmented,Mn,Chemical Composition
+Optimized,GPR,Physics-Guided Augmented,P,Chemical Composition
+Optimized,GPR,Physics-Guided Augmented,S,Chemical Composition
+Optimized,GPR,Physics-Guided Augmented,Ni,Chemical Composition
+Optimized,GPR,Physics-Guided Augmented,Cr,Chemical Composition
+Optimized,GPR,Physics-Guided Augmented,Cu,Chemical Composition
+Optimized,GPR,Physics-Guided Augmented,Mo,Chemical Composition
+Optimized,GPR,Physics-Guided Augmented,NT,Heat Treatment
+Optimized,GPR,Physics-Guided Augmented,THT,Heat Treatment
+Optimized,GPR,Physics-Guided Augmented,THt,Heat Treatment
+Optimized,GPR,Physics-Guided Augmented,THQCr,Heat Treatment
+Optimized,GPR,Physics-Guided Augmented,CT,Heat Treatment
+Optimized,GPR,Physics-Guided Augmented,Ct,Heat Treatment
+Optimized,GPR,Physics-Guided Augmented,DT,Heat Treatment
+Optimized,GPR,Physics-Guided Augmented,Dt,Heat Treatment
+Optimized,GPR,Physics-Guided Augmented,QmT,Heat Treatment
+Optimized,GPR,Physics-Guided Augmented,TT,Heat Treatment
+Optimized,GPR,Physics-Guided Augmented,Tt,Heat Treatment
+Optimized,GPR,Physics-Guided Augmented,TCr,Heat Treatment
+Optimized,GPR,Physics-Guided Augmented,Carbon_Equivalent_CET,Physics-Guided Descriptor
+Optimized,GPR,Physics-Guided Augmented,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor
+Optimized,GPR,Physics-Guided Augmented,Martensite_Start_Temperature,Physics-Guided Descriptor
+Optimized,GPR,Physics-Guided Augmented,Total_Recorded_Alloying_Content,Physics-Guided Descriptor
+Adaptive,GPR,Fold-adaptive,C,Chemical Composition
+Adaptive,GPR,Fold-adaptive,Si,Chemical Composition
+Adaptive,GPR,Fold-adaptive,Mn,Chemical Composition
+Adaptive,GPR,Fold-adaptive,P,Chemical Composition
+Adaptive,GPR,Fold-adaptive,S,Chemical Composition
+Adaptive,GPR,Fold-adaptive,Ni,Chemical Composition
+Adaptive,GPR,Fold-adaptive,Cr,Chemical Composition
+Adaptive,GPR,Fold-adaptive,Cu,Chemical Composition
+Adaptive,GPR,Fold-adaptive,Mo,Chemical Composition
+Adaptive,GPR,Fold-adaptive,NT,Heat Treatment
+Adaptive,GPR,Fold-adaptive,THT,Heat Treatment
+Adaptive,GPR,Fold-adaptive,THt,Heat Treatment
+Adaptive,GPR,Fold-adaptive,THQCr,Heat Treatment
+Adaptive,GPR,Fold-adaptive,CT,Heat Treatment
+Adaptive,GPR,Fold-adaptive,Ct,Heat Treatment
+Adaptive,GPR,Fold-adaptive,DT,Heat Treatment
+Adaptive,GPR,Fold-adaptive,Dt,Heat Treatment
+Adaptive,GPR,Fold-adaptive,QmT,Heat Treatment
+Adaptive,GPR,Fold-adaptive,TT,Heat Treatment
+Adaptive,GPR,Fold-adaptive,Tt,Heat Treatment
+Adaptive,GPR,Fold-adaptive,TCr,Heat Treatment
+Adaptive,GPR,Fold-adaptive,Carbon_Equivalent_CET,Physics-Guided Descriptor
+Adaptive,GPR,Fold-adaptive,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor
+Adaptive,GPR,Fold-adaptive,Martensite_Start_Temperature,Physics-Guided Descriptor
+Adaptive,GPR,Fold-adaptive,Total_Recorded_Alloying_Content,Physics-Guided Descriptor
+Adaptive,Random Forest,Fold-adaptive,C,Chemical Composition
+Adaptive,Random Forest,Fold-adaptive,Si,Chemical Composition
+Adaptive,Random Forest,Fold-adaptive,Mn,Chemical Composition
+Adaptive,Random Forest,Fold-adaptive,P,Chemical Composition
+Adaptive,Random Forest,Fold-adaptive,S,Chemical Composition
+Adaptive,Random Forest,Fold-adaptive,Ni,Chemical Composition
+Adaptive,Random Forest,Fold-adaptive,Cr,Chemical Composition
+Adaptive,Random Forest,Fold-adaptive,Cu,Chemical Composition
+Adaptive,Random Forest,Fold-adaptive,Mo,Chemical Composition
+Adaptive,Random Forest,Fold-adaptive,NT,Heat Treatment
+Adaptive,Random Forest,Fold-adaptive,THT,Heat Treatment
+Adaptive,Random Forest,Fold-adaptive,THt,Heat Treatment
+Adaptive,Random Forest,Fold-adaptive,THQCr,Heat Treatment
+Adaptive,Random Forest,Fold-adaptive,CT,Heat Treatment
+Adaptive,Random Forest,Fold-adaptive,Ct,Heat Treatment
+Adaptive,Random Forest,Fold-adaptive,DT,Heat Treatment
+Adaptive,Random Forest,Fold-adaptive,Dt,Heat Treatment
+Adaptive,Random Forest,Fold-adaptive,QmT,Heat Treatment
+Adaptive,Random Forest,Fold-adaptive,TT,Heat Treatment
+Adaptive,Random Forest,Fold-adaptive,Tt,Heat Treatment
+Adaptive,Random Forest,Fold-adaptive,TCr,Heat Treatment
+Adaptive,Random Forest,Fold-adaptive,Carbon_Equivalent_CET,Physics-Guided Descriptor
+Adaptive,Random Forest,Fold-adaptive,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor
+Adaptive,Random Forest,Fold-adaptive,Martensite_Start_Temperature,Physics-Guided Descriptor
+Adaptive,Random Forest,Fold-adaptive,Total_Recorded_Alloying_Content,Physics-Guided Descriptor

@@ -1,0 +1,12 @@
+Check,Verified Records,Status
+Persistent checkpoints,795,PASS
+Reconstructed result tables,8,PASS
+Nested candidate evaluations,10560,PASS
+Pooled inner candidate metric values,21120,PASS
+Nested candidate selections,480,PASS
+Outer fold metric values,4800,PASS
+OOF prediction records,67200,PASS
+Model-subset-experiment combinations,192,PASS
+Pooled metric values,960,PASS
+Frozen endpoint pooled metric values,60,PASS
+Controlled reuse pooled metric values,105,PASS

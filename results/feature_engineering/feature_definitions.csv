@@ -1,0 +1,5 @@
+Derived Feature,formula,inputs,unit,reference,limitation
+Carbon_Equivalent_CET,C + (Mn + Mo)/10 + (Cr + Cu)/20 + Ni/40,"['C', 'Mn', 'Mo', 'Cr', 'Cu', 'Ni']",wt%,https://service.dillinger.de/d/de/e-service/tools/schweisstechnik/hilfe/embed_index.shtml,Welding-derived descriptor; full applicability cannot be verified.
+Hollomon_Jaffe_Parameter,(TT + 273.15) * (20 + log10(Tt/60)),"['TT', 'Tt']",K (parameter convention),https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-the-holloman-jaffe-parameter,Fixed C=20; Tt assumed minutes; isothermal hold only; zero denotes inactive treatment.
+Martensite_Start_Temperature,539 - 423*C - 30.4*Mn - 17.7*Ni - 12.1*Cr - 7.5*Mo,"['C', 'Mn', 'Ni', 'Cr', 'Mo']",degC,https://www.phase-trans.msm.cam.ac.uk/map/steel/programs/ms-empirical.html,Recorded bulk-composition estimate; not measured Ms or proof of transformation.
+Total_Recorded_Alloying_Content,C + Si + Mn + P + S + Ni + Cr + Cu + Mo,"['C', 'Si', 'Mn', 'P', 'S', 'Ni', 'Cr', 'Cu', 'Mo']",wt%,Project-defined sum of nine recorded elements,Includes P and S; excludes unrecorded elements.

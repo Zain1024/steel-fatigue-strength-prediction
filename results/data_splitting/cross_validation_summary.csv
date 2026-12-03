@@ -1,0 +1,6 @@
+Fold,Training Observations,Validation Observations,Training Composition Groups,Validation Composition Groups,Observation Overlap,Composition Group Overlap,Training Treatment Regimes,Validation Treatment Regimes
+1,278,72,99,25,0,0,3,3
+2,283,67,99,25,0,0,3,3
+3,280,70,99,25,0,0,3,3
+4,275,75,99,25,0,0,3,3
+5,284,66,100,24,0,0,3,3

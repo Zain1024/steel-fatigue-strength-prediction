@@ -1,0 +1,13 @@
+File Name,Description,Width (px),Height (px),DPI,File Size (Bytes),SHA256,Status
+reliability_adaptive_parity.png,Actual versus predicted fatigue strength for all six adaptive algorithms.,3780,2550,300,823678,3c6519f6d97b35d077cef858e8e766e0873bc3b66fc6f6b4923f1eec5f08394b,PASS
+reliability_residual_bias.png,Adaptive OOF residual distributions and prediction bias across strength ranges.,3750,1620,300,317261,2d02bab1abb6fea9b1fd44196966a3cf3acd428384c345a15d77f1a64af40cdb,PASS
+reliability_fold_stability.png,Adaptive model MAE across the five frozen grouped outer folds.,2700,1620,300,157554,2023fef18d424262b1ae307f004234572524fa183e53b292f0e25ad8060d88e3,PASS
+reliability_treatment_regimes.png,Treatment-specific OOF MAE with sample and composition-group support.,2700,1680,300,138202,db59242d5ad9acc6eb00bc771c3a5acd31f0434c894da51f0d199e0c72341c38,PASS
+reliability_feature_stability.png,Descriptor selection frequencies and mean pairwise Jaccard stability.,3600,1650,300,196169,7e596495a3fd6c91712df189691cf732599ba11ee1c93e620607c97f965016ca,PASS
+reliability_bootstrap_mae.png,Conditional composition-group bootstrap intervals for adaptive model MAE.,2700,1650,300,88980,1756218173bdd2d058ca956068b18a1c23207da9c3741d7456e46d8503a22005,PASS
+reliability_paired_bootstrap.png,Paired adaptive-versus-fixed MAE differences with 95% percentile intervals.,3000,2160,300,153165,625a30ca1579f6c5269781404ad16908ff0987062fcfef2f2f0ab95ec60f93e8,PASS
+reliability_applicability_domain.png,Domain coverage and adaptive model MAE across experimental-domain categories.,3960,1680,300,241662,87a27f70f27c4405cccd00819a1df5ee9e1e01c7a699f6d38e3fb4ded69acf02,PASS
+reliability_distance_error.png,Descriptive association between normalized reference distance and adaptive OOF errors.,3780,2400,300,567364,798ca4bea10195c51e3eb5758282d7a481a9694d3f01299acae4ffb49fd23e32,PASS
+reliability_learning_curves.png,Baseline learning curves for six algorithms and all three original feature configurations.,4050,2580,300,652058,824a2637cd6630b4e102cc79ce7cb4844770d4c2d4f796aa3e6aece4e337e269,PASS
+reliability_training_validation_curves.png,Mean fitting and validation fold errors across the physics-guided learning curves.,3840,2460,300,457556,87ea26395b76d04a56cb64ddd7ca7ff4afe923f5060a811792bc1b97336ff67e,PASS
+reliability_regime_learning_curves.png,Treatment-regime learning curves for all six physics-guided baseline algorithms.,4050,2580,300,585972,1956def4c0beeb6ee2bf30e3bc76d906158b55c24cba1cf7cffec102f3c4d2b0,PASS

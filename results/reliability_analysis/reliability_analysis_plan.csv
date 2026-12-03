@@ -1,0 +1,10 @@
+Analysis ID,Analysis,Method,New Training
+R01,Residual analysis,Development OOF residuals,False
+R02,Systematic prediction bias,Signed residuals and strength ranges,False
+R03,Error distribution,Error percentiles and extreme errors,False
+R04,Outer-fold stability,Five frozen grouped outer folds,False
+R05,Treatment-regime reliability,Regime-specific OOF evaluation,False
+R06,Feature-selection stability,Nested adaptive selection records,False
+R07,Error uncertainty,Composition-group bootstrap,False
+R08,Applicability domain,Outer-training reference distances,False
+R09,Learning curves,Grouped baseline learning curves,True

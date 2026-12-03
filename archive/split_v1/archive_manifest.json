@@ -1,0 +1,262 @@
+{
+    "archive_version": "split_v1",
+    "created_at_utc": "2026-12-01T12:18:58.459241+00:00",
+    "reason": "Preserve original grouped partition methodology and EDA before regime-aware partition revision.",
+    "raw_dataset_path": "data/raw/Fatigue-Dataset.csv",
+    "raw_dataset_sha256": "b7438823ff6c03686d894e5d9e40cd4021abb30119599fdeac423e8f8e91fda4",
+    "verified_file_count": 42,
+    "files": [
+        {
+            "relative_path": "data/split_config.json",
+            "size_bytes": 1582,
+            "sha256": "25a3615abaacca32c6273d880bc3e404380469329ec2d67b6d7ec9c55f4234e8",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "data/splits.csv",
+            "size_bytes": 7047,
+            "sha256": "d1b76c07508490d263f65b36801ece20ecf05c5b4478e5d75b481db99ec9fe67",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "documentation/eda_findings.md",
+            "size_bytes": 5493,
+            "sha256": "a82daaac41a2298a90f779fd391d66f998ddabc13083f50a7f268528867dd7d7",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "notebooks/02_Data_Splitting.ipynb",
+            "size_bytes": 42967,
+            "sha256": "3f64f49d472429f53df33ddbfdf8b5eacb2fb694dce67944ac69e644b0d1bfde",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "notebooks/03_EDA.ipynb",
+            "size_bytes": 2670825,
+            "sha256": "ffd2a8c64bdab2b77f6d36a5d4226fe3cb65d4042cc4e3d8162d882e03e5b219",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/data_splitting/cross_validation_summary.csv",
+            "size_bytes": 223,
+            "sha256": "e64964d3c135720ef2db46245a53571e1090fc7626a71660eeba52a2f2705ae6",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/data_splitting/partition_integrity_report.csv",
+            "size_bytes": 510,
+            "sha256": "b1d18fcf04ef77916c45438a07b27615a4006d78cb2948cf194a7f97b394d43b",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/data_splitting/train_test_summary.csv",
+            "size_bytes": 189,
+            "sha256": "6f3b561b939272e4db6d4273ff6f92491ed0e38429bfa4cfd6efe3f1d3df59ad",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/active_treatment_statistics.csv",
+            "size_bytes": 1015,
+            "sha256": "cf58fafaa359c47efb986e5bd9ae3c6e88e3d0b8b5d9dd57d8d85acdbfc97c7f",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/applicable_treatment_correlations.csv",
+            "size_bytes": 1356,
+            "sha256": "c04ace58060bf818ff3c8040d89256b5194ec5761a44d8a03c7b826d5ccfbc5f",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/composition_group_comparison.csv",
+            "size_bytes": 1762,
+            "sha256": "0e921e84df668a99a7d857e9c8d3989e6de11ec49e10f03cd56e4570c3b3fef8",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/composition_statistics.csv",
+            "size_bytes": 1823,
+            "sha256": "f0750c589d6767ff4d596129453084748bb9dbfd3cf8754959d0ecbc279ff5ab",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/descriptive_statistics.csv",
+            "size_bytes": 3932,
+            "sha256": "107b47faed97ab7a622b1a2e8410708777952188d750313651c70fb8672443b2",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/eda_file_inventory.csv",
+            "size_bytes": 5464,
+            "sha256": "634c183217b0f4ca4df043a1d7cae749243b2db845b84b67f523140b75618167",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/eda_final_summary.csv",
+            "size_bytes": 926,
+            "sha256": "2a7d4649dde4031dc524df83ff7e78dcd09a45a3db0a8d228849a80b6680b0fd",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/fatigue_distribution_summary.csv",
+            "size_bytes": 468,
+            "sha256": "1a61caf912e3ce805dea039f8cdd168ce47d4d7a6871e8c45357df54e2741ab0",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/fatigue_statistics.csv",
+            "size_bytes": 358,
+            "sha256": "15184d8ce8f1827e49f1e08826cd25c007b10b4323b1af07e1bded8c2f184885",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/heat_treatment_applicability.csv",
+            "size_bytes": 514,
+            "sha256": "01038acd01f0e1b6cad373abfb1c0221bb81501f319b6fe74b44e36587be6171",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/heat_treatment_regime_summary.csv",
+            "size_bytes": 634,
+            "sha256": "54a365e45dc2351146700ed25b4d5152456d1f1613a1fc1e81bc908e2cb76235",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/heat_treatment_statistics.csv",
+            "size_bytes": 2147,
+            "sha256": "264d03e454dc7b04c18cd9d993aeb84c319680a842f8fa28ada123a26d8674d7",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/input_pairwise_correlations.csv",
+            "size_bytes": 26070,
+            "sha256": "cddd0fa87c6b5e79ad98b669c19bce9527c4a0326f318ad2d20840fbebb18358",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/matrix_diagnostics.csv",
+            "size_bytes": 336,
+            "sha256": "f409dc8a2fa556e19766bae8c3a92a9947034cf9b1dade012096efbc2eb74a15",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/multicollinearity_summary.csv",
+            "size_bytes": 175,
+            "sha256": "2c8ef953ec9de07a14f6221e9d4d2dc5e79e5624dc30fbbfa4e115e880c9450d",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/observation_outlier_summary.csv",
+            "size_bytes": 9906,
+            "sha256": "51c4e352aba328ee26851ebdc9a901eafbb72aef0e96f29d15d226ee1d7a4d9e",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/observation_treatment_regimes.csv",
+            "size_bytes": 13572,
+            "sha256": "d557ac45570f5589a601a40ac695084670736eccbf0b1070e2aebc88917f4da3",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/pearson_correlation_matrix.csv",
+            "size_bytes": 9484,
+            "sha256": "c8d988df995836c0f9516bfb90eff165a5254a9b645b42327d589c411de29461",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/spearman_correlation_matrix.csv",
+            "size_bytes": 9468,
+            "sha256": "15356a3393098cc2a1e64f6966c5c655ad2a6d4a4eeb43ca5656317affcd329b",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/statistical_outlier_summary.csv",
+            "size_bytes": 4637,
+            "sha256": "c07e32d14190043615e253b112e63fe0fa1cc90501145e12692e150a25d37226",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/statistically_flagged_observations.csv",
+            "size_bytes": 62192,
+            "sha256": "085d63be2c2a1d08203d528d5ce3b0b76e1786d3b5eb84773f781a57a23da0aa",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/strong_correlation_pairs.csv",
+            "size_bytes": 4216,
+            "sha256": "849bfe4de5d7b4f33a7082a122861e4b8f2cfd97f3796840f36699a1a878d1a2",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/target_correlation_analysis.csv",
+            "size_bytes": 2829,
+            "sha256": "474fec67b5ba5b38287930eeb85c167f86d65124241da3b8bc21f58b1287ed82",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/treatment_regime_cv_distribution.csv",
+            "size_bytes": 162,
+            "sha256": "b1afd8050838ac9d8bbdc77af614a35d6d8062c938584670c717a2a29c428516",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/eda/variance_inflation_factors.csv",
+            "size_bytes": 3260,
+            "sha256": "3bb36557c3056c0a69c65b634860709f605292c63098b1d5685052282169d84d",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/figures/eda/chemical_composition_distributions.png",
+            "size_bytes": 553117,
+            "sha256": "587ca4b712e3be248611ebd9a4bc69c8eeb198487e29d50ead00fa236aa77050",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/figures/eda/composition_vs_fatigue.png",
+            "size_bytes": 1252399,
+            "sha256": "ec6b3cec1c2a9f001c3d9a42f8b3869d5e85601bd6c484cd51367f8c20060446",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/figures/eda/fatigue_strength_distribution.png",
+            "size_bytes": 143724,
+            "sha256": "50db246b1a0b6b0bdf6956accd108af10db3d7f71784fcf3bc1ec048cb556677",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/figures/eda/heat_treatment_applicability.png",
+            "size_bytes": 126054,
+            "sha256": "6a58dc55207869afa2fa9450e066711ff68771ac535dea0f3522a8afca95ceeb",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/figures/eda/heat_treatment_distributions.png",
+            "size_bytes": 734019,
+            "sha256": "a8575067db325b3fed27b39ca8d98c660cf7c1569e40cf019af10c1732a3dec0",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/figures/eda/heat_treatment_regime_analysis.png",
+            "size_bytes": 269690,
+            "sha256": "fbc7caeb7b28ce9c960a4dc88db613427cf6a4750458631faafd4a510eb63417",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/figures/eda/heat_treatment_vs_fatigue.png",
+            "size_bytes": 944168,
+            "sha256": "2ff06b65d75ae27e1bf528a704a4437e91a2979fa2b62ecf404383221578301b",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/figures/eda/pearson_correlation_heatmap.png",
+            "size_bytes": 690704,
+            "sha256": "95343503b821f94559353816df11ada77aebfd2b417ae4c35e2737a302f2c72e",
+            "status": "VERIFIED"
+        },
+        {
+            "relative_path": "results/figures/eda/spearman_correlation_heatmap.png",
+            "size_bytes": 684109,
+            "sha256": "5fc99022367d274bd7b403aa7937596113f82c435c156ee753df5f25de282153",
+            "status": "VERIFIED"
+        }
+    ]
+}

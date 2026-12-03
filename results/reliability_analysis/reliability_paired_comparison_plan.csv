@@ -1,0 +1,322 @@
+Comparison ID,Comparison Type,Reference Source,Reference Model,Reference Configuration,Comparison Source,Comparison Model,Comparison Configuration
+BC-0001,Optimization versus baseline,Baseline,Linear Regression,Composition Only,Optimized,Linear Regression,Composition Only
+BC-0002,Optimization versus baseline,Baseline,Linear Regression,Composition and Heat Treatment,Optimized,Linear Regression,Composition and Heat Treatment
+BC-0003,Optimization versus baseline,Baseline,Linear Regression,Physics-Guided Augmented,Optimized,Linear Regression,Physics-Guided Augmented
+BC-0004,Optimization versus baseline,Baseline,Ridge Regression,Composition Only,Optimized,Ridge Regression,Composition Only
+BC-0005,Optimization versus baseline,Baseline,Ridge Regression,Composition and Heat Treatment,Optimized,Ridge Regression,Composition and Heat Treatment
+BC-0006,Optimization versus baseline,Baseline,Ridge Regression,Physics-Guided Augmented,Optimized,Ridge Regression,Physics-Guided Augmented
+BC-0007,Optimization versus baseline,Baseline,Random Forest,Composition Only,Optimized,Random Forest,Composition Only
+BC-0008,Optimization versus baseline,Baseline,Random Forest,Composition and Heat Treatment,Optimized,Random Forest,Composition and Heat Treatment
+BC-0009,Optimization versus baseline,Baseline,Random Forest,Physics-Guided Augmented,Optimized,Random Forest,Physics-Guided Augmented
+BC-0010,Optimization versus baseline,Baseline,XGBoost,Composition Only,Optimized,XGBoost,Composition Only
+BC-0011,Optimization versus baseline,Baseline,XGBoost,Composition and Heat Treatment,Optimized,XGBoost,Composition and Heat Treatment
+BC-0012,Optimization versus baseline,Baseline,XGBoost,Physics-Guided Augmented,Optimized,XGBoost,Physics-Guided Augmented
+BC-0013,Optimization versus baseline,Baseline,SVR,Composition Only,Optimized,SVR,Composition Only
+BC-0014,Optimization versus baseline,Baseline,SVR,Composition and Heat Treatment,Optimized,SVR,Composition and Heat Treatment
+BC-0015,Optimization versus baseline,Baseline,SVR,Physics-Guided Augmented,Optimized,SVR,Physics-Guided Augmented
+BC-0016,Optimization versus baseline,Baseline,GPR,Composition Only,Optimized,GPR,Composition Only
+BC-0017,Optimization versus baseline,Baseline,GPR,Composition and Heat Treatment,Optimized,GPR,Composition and Heat Treatment
+BC-0018,Optimization versus baseline,Baseline,GPR,Physics-Guided Augmented,Optimized,GPR,Physics-Guided Augmented
+BC-0019,Physics subset versus A00,Nested,Linear Regression,A00,Nested,Linear Regression,A01
+BC-0020,Physics subset versus A00,Nested,Linear Regression,A00,Nested,Linear Regression,A02
+BC-0021,Physics subset versus A00,Nested,Linear Regression,A00,Nested,Linear Regression,A03
+BC-0022,Physics subset versus A00,Nested,Linear Regression,A00,Nested,Linear Regression,A04
+BC-0023,Physics subset versus A00,Nested,Linear Regression,A00,Nested,Linear Regression,A05
+BC-0024,Physics subset versus A00,Nested,Linear Regression,A00,Nested,Linear Regression,A06
+BC-0025,Physics subset versus A00,Nested,Linear Regression,A00,Nested,Linear Regression,A07
+BC-0026,Physics subset versus A00,Nested,Linear Regression,A00,Nested,Linear Regression,A08
+BC-0027,Physics subset versus A00,Nested,Linear Regression,A00,Nested,Linear Regression,A09
+BC-0028,Physics subset versus A00,Nested,Linear Regression,A00,Nested,Linear Regression,A10
+BC-0029,Physics subset versus A00,Nested,Linear Regression,A00,Nested,Linear Regression,A11
+BC-0030,Physics subset versus A00,Nested,Linear Regression,A00,Nested,Linear Regression,A12
+BC-0031,Physics subset versus A00,Nested,Linear Regression,A00,Nested,Linear Regression,A13
+BC-0032,Physics subset versus A00,Nested,Linear Regression,A00,Nested,Linear Regression,A14
+BC-0033,Physics subset versus A00,Nested,Linear Regression,A00,Nested,Linear Regression,A15
+BC-0034,Physics subset versus A00,Nested,Ridge Regression,A00,Nested,Ridge Regression,A01
+BC-0035,Physics subset versus A00,Nested,Ridge Regression,A00,Nested,Ridge Regression,A02
+BC-0036,Physics subset versus A00,Nested,Ridge Regression,A00,Nested,Ridge Regression,A03
+BC-0037,Physics subset versus A00,Nested,Ridge Regression,A00,Nested,Ridge Regression,A04
+BC-0038,Physics subset versus A00,Nested,Ridge Regression,A00,Nested,Ridge Regression,A05
+BC-0039,Physics subset versus A00,Nested,Ridge Regression,A00,Nested,Ridge Regression,A06
+BC-0040,Physics subset versus A00,Nested,Ridge Regression,A00,Nested,Ridge Regression,A07
+BC-0041,Physics subset versus A00,Nested,Ridge Regression,A00,Nested,Ridge Regression,A08
+BC-0042,Physics subset versus A00,Nested,Ridge Regression,A00,Nested,Ridge Regression,A09
+BC-0043,Physics subset versus A00,Nested,Ridge Regression,A00,Nested,Ridge Regression,A10
+BC-0044,Physics subset versus A00,Nested,Ridge Regression,A00,Nested,Ridge Regression,A11
+BC-0045,Physics subset versus A00,Nested,Ridge Regression,A00,Nested,Ridge Regression,A12
+BC-0046,Physics subset versus A00,Nested,Ridge Regression,A00,Nested,Ridge Regression,A13
+BC-0047,Physics subset versus A00,Nested,Ridge Regression,A00,Nested,Ridge Regression,A14
+BC-0048,Physics subset versus A00,Nested,Ridge Regression,A00,Nested,Ridge Regression,A15
+BC-0049,Physics subset versus A00,Nested,Random Forest,A00,Nested,Random Forest,A01
+BC-0050,Physics subset versus A00,Nested,Random Forest,A00,Nested,Random Forest,A02
+BC-0051,Physics subset versus A00,Nested,Random Forest,A00,Nested,Random Forest,A03
+BC-0052,Physics subset versus A00,Nested,Random Forest,A00,Nested,Random Forest,A04
+BC-0053,Physics subset versus A00,Nested,Random Forest,A00,Nested,Random Forest,A05
+BC-0054,Physics subset versus A00,Nested,Random Forest,A00,Nested,Random Forest,A06
+BC-0055,Physics subset versus A00,Nested,Random Forest,A00,Nested,Random Forest,A07
+BC-0056,Physics subset versus A00,Nested,Random Forest,A00,Nested,Random Forest,A08
+BC-0057,Physics subset versus A00,Nested,Random Forest,A00,Nested,Random Forest,A09
+BC-0058,Physics subset versus A00,Nested,Random Forest,A00,Nested,Random Forest,A10
+BC-0059,Physics subset versus A00,Nested,Random Forest,A00,Nested,Random Forest,A11
+BC-0060,Physics subset versus A00,Nested,Random Forest,A00,Nested,Random Forest,A12
+BC-0061,Physics subset versus A00,Nested,Random Forest,A00,Nested,Random Forest,A13
+BC-0062,Physics subset versus A00,Nested,Random Forest,A00,Nested,Random Forest,A14
+BC-0063,Physics subset versus A00,Nested,Random Forest,A00,Nested,Random Forest,A15
+BC-0064,Physics subset versus A00,Nested,XGBoost,A00,Nested,XGBoost,A01
+BC-0065,Physics subset versus A00,Nested,XGBoost,A00,Nested,XGBoost,A02
+BC-0066,Physics subset versus A00,Nested,XGBoost,A00,Nested,XGBoost,A03
+BC-0067,Physics subset versus A00,Nested,XGBoost,A00,Nested,XGBoost,A04
+BC-0068,Physics subset versus A00,Nested,XGBoost,A00,Nested,XGBoost,A05
+BC-0069,Physics subset versus A00,Nested,XGBoost,A00,Nested,XGBoost,A06
+BC-0070,Physics subset versus A00,Nested,XGBoost,A00,Nested,XGBoost,A07
+BC-0071,Physics subset versus A00,Nested,XGBoost,A00,Nested,XGBoost,A08
+BC-0072,Physics subset versus A00,Nested,XGBoost,A00,Nested,XGBoost,A09
+BC-0073,Physics subset versus A00,Nested,XGBoost,A00,Nested,XGBoost,A10
+BC-0074,Physics subset versus A00,Nested,XGBoost,A00,Nested,XGBoost,A11
+BC-0075,Physics subset versus A00,Nested,XGBoost,A00,Nested,XGBoost,A12
+BC-0076,Physics subset versus A00,Nested,XGBoost,A00,Nested,XGBoost,A13
+BC-0077,Physics subset versus A00,Nested,XGBoost,A00,Nested,XGBoost,A14
+BC-0078,Physics subset versus A00,Nested,XGBoost,A00,Nested,XGBoost,A15
+BC-0079,Physics subset versus A00,Nested,SVR,A00,Nested,SVR,A01
+BC-0080,Physics subset versus A00,Nested,SVR,A00,Nested,SVR,A02
+BC-0081,Physics subset versus A00,Nested,SVR,A00,Nested,SVR,A03
+BC-0082,Physics subset versus A00,Nested,SVR,A00,Nested,SVR,A04
+BC-0083,Physics subset versus A00,Nested,SVR,A00,Nested,SVR,A05
+BC-0084,Physics subset versus A00,Nested,SVR,A00,Nested,SVR,A06
+BC-0085,Physics subset versus A00,Nested,SVR,A00,Nested,SVR,A07
+BC-0086,Physics subset versus A00,Nested,SVR,A00,Nested,SVR,A08
+BC-0087,Physics subset versus A00,Nested,SVR,A00,Nested,SVR,A09
+BC-0088,Physics subset versus A00,Nested,SVR,A00,Nested,SVR,A10
+BC-0089,Physics subset versus A00,Nested,SVR,A00,Nested,SVR,A11
+BC-0090,Physics subset versus A00,Nested,SVR,A00,Nested,SVR,A12
+BC-0091,Physics subset versus A00,Nested,SVR,A00,Nested,SVR,A13
+BC-0092,Physics subset versus A00,Nested,SVR,A00,Nested,SVR,A14
+BC-0093,Physics subset versus A00,Nested,SVR,A00,Nested,SVR,A15
+BC-0094,Physics subset versus A00,Nested,GPR,A00,Nested,GPR,A01
+BC-0095,Physics subset versus A00,Nested,GPR,A00,Nested,GPR,A02
+BC-0096,Physics subset versus A00,Nested,GPR,A00,Nested,GPR,A03
+BC-0097,Physics subset versus A00,Nested,GPR,A00,Nested,GPR,A04
+BC-0098,Physics subset versus A00,Nested,GPR,A00,Nested,GPR,A05
+BC-0099,Physics subset versus A00,Nested,GPR,A00,Nested,GPR,A06
+BC-0100,Physics subset versus A00,Nested,GPR,A00,Nested,GPR,A07
+BC-0101,Physics subset versus A00,Nested,GPR,A00,Nested,GPR,A08
+BC-0102,Physics subset versus A00,Nested,GPR,A00,Nested,GPR,A09
+BC-0103,Physics subset versus A00,Nested,GPR,A00,Nested,GPR,A10
+BC-0104,Physics subset versus A00,Nested,GPR,A00,Nested,GPR,A11
+BC-0105,Physics subset versus A00,Nested,GPR,A00,Nested,GPR,A12
+BC-0106,Physics subset versus A00,Nested,GPR,A00,Nested,GPR,A13
+BC-0107,Physics subset versus A00,Nested,GPR,A00,Nested,GPR,A14
+BC-0108,Physics subset versus A00,Nested,GPR,A00,Nested,GPR,A15
+BC-0109,Physics subset versus A00,Controlled,Linear Regression,A00,Controlled,Linear Regression,A01
+BC-0110,Physics subset versus A00,Controlled,Linear Regression,A00,Controlled,Linear Regression,A02
+BC-0111,Physics subset versus A00,Controlled,Linear Regression,A00,Controlled,Linear Regression,A03
+BC-0112,Physics subset versus A00,Controlled,Linear Regression,A00,Controlled,Linear Regression,A04
+BC-0113,Physics subset versus A00,Controlled,Linear Regression,A00,Controlled,Linear Regression,A05
+BC-0114,Physics subset versus A00,Controlled,Linear Regression,A00,Controlled,Linear Regression,A06
+BC-0115,Physics subset versus A00,Controlled,Linear Regression,A00,Controlled,Linear Regression,A07
+BC-0116,Physics subset versus A00,Controlled,Linear Regression,A00,Controlled,Linear Regression,A08
+BC-0117,Physics subset versus A00,Controlled,Linear Regression,A00,Controlled,Linear Regression,A09
+BC-0118,Physics subset versus A00,Controlled,Linear Regression,A00,Controlled,Linear Regression,A10
+BC-0119,Physics subset versus A00,Controlled,Linear Regression,A00,Controlled,Linear Regression,A11
+BC-0120,Physics subset versus A00,Controlled,Linear Regression,A00,Controlled,Linear Regression,A12
+BC-0121,Physics subset versus A00,Controlled,Linear Regression,A00,Controlled,Linear Regression,A13
+BC-0122,Physics subset versus A00,Controlled,Linear Regression,A00,Controlled,Linear Regression,A14
+BC-0123,Physics subset versus A00,Controlled,Linear Regression,A00,Controlled,Linear Regression,A15
+BC-0124,Physics subset versus A00,Controlled,Ridge Regression,A00,Controlled,Ridge Regression,A01
+BC-0125,Physics subset versus A00,Controlled,Ridge Regression,A00,Controlled,Ridge Regression,A02
+BC-0126,Physics subset versus A00,Controlled,Ridge Regression,A00,Controlled,Ridge Regression,A03
+BC-0127,Physics subset versus A00,Controlled,Ridge Regression,A00,Controlled,Ridge Regression,A04
+BC-0128,Physics subset versus A00,Controlled,Ridge Regression,A00,Controlled,Ridge Regression,A05
+BC-0129,Physics subset versus A00,Controlled,Ridge Regression,A00,Controlled,Ridge Regression,A06
+BC-0130,Physics subset versus A00,Controlled,Ridge Regression,A00,Controlled,Ridge Regression,A07
+BC-0131,Physics subset versus A00,Controlled,Ridge Regression,A00,Controlled,Ridge Regression,A08
+BC-0132,Physics subset versus A00,Controlled,Ridge Regression,A00,Controlled,Ridge Regression,A09
+BC-0133,Physics subset versus A00,Controlled,Ridge Regression,A00,Controlled,Ridge Regression,A10
+BC-0134,Physics subset versus A00,Controlled,Ridge Regression,A00,Controlled,Ridge Regression,A11
+BC-0135,Physics subset versus A00,Controlled,Ridge Regression,A00,Controlled,Ridge Regression,A12
+BC-0136,Physics subset versus A00,Controlled,Ridge Regression,A00,Controlled,Ridge Regression,A13
+BC-0137,Physics subset versus A00,Controlled,Ridge Regression,A00,Controlled,Ridge Regression,A14
+BC-0138,Physics subset versus A00,Controlled,Ridge Regression,A00,Controlled,Ridge Regression,A15
+BC-0139,Physics subset versus A00,Controlled,Random Forest,A00,Controlled,Random Forest,A01
+BC-0140,Physics subset versus A00,Controlled,Random Forest,A00,Controlled,Random Forest,A02
+BC-0141,Physics subset versus A00,Controlled,Random Forest,A00,Controlled,Random Forest,A03
+BC-0142,Physics subset versus A00,Controlled,Random Forest,A00,Controlled,Random Forest,A04
+BC-0143,Physics subset versus A00,Controlled,Random Forest,A00,Controlled,Random Forest,A05
+BC-0144,Physics subset versus A00,Controlled,Random Forest,A00,Controlled,Random Forest,A06
+BC-0145,Physics subset versus A00,Controlled,Random Forest,A00,Controlled,Random Forest,A07
+BC-0146,Physics subset versus A00,Controlled,Random Forest,A00,Controlled,Random Forest,A08
+BC-0147,Physics subset versus A00,Controlled,Random Forest,A00,Controlled,Random Forest,A09
+BC-0148,Physics subset versus A00,Controlled,Random Forest,A00,Controlled,Random Forest,A10
+BC-0149,Physics subset versus A00,Controlled,Random Forest,A00,Controlled,Random Forest,A11
+BC-0150,Physics subset versus A00,Controlled,Random Forest,A00,Controlled,Random Forest,A12
+BC-0151,Physics subset versus A00,Controlled,Random Forest,A00,Controlled,Random Forest,A13
+BC-0152,Physics subset versus A00,Controlled,Random Forest,A00,Controlled,Random Forest,A14
+BC-0153,Physics subset versus A00,Controlled,Random Forest,A00,Controlled,Random Forest,A15
+BC-0154,Physics subset versus A00,Controlled,XGBoost,A00,Controlled,XGBoost,A01
+BC-0155,Physics subset versus A00,Controlled,XGBoost,A00,Controlled,XGBoost,A02
+BC-0156,Physics subset versus A00,Controlled,XGBoost,A00,Controlled,XGBoost,A03
+BC-0157,Physics subset versus A00,Controlled,XGBoost,A00,Controlled,XGBoost,A04
+BC-0158,Physics subset versus A00,Controlled,XGBoost,A00,Controlled,XGBoost,A05
+BC-0159,Physics subset versus A00,Controlled,XGBoost,A00,Controlled,XGBoost,A06
+BC-0160,Physics subset versus A00,Controlled,XGBoost,A00,Controlled,XGBoost,A07
+BC-0161,Physics subset versus A00,Controlled,XGBoost,A00,Controlled,XGBoost,A08
+BC-0162,Physics subset versus A00,Controlled,XGBoost,A00,Controlled,XGBoost,A09
+BC-0163,Physics subset versus A00,Controlled,XGBoost,A00,Controlled,XGBoost,A10
+BC-0164,Physics subset versus A00,Controlled,XGBoost,A00,Controlled,XGBoost,A11
+BC-0165,Physics subset versus A00,Controlled,XGBoost,A00,Controlled,XGBoost,A12
+BC-0166,Physics subset versus A00,Controlled,XGBoost,A00,Controlled,XGBoost,A13
+BC-0167,Physics subset versus A00,Controlled,XGBoost,A00,Controlled,XGBoost,A14
+BC-0168,Physics subset versus A00,Controlled,XGBoost,A00,Controlled,XGBoost,A15
+BC-0169,Physics subset versus A00,Controlled,SVR,A00,Controlled,SVR,A01
+BC-0170,Physics subset versus A00,Controlled,SVR,A00,Controlled,SVR,A02
+BC-0171,Physics subset versus A00,Controlled,SVR,A00,Controlled,SVR,A03
+BC-0172,Physics subset versus A00,Controlled,SVR,A00,Controlled,SVR,A04
+BC-0173,Physics subset versus A00,Controlled,SVR,A00,Controlled,SVR,A05
+BC-0174,Physics subset versus A00,Controlled,SVR,A00,Controlled,SVR,A06
+BC-0175,Physics subset versus A00,Controlled,SVR,A00,Controlled,SVR,A07
+BC-0176,Physics subset versus A00,Controlled,SVR,A00,Controlled,SVR,A08
+BC-0177,Physics subset versus A00,Controlled,SVR,A00,Controlled,SVR,A09
+BC-0178,Physics subset versus A00,Controlled,SVR,A00,Controlled,SVR,A10
+BC-0179,Physics subset versus A00,Controlled,SVR,A00,Controlled,SVR,A11
+BC-0180,Physics subset versus A00,Controlled,SVR,A00,Controlled,SVR,A12
+BC-0181,Physics subset versus A00,Controlled,SVR,A00,Controlled,SVR,A13
+BC-0182,Physics subset versus A00,Controlled,SVR,A00,Controlled,SVR,A14
+BC-0183,Physics subset versus A00,Controlled,SVR,A00,Controlled,SVR,A15
+BC-0184,Physics subset versus A00,Controlled,GPR,A00,Controlled,GPR,A01
+BC-0185,Physics subset versus A00,Controlled,GPR,A00,Controlled,GPR,A02
+BC-0186,Physics subset versus A00,Controlled,GPR,A00,Controlled,GPR,A03
+BC-0187,Physics subset versus A00,Controlled,GPR,A00,Controlled,GPR,A04
+BC-0188,Physics subset versus A00,Controlled,GPR,A00,Controlled,GPR,A05
+BC-0189,Physics subset versus A00,Controlled,GPR,A00,Controlled,GPR,A06
+BC-0190,Physics subset versus A00,Controlled,GPR,A00,Controlled,GPR,A07
+BC-0191,Physics subset versus A00,Controlled,GPR,A00,Controlled,GPR,A08
+BC-0192,Physics subset versus A00,Controlled,GPR,A00,Controlled,GPR,A09
+BC-0193,Physics subset versus A00,Controlled,GPR,A00,Controlled,GPR,A10
+BC-0194,Physics subset versus A00,Controlled,GPR,A00,Controlled,GPR,A11
+BC-0195,Physics subset versus A00,Controlled,GPR,A00,Controlled,GPR,A12
+BC-0196,Physics subset versus A00,Controlled,GPR,A00,Controlled,GPR,A13
+BC-0197,Physics subset versus A00,Controlled,GPR,A00,Controlled,GPR,A14
+BC-0198,Physics subset versus A00,Controlled,GPR,A00,Controlled,GPR,A15
+BC-0199,Nested versus controlled,Controlled,Linear Regression,A00,Nested,Linear Regression,A00
+BC-0200,Nested versus controlled,Controlled,Linear Regression,A01,Nested,Linear Regression,A01
+BC-0201,Nested versus controlled,Controlled,Linear Regression,A02,Nested,Linear Regression,A02
+BC-0202,Nested versus controlled,Controlled,Linear Regression,A03,Nested,Linear Regression,A03
+BC-0203,Nested versus controlled,Controlled,Linear Regression,A04,Nested,Linear Regression,A04
+BC-0204,Nested versus controlled,Controlled,Linear Regression,A05,Nested,Linear Regression,A05
+BC-0205,Nested versus controlled,Controlled,Linear Regression,A06,Nested,Linear Regression,A06
+BC-0206,Nested versus controlled,Controlled,Linear Regression,A07,Nested,Linear Regression,A07
+BC-0207,Nested versus controlled,Controlled,Linear Regression,A08,Nested,Linear Regression,A08
+BC-0208,Nested versus controlled,Controlled,Linear Regression,A09,Nested,Linear Regression,A09
+BC-0209,Nested versus controlled,Controlled,Linear Regression,A10,Nested,Linear Regression,A10
+BC-0210,Nested versus controlled,Controlled,Linear Regression,A11,Nested,Linear Regression,A11
+BC-0211,Nested versus controlled,Controlled,Linear Regression,A12,Nested,Linear Regression,A12
+BC-0212,Nested versus controlled,Controlled,Linear Regression,A13,Nested,Linear Regression,A13
+BC-0213,Nested versus controlled,Controlled,Linear Regression,A14,Nested,Linear Regression,A14
+BC-0214,Nested versus controlled,Controlled,Linear Regression,A15,Nested,Linear Regression,A15
+BC-0215,Nested versus controlled,Controlled,Ridge Regression,A00,Nested,Ridge Regression,A00
+BC-0216,Nested versus controlled,Controlled,Ridge Regression,A01,Nested,Ridge Regression,A01
+BC-0217,Nested versus controlled,Controlled,Ridge Regression,A02,Nested,Ridge Regression,A02
+BC-0218,Nested versus controlled,Controlled,Ridge Regression,A03,Nested,Ridge Regression,A03
+BC-0219,Nested versus controlled,Controlled,Ridge Regression,A04,Nested,Ridge Regression,A04
+BC-0220,Nested versus controlled,Controlled,Ridge Regression,A05,Nested,Ridge Regression,A05
+BC-0221,Nested versus controlled,Controlled,Ridge Regression,A06,Nested,Ridge Regression,A06
+BC-0222,Nested versus controlled,Controlled,Ridge Regression,A07,Nested,Ridge Regression,A07
+BC-0223,Nested versus controlled,Controlled,Ridge Regression,A08,Nested,Ridge Regression,A08
+BC-0224,Nested versus controlled,Controlled,Ridge Regression,A09,Nested,Ridge Regression,A09
+BC-0225,Nested versus controlled,Controlled,Ridge Regression,A10,Nested,Ridge Regression,A10
+BC-0226,Nested versus controlled,Controlled,Ridge Regression,A11,Nested,Ridge Regression,A11
+BC-0227,Nested versus controlled,Controlled,Ridge Regression,A12,Nested,Ridge Regression,A12
+BC-0228,Nested versus controlled,Controlled,Ridge Regression,A13,Nested,Ridge Regression,A13
+BC-0229,Nested versus controlled,Controlled,Ridge Regression,A14,Nested,Ridge Regression,A14
+BC-0230,Nested versus controlled,Controlled,Ridge Regression,A15,Nested,Ridge Regression,A15
+BC-0231,Nested versus controlled,Controlled,Random Forest,A00,Nested,Random Forest,A00
+BC-0232,Nested versus controlled,Controlled,Random Forest,A01,Nested,Random Forest,A01
+BC-0233,Nested versus controlled,Controlled,Random Forest,A02,Nested,Random Forest,A02
+BC-0234,Nested versus controlled,Controlled,Random Forest,A03,Nested,Random Forest,A03
+BC-0235,Nested versus controlled,Controlled,Random Forest,A04,Nested,Random Forest,A04
+BC-0236,Nested versus controlled,Controlled,Random Forest,A05,Nested,Random Forest,A05
+BC-0237,Nested versus controlled,Controlled,Random Forest,A06,Nested,Random Forest,A06
+BC-0238,Nested versus controlled,Controlled,Random Forest,A07,Nested,Random Forest,A07
+BC-0239,Nested versus controlled,Controlled,Random Forest,A08,Nested,Random Forest,A08
+BC-0240,Nested versus controlled,Controlled,Random Forest,A09,Nested,Random Forest,A09
+BC-0241,Nested versus controlled,Controlled,Random Forest,A10,Nested,Random Forest,A10
+BC-0242,Nested versus controlled,Controlled,Random Forest,A11,Nested,Random Forest,A11
+BC-0243,Nested versus controlled,Controlled,Random Forest,A12,Nested,Random Forest,A12
+BC-0244,Nested versus controlled,Controlled,Random Forest,A13,Nested,Random Forest,A13
+BC-0245,Nested versus controlled,Controlled,Random Forest,A14,Nested,Random Forest,A14
+BC-0246,Nested versus controlled,Controlled,Random Forest,A15,Nested,Random Forest,A15
+BC-0247,Nested versus controlled,Controlled,XGBoost,A00,Nested,XGBoost,A00
+BC-0248,Nested versus controlled,Controlled,XGBoost,A01,Nested,XGBoost,A01
+BC-0249,Nested versus controlled,Controlled,XGBoost,A02,Nested,XGBoost,A02
+BC-0250,Nested versus controlled,Controlled,XGBoost,A03,Nested,XGBoost,A03
+BC-0251,Nested versus controlled,Controlled,XGBoost,A04,Nested,XGBoost,A04
+BC-0252,Nested versus controlled,Controlled,XGBoost,A05,Nested,XGBoost,A05
+BC-0253,Nested versus controlled,Controlled,XGBoost,A06,Nested,XGBoost,A06
+BC-0254,Nested versus controlled,Controlled,XGBoost,A07,Nested,XGBoost,A07
+BC-0255,Nested versus controlled,Controlled,XGBoost,A08,Nested,XGBoost,A08
+BC-0256,Nested versus controlled,Controlled,XGBoost,A09,Nested,XGBoost,A09
+BC-0257,Nested versus controlled,Controlled,XGBoost,A10,Nested,XGBoost,A10
+BC-0258,Nested versus controlled,Controlled,XGBoost,A11,Nested,XGBoost,A11
+BC-0259,Nested versus controlled,Controlled,XGBoost,A12,Nested,XGBoost,A12
+BC-0260,Nested versus controlled,Controlled,XGBoost,A13,Nested,XGBoost,A13
+BC-0261,Nested versus controlled,Controlled,XGBoost,A14,Nested,XGBoost,A14
+BC-0262,Nested versus controlled,Controlled,XGBoost,A15,Nested,XGBoost,A15
+BC-0263,Nested versus controlled,Controlled,SVR,A00,Nested,SVR,A00
+BC-0264,Nested versus controlled,Controlled,SVR,A01,Nested,SVR,A01
+BC-0265,Nested versus controlled,Controlled,SVR,A02,Nested,SVR,A02
+BC-0266,Nested versus controlled,Controlled,SVR,A03,Nested,SVR,A03
+BC-0267,Nested versus controlled,Controlled,SVR,A04,Nested,SVR,A04
+BC-0268,Nested versus controlled,Controlled,SVR,A05,Nested,SVR,A05
+BC-0269,Nested versus controlled,Controlled,SVR,A06,Nested,SVR,A06
+BC-0270,Nested versus controlled,Controlled,SVR,A07,Nested,SVR,A07
+BC-0271,Nested versus controlled,Controlled,SVR,A08,Nested,SVR,A08
+BC-0272,Nested versus controlled,Controlled,SVR,A09,Nested,SVR,A09
+BC-0273,Nested versus controlled,Controlled,SVR,A10,Nested,SVR,A10
+BC-0274,Nested versus controlled,Controlled,SVR,A11,Nested,SVR,A11
+BC-0275,Nested versus controlled,Controlled,SVR,A12,Nested,SVR,A12
+BC-0276,Nested versus controlled,Controlled,SVR,A13,Nested,SVR,A13
+BC-0277,Nested versus controlled,Controlled,SVR,A14,Nested,SVR,A14
+BC-0278,Nested versus controlled,Controlled,SVR,A15,Nested,SVR,A15
+BC-0279,Nested versus controlled,Controlled,GPR,A00,Nested,GPR,A00
+BC-0280,Nested versus controlled,Controlled,GPR,A01,Nested,GPR,A01
+BC-0281,Nested versus controlled,Controlled,GPR,A02,Nested,GPR,A02
+BC-0282,Nested versus controlled,Controlled,GPR,A03,Nested,GPR,A03
+BC-0283,Nested versus controlled,Controlled,GPR,A04,Nested,GPR,A04
+BC-0284,Nested versus controlled,Controlled,GPR,A05,Nested,GPR,A05
+BC-0285,Nested versus controlled,Controlled,GPR,A06,Nested,GPR,A06
+BC-0286,Nested versus controlled,Controlled,GPR,A07,Nested,GPR,A07
+BC-0287,Nested versus controlled,Controlled,GPR,A08,Nested,GPR,A08
+BC-0288,Nested versus controlled,Controlled,GPR,A09,Nested,GPR,A09
+BC-0289,Nested versus controlled,Controlled,GPR,A10,Nested,GPR,A10
+BC-0290,Nested versus controlled,Controlled,GPR,A11,Nested,GPR,A11
+BC-0291,Nested versus controlled,Controlled,GPR,A12,Nested,GPR,A12
+BC-0292,Nested versus controlled,Controlled,GPR,A13,Nested,GPR,A13
+BC-0293,Nested versus controlled,Controlled,GPR,A14,Nested,GPR,A14
+BC-0294,Nested versus controlled,Controlled,GPR,A15,Nested,GPR,A15
+BC-0295,Adaptive versus fixed endpoint,Nested,Linear Regression,A00,Adaptive,Linear Regression,Fold-adaptive
+BC-0296,Adaptive versus fixed endpoint,Nested,Linear Regression,A15,Adaptive,Linear Regression,Fold-adaptive
+BC-0297,Adaptive versus fixed endpoint,Nested,Ridge Regression,A00,Adaptive,Ridge Regression,Fold-adaptive
+BC-0298,Adaptive versus fixed endpoint,Nested,Ridge Regression,A15,Adaptive,Ridge Regression,Fold-adaptive
+BC-0299,Adaptive versus fixed endpoint,Nested,Random Forest,A00,Adaptive,Random Forest,Fold-adaptive
+BC-0300,Adaptive versus fixed endpoint,Nested,Random Forest,A15,Adaptive,Random Forest,Fold-adaptive
+BC-0301,Adaptive versus fixed endpoint,Nested,XGBoost,A00,Adaptive,XGBoost,Fold-adaptive
+BC-0302,Adaptive versus fixed endpoint,Nested,XGBoost,A15,Adaptive,XGBoost,Fold-adaptive
+BC-0303,Adaptive versus fixed endpoint,Nested,SVR,A00,Adaptive,SVR,Fold-adaptive
+BC-0304,Adaptive versus fixed endpoint,Nested,SVR,A15,Adaptive,SVR,Fold-adaptive
+BC-0305,Adaptive versus fixed endpoint,Nested,GPR,A00,Adaptive,GPR,Fold-adaptive
+BC-0306,Adaptive versus fixed endpoint,Nested,GPR,A15,Adaptive,GPR,Fold-adaptive
+BC-0307,Adaptive algorithm comparison,Adaptive,Linear Regression,Fold-adaptive,Adaptive,Ridge Regression,Fold-adaptive
+BC-0308,Adaptive algorithm comparison,Adaptive,Linear Regression,Fold-adaptive,Adaptive,Random Forest,Fold-adaptive
+BC-0309,Adaptive algorithm comparison,Adaptive,Linear Regression,Fold-adaptive,Adaptive,XGBoost,Fold-adaptive
+BC-0310,Adaptive algorithm comparison,Adaptive,Linear Regression,Fold-adaptive,Adaptive,SVR,Fold-adaptive
+BC-0311,Adaptive algorithm comparison,Adaptive,Linear Regression,Fold-adaptive,Adaptive,GPR,Fold-adaptive
+BC-0312,Adaptive algorithm comparison,Adaptive,Ridge Regression,Fold-adaptive,Adaptive,Random Forest,Fold-adaptive
+BC-0313,Adaptive algorithm comparison,Adaptive,Ridge Regression,Fold-adaptive,Adaptive,XGBoost,Fold-adaptive
+BC-0314,Adaptive algorithm comparison,Adaptive,Ridge Regression,Fold-adaptive,Adaptive,SVR,Fold-adaptive
+BC-0315,Adaptive algorithm comparison,Adaptive,Ridge Regression,Fold-adaptive,Adaptive,GPR,Fold-adaptive
+BC-0316,Adaptive algorithm comparison,Adaptive,Random Forest,Fold-adaptive,Adaptive,XGBoost,Fold-adaptive
+BC-0317,Adaptive algorithm comparison,Adaptive,Random Forest,Fold-adaptive,Adaptive,SVR,Fold-adaptive
+BC-0318,Adaptive algorithm comparison,Adaptive,Random Forest,Fold-adaptive,Adaptive,GPR,Fold-adaptive
+BC-0319,Adaptive algorithm comparison,Adaptive,XGBoost,Fold-adaptive,Adaptive,SVR,Fold-adaptive
+BC-0320,Adaptive algorithm comparison,Adaptive,XGBoost,Fold-adaptive,Adaptive,GPR,Fold-adaptive
+BC-0321,Adaptive algorithm comparison,Adaptive,SVR,Fold-adaptive,Adaptive,GPR,Fold-adaptive

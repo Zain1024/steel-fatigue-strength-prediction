@@ -1,0 +1,23 @@
+,Data Type,Non-Null Count,Unique Values
+NT,int64,437,7
+THT,int64,437,5
+CT,int64,437,2
+DT,float64,437,7
+QmT,int64,437,3
+TT,int64,437,13
+THt,int64,437,2
+Ct,float64,437,12
+Dt,float64,437,7
+Tt,int64,437,3
+THQCr,int64,437,3
+TCr,float64,437,3
+C,float64,437,42
+Si,float64,437,27
+Mn,float64,437,55
+P,float64,437,24
+S,float64,437,26
+Ni,float64,437,42
+Cr,float64,437,65
+Cu,float64,437,21
+Mo,float64,437,15
+Fatigue,int64,437,250

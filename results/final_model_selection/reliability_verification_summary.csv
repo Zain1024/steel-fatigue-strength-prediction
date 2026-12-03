@@ -1,0 +1,5 @@
+Analysis,Status,Reconciliations,Maximum_Difference
+Applicability domain,PASS,1632,0.0
+Global bootstrap,PASS,2040,2.984279490192421e-13
+Outer-fold stability,PASS,714,2.842170943040401e-14
+Treatment regime,PASS,1224,0.0

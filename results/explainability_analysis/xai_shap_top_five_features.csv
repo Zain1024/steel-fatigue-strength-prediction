@@ -1,0 +1,241 @@
+Source,Model,Configuration,Weighting,Rank,Feature,Feature Type,Mean Absolute SHAP (MPa),Observation Inclusion Frequency
+Optimized,Linear Regression,Composition Only,Observation weighted,1,Cr,Chemical Composition,53.3617746578112,1.0
+Optimized,Linear Regression,Composition Only,Observation weighted,2,C,Chemical Composition,51.171021847912044,1.0
+Optimized,Linear Regression,Composition Only,Observation weighted,3,Si,Chemical Composition,27.30784051120489,1.0
+Optimized,Linear Regression,Composition Only,Observation weighted,4,Mo,Chemical Composition,19.702706103856823,1.0
+Optimized,Linear Regression,Composition Only,Observation weighted,5,S,Chemical Composition,18.685521059064417,1.0
+Optimized,Linear Regression,Composition Only,Composition group weighted,1,C,Chemical Composition,54.121696637563254,1.0
+Optimized,Linear Regression,Composition Only,Composition group weighted,2,Cr,Chemical Composition,53.23153188094128,1.0
+Optimized,Linear Regression,Composition Only,Composition group weighted,3,Si,Chemical Composition,37.73811960151595,1.0
+Optimized,Linear Regression,Composition Only,Composition group weighted,4,Mo,Chemical Composition,19.37879655381246,1.0
+Optimized,Linear Regression,Composition Only,Composition group weighted,5,S,Chemical Composition,19.144012831684606,1.0
+Optimized,Linear Regression,Composition and Heat Treatment,Observation weighted,1,THT,Heat Treatment,218.98060668100962,1.0
+Optimized,Linear Regression,Composition and Heat Treatment,Observation weighted,2,TT,Heat Treatment,111.44615588966599,1.0
+Optimized,Linear Regression,Composition and Heat Treatment,Observation weighted,3,DT,Heat Treatment,66.98995224827912,1.0
+Optimized,Linear Regression,Composition and Heat Treatment,Observation weighted,4,Tt,Heat Treatment,65.08976870304517,1.0
+Optimized,Linear Regression,Composition and Heat Treatment,Observation weighted,5,THt,Heat Treatment,64.2628465240457,1.0
+Optimized,Linear Regression,Composition and Heat Treatment,Composition group weighted,1,THT,Heat Treatment,229.0497085972665,1.0
+Optimized,Linear Regression,Composition and Heat Treatment,Composition group weighted,2,TT,Heat Treatment,119.82615006387239,1.0
+Optimized,Linear Regression,Composition and Heat Treatment,Composition group weighted,3,Tt,Heat Treatment,69.73417456058523,1.0
+Optimized,Linear Regression,Composition and Heat Treatment,Composition group weighted,4,THt,Heat Treatment,67.78661583131783,1.0
+Optimized,Linear Regression,Composition and Heat Treatment,Composition group weighted,5,TCr,Heat Treatment,67.7391208679794,1.0
+Optimized,Linear Regression,Physics-Guided Augmented,Observation weighted,1,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor,7494.741478455063,1.0
+Optimized,Linear Regression,Physics-Guided Augmented,Observation weighted,2,TT,Heat Treatment,6221.228042606253,1.0
+Optimized,Linear Regression,Physics-Guided Augmented,Observation weighted,3,Tt,Heat Treatment,1205.6984054132686,1.0
+Optimized,Linear Regression,Physics-Guided Augmented,Observation weighted,4,TCr,Heat Treatment,1106.7053467898727,1.0
+Optimized,Linear Regression,Physics-Guided Augmented,Observation weighted,5,THt,Heat Treatment,1077.2270138820647,1.0
+Optimized,Linear Regression,Physics-Guided Augmented,Composition group weighted,1,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor,8399.722902149113,1.0
+Optimized,Linear Regression,Physics-Guided Augmented,Composition group weighted,2,TT,Heat Treatment,6586.012512255812,1.0
+Optimized,Linear Regression,Physics-Guided Augmented,Composition group weighted,3,Tt,Heat Treatment,1254.6178393275184,1.0
+Optimized,Linear Regression,Physics-Guided Augmented,Composition group weighted,4,TCr,Heat Treatment,1143.6912686324986,1.0
+Optimized,Linear Regression,Physics-Guided Augmented,Composition group weighted,5,THt,Heat Treatment,1109.9580462793936,1.0
+Adaptive,Linear Regression,Fold-adaptive,Observation weighted,1,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor,6738.165259584753,0.8
+Adaptive,Linear Regression,Fold-adaptive,Observation weighted,2,TT,Heat Treatment,5544.559851692333,1.0
+Adaptive,Linear Regression,Fold-adaptive,Observation weighted,3,Tt,Heat Treatment,1087.7494728601648,1.0
+Adaptive,Linear Regression,Fold-adaptive,Observation weighted,4,TCr,Heat Treatment,989.9188269180246,1.0
+Adaptive,Linear Regression,Fold-adaptive,Observation weighted,5,THt,Heat Treatment,963.3546816177061,1.0
+Adaptive,Linear Regression,Fold-adaptive,Composition group weighted,1,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor,7465.809235471094,0.8
+Adaptive,Linear Regression,Fold-adaptive,Composition group weighted,2,TT,Heat Treatment,5821.807243620103,1.0
+Adaptive,Linear Regression,Fold-adaptive,Composition group weighted,3,Tt,Heat Treatment,1122.383111280558,1.0
+Adaptive,Linear Regression,Fold-adaptive,Composition group weighted,4,TCr,Heat Treatment,1018.9320167370233,1.0
+Adaptive,Linear Regression,Fold-adaptive,Composition group weighted,5,THt,Heat Treatment,988.8097523381075,1.0
+Optimized,Ridge Regression,Composition Only,Observation weighted,1,C,Chemical Composition,33.79179635793204,1.0
+Optimized,Ridge Regression,Composition Only,Observation weighted,2,Cr,Chemical Composition,31.711403067132544,1.0
+Optimized,Ridge Regression,Composition Only,Observation weighted,3,Mo,Chemical Composition,24.125183324910438,1.0
+Optimized,Ridge Regression,Composition Only,Observation weighted,4,Si,Chemical Composition,16.536734711293374,1.0
+Optimized,Ridge Regression,Composition Only,Observation weighted,5,Cu,Chemical Composition,15.427224746073604,1.0
+Optimized,Ridge Regression,Composition Only,Composition group weighted,1,C,Chemical Composition,35.84133043541665,1.0
+Optimized,Ridge Regression,Composition Only,Composition group weighted,2,Cr,Chemical Composition,31.622664985007848,1.0
+Optimized,Ridge Regression,Composition Only,Composition group weighted,3,Mo,Chemical Composition,23.50437354638007,1.0
+Optimized,Ridge Regression,Composition Only,Composition group weighted,4,Si,Chemical Composition,23.016637915456133,1.0
+Optimized,Ridge Regression,Composition Only,Composition group weighted,5,Cu,Chemical Composition,16.009265949580723,1.0
+Optimized,Ridge Regression,Composition and Heat Treatment,Observation weighted,1,TT,Heat Treatment,108.38142667564549,1.0
+Optimized,Ridge Regression,Composition and Heat Treatment,Observation weighted,2,Tt,Heat Treatment,61.26129963016598,1.0
+Optimized,Ridge Regression,Composition and Heat Treatment,Observation weighted,3,THT,Heat Treatment,59.46231867117127,1.0
+Optimized,Ridge Regression,Composition and Heat Treatment,Observation weighted,4,C,Chemical Composition,38.35277594688866,1.0
+Optimized,Ridge Regression,Composition and Heat Treatment,Observation weighted,5,CT,Heat Treatment,28.48018926667269,1.0
+Optimized,Ridge Regression,Composition and Heat Treatment,Composition group weighted,1,TT,Heat Treatment,116.59746543887093,1.0
+Optimized,Ridge Regression,Composition and Heat Treatment,Composition group weighted,2,Tt,Heat Treatment,65.507117727845,1.0
+Optimized,Ridge Regression,Composition and Heat Treatment,Composition group weighted,3,THT,Heat Treatment,62.26255417477997,1.0
+Optimized,Ridge Regression,Composition and Heat Treatment,Composition group weighted,4,C,Chemical Composition,40.656721624875466,1.0
+Optimized,Ridge Regression,Composition and Heat Treatment,Composition group weighted,5,Cr,Chemical Composition,27.729019144088614,1.0
+Adaptive,Ridge Regression,Fold-adaptive,Observation weighted,1,TT,Heat Treatment,90.73176660873722,1.0
+Adaptive,Ridge Regression,Fold-adaptive,Observation weighted,2,Tt,Heat Treatment,64.78227479691503,1.0
+Adaptive,Ridge Regression,Fold-adaptive,Observation weighted,3,THT,Heat Treatment,61.45914506173499,1.0
+Adaptive,Ridge Regression,Fold-adaptive,Observation weighted,4,C,Chemical Composition,38.364688370500524,1.0
+Adaptive,Ridge Regression,Fold-adaptive,Observation weighted,5,CT,Heat Treatment,29.259435878382163,1.0
+Adaptive,Ridge Regression,Fold-adaptive,Composition group weighted,1,TT,Heat Treatment,98.02561756273222,1.0
+Adaptive,Ridge Regression,Fold-adaptive,Composition group weighted,2,Tt,Heat Treatment,69.15096521300939,1.0
+Adaptive,Ridge Regression,Fold-adaptive,Composition group weighted,3,THT,Heat Treatment,64.30899481153409,1.0
+Adaptive,Ridge Regression,Fold-adaptive,Composition group weighted,4,C,Chemical Composition,40.67001531100206,1.0
+Adaptive,Ridge Regression,Fold-adaptive,Composition group weighted,5,Cr,Chemical Composition,27.946057390654367,1.0
+Optimized,Ridge Regression,Physics-Guided Augmented,Observation weighted,1,TT,Heat Treatment,79.32818242970183,1.0
+Optimized,Ridge Regression,Physics-Guided Augmented,Observation weighted,2,Tt,Heat Treatment,66.46643125803605,1.0
+Optimized,Ridge Regression,Physics-Guided Augmented,Observation weighted,3,THT,Heat Treatment,62.41998691652966,1.0
+Optimized,Ridge Regression,Physics-Guided Augmented,Observation weighted,4,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor,35.98925491608968,1.0
+Optimized,Ridge Regression,Physics-Guided Augmented,Observation weighted,5,CT,Heat Treatment,29.91371286295964,1.0
+Optimized,Ridge Regression,Physics-Guided Augmented,Composition group weighted,1,TT,Heat Treatment,85.34785947815043,1.0
+Optimized,Ridge Regression,Physics-Guided Augmented,Composition group weighted,2,Tt,Heat Treatment,71.05789844803297,1.0
+Optimized,Ridge Regression,Physics-Guided Augmented,Composition group weighted,3,THT,Heat Treatment,65.34199412612297,1.0
+Optimized,Ridge Regression,Physics-Guided Augmented,Composition group weighted,4,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor,41.13652469420182,1.0
+Optimized,Ridge Regression,Physics-Guided Augmented,Composition group weighted,5,CT,Heat Treatment,25.04723896265926,1.0
+Optimized,Random Forest,Composition Only,Observation weighted,1,C,Chemical Composition,69.92931730233242,1.0
+Optimized,Random Forest,Composition Only,Observation weighted,2,Cr,Chemical Composition,58.044024853542346,1.0
+Optimized,Random Forest,Composition Only,Observation weighted,3,Mo,Chemical Composition,23.625093263676998,1.0
+Optimized,Random Forest,Composition Only,Observation weighted,4,Mn,Chemical Composition,6.101292319155981,1.0
+Optimized,Random Forest,Composition Only,Observation weighted,5,Si,Chemical Composition,5.6779249246508305,1.0
+Optimized,Random Forest,Composition Only,Composition group weighted,1,C,Chemical Composition,69.47715026944645,1.0
+Optimized,Random Forest,Composition Only,Composition group weighted,2,Cr,Chemical Composition,58.738429297522735,1.0
+Optimized,Random Forest,Composition Only,Composition group weighted,3,Mo,Chemical Composition,23.734461158891936,1.0
+Optimized,Random Forest,Composition Only,Composition group weighted,4,Si,Chemical Composition,7.907579409360687,1.0
+Optimized,Random Forest,Composition Only,Composition group weighted,5,Mn,Chemical Composition,6.6030591983699525,1.0
+Optimized,Random Forest,Composition and Heat Treatment,Observation weighted,1,Cr,Chemical Composition,68.41126860340904,1.0
+Optimized,Random Forest,Composition and Heat Treatment,Observation weighted,2,TT,Heat Treatment,28.85032516334963,1.0
+Optimized,Random Forest,Composition and Heat Treatment,Observation weighted,3,NT,Heat Treatment,15.160293631276833,1.0
+Optimized,Random Forest,Composition and Heat Treatment,Observation weighted,4,C,Chemical Composition,15.147549404656482,1.0
+Optimized,Random Forest,Composition and Heat Treatment,Observation weighted,5,Ct,Heat Treatment,12.311243426833883,1.0
+Optimized,Random Forest,Composition and Heat Treatment,Composition group weighted,1,Cr,Chemical Composition,72.2753613853642,1.0
+Optimized,Random Forest,Composition and Heat Treatment,Composition group weighted,2,TT,Heat Treatment,29.810641604409042,1.0
+Optimized,Random Forest,Composition and Heat Treatment,Composition group weighted,3,C,Chemical Composition,17.973329249625802,1.0
+Optimized,Random Forest,Composition and Heat Treatment,Composition group weighted,4,NT,Heat Treatment,15.23105127783276,1.0
+Optimized,Random Forest,Composition and Heat Treatment,Composition group weighted,5,Ct,Heat Treatment,10.506327733613954,1.0
+Optimized,Random Forest,Physics-Guided Augmented,Observation weighted,1,Cr,Chemical Composition,39.08517695981257,1.0
+Optimized,Random Forest,Physics-Guided Augmented,Observation weighted,2,Total_Recorded_Alloying_Content,Physics-Guided Descriptor,22.938502351411913,1.0
+Optimized,Random Forest,Physics-Guided Augmented,Observation weighted,3,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor,14.955943573266548,1.0
+Optimized,Random Forest,Physics-Guided Augmented,Observation weighted,4,DT,Heat Treatment,14.410683895169813,1.0
+Optimized,Random Forest,Physics-Guided Augmented,Observation weighted,5,TT,Heat Treatment,14.16781154420883,1.0
+Optimized,Random Forest,Physics-Guided Augmented,Composition group weighted,1,Cr,Chemical Composition,41.59151452549213,1.0
+Optimized,Random Forest,Physics-Guided Augmented,Composition group weighted,2,Total_Recorded_Alloying_Content,Physics-Guided Descriptor,24.98065960221454,1.0
+Optimized,Random Forest,Physics-Guided Augmented,Composition group weighted,3,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor,15.540389052487903,1.0
+Optimized,Random Forest,Physics-Guided Augmented,Composition group weighted,4,TT,Heat Treatment,14.59736515316147,1.0
+Optimized,Random Forest,Physics-Guided Augmented,Composition group weighted,5,DT,Heat Treatment,12.08893036165252,1.0
+Optimized,XGBoost,Composition Only,Observation weighted,1,C,Chemical Composition,84.76686711685998,1.0
+Optimized,XGBoost,Composition Only,Observation weighted,2,Cr,Chemical Composition,55.659727453078546,1.0
+Optimized,XGBoost,Composition Only,Observation weighted,3,Mo,Chemical Composition,15.610896213821002,1.0
+Optimized,XGBoost,Composition Only,Observation weighted,4,Mn,Chemical Composition,12.268472464765821,1.0
+Optimized,XGBoost,Composition Only,Observation weighted,5,Si,Chemical Composition,4.613332728232656,1.0
+Optimized,XGBoost,Composition Only,Composition group weighted,1,C,Chemical Composition,85.4127972131615,1.0
+Optimized,XGBoost,Composition Only,Composition group weighted,2,Cr,Chemical Composition,57.34548612798174,1.0
+Optimized,XGBoost,Composition Only,Composition group weighted,3,Mo,Chemical Composition,15.251294069633047,1.0
+Optimized,XGBoost,Composition Only,Composition group weighted,4,Mn,Chemical Composition,14.292595361028948,1.0
+Optimized,XGBoost,Composition Only,Composition group weighted,5,Si,Chemical Composition,5.462553790099518,1.0
+Optimized,XGBoost,Composition and Heat Treatment,Observation weighted,1,Cr,Chemical Composition,52.98057997345924,1.0
+Optimized,XGBoost,Composition and Heat Treatment,Observation weighted,2,NT,Heat Treatment,37.28683901538167,1.0
+Optimized,XGBoost,Composition and Heat Treatment,Observation weighted,3,TT,Heat Treatment,30.49079131919997,1.0
+Optimized,XGBoost,Composition and Heat Treatment,Observation weighted,4,C,Chemical Composition,30.11052984876292,1.0
+Optimized,XGBoost,Composition and Heat Treatment,Observation weighted,5,CT,Heat Treatment,17.763985709377696,1.0
+Optimized,XGBoost,Composition and Heat Treatment,Composition group weighted,1,Cr,Chemical Composition,54.84947889069476,1.0
+Optimized,XGBoost,Composition and Heat Treatment,Composition group weighted,2,C,Chemical Composition,35.95815316737099,1.0
+Optimized,XGBoost,Composition and Heat Treatment,Composition group weighted,3,NT,Heat Treatment,31.775526063324463,1.0
+Optimized,XGBoost,Composition and Heat Treatment,Composition group weighted,4,TT,Heat Treatment,31.401173029715814,1.0
+Optimized,XGBoost,Composition and Heat Treatment,Composition group weighted,5,CT,Heat Treatment,15.415324396363669,1.0
+Adaptive,XGBoost,Fold-adaptive,Observation weighted,1,NT,Heat Treatment,36.00780219008998,1.0
+Adaptive,XGBoost,Fold-adaptive,Observation weighted,2,Cr,Chemical Composition,34.23520247729998,1.0
+Adaptive,XGBoost,Fold-adaptive,Observation weighted,3,TT,Heat Treatment,27.578072881660763,1.0
+Adaptive,XGBoost,Fold-adaptive,Observation weighted,4,C,Chemical Composition,22.812244928308896,1.0
+Adaptive,XGBoost,Fold-adaptive,Observation weighted,5,Total_Recorded_Alloying_Content,Physics-Guided Descriptor,20.194434615912893,0.8114285714285714
+Adaptive,XGBoost,Fold-adaptive,Composition group weighted,1,Cr,Chemical Composition,34.90432582397054,1.0
+Adaptive,XGBoost,Fold-adaptive,Composition group weighted,2,NT,Heat Treatment,30.836234840038127,1.0
+Adaptive,XGBoost,Fold-adaptive,Composition group weighted,3,TT,Heat Treatment,28.193136006898584,1.0
+Adaptive,XGBoost,Fold-adaptive,Composition group weighted,4,C,Chemical Composition,26.829117449608006,1.0
+Adaptive,XGBoost,Fold-adaptive,Composition group weighted,5,Total_Recorded_Alloying_Content,Physics-Guided Descriptor,21.710676525206512,0.8114285714285714
+Optimized,XGBoost,Physics-Guided Augmented,Observation weighted,1,NT,Heat Treatment,52.29266449629315,1.0
+Optimized,XGBoost,Physics-Guided Augmented,Observation weighted,2,Cr,Chemical Composition,36.055066918200914,1.0
+Optimized,XGBoost,Physics-Guided Augmented,Observation weighted,3,TT,Heat Treatment,21.517011914726286,1.0
+Optimized,XGBoost,Physics-Guided Augmented,Observation weighted,4,Total_Recorded_Alloying_Content,Physics-Guided Descriptor,21.336355317859425,1.0
+Optimized,XGBoost,Physics-Guided Augmented,Observation weighted,5,C,Chemical Composition,20.747876804641315,1.0
+Optimized,XGBoost,Physics-Guided Augmented,Composition group weighted,1,NT,Heat Treatment,44.77302403401988,1.0
+Optimized,XGBoost,Physics-Guided Augmented,Composition group weighted,2,Cr,Chemical Composition,36.783621436746046,1.0
+Optimized,XGBoost,Physics-Guided Augmented,Composition group weighted,3,C,Chemical Composition,25.53791825658238,1.0
+Optimized,XGBoost,Physics-Guided Augmented,Composition group weighted,4,Total_Recorded_Alloying_Content,Physics-Guided Descriptor,23.14273207784678,1.0
+Optimized,XGBoost,Physics-Guided Augmented,Composition group weighted,5,TT,Heat Treatment,21.55783007302396,1.0
+Optimized,SVR,Composition Only,Observation weighted,1,C,Chemical Composition,51.59160036509133,1.0
+Optimized,SVR,Composition Only,Observation weighted,2,Cr,Chemical Composition,45.098438666759485,1.0
+Optimized,SVR,Composition Only,Observation weighted,3,Mo,Chemical Composition,22.904596874683676,1.0
+Optimized,SVR,Composition Only,Observation weighted,4,Mn,Chemical Composition,16.6047069594845,1.0
+Optimized,SVR,Composition Only,Observation weighted,5,Ni,Chemical Composition,15.002338922498446,1.0
+Optimized,SVR,Composition Only,Composition group weighted,1,C,Chemical Composition,47.307319201475806,1.0
+Optimized,SVR,Composition Only,Composition group weighted,2,Cr,Chemical Composition,45.960413979618586,1.0
+Optimized,SVR,Composition Only,Composition group weighted,3,Mo,Chemical Composition,22.60986858214541,1.0
+Optimized,SVR,Composition Only,Composition group weighted,4,Mn,Chemical Composition,18.936671788041426,1.0
+Optimized,SVR,Composition Only,Composition group weighted,5,Si,Chemical Composition,16.761525471950875,1.0
+Optimized,SVR,Composition and Heat Treatment,Observation weighted,1,TT,Heat Treatment,65.97660410265867,1.0
+Optimized,SVR,Composition and Heat Treatment,Observation weighted,2,C,Chemical Composition,31.522164733117908,1.0
+Optimized,SVR,Composition and Heat Treatment,Observation weighted,3,Tt,Heat Treatment,29.804675638721704,1.0
+Optimized,SVR,Composition and Heat Treatment,Observation weighted,4,THQCr,Heat Treatment,22.369861876272985,1.0
+Optimized,SVR,Composition and Heat Treatment,Observation weighted,5,Cr,Chemical Composition,18.350564726118403,1.0
+Optimized,SVR,Composition and Heat Treatment,Composition group weighted,1,TT,Heat Treatment,71.27836546979727,1.0
+Optimized,SVR,Composition and Heat Treatment,Composition group weighted,2,C,Chemical Composition,34.07365725885778,1.0
+Optimized,SVR,Composition and Heat Treatment,Composition group weighted,3,Tt,Heat Treatment,33.48085882892745,1.0
+Optimized,SVR,Composition and Heat Treatment,Composition group weighted,4,THQCr,Heat Treatment,21.921167633068254,1.0
+Optimized,SVR,Composition and Heat Treatment,Composition group weighted,5,Cr,Chemical Composition,18.621735736169665,1.0
+Optimized,SVR,Physics-Guided Augmented,Observation weighted,1,TT,Heat Treatment,35.29375980067236,1.0
+Optimized,SVR,Physics-Guided Augmented,Observation weighted,2,Tt,Heat Treatment,21.146283966635433,1.0
+Optimized,SVR,Physics-Guided Augmented,Observation weighted,3,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor,20.282826339178836,1.0
+Optimized,SVR,Physics-Guided Augmented,Observation weighted,4,THQCr,Heat Treatment,14.532721960029775,1.0
+Optimized,SVR,Physics-Guided Augmented,Observation weighted,5,Carbon_Equivalent_CET,Physics-Guided Descriptor,13.372301607699795,1.0
+Optimized,SVR,Physics-Guided Augmented,Composition group weighted,1,TT,Heat Treatment,36.93437905697629,1.0
+Optimized,SVR,Physics-Guided Augmented,Composition group weighted,2,Tt,Heat Treatment,23.819687345499847,1.0
+Optimized,SVR,Physics-Guided Augmented,Composition group weighted,3,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor,20.849777514912912,1.0
+Optimized,SVR,Physics-Guided Augmented,Composition group weighted,4,Carbon_Equivalent_CET,Physics-Guided Descriptor,15.530167878868776,1.0
+Optimized,SVR,Physics-Guided Augmented,Composition group weighted,5,Martensite_Start_Temperature,Physics-Guided Descriptor,14.686249747115994,1.0
+Adaptive,SVR,Fold-adaptive,Observation weighted,1,TT,Heat Treatment,41.49513403212644,1.0
+Adaptive,SVR,Fold-adaptive,Observation weighted,2,Tt,Heat Treatment,24.30896763959474,1.0
+Adaptive,SVR,Fold-adaptive,Observation weighted,3,THQCr,Heat Treatment,18.689349192201004,1.0
+Adaptive,SVR,Fold-adaptive,Observation weighted,4,C,Chemical Composition,16.86815180030041,1.0
+Adaptive,SVR,Fold-adaptive,Observation weighted,5,Cr,Chemical Composition,16.236480025662587,1.0
+Adaptive,SVR,Fold-adaptive,Composition group weighted,1,TT,Heat Treatment,43.92837375814318,1.0
+Adaptive,SVR,Fold-adaptive,Composition group weighted,2,Tt,Heat Treatment,27.21586066577251,1.0
+Adaptive,SVR,Fold-adaptive,Composition group weighted,3,C,Chemical Composition,18.404418434156145,1.0
+Adaptive,SVR,Fold-adaptive,Composition group weighted,4,THQCr,Heat Treatment,18.26971758208404,1.0
+Adaptive,SVR,Fold-adaptive,Composition group weighted,5,Cr,Chemical Composition,16.386905043514165,1.0
+Optimized,GPR,Composition Only,Observation weighted,1,Cr,Chemical Composition,58.18174352438416,1.0
+Optimized,GPR,Composition Only,Observation weighted,2,C,Chemical Composition,52.44474975963151,1.0
+Optimized,GPR,Composition Only,Observation weighted,3,Mo,Chemical Composition,22.658294448568085,1.0
+Optimized,GPR,Composition Only,Observation weighted,4,Mn,Chemical Composition,17.78026050350638,1.0
+Optimized,GPR,Composition Only,Observation weighted,5,Si,Chemical Composition,15.796805304380934,1.0
+Optimized,GPR,Composition Only,Composition group weighted,1,Cr,Chemical Composition,58.843441195245376,1.0
+Optimized,GPR,Composition Only,Composition group weighted,2,C,Chemical Composition,47.316684019968065,1.0
+Optimized,GPR,Composition Only,Composition group weighted,3,Mo,Chemical Composition,22.298617050695068,1.0
+Optimized,GPR,Composition Only,Composition group weighted,4,Si,Chemical Composition,22.207390761440774,1.0
+Optimized,GPR,Composition Only,Composition group weighted,5,Mn,Chemical Composition,20.066166256651066,1.0
+Optimized,GPR,Composition and Heat Treatment,Observation weighted,1,TT,Heat Treatment,60.60213229421613,1.0
+Optimized,GPR,Composition and Heat Treatment,Observation weighted,2,C,Chemical Composition,30.426309305629445,1.0
+Optimized,GPR,Composition and Heat Treatment,Observation weighted,3,Tt,Heat Treatment,29.368223444600975,1.0
+Optimized,GPR,Composition and Heat Treatment,Observation weighted,4,Cr,Chemical Composition,25.670076664018794,1.0
+Optimized,GPR,Composition and Heat Treatment,Observation weighted,5,THQCr,Heat Treatment,18.141579520111566,1.0
+Optimized,GPR,Composition and Heat Treatment,Composition group weighted,1,TT,Heat Treatment,66.00182852804785,1.0
+Optimized,GPR,Composition and Heat Treatment,Composition group weighted,2,C,Chemical Composition,33.2837146797473,1.0
+Optimized,GPR,Composition and Heat Treatment,Composition group weighted,3,Tt,Heat Treatment,32.849368210799724,1.0
+Optimized,GPR,Composition and Heat Treatment,Composition group weighted,4,Cr,Chemical Composition,25.83314957972691,1.0
+Optimized,GPR,Composition and Heat Treatment,Composition group weighted,5,THQCr,Heat Treatment,17.690652932718628,1.0
+Optimized,GPR,Physics-Guided Augmented,Observation weighted,1,TT,Heat Treatment,36.259965057780576,1.0
+Optimized,GPR,Physics-Guided Augmented,Observation weighted,2,Tt,Heat Treatment,23.991648477306274,1.0
+Optimized,GPR,Physics-Guided Augmented,Observation weighted,3,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor,19.857270221216496,1.0
+Optimized,GPR,Physics-Guided Augmented,Observation weighted,4,Cr,Chemical Composition,16.293149559320657,1.0
+Optimized,GPR,Physics-Guided Augmented,Observation weighted,5,Carbon_Equivalent_CET,Physics-Guided Descriptor,13.546768137061115,1.0
+Optimized,GPR,Physics-Guided Augmented,Composition group weighted,1,TT,Heat Treatment,38.54847877628993,1.0
+Optimized,GPR,Physics-Guided Augmented,Composition group weighted,2,Tt,Heat Treatment,26.67551975514852,1.0
+Optimized,GPR,Physics-Guided Augmented,Composition group weighted,3,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor,20.93541290754236,1.0
+Optimized,GPR,Physics-Guided Augmented,Composition group weighted,4,Cr,Chemical Composition,16.436802825190604,1.0
+Optimized,GPR,Physics-Guided Augmented,Composition group weighted,5,Carbon_Equivalent_CET,Physics-Guided Descriptor,15.677673626698649,1.0
+Adaptive,GPR,Fold-adaptive,Observation weighted,1,TT,Heat Treatment,35.55465321804323,1.0
+Adaptive,GPR,Fold-adaptive,Observation weighted,2,Tt,Heat Treatment,24.14951213501212,1.0
+Adaptive,GPR,Fold-adaptive,Observation weighted,3,Cr,Chemical Composition,19.65945721978208,1.0
+Adaptive,GPR,Fold-adaptive,Observation weighted,4,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor,19.257656913676943,1.0
+Adaptive,GPR,Fold-adaptive,Observation weighted,5,C,Chemical Composition,15.621632879478229,1.0
+Adaptive,GPR,Fold-adaptive,Composition group weighted,1,TT,Heat Treatment,37.68774759426188,1.0
+Adaptive,GPR,Fold-adaptive,Composition group weighted,2,Tt,Heat Treatment,26.866712236240474,1.0
+Adaptive,GPR,Fold-adaptive,Composition group weighted,3,Hollomon_Jaffe_Parameter,Physics-Guided Descriptor,20.101969024327573,1.0
+Adaptive,GPR,Fold-adaptive,Composition group weighted,4,Cr,Chemical Composition,19.811098242518103,1.0
+Adaptive,GPR,Fold-adaptive,Composition group weighted,5,C,Chemical Composition,16.983551601533893,1.0
+Adaptive,Random Forest,Fold-adaptive,Observation weighted,1,Cr,Chemical Composition,48.34983652633438,1.0
+Adaptive,Random Forest,Fold-adaptive,Observation weighted,2,TT,Heat Treatment,24.715511862449738,1.0
+Adaptive,Random Forest,Fold-adaptive,Observation weighted,3,Total_Recorded_Alloying_Content,Physics-Guided Descriptor,15.09687830357143,0.5857142857142857
+Adaptive,Random Forest,Fold-adaptive,Observation weighted,4,NT,Heat Treatment,14.481894813441539,1.0
+Adaptive,Random Forest,Fold-adaptive,Observation weighted,5,CT,Heat Treatment,11.85909333173643,1.0
+Adaptive,Random Forest,Fold-adaptive,Composition group weighted,1,Cr,Chemical Composition,50.644894205258616,1.0
+Adaptive,Random Forest,Fold-adaptive,Composition group weighted,2,TT,Heat Treatment,25.88675632065062,1.0
+Adaptive,Random Forest,Fold-adaptive,Composition group weighted,3,Total_Recorded_Alloying_Content,Physics-Guided Descriptor,16.830638519615256,0.5857142857142857
+Adaptive,Random Forest,Fold-adaptive,Composition group weighted,4,NT,Heat Treatment,13.96088551535741,1.0
+Adaptive,Random Forest,Fold-adaptive,Composition group weighted,5,C,Chemical Composition,10.472525703124758,1.0

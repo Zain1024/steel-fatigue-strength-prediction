@@ -1,0 +1,5 @@
+Treatment,Duration Feature,Applicable Observations,Non-Applicable Observations,Applicable Percentage,Non-Applicable Percentage,Inactive With 30°C,Inactive With Other Temperature,Active With 30°C,Inactive With Nonzero Cooling Rate
+Through Hardening,THt,305,45,87.14285714285714,12.857142857142856,45,0,0,0.0
+Carburization,Ct,36,314,10.285714285714285,89.71428571428571,314,0,0,
+Diffusion,Dt,36,314,10.285714285714285,89.71428571428571,314,0,0,
+Tempering,Tt,341,9,97.42857142857143,2.571428571428571,9,0,0,0.0

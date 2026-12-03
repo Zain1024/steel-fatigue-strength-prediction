@@ -1,0 +1,4 @@
+Treatment Regime,Observations,Observation Percentage,Unique Composition Groups,Applicable Treatment Count,Minimum Fatigue (MPa),Maximum Fatigue (MPa),Mean Fatigue (MPa),Median Fatigue (MPa),Standard Deviation (MPa),Q1 Fatigue (MPa),Q3 Fatigue (MPa),Above Upper Fatigue IQR Boundary,Above Boundary Percentage
+TH + T,305,84.958217270195,106,2,325,906,497.7049180327869,490.0,92.40089717151999,427.0,550.0,4,1.3114754098360655
+C + D + T,48,13.370473537604457,12,3,838,1190,1004.1458333333334,1018.5,89.7068487110865,933.0,1075.5,48,100.0
+None of four,6,1.6713091922005572,6,0,232,275,248.5,245.0,15.043270920913443,240.5,252.5,0,0.0

@@ -1,0 +1,22 @@
+Model,Feature Configuration,Fold,Observations,Maximum Absolute Difference (MPa),Mean Absolute Difference (MPa),Status
+Linear Regression,Composition Only,1,72,0.0,0.0,PASS
+Linear Regression,Composition Only,2,67,0.0,0.0,PASS
+Linear Regression,Composition Only,3,70,0.0,0.0,PASS
+Linear Regression,Composition Only,4,75,0.0,0.0,PASS
+Linear Regression,Composition Only,5,66,0.0,0.0,PASS
+Linear Regression,Composition and Heat Treatment,1,72,0.0,0.0,PASS
+Linear Regression,Composition and Heat Treatment,2,67,0.0,0.0,PASS
+Linear Regression,Composition and Heat Treatment,3,70,0.0,0.0,PASS
+Linear Regression,Composition and Heat Treatment,4,75,0.0,0.0,PASS
+Linear Regression,Composition and Heat Treatment,5,66,0.0,0.0,PASS
+Linear Regression,Physics-Guided Augmented,1,72,0.0,0.0,PASS
+Linear Regression,Physics-Guided Augmented,2,67,0.0,0.0,PASS
+Linear Regression,Physics-Guided Augmented,3,70,0.0,0.0,PASS
+Linear Regression,Physics-Guided Augmented,4,75,0.0,0.0,PASS
+Linear Regression,Physics-Guided Augmented,5,66,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,4,75,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,5,66,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,4,75,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,5,66,0.0,0.0,PASS
+Random Forest,Composition Only,1,72,2.2737367544323206e-13,2.447424978729234e-14,PASS
+Random Forest,Physics-Guided Augmented,5,66,0.0,0.0,PASS

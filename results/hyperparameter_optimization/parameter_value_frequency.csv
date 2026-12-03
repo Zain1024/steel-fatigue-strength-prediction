@@ -1,0 +1,113 @@
+Model,Feature Configuration,Parameter,Value JSON,Selected Folds,Selection Share (%)
+Ridge Regression,Composition Only,alpha,100.0,5,100.0
+Ridge Regression,Composition and Heat Treatment,alpha,0.1,3,60.0
+Ridge Regression,Composition and Heat Treatment,alpha,1.0,2,40.0
+Ridge Regression,Physics-Guided Augmented,alpha,0.1,3,60.0
+Ridge Regression,Physics-Guided Augmented,alpha,1.0,2,40.0
+Random Forest,Composition Only,n_estimators,100,2,40.0
+Random Forest,Composition Only,n_estimators,200,1,20.0
+Random Forest,Composition Only,n_estimators,400,2,40.0
+Random Forest,Composition Only,max_depth,16,1,20.0
+Random Forest,Composition Only,max_depth,8,1,20.0
+Random Forest,Composition Only,max_depth,null,3,60.0
+Random Forest,Composition Only,min_samples_leaf,1,3,60.0
+Random Forest,Composition Only,min_samples_leaf,2,2,40.0
+Random Forest,Composition Only,max_features,0.5,1,20.0
+Random Forest,Composition Only,max_features,0.75,3,60.0
+Random Forest,Composition Only,max_features,1.0,1,20.0
+Random Forest,Composition and Heat Treatment,n_estimators,100,1,20.0
+Random Forest,Composition and Heat Treatment,n_estimators,400,4,80.0
+Random Forest,Composition and Heat Treatment,max_depth,16,3,60.0
+Random Forest,Composition and Heat Treatment,max_depth,8,1,20.0
+Random Forest,Composition and Heat Treatment,max_depth,null,1,20.0
+Random Forest,Composition and Heat Treatment,min_samples_leaf,1,4,80.0
+Random Forest,Composition and Heat Treatment,min_samples_leaf,2,1,20.0
+Random Forest,Composition and Heat Treatment,max_features,0.75,1,20.0
+Random Forest,Composition and Heat Treatment,max_features,1.0,4,80.0
+Random Forest,Physics-Guided Augmented,n_estimators,100,4,80.0
+Random Forest,Physics-Guided Augmented,n_estimators,200,1,20.0
+Random Forest,Physics-Guided Augmented,max_depth,16,1,20.0
+Random Forest,Physics-Guided Augmented,max_depth,null,4,80.0
+Random Forest,Physics-Guided Augmented,min_samples_leaf,1,4,80.0
+Random Forest,Physics-Guided Augmented,min_samples_leaf,2,1,20.0
+Random Forest,Physics-Guided Augmented,max_features,0.5,3,60.0
+Random Forest,Physics-Guided Augmented,max_features,0.75,1,20.0
+Random Forest,Physics-Guided Augmented,max_features,1.0,1,20.0
+XGBoost,Composition Only,n_estimators,200,1,20.0
+XGBoost,Composition Only,n_estimators,300,4,80.0
+XGBoost,Composition Only,max_depth,3,1,20.0
+XGBoost,Composition Only,max_depth,4,4,80.0
+XGBoost,Composition Only,learning_rate,0.03,2,40.0
+XGBoost,Composition Only,learning_rate,0.1,3,60.0
+XGBoost,Composition Only,subsample,0.8,1,20.0
+XGBoost,Composition Only,subsample,1.0,4,80.0
+XGBoost,Composition Only,colsample_bytree,0.8,2,40.0
+XGBoost,Composition Only,colsample_bytree,1.0,3,60.0
+XGBoost,Composition Only,min_child_weight,1.0,4,80.0
+XGBoost,Composition Only,min_child_weight,3.0,1,20.0
+XGBoost,Composition Only,reg_alpha,0.0,2,40.0
+XGBoost,Composition Only,reg_alpha,0.1,3,60.0
+XGBoost,Composition Only,reg_lambda,1.0,5,100.0
+XGBoost,Composition and Heat Treatment,n_estimators,100,1,20.0
+XGBoost,Composition and Heat Treatment,n_estimators,300,4,80.0
+XGBoost,Composition and Heat Treatment,max_depth,2,1,20.0
+XGBoost,Composition and Heat Treatment,max_depth,4,2,40.0
+XGBoost,Composition and Heat Treatment,max_depth,6,2,40.0
+XGBoost,Composition and Heat Treatment,learning_rate,0.03,2,40.0
+XGBoost,Composition and Heat Treatment,learning_rate,0.1,3,60.0
+XGBoost,Composition and Heat Treatment,subsample,0.8,2,40.0
+XGBoost,Composition and Heat Treatment,subsample,1.0,3,60.0
+XGBoost,Composition and Heat Treatment,colsample_bytree,0.8,5,100.0
+XGBoost,Composition and Heat Treatment,min_child_weight,1.0,1,20.0
+XGBoost,Composition and Heat Treatment,min_child_weight,3.0,4,80.0
+XGBoost,Composition and Heat Treatment,reg_alpha,0.0,3,60.0
+XGBoost,Composition and Heat Treatment,reg_alpha,0.1,2,40.0
+XGBoost,Composition and Heat Treatment,reg_lambda,1.0,3,60.0
+XGBoost,Composition and Heat Treatment,reg_lambda,10.0,2,40.0
+XGBoost,Physics-Guided Augmented,n_estimators,100,1,20.0
+XGBoost,Physics-Guided Augmented,n_estimators,300,4,80.0
+XGBoost,Physics-Guided Augmented,max_depth,2,1,20.0
+XGBoost,Physics-Guided Augmented,max_depth,3,1,20.0
+XGBoost,Physics-Guided Augmented,max_depth,4,1,20.0
+XGBoost,Physics-Guided Augmented,max_depth,6,2,40.0
+XGBoost,Physics-Guided Augmented,learning_rate,0.03,1,20.0
+XGBoost,Physics-Guided Augmented,learning_rate,0.1,4,80.0
+XGBoost,Physics-Guided Augmented,subsample,0.8,3,60.0
+XGBoost,Physics-Guided Augmented,subsample,1.0,2,40.0
+XGBoost,Physics-Guided Augmented,colsample_bytree,0.8,5,100.0
+XGBoost,Physics-Guided Augmented,min_child_weight,1.0,3,60.0
+XGBoost,Physics-Guided Augmented,min_child_weight,3.0,2,40.0
+XGBoost,Physics-Guided Augmented,reg_alpha,0.0,4,80.0
+XGBoost,Physics-Guided Augmented,reg_alpha,0.1,1,20.0
+XGBoost,Physics-Guided Augmented,reg_lambda,1.0,3,60.0
+XGBoost,Physics-Guided Augmented,reg_lambda,10.0,2,40.0
+SVR,Composition Only,C,10.0,2,40.0
+SVR,Composition Only,C,100.0,3,60.0
+SVR,Composition Only,epsilon,0.025,2,40.0
+SVR,Composition Only,epsilon,0.2,3,60.0
+SVR,Composition Only,gamma,"""scale""",2,40.0
+SVR,Composition Only,gamma,0.01,1,20.0
+SVR,Composition Only,gamma,0.1,2,40.0
+SVR,Composition and Heat Treatment,C,10.0,5,100.0
+SVR,Composition and Heat Treatment,epsilon,0.025,4,80.0
+SVR,Composition and Heat Treatment,epsilon,0.1,1,20.0
+SVR,Composition and Heat Treatment,gamma,0.01,5,100.0
+SVR,Physics-Guided Augmented,C,1.0,1,20.0
+SVR,Physics-Guided Augmented,C,10.0,4,80.0
+SVR,Physics-Guided Augmented,epsilon,0.025,5,100.0
+SVR,Physics-Guided Augmented,gamma,0.01,5,100.0
+GPR,Composition Only,length_scale,4.0,3,60.0
+GPR,Composition Only,length_scale,8.0,2,40.0
+GPR,Composition Only,nu,1.5,3,60.0
+GPR,Composition Only,nu,2.5,2,40.0
+GPR,Composition Only,noise_level,0.01,5,100.0
+GPR,Composition and Heat Treatment,length_scale,16.0,2,40.0
+GPR,Composition and Heat Treatment,length_scale,8.0,3,60.0
+GPR,Composition and Heat Treatment,nu,1.5,2,40.0
+GPR,Composition and Heat Treatment,nu,2.5,3,60.0
+GPR,Composition and Heat Treatment,noise_level,0.01,5,100.0
+GPR,Physics-Guided Augmented,length_scale,16.0,2,40.0
+GPR,Physics-Guided Augmented,length_scale,8.0,3,60.0
+GPR,Physics-Guided Augmented,nu,1.5,2,40.0
+GPR,Physics-Guided Augmented,nu,2.5,3,60.0
+GPR,Physics-Guided Augmented,noise_level,0.01,5,100.0

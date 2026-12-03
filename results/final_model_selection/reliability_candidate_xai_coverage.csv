@@ -1,0 +1,103 @@
+Candidate ID,Source,Model,Configuration,Direct XAI Coverage,Interpretation
+FC001,Optimized,Linear Regression,Composition Only,True,Direct configuration-specific XAI available
+FC002,Optimized,Linear Regression,Composition and Heat Treatment,True,Direct configuration-specific XAI available
+FC003,Optimized,Linear Regression,Physics-Guided Augmented,True,Direct configuration-specific XAI available
+FC004,Optimized,Ridge Regression,Composition Only,True,Direct configuration-specific XAI available
+FC005,Optimized,Ridge Regression,Composition and Heat Treatment,True,Direct configuration-specific XAI available
+FC006,Optimized,Ridge Regression,Physics-Guided Augmented,True,Direct configuration-specific XAI available
+FC007,Optimized,Random Forest,Composition Only,True,Direct configuration-specific XAI available
+FC008,Optimized,Random Forest,Composition and Heat Treatment,True,Direct configuration-specific XAI available
+FC009,Optimized,Random Forest,Physics-Guided Augmented,True,Direct configuration-specific XAI available
+FC010,Optimized,XGBoost,Composition Only,True,Direct configuration-specific XAI available
+FC011,Optimized,XGBoost,Composition and Heat Treatment,True,Direct configuration-specific XAI available
+FC012,Optimized,XGBoost,Physics-Guided Augmented,True,Direct configuration-specific XAI available
+FC013,Optimized,SVR,Composition Only,True,Direct configuration-specific XAI available
+FC014,Optimized,SVR,Composition and Heat Treatment,True,Direct configuration-specific XAI available
+FC015,Optimized,SVR,Physics-Guided Augmented,True,Direct configuration-specific XAI available
+FC016,Optimized,GPR,Composition Only,True,Direct configuration-specific XAI available
+FC017,Optimized,GPR,Composition and Heat Treatment,True,Direct configuration-specific XAI available
+FC018,Optimized,GPR,Physics-Guided Augmented,True,Direct configuration-specific XAI available
+FC019,Nested,Linear Regression,A01,False,No direct XAI; do not transfer attribution from a different configuration
+FC020,Nested,Linear Regression,A02,False,No direct XAI; do not transfer attribution from a different configuration
+FC021,Nested,Linear Regression,A03,False,No direct XAI; do not transfer attribution from a different configuration
+FC022,Nested,Linear Regression,A04,False,No direct XAI; do not transfer attribution from a different configuration
+FC023,Nested,Linear Regression,A05,False,No direct XAI; do not transfer attribution from a different configuration
+FC024,Nested,Linear Regression,A06,False,No direct XAI; do not transfer attribution from a different configuration
+FC025,Nested,Linear Regression,A07,False,No direct XAI; do not transfer attribution from a different configuration
+FC026,Nested,Linear Regression,A08,False,No direct XAI; do not transfer attribution from a different configuration
+FC027,Nested,Linear Regression,A09,False,No direct XAI; do not transfer attribution from a different configuration
+FC028,Nested,Linear Regression,A10,False,No direct XAI; do not transfer attribution from a different configuration
+FC029,Nested,Linear Regression,A11,False,No direct XAI; do not transfer attribution from a different configuration
+FC030,Nested,Linear Regression,A12,False,No direct XAI; do not transfer attribution from a different configuration
+FC031,Nested,Linear Regression,A13,False,No direct XAI; do not transfer attribution from a different configuration
+FC032,Nested,Linear Regression,A14,False,No direct XAI; do not transfer attribution from a different configuration
+FC033,Nested,Ridge Regression,A01,False,No direct XAI; do not transfer attribution from a different configuration
+FC034,Nested,Ridge Regression,A02,False,No direct XAI; do not transfer attribution from a different configuration
+FC035,Nested,Ridge Regression,A03,False,No direct XAI; do not transfer attribution from a different configuration
+FC036,Nested,Ridge Regression,A04,False,No direct XAI; do not transfer attribution from a different configuration
+FC037,Nested,Ridge Regression,A05,False,No direct XAI; do not transfer attribution from a different configuration
+FC038,Nested,Ridge Regression,A06,False,No direct XAI; do not transfer attribution from a different configuration
+FC039,Nested,Ridge Regression,A07,False,No direct XAI; do not transfer attribution from a different configuration
+FC040,Nested,Ridge Regression,A08,False,No direct XAI; do not transfer attribution from a different configuration
+FC041,Nested,Ridge Regression,A09,False,No direct XAI; do not transfer attribution from a different configuration
+FC042,Nested,Ridge Regression,A10,False,No direct XAI; do not transfer attribution from a different configuration
+FC043,Nested,Ridge Regression,A11,False,No direct XAI; do not transfer attribution from a different configuration
+FC044,Nested,Ridge Regression,A12,False,No direct XAI; do not transfer attribution from a different configuration
+FC045,Nested,Ridge Regression,A13,False,No direct XAI; do not transfer attribution from a different configuration
+FC046,Nested,Ridge Regression,A14,False,No direct XAI; do not transfer attribution from a different configuration
+FC047,Nested,Random Forest,A01,False,No direct XAI; do not transfer attribution from a different configuration
+FC048,Nested,Random Forest,A02,False,No direct XAI; do not transfer attribution from a different configuration
+FC049,Nested,Random Forest,A03,False,No direct XAI; do not transfer attribution from a different configuration
+FC050,Nested,Random Forest,A04,False,No direct XAI; do not transfer attribution from a different configuration
+FC051,Nested,Random Forest,A05,False,No direct XAI; do not transfer attribution from a different configuration
+FC052,Nested,Random Forest,A06,False,No direct XAI; do not transfer attribution from a different configuration
+FC053,Nested,Random Forest,A07,False,No direct XAI; do not transfer attribution from a different configuration
+FC054,Nested,Random Forest,A08,False,No direct XAI; do not transfer attribution from a different configuration
+FC055,Nested,Random Forest,A09,False,No direct XAI; do not transfer attribution from a different configuration
+FC056,Nested,Random Forest,A10,False,No direct XAI; do not transfer attribution from a different configuration
+FC057,Nested,Random Forest,A11,False,No direct XAI; do not transfer attribution from a different configuration
+FC058,Nested,Random Forest,A12,False,No direct XAI; do not transfer attribution from a different configuration
+FC059,Nested,Random Forest,A13,False,No direct XAI; do not transfer attribution from a different configuration
+FC060,Nested,Random Forest,A14,False,No direct XAI; do not transfer attribution from a different configuration
+FC061,Nested,XGBoost,A01,False,No direct XAI; do not transfer attribution from a different configuration
+FC062,Nested,XGBoost,A02,False,No direct XAI; do not transfer attribution from a different configuration
+FC063,Nested,XGBoost,A03,False,No direct XAI; do not transfer attribution from a different configuration
+FC064,Nested,XGBoost,A04,False,No direct XAI; do not transfer attribution from a different configuration
+FC065,Nested,XGBoost,A05,False,No direct XAI; do not transfer attribution from a different configuration
+FC066,Nested,XGBoost,A06,False,No direct XAI; do not transfer attribution from a different configuration
+FC067,Nested,XGBoost,A07,False,No direct XAI; do not transfer attribution from a different configuration
+FC068,Nested,XGBoost,A08,False,No direct XAI; do not transfer attribution from a different configuration
+FC069,Nested,XGBoost,A09,False,No direct XAI; do not transfer attribution from a different configuration
+FC070,Nested,XGBoost,A10,False,No direct XAI; do not transfer attribution from a different configuration
+FC071,Nested,XGBoost,A11,False,No direct XAI; do not transfer attribution from a different configuration
+FC072,Nested,XGBoost,A12,False,No direct XAI; do not transfer attribution from a different configuration
+FC073,Nested,XGBoost,A13,False,No direct XAI; do not transfer attribution from a different configuration
+FC074,Nested,XGBoost,A14,False,No direct XAI; do not transfer attribution from a different configuration
+FC075,Nested,SVR,A01,False,No direct XAI; do not transfer attribution from a different configuration
+FC076,Nested,SVR,A02,False,No direct XAI; do not transfer attribution from a different configuration
+FC077,Nested,SVR,A03,False,No direct XAI; do not transfer attribution from a different configuration
+FC078,Nested,SVR,A04,False,No direct XAI; do not transfer attribution from a different configuration
+FC079,Nested,SVR,A05,False,No direct XAI; do not transfer attribution from a different configuration
+FC080,Nested,SVR,A06,False,No direct XAI; do not transfer attribution from a different configuration
+FC081,Nested,SVR,A07,False,No direct XAI; do not transfer attribution from a different configuration
+FC082,Nested,SVR,A08,False,No direct XAI; do not transfer attribution from a different configuration
+FC083,Nested,SVR,A09,False,No direct XAI; do not transfer attribution from a different configuration
+FC084,Nested,SVR,A10,False,No direct XAI; do not transfer attribution from a different configuration
+FC085,Nested,SVR,A11,False,No direct XAI; do not transfer attribution from a different configuration
+FC086,Nested,SVR,A12,False,No direct XAI; do not transfer attribution from a different configuration
+FC087,Nested,SVR,A13,False,No direct XAI; do not transfer attribution from a different configuration
+FC088,Nested,SVR,A14,False,No direct XAI; do not transfer attribution from a different configuration
+FC089,Nested,GPR,A01,False,No direct XAI; do not transfer attribution from a different configuration
+FC090,Nested,GPR,A02,False,No direct XAI; do not transfer attribution from a different configuration
+FC091,Nested,GPR,A03,False,No direct XAI; do not transfer attribution from a different configuration
+FC092,Nested,GPR,A04,False,No direct XAI; do not transfer attribution from a different configuration
+FC093,Nested,GPR,A05,False,No direct XAI; do not transfer attribution from a different configuration
+FC094,Nested,GPR,A06,False,No direct XAI; do not transfer attribution from a different configuration
+FC095,Nested,GPR,A07,False,No direct XAI; do not transfer attribution from a different configuration
+FC096,Nested,GPR,A08,False,No direct XAI; do not transfer attribution from a different configuration
+FC097,Nested,GPR,A09,False,No direct XAI; do not transfer attribution from a different configuration
+FC098,Nested,GPR,A10,False,No direct XAI; do not transfer attribution from a different configuration
+FC099,Nested,GPR,A11,False,No direct XAI; do not transfer attribution from a different configuration
+FC100,Nested,GPR,A12,False,No direct XAI; do not transfer attribution from a different configuration
+FC101,Nested,GPR,A13,False,No direct XAI; do not transfer attribution from a different configuration
+FC102,Nested,GPR,A14,False,No direct XAI; do not transfer attribution from a different configuration

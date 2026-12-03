@@ -1,0 +1,811 @@
+Experiment ID,Model,Feature Configuration,Outer Fold,Repetition,Target Fraction (%),Checkpoint File,SHA256,Bytes,Validation Predictions,Warning Count,Status
+LC-0001,Linear Regression,Composition Only,1,1,25,checkpoints/reliability_v1/LC-0001.json,37354a588be2f219e7d3f8985c7e9a967f552b33f822debe5bf8a27fc2c2e221,29221,72,0,PASS
+LC-0002,Linear Regression,Composition and Heat Treatment,1,1,25,checkpoints/reliability_v1/LC-0002.json,71edebe90addbd5c992c62dc1671946db7cb9bcfded696b4863297bcc70db9ce,30235,72,0,PASS
+LC-0003,Linear Regression,Physics-Guided Augmented,1,1,25,checkpoints/reliability_v1/LC-0003.json,335735649204392878302cab15d23a44eb0b810a9af657a8e3e1de513ba8b25a,29787,72,0,PASS
+LC-0004,Ridge Regression,Composition Only,1,1,25,checkpoints/reliability_v1/LC-0004.json,c83b4030859658d08b303adc4e4e12ecb458756c4483a2f3c83489aa8cba5b2a,29143,72,0,PASS
+LC-0005,Ridge Regression,Composition and Heat Treatment,1,1,25,checkpoints/reliability_v1/LC-0005.json,6854ddbbca5fa5180facd826c526da0abc72188945496a2b2d9446f16bd9dbd8,30168,72,0,PASS
+LC-0006,Ridge Regression,Physics-Guided Augmented,1,1,25,checkpoints/reliability_v1/LC-0006.json,fff67f61d091fff8fbfe321646c50fc7a7b0e99d4521db519935cca933853374,29724,72,0,PASS
+LC-0007,Random Forest,Composition Only,1,1,25,checkpoints/reliability_v1/LC-0007.json,7d810cbd9ee2b286f1543484fc9c4aba39ac6a7b6acc9e151849285d14c09f50,28908,72,0,PASS
+LC-0008,Random Forest,Composition and Heat Treatment,1,1,25,checkpoints/reliability_v1/LC-0008.json,89a799ff536689f1fe91c1ea58514eb3c6d19dd45a986a6421d5f1f9d19cb8d8,29090,72,0,PASS
+LC-0009,Random Forest,Physics-Guided Augmented,1,1,25,checkpoints/reliability_v1/LC-0009.json,a3ba0dd494fef17f86e7faf8a51a20a8c7a52bea1a096a4e72a0b1626457b129,28649,72,0,PASS
+LC-0010,XGBoost,Composition Only,1,1,25,checkpoints/reliability_v1/LC-0010.json,7bd1162dcc0e3e8c8284b2d3bd29fe2eb35b37d5e912bd397cf751a33656b2f4,28355,72,0,PASS
+LC-0011,XGBoost,Composition and Heat Treatment,1,1,25,checkpoints/reliability_v1/LC-0011.json,695a775bf744699efa1c332968d760ba598420c5368c4a7d05429297b32fb189,29334,72,0,PASS
+LC-0012,XGBoost,Physics-Guided Augmented,1,1,25,checkpoints/reliability_v1/LC-0012.json,b868f7c765f33ef222c06371775f3680492dd0faac60fc87f6d76ec604079a86,28823,72,0,PASS
+LC-0013,SVR,Composition Only,1,1,25,checkpoints/reliability_v1/LC-0013.json,f795e87cf99e3d5a8b69fde16fd4a440648f5e35816e3e1a3e0b4cce60026a7b,28163,72,0,PASS
+LC-0014,SVR,Composition and Heat Treatment,1,1,25,checkpoints/reliability_v1/LC-0014.json,51df236c40c0e3318c6b0fabb42e4aec71b9b79091f0ce3551b84ed9c2b56388,29212,72,0,PASS
+LC-0015,SVR,Physics-Guided Augmented,1,1,25,checkpoints/reliability_v1/LC-0015.json,ca8e3272affd07e99c46beaa09925f117b143e85b345a1e0dc6a388628cc1189,28756,72,0,PASS
+LC-0016,GPR,Composition Only,1,1,25,checkpoints/reliability_v1/LC-0016.json,0ccc722bdfcb4234ec16d97955393d0e2f7db61f335f483d2e07d205c8afde97,28160,72,0,PASS
+LC-0017,GPR,Composition and Heat Treatment,1,1,25,checkpoints/reliability_v1/LC-0017.json,0c55c186717d7d5757af5d47c635fec5062dcd2eaf5983b2e598a796f49ab240,29199,72,0,PASS
+LC-0018,GPR,Physics-Guided Augmented,1,1,25,checkpoints/reliability_v1/LC-0018.json,8fbcd550bd9d41d9cd0ea9b0eea6dd57a51033dddfe85e0ef3c4359ae735f7b9,28752,72,0,PASS
+LC-0019,Linear Regression,Composition Only,1,1,50,checkpoints/reliability_v1/LC-0019.json,b3bfd23b6f21d8949f07b2cb33eaaa668d271a7179f85f4fb3c486420e2795ab,29233,72,0,PASS
+LC-0020,Linear Regression,Composition and Heat Treatment,1,1,50,checkpoints/reliability_v1/LC-0020.json,5d8e754ef1b766e14b268ea0ea52f06e5d19244daed0892378a639b48b2232f0,30249,72,0,PASS
+LC-0021,Linear Regression,Physics-Guided Augmented,1,1,50,checkpoints/reliability_v1/LC-0021.json,e44756c72b0f76de6e7ec9db7cd9f64be304a1fc18aecc8d9e1b419bcf87d2f7,29786,72,0,PASS
+LC-0022,Ridge Regression,Composition Only,1,1,50,checkpoints/reliability_v1/LC-0022.json,65c5e45129ecbe35efd6d1dc33ea78719061617305173c9296b4b58a79eef82f,29167,72,0,PASS
+LC-0023,Ridge Regression,Composition and Heat Treatment,1,1,50,checkpoints/reliability_v1/LC-0023.json,8086af6a7db9d4697a0e582b76495fcd32ea39fb7d148f50c8266f3ae190576e,30158,72,0,PASS
+LC-0024,Ridge Regression,Physics-Guided Augmented,1,1,50,checkpoints/reliability_v1/LC-0024.json,611426b7f02e98ebd89cd3e5dd211983b0a3d3ff9f7505aa57b376bda9508a2c,29700,72,0,PASS
+LC-0025,Random Forest,Composition Only,1,1,50,checkpoints/reliability_v1/LC-0025.json,d6a01cd7cc3582f4d475d55cfeced46d604b69bd73bc9bb54195563017105a1f,28909,72,0,PASS
+LC-0026,Random Forest,Composition and Heat Treatment,1,1,50,checkpoints/reliability_v1/LC-0026.json,53c0febb6a31d0f6806aeec31d5f62251ab3c634c5ca50ed990f9cd56db2a0f1,29130,72,0,PASS
+LC-0027,Random Forest,Physics-Guided Augmented,1,1,50,checkpoints/reliability_v1/LC-0027.json,ef53bc9c94193206785cc57028c6682a10d3dc8061f99bf8e0bf29af8456e0fc,28692,72,0,PASS
+LC-0028,XGBoost,Composition Only,1,1,50,checkpoints/reliability_v1/LC-0028.json,5d5b3b61eb36c6d1f2926ec8e86f4ccc1f4c59bc9531f83fd6859a8673622026,28260,72,0,PASS
+LC-0029,XGBoost,Composition and Heat Treatment,1,1,50,checkpoints/reliability_v1/LC-0029.json,2228092ecd2bd2c36ca111d485ecee52e0e4efa1d248b9b5685782be26d78d68,29329,72,0,PASS
+LC-0030,XGBoost,Physics-Guided Augmented,1,1,50,checkpoints/reliability_v1/LC-0030.json,daa2b8bcc0f84c76a2f140983caf19617d6d83abe1222ac2b76fbd994163cf2b,28846,72,0,PASS
+LC-0031,SVR,Composition Only,1,1,50,checkpoints/reliability_v1/LC-0031.json,296ec0fd9588191aa019f639e2990d79eac322641636217e96f3957bd8ea45f6,28197,72,0,PASS
+LC-0032,SVR,Composition and Heat Treatment,1,1,50,checkpoints/reliability_v1/LC-0032.json,1b812ce132096fcbc8de763af7337e375548cef865c132ea798a432a723fb40e,29214,72,0,PASS
+LC-0033,SVR,Physics-Guided Augmented,1,1,50,checkpoints/reliability_v1/LC-0033.json,d4a5133e2d1e6d32de745360ddf3ac20e97841e0431f158795d35a8e0c1cbbe3,28780,72,0,PASS
+LC-0034,GPR,Composition Only,1,1,50,checkpoints/reliability_v1/LC-0034.json,df8a2fe6b48378fae8c3a5e7432b3d44195863f653178cb7d27a64c6c4495433,28143,72,0,PASS
+LC-0035,GPR,Composition and Heat Treatment,1,1,50,checkpoints/reliability_v1/LC-0035.json,cb8b3a94180adafcf5fc895f4fd469d18c9d32a73cdd820f7a21bc6cfd32ed2d,29218,72,0,PASS
+LC-0036,GPR,Physics-Guided Augmented,1,1,50,checkpoints/reliability_v1/LC-0036.json,f9cf1284bd6ab517ca2841d607fd4ee3d365623ee3b7f37e60d9eec53ee739bc,28745,72,0,PASS
+LC-0037,Linear Regression,Composition Only,1,1,75,checkpoints/reliability_v1/LC-0037.json,4b4a10929c30b065b9de08ef84ff97352b787ce23fd4ab23877f5922718315a7,29234,72,0,PASS
+LC-0038,Linear Regression,Composition and Heat Treatment,1,1,75,checkpoints/reliability_v1/LC-0038.json,6ed6eaa7c4f2995b1a12144739c65a42ae636810285f25ca7afa50f278035f28,30234,72,0,PASS
+LC-0039,Linear Regression,Physics-Guided Augmented,1,1,75,checkpoints/reliability_v1/LC-0039.json,1c3fc1b0a3c24291645e30efe66c375515d14a4a5ea163b2ee1f235d55a307f7,29807,72,0,PASS
+LC-0040,Ridge Regression,Composition Only,1,1,75,checkpoints/reliability_v1/LC-0040.json,7b998a171e995ab386fd5e423c2da8e835e24435124809ca32e8966d106c53a3,29114,72,0,PASS
+LC-0041,Ridge Regression,Composition and Heat Treatment,1,1,75,checkpoints/reliability_v1/LC-0041.json,55c942215d90fbba25bb0d3fe3243c896fbb0e419013a0f0caa04454ebd37b7c,30155,72,0,PASS
+LC-0042,Ridge Regression,Physics-Guided Augmented,1,1,75,checkpoints/reliability_v1/LC-0042.json,a70823bfd66a1feacc0dfe5d25184559825b4629b60751b6a3af31cb40928330,29727,72,0,PASS
+LC-0043,Random Forest,Composition Only,1,1,75,checkpoints/reliability_v1/LC-0043.json,a06319c38c4f06c130c9521cdd4339e7fd656093ab9c1cdac6727df7aa7d08e3,28867,72,0,PASS
+LC-0044,Random Forest,Composition and Heat Treatment,1,1,75,checkpoints/reliability_v1/LC-0044.json,3864163edd9f0de6eb667d356ec048ead4c243f547d33297eed6fe236df0a7a9,29071,72,0,PASS
+LC-0045,Random Forest,Physics-Guided Augmented,1,1,75,checkpoints/reliability_v1/LC-0045.json,d8da7b89ab1f24f535786a8a40f013e6a44223f17f620e64b29c9d36cd3847b3,28675,72,0,PASS
+LC-0046,XGBoost,Composition Only,1,1,75,checkpoints/reliability_v1/LC-0046.json,a216b6e3c3069049978c6867375f1d00edd85bbef99b98a5fa1cf17aafd7770f,28228,72,0,PASS
+LC-0047,XGBoost,Composition and Heat Treatment,1,1,75,checkpoints/reliability_v1/LC-0047.json,3be8ae8f019d10c78e55e1a674717cbf7847018ae063b36cbf5c8b611f45dbc4,29345,72,0,PASS
+LC-0048,XGBoost,Physics-Guided Augmented,1,1,75,checkpoints/reliability_v1/LC-0048.json,ad443bf2cad0d5057ce1bda7ec3ef407fed32d80b5c7f98323957f81b5f12a50,28843,72,0,PASS
+LC-0049,SVR,Composition Only,1,1,75,checkpoints/reliability_v1/LC-0049.json,5bc8941a4cafa4384e8534db287fc5a1434b394da03ef790fa6b92be0b5c5e28,28159,72,0,PASS
+LC-0050,SVR,Composition and Heat Treatment,1,1,75,checkpoints/reliability_v1/LC-0050.json,a0a93702aaa74eb04019a248b79d9cb9b597105bd4bdcccaebbabbb58f589dac,29229,72,0,PASS
+LC-0051,SVR,Physics-Guided Augmented,1,1,75,checkpoints/reliability_v1/LC-0051.json,cb92e098d43cbc421bd88fa0517539582d2cd35fe2e0bcce748eb79e197f5ae4,28779,72,0,PASS
+LC-0052,GPR,Composition Only,1,1,75,checkpoints/reliability_v1/LC-0052.json,14d048a728b6e56754b7fa44d457e2f9a47882b2de370dc128eaa0eedb74a27d,28134,72,0,PASS
+LC-0053,GPR,Composition and Heat Treatment,1,1,75,checkpoints/reliability_v1/LC-0053.json,dcf625ff34b73f8c3ad6921695f9d57670894386a8d4b947183a5f0a858ba5eb,29181,72,0,PASS
+LC-0054,GPR,Physics-Guided Augmented,1,1,75,checkpoints/reliability_v1/LC-0054.json,21f12d2ab9f342bc306a077b40a35bfab6c73d11aee5ac643cf27538f5cea256,28743,72,0,PASS
+LC-0055,Linear Regression,Composition Only,1,2,25,checkpoints/reliability_v1/LC-0055.json,023e5a6f42505f25e4b7e6d16bf50b853950575ba5aa944534add1cc05e93609,29196,72,0,PASS
+LC-0056,Linear Regression,Composition and Heat Treatment,1,2,25,checkpoints/reliability_v1/LC-0056.json,e7a36e11014162b910fae68792c08762856f6525e97fd98dd0a0fa7c84e85b82,30241,72,0,PASS
+LC-0057,Linear Regression,Physics-Guided Augmented,1,2,25,checkpoints/reliability_v1/LC-0057.json,b90e629863fd0d4d2b3e753bda2fa8c77402ac4f9687e385d46aea497a2936a1,29800,72,0,PASS
+LC-0058,Ridge Regression,Composition Only,1,2,25,checkpoints/reliability_v1/LC-0058.json,b39dbeaa16056f75b318f94f65f5f63b01092d41abfb4aa152662c2c0185840a,29127,72,0,PASS
+LC-0059,Ridge Regression,Composition and Heat Treatment,1,2,25,checkpoints/reliability_v1/LC-0059.json,8a70db47fae56ab118147b060aa44fdff14da0e934beec0c52a73ae11c2fd5cf,30150,72,0,PASS
+LC-0060,Ridge Regression,Physics-Guided Augmented,1,2,25,checkpoints/reliability_v1/LC-0060.json,5b7eb9163623281193bcb5737f46bb71041df675596d1beb2316a2a1458e5bc6,29712,72,0,PASS
+LC-0061,Random Forest,Composition Only,1,2,25,checkpoints/reliability_v1/LC-0061.json,55815ecd8de8e1b48bc57221c83f31c7d5f924e1b53036b8281c5d5f12e4d975,28910,72,0,PASS
+LC-0062,Random Forest,Composition and Heat Treatment,1,2,25,checkpoints/reliability_v1/LC-0062.json,22a90a6c9e97aaa036b512110daab50626208c214073daba58a4139a447c983e,29094,72,0,PASS
+LC-0063,Random Forest,Physics-Guided Augmented,1,2,25,checkpoints/reliability_v1/LC-0063.json,cdf7f39959546a71cccaeed9ee1853dc283cce0e76154192e767f974e24227db,28706,72,0,PASS
+LC-0064,XGBoost,Composition Only,1,2,25,checkpoints/reliability_v1/LC-0064.json,738be86b9f82960102a4d7b1d23b8c81a3b5e306dbe1e6cf48c51c19ee8d5eb6,28402,72,0,PASS
+LC-0065,XGBoost,Composition and Heat Treatment,1,2,25,checkpoints/reliability_v1/LC-0065.json,a504f83d567382351c0e8fcf1557cb3ae63d6a99e4981a0dd6e04ab492e40686,29319,72,0,PASS
+LC-0066,XGBoost,Physics-Guided Augmented,1,2,25,checkpoints/reliability_v1/LC-0066.json,3428bdc004287881f1bbd9839b3b7da386a012d1bcf7a0df857cf0d9bacd7849,28882,72,0,PASS
+LC-0067,SVR,Composition Only,1,2,25,checkpoints/reliability_v1/LC-0067.json,5dfaaff4a8ccf89d7f140ddaeee4710c410c4fd3be2e86baf2c2740016a7de23,28196,72,0,PASS
+LC-0068,SVR,Composition and Heat Treatment,1,2,25,checkpoints/reliability_v1/LC-0068.json,287f4cf8ce40ec1825db3465aecf1b60200218889985d8ff41241177d6ea0291,29220,72,0,PASS
+LC-0069,SVR,Physics-Guided Augmented,1,2,25,checkpoints/reliability_v1/LC-0069.json,537ce7601c54cee3f9c11842ccaa1ff99e5ab6dbfc3d00525e7be08c9e49e56a,28783,72,0,PASS
+LC-0070,GPR,Composition Only,1,2,25,checkpoints/reliability_v1/LC-0070.json,1476c091dd49a9fd4d025d9b80b8a6a2408b2eae5c08b6c19f1d6e7eba8cce8b,28169,72,0,PASS
+LC-0071,GPR,Composition and Heat Treatment,1,2,25,checkpoints/reliability_v1/LC-0071.json,84ffff6e9dfbb10847f09ca7bdeb7cdae718a1f547cf8bd46141aac0a19d6fda,29201,72,0,PASS
+LC-0072,GPR,Physics-Guided Augmented,1,2,25,checkpoints/reliability_v1/LC-0072.json,bd9743a0b3f64dff41a69f027b8d6d019db450f88b1dc7e842faeacb782886ec,28766,72,0,PASS
+LC-0073,Linear Regression,Composition Only,1,2,50,checkpoints/reliability_v1/LC-0073.json,7458859cb1bd890b47ec7b740d531c9016fd39ed5e070e99dd597666f689c680,29227,72,0,PASS
+LC-0074,Linear Regression,Composition and Heat Treatment,1,2,50,checkpoints/reliability_v1/LC-0074.json,ab59eff0d71fd4578a37efbf72b8187d24fda9ab736107f1cb4563a61a5d3bf3,30227,72,0,PASS
+LC-0075,Linear Regression,Physics-Guided Augmented,1,2,50,checkpoints/reliability_v1/LC-0075.json,29c8e0c460c516df6103523d9befc66d32aa39fc47bc16c623bdc3cdfe90936f,29786,72,0,PASS
+LC-0076,Ridge Regression,Composition Only,1,2,50,checkpoints/reliability_v1/LC-0076.json,4fea794cbaaf60e421c0fd706f70a649cc66de449d967b26519210801fd9f034,29139,72,0,PASS
+LC-0077,Ridge Regression,Composition and Heat Treatment,1,2,50,checkpoints/reliability_v1/LC-0077.json,3e1cd11accaddd944ac32d58c3cfc2ac4ca507f734acee37f2e2f987f434fe57,30159,72,0,PASS
+LC-0078,Ridge Regression,Physics-Guided Augmented,1,2,50,checkpoints/reliability_v1/LC-0078.json,6e732f8f70cea1ed99a55fdae709827fbb4b311bdf88d19cc7b8dcff8a8f8b43,29733,72,0,PASS
+LC-0079,Random Forest,Composition Only,1,2,50,checkpoints/reliability_v1/LC-0079.json,53c168b8ee0d01f26e3d6c4918981da44ed6a6fc9d06261295c978fed25e8ed1,28910,72,0,PASS
+LC-0080,Random Forest,Composition and Heat Treatment,1,2,50,checkpoints/reliability_v1/LC-0080.json,b92a115a16c9299b6fe24ccfb634e027afac270e212c56f4070677324553620c,29077,72,0,PASS
+LC-0081,Random Forest,Physics-Guided Augmented,1,2,50,checkpoints/reliability_v1/LC-0081.json,f86ea7eb2ac46b1c75648131558e24a38b0e350b32e35748bf104c006eb1568e,28721,72,0,PASS
+LC-0082,XGBoost,Composition Only,1,2,50,checkpoints/reliability_v1/LC-0082.json,0e802b5d9801d50a8cd3e8179dc697f89517cc54b13f60725ca6e8679178c631,28241,72,0,PASS
+LC-0083,XGBoost,Composition and Heat Treatment,1,2,50,checkpoints/reliability_v1/LC-0083.json,269dafcbd716a03cb6f4ee3eba7013af1f5f93077f63fd4bc09a53644d067e67,29301,72,0,PASS
+LC-0084,XGBoost,Physics-Guided Augmented,1,2,50,checkpoints/reliability_v1/LC-0084.json,f9f4737538659d2ec19540aedf760db1deb6d0e197997eede39b13ac9c5657dc,28931,72,0,PASS
+LC-0085,SVR,Composition Only,1,2,50,checkpoints/reliability_v1/LC-0085.json,80990b80cc8586f159bbef432dee70cf6bcb8b810066830f6969e81f539e3b47,28192,72,0,PASS
+LC-0086,SVR,Composition and Heat Treatment,1,2,50,checkpoints/reliability_v1/LC-0086.json,afd932bd6e5592fb22714d37f8e166eb88108b26d8be09e6c1e8948ecf5d3c24,29216,72,0,PASS
+LC-0087,SVR,Physics-Guided Augmented,1,2,50,checkpoints/reliability_v1/LC-0087.json,4f0073c3b06456429ec432b8a7ecd1b269d10dfb9bd1d6fa1f73d35c359bfd46,28771,72,0,PASS
+LC-0088,GPR,Composition Only,1,2,50,checkpoints/reliability_v1/LC-0088.json,999055d26417c7ddd3b1c914445fd3ddede529b8c23d8f2a0b9f31fa0ba3671f,28196,72,0,PASS
+LC-0089,GPR,Composition and Heat Treatment,1,2,50,checkpoints/reliability_v1/LC-0089.json,1ed6ceef8d1a4106d2c11e89d9fe1131503df908858a1f4e073e6cada484a8e1,29199,72,0,PASS
+LC-0090,GPR,Physics-Guided Augmented,1,2,50,checkpoints/reliability_v1/LC-0090.json,a0d94c3d2fbd7f0c6366fcdcaf9ab328f8d8675d37a4ec5c08e604bb7e514073,28766,72,0,PASS
+LC-0091,Linear Regression,Composition Only,1,2,75,checkpoints/reliability_v1/LC-0091.json,a7690f0aa3bbae9b154d6e1562e5a61f61a70f526714d99dabc404b21f6a10ea,29217,72,0,PASS
+LC-0092,Linear Regression,Composition and Heat Treatment,1,2,75,checkpoints/reliability_v1/LC-0092.json,28a7ad10d3333cf82a08500a12d9c577783d81b380cfb87857b8d7cc07cd5bfb,30235,72,0,PASS
+LC-0093,Linear Regression,Physics-Guided Augmented,1,2,75,checkpoints/reliability_v1/LC-0093.json,de7430a096126c749ed1aa32ca2871154ed38112607fb3de8a2ae43530105bf4,29803,72,0,PASS
+LC-0094,Ridge Regression,Composition Only,1,2,75,checkpoints/reliability_v1/LC-0094.json,fbcde916322b86614bb6b5c032943def5145db271c694ff620c6fd3ba96a80cc,29114,72,0,PASS
+LC-0095,Ridge Regression,Composition and Heat Treatment,1,2,75,checkpoints/reliability_v1/LC-0095.json,a5c22acbbeb26da15b35816c6f21d90984a18d06bddf9d05f64266e36b2f8656,30179,72,0,PASS
+LC-0096,Ridge Regression,Physics-Guided Augmented,1,2,75,checkpoints/reliability_v1/LC-0096.json,55e7702dbce601867b356c8837aa83531b160ea67b8851f77d076da1f190e33f,29762,72,0,PASS
+LC-0097,Random Forest,Composition Only,1,2,75,checkpoints/reliability_v1/LC-0097.json,2ecd576719d8a99805b5b94536f58e4a00b7b116293577e249660ec487a02076,28896,72,0,PASS
+LC-0098,Random Forest,Composition and Heat Treatment,1,2,75,checkpoints/reliability_v1/LC-0098.json,884522e55139eab3cb65f4f0288d2c4327a8864dfb79acb20ce2a493ed6081f3,29114,72,0,PASS
+LC-0099,Random Forest,Physics-Guided Augmented,1,2,75,checkpoints/reliability_v1/LC-0099.json,3b0802c6700e089a0880a063d048bcab653aed8eaf1744c847cc51340c7eb54a,28713,72,0,PASS
+LC-0100,XGBoost,Composition Only,1,2,75,checkpoints/reliability_v1/LC-0100.json,9a069300506533fdaf33595b9921036e638017f61d3b77b3b60f0c41fb9afed2,28373,72,0,PASS
+LC-0101,XGBoost,Composition and Heat Treatment,1,2,75,checkpoints/reliability_v1/LC-0101.json,554f59f988ec2744d12ab7ec270fb7dc7dec8be8dd7f462a8dd6d20a0604c409,29325,72,0,PASS
+LC-0102,XGBoost,Physics-Guided Augmented,1,2,75,checkpoints/reliability_v1/LC-0102.json,0308d84f148971de1edb07c8cf331dd73e2d42f95d6f1bcc8d86d513eacbfb49,28911,72,0,PASS
+LC-0103,SVR,Composition Only,1,2,75,checkpoints/reliability_v1/LC-0103.json,eb8b1eee40e92a8964e5e4e37151fa69e9ac28f3610b40c12d43c6a575e8c1f5,28162,72,0,PASS
+LC-0104,SVR,Composition and Heat Treatment,1,2,75,checkpoints/reliability_v1/LC-0104.json,79e7ed430f9ab18d25271cc5b398af92e6b3245f6300ae4283f9e202f9457916,29244,72,0,PASS
+LC-0105,SVR,Physics-Guided Augmented,1,2,75,checkpoints/reliability_v1/LC-0105.json,f887f21f3fb041765e1ae4267ea5ba7af65a3be92294124a7cd5ea6e936ab185,28782,72,0,PASS
+LC-0106,GPR,Composition Only,1,2,75,checkpoints/reliability_v1/LC-0106.json,d6e93463e954a33088fef232e313f7e5620c2e625222a52ccbdab94639ef0880,28168,72,0,PASS
+LC-0107,GPR,Composition and Heat Treatment,1,2,75,checkpoints/reliability_v1/LC-0107.json,91aec6da4bd716032917d12fd2f4facb59d4fd329c37f49524c020e2b9f8ad12,29190,72,0,PASS
+LC-0108,GPR,Physics-Guided Augmented,1,2,75,checkpoints/reliability_v1/LC-0108.json,f06f7d8d8315014986429364d72b890a88a9c740da867b658f364087a2c9985c,28736,72,0,PASS
+LC-0109,Linear Regression,Composition Only,1,3,25,checkpoints/reliability_v1/LC-0109.json,2df3225ccf01de141c69c2a63c7580b8927ae1dae904ff8d851f1e18600d9209,29204,72,0,PASS
+LC-0110,Linear Regression,Composition and Heat Treatment,1,3,25,checkpoints/reliability_v1/LC-0110.json,1b2f8746dd1e24ba9eaeecb5bc8f67baadbc1e39691e309b874cd8cbc8618561,30227,72,0,PASS
+LC-0111,Linear Regression,Physics-Guided Augmented,1,3,25,checkpoints/reliability_v1/LC-0111.json,7452cfdca0418ea1477c060fc22245efcf93dc3dbe09215125fc049a3ee7594b,29782,72,0,PASS
+LC-0112,Ridge Regression,Composition Only,1,3,25,checkpoints/reliability_v1/LC-0112.json,fce7c33aec84f5c8284a6fd1779f21fd5a1998300d3b02c7227127ec05af045b,29126,72,0,PASS
+LC-0113,Ridge Regression,Composition and Heat Treatment,1,3,25,checkpoints/reliability_v1/LC-0113.json,84528100b9f62ce1f10ed0ff605bccfc29a51361dee8906469306fba4c6f4c8a,30138,72,0,PASS
+LC-0114,Ridge Regression,Physics-Guided Augmented,1,3,25,checkpoints/reliability_v1/LC-0114.json,bb3131fe92aa978a368070e7a3e4e23d9692c3113620fe441d6a7e37d65d496f,29724,72,0,PASS
+LC-0115,Random Forest,Composition Only,1,3,25,checkpoints/reliability_v1/LC-0115.json,cb6e729855e1f4f01d67cad2c648aba62b1969da5ad1ceae6466e380dc2b0806,28898,72,0,PASS
+LC-0116,Random Forest,Composition and Heat Treatment,1,3,25,checkpoints/reliability_v1/LC-0116.json,b75b0ccce3cf98b784988518969dcce681aef33e4a967552bef1c85731cdf9c0,29010,72,0,PASS
+LC-0117,Random Forest,Physics-Guided Augmented,1,3,25,checkpoints/reliability_v1/LC-0117.json,868209074c8b4baf0b489cd727478419c7e308082e845c1080efe56d3d243f41,28676,72,0,PASS
+LC-0118,XGBoost,Composition Only,1,3,25,checkpoints/reliability_v1/LC-0118.json,0e511c08591e19081689b837ed2eb7e480854dc3f91d5495e06476c3064d277a,28225,72,0,PASS
+LC-0119,XGBoost,Composition and Heat Treatment,1,3,25,checkpoints/reliability_v1/LC-0119.json,ab0fe39b087c6719a5881e0d79f0c95201ed5a1618dda0b699ca420bf941e078,29320,72,0,PASS
+LC-0120,XGBoost,Physics-Guided Augmented,1,3,25,checkpoints/reliability_v1/LC-0120.json,82df3b1d3fed30cbdad22569b434dd517d50c0cabbaca7a691e13325f592a49e,28892,72,0,PASS
+LC-0121,SVR,Composition Only,1,3,25,checkpoints/reliability_v1/LC-0121.json,49277f1e6a4d9e1b38338f96febef0d4457103f4d491a7170ee1e9fd32ddc01b,28190,72,0,PASS
+LC-0122,SVR,Composition and Heat Treatment,1,3,25,checkpoints/reliability_v1/LC-0122.json,683b55b46e1a8e64e5542214702e18c0806e52ae79f1365ab28b3b31de6ed200,29221,72,0,PASS
+LC-0123,SVR,Physics-Guided Augmented,1,3,25,checkpoints/reliability_v1/LC-0123.json,5182252c243f25115243f2dc6c438de6997ab5c0113ea75e386152af056db570,28765,72,0,PASS
+LC-0124,GPR,Composition Only,1,3,25,checkpoints/reliability_v1/LC-0124.json,01dc2827f89b529d5c69dd3966985ef5ca1b4d77b59d35491c6e1ce23e8c10e3,28187,72,0,PASS
+LC-0125,GPR,Composition and Heat Treatment,1,3,25,checkpoints/reliability_v1/LC-0125.json,3062680762be1e982b5cb74fb6afb5ef9450eebdc6934686667fed5d93ab5b47,29211,72,0,PASS
+LC-0126,GPR,Physics-Guided Augmented,1,3,25,checkpoints/reliability_v1/LC-0126.json,4a2cd499c8a5f6d599f52de86a70c770fe14603b394bfded051f39d0f8080c6e,28777,72,0,PASS
+LC-0127,Linear Regression,Composition Only,1,3,50,checkpoints/reliability_v1/LC-0127.json,659c642f69fc8be734ec745692c55462a5da7c2ac22126248ae1eef61f6f96d7,29232,72,0,PASS
+LC-0128,Linear Regression,Composition and Heat Treatment,1,3,50,checkpoints/reliability_v1/LC-0128.json,6eb2a174198c62e785b67a00f3519fa834b2bfad884a97a7730be008ac7fd47d,30231,72,0,PASS
+LC-0129,Linear Regression,Physics-Guided Augmented,1,3,50,checkpoints/reliability_v1/LC-0129.json,c57b04bf964549828076af55dd381470a80bb040a6e1af4916ab5dd657f9822a,29787,72,0,PASS
+LC-0130,Ridge Regression,Composition Only,1,3,50,checkpoints/reliability_v1/LC-0130.json,48057e8a7a10c38372ba8ef339a1f40094c2803cf69058148f68afba3e7654a7,29126,72,0,PASS
+LC-0131,Ridge Regression,Composition and Heat Treatment,1,3,50,checkpoints/reliability_v1/LC-0131.json,1080e0b757e4ba0bc7d66a14342c42134b3aceb238496bd62d8dc3cb231e1e3e,30171,72,0,PASS
+LC-0132,Ridge Regression,Physics-Guided Augmented,1,3,50,checkpoints/reliability_v1/LC-0132.json,5b17ca5cef1fa986fc3ce1860e80e3939ece296bc1254e76e04c8173000bc0dc,29740,72,0,PASS
+LC-0133,Random Forest,Composition Only,1,3,50,checkpoints/reliability_v1/LC-0133.json,c2b9a0454e5194fc79349870b627452337b25c6fe798bd8aa71acaaa673887fb,28893,72,0,PASS
+LC-0134,Random Forest,Composition and Heat Treatment,1,3,50,checkpoints/reliability_v1/LC-0134.json,8cd4a5f3c0c32d0b0ada0faa10b67ff0e16e49ab99f9b6380a39a857b5076149,29068,72,0,PASS
+LC-0135,Random Forest,Physics-Guided Augmented,1,3,50,checkpoints/reliability_v1/LC-0135.json,05d74a70fc518a3b4a5af55c697cba22e34a20ede06dda942feecf15d1baf18e,28646,72,0,PASS
+LC-0136,XGBoost,Composition Only,1,3,50,checkpoints/reliability_v1/LC-0136.json,84f7b6876d4816d30171f9c2e364c6cca23dbeccdd577f482c5831caf9dc893c,28228,72,0,PASS
+LC-0137,XGBoost,Composition and Heat Treatment,1,3,50,checkpoints/reliability_v1/LC-0137.json,14a2d4ff9b094a8aaa0fccf70222ee6d1cfce8eca6c77a5f737f7e5d02d68849,29333,72,0,PASS
+LC-0138,XGBoost,Physics-Guided Augmented,1,3,50,checkpoints/reliability_v1/LC-0138.json,46c5131c1c37ce4cf14028df5205efd86baf91706470e55651cf05b737b16043,28856,72,0,PASS
+LC-0139,SVR,Composition Only,1,3,50,checkpoints/reliability_v1/LC-0139.json,bf9d80a4e09d3a075e40cd55f7134ffa5a5ff9ad21fca5fa6f2743927dcd87b5,28211,72,0,PASS
+LC-0140,SVR,Composition and Heat Treatment,1,3,50,checkpoints/reliability_v1/LC-0140.json,216950d99b38ba4e67e1b76f4657931189505197db446274410d0b3be578a37e,29196,72,0,PASS
+LC-0141,SVR,Physics-Guided Augmented,1,3,50,checkpoints/reliability_v1/LC-0141.json,f8424372d573895c8c8086570aad0d4bd889ff0b51eb4ba7b59fe80d74a00330,28774,72,0,PASS
+LC-0142,GPR,Composition Only,1,3,50,checkpoints/reliability_v1/LC-0142.json,4e746e08293c635520e0a284e301a60f6a9087c5049673852e76a6cea0bca382,28141,72,0,PASS
+LC-0143,GPR,Composition and Heat Treatment,1,3,50,checkpoints/reliability_v1/LC-0143.json,fdfccc5fbc9832abd8e03e52982cf782c6d8da3ba6ca089a1dc97f92c6497914,29207,72,0,PASS
+LC-0144,GPR,Physics-Guided Augmented,1,3,50,checkpoints/reliability_v1/LC-0144.json,efac41e9a66adce8a49a0ca904c4bfea42154668a7a637caadc6974b2fc727bc,28764,72,0,PASS
+LC-0145,Linear Regression,Composition Only,1,3,75,checkpoints/reliability_v1/LC-0145.json,ee7e29409dac1ef1ef877874e3db359cb3986f1fb996a1e345d83b47e6fa332d,29202,72,0,PASS
+LC-0146,Linear Regression,Composition and Heat Treatment,1,3,75,checkpoints/reliability_v1/LC-0146.json,b73ce3fb0825a938dd5053d0de177cd95eb32775ea5fcba6dba5d31d55994131,30224,72,0,PASS
+LC-0147,Linear Regression,Physics-Guided Augmented,1,3,75,checkpoints/reliability_v1/LC-0147.json,8a7c305db639c80ec7c0f783da8d7c6f23cfa88c07183902debdb534649ee185,29811,72,0,PASS
+LC-0148,Ridge Regression,Composition Only,1,3,75,checkpoints/reliability_v1/LC-0148.json,d9517a1f622930fe6efc5fa44cd7221d07e798074516649d294c8a3fcd744459,29148,72,0,PASS
+LC-0149,Ridge Regression,Composition and Heat Treatment,1,3,75,checkpoints/reliability_v1/LC-0149.json,4ee922910bdc316479c21d88e3186fed935725d91a891610efe0920ff9eb23f8,30166,72,0,PASS
+LC-0150,Ridge Regression,Physics-Guided Augmented,1,3,75,checkpoints/reliability_v1/LC-0150.json,036cee91eb3d5a1782dc053d29cb4c9328feb825b7706af07335aaa9126614f5,29721,72,0,PASS
+LC-0151,Random Forest,Composition Only,1,3,75,checkpoints/reliability_v1/LC-0151.json,bf3e4196c613668bffb4d2a4732e3123f3e09cd027fce5d9f4c92e1efaac2a9f,28894,72,0,PASS
+LC-0152,Random Forest,Composition and Heat Treatment,1,3,75,checkpoints/reliability_v1/LC-0152.json,33ebb5d09c10bad1e67d266fe56d1fb8cf2e5a8be0b7117aef18e834adc55e40,29107,72,0,PASS
+LC-0153,Random Forest,Physics-Guided Augmented,1,3,75,checkpoints/reliability_v1/LC-0153.json,041b201d855d9d3e5f8803593756c3eca61514efd6d922be29dd236adc8fa22c,28664,72,0,PASS
+LC-0154,XGBoost,Composition Only,1,3,75,checkpoints/reliability_v1/LC-0154.json,94c428f90477a6f26d6749d3b8989044a7bcd14915cc3e2f165ad78247c5b269,28297,72,0,PASS
+LC-0155,XGBoost,Composition and Heat Treatment,1,3,75,checkpoints/reliability_v1/LC-0155.json,66a5c6abff0af651e0bc9f2d436c22822a35db418d1610e620d78edd1767cd1a,29337,72,0,PASS
+LC-0156,XGBoost,Physics-Guided Augmented,1,3,75,checkpoints/reliability_v1/LC-0156.json,de03df682239cdaa04bff5f2b3c7f82f109b2caa867b42ff9f04ef15b159fd07,28877,72,0,PASS
+LC-0157,SVR,Composition Only,1,3,75,checkpoints/reliability_v1/LC-0157.json,33c9a94d7f41c1bae74667df56399395a25aa35bbc31bc86e55de7dcc48d4cb8,28155,72,0,PASS
+LC-0158,SVR,Composition and Heat Treatment,1,3,75,checkpoints/reliability_v1/LC-0158.json,47c25acd6be1e25b7517e4175a06334d03a777555d1338df0960fc3e5fc6ce36,29211,72,0,PASS
+LC-0159,SVR,Physics-Guided Augmented,1,3,75,checkpoints/reliability_v1/LC-0159.json,0324543e08d3409d2e50f158c210006d3f42af294b749ef9776da8f4e2ad84e9,28783,72,0,PASS
+LC-0160,GPR,Composition Only,1,3,75,checkpoints/reliability_v1/LC-0160.json,ef1365bcd831554683e9ba811ee4d650e1512bbe00959b5d0d7d590c15378ac3,28184,72,0,PASS
+LC-0161,GPR,Composition and Heat Treatment,1,3,75,checkpoints/reliability_v1/LC-0161.json,34af627dee585f8739681124ad3c81427e5b21f34dd12740487d51cf128309d1,29209,72,0,PASS
+LC-0162,GPR,Physics-Guided Augmented,1,3,75,checkpoints/reliability_v1/LC-0162.json,b48a970dfd09793608ccc02e3c08cf06be1d3d3072a6ee79c24ca97340bf19aa,28769,72,0,PASS
+LC-0181,Linear Regression,Composition Only,2,1,25,checkpoints/reliability_v1/LC-0181.json,2172ef2253efd6d88796b0ccd346f3a1e8d01a28b176a75fdebca83be10b2fd0,27290,67,0,PASS
+LC-0182,Linear Regression,Composition and Heat Treatment,2,1,25,checkpoints/reliability_v1/LC-0182.json,48427ae62b30cc3e72211d7568e6439da98017c0ef0b0ee7740df9c28387867b,28217,67,0,PASS
+LC-0183,Linear Regression,Physics-Guided Augmented,2,1,25,checkpoints/reliability_v1/LC-0183.json,ea23d0fdec434c36f1445ec84ebf3e310fbe313fd45f3a2480f92c1ddb04979b,27814,67,0,PASS
+LC-0184,Ridge Regression,Composition Only,2,1,25,checkpoints/reliability_v1/LC-0184.json,6f32f528a89d6ee9ff453284e51d694407ccc9649f0f85c922930ef3b2247188,27243,67,0,PASS
+LC-0185,Ridge Regression,Composition and Heat Treatment,2,1,25,checkpoints/reliability_v1/LC-0185.json,e4d0b95987d83cfb102eb48edf26f282728e287e497ac8af2934ca6c7d55c637,28154,67,0,PASS
+LC-0186,Ridge Regression,Physics-Guided Augmented,2,1,25,checkpoints/reliability_v1/LC-0186.json,c1378b81b89e4ebd186093f20bb803a561d4c880d53f65aeee91dc633d13d182,27744,67,0,PASS
+LC-0187,Random Forest,Composition Only,2,1,25,checkpoints/reliability_v1/LC-0187.json,cce68c471cdd59e61d5aca2d675d6c395e8c28edfb92eba2a016c2ce5fdb1037,26998,67,0,PASS
+LC-0188,Random Forest,Composition and Heat Treatment,2,1,25,checkpoints/reliability_v1/LC-0188.json,25f35dd7c3f892484fa584985580959dbcbeaad4969a4203c076cfbd5e5a56c9,27007,67,0,PASS
+LC-0189,Random Forest,Physics-Guided Augmented,2,1,25,checkpoints/reliability_v1/LC-0189.json,f29c7e5c21f3aed559401f7870d08cdaf66d9f463cc79cb02532b122090f3064,26640,67,0,PASS
+LC-0190,XGBoost,Composition Only,2,1,25,checkpoints/reliability_v1/LC-0190.json,2ac5a9ea6c6df7d9f688298b9cedfcfe0dd5072cfbb4470934b7b7715592ac3f,26307,67,0,PASS
+LC-0191,XGBoost,Composition and Heat Treatment,2,1,25,checkpoints/reliability_v1/LC-0191.json,13b1e571bd842ed9eabad2ac7b67f111867f333957558ede84498d924228aefd,27367,67,0,PASS
+LC-0192,XGBoost,Physics-Guided Augmented,2,1,25,checkpoints/reliability_v1/LC-0192.json,b72f6e9b216cc2b676800437250de353b7c01d006c8aca690a29df7245008162,26991,67,0,PASS
+LC-0193,SVR,Composition Only,2,1,25,checkpoints/reliability_v1/LC-0193.json,de74114ca5dd94e321a030d08e92f50e321e9ae2f21742cc0f01dcec93fcf54b,26320,67,0,PASS
+LC-0194,SVR,Composition and Heat Treatment,2,1,25,checkpoints/reliability_v1/LC-0194.json,08e3980ff8a9dc28c25fb47887d877fa87d35cd6e8a5e194d71adee6eca73e7a,27268,67,0,PASS
+LC-0195,SVR,Physics-Guided Augmented,2,1,25,checkpoints/reliability_v1/LC-0195.json,18766997ab0e33264ed924369f4fd699a98271de1e39e8b69f15ea43c544bb00,26867,67,0,PASS
+LC-0196,GPR,Composition Only,2,1,25,checkpoints/reliability_v1/LC-0196.json,7552831658e87db084008b19743ede3e1c1c58965cc703d642beddc15ca77ad6,26315,67,0,PASS
+LC-0197,GPR,Composition and Heat Treatment,2,1,25,checkpoints/reliability_v1/LC-0197.json,45d89a97ff6a4c227fff6be2cab2c724ae52b665381d6ef00cf7c7f9e5f2bc56,27279,67,0,PASS
+LC-0198,GPR,Physics-Guided Augmented,2,1,25,checkpoints/reliability_v1/LC-0198.json,a4544b54f9c3908a2d6187c42edef18e1420708645e9a4382efb3ea0c3f1f56f,26844,67,0,PASS
+LC-0199,Linear Regression,Composition Only,2,1,50,checkpoints/reliability_v1/LC-0199.json,f2bc727bbdf969cf2b93a4849de50cadf37baf056deec25323b6856977b4d656,27292,67,0,PASS
+LC-0200,Linear Regression,Composition and Heat Treatment,2,1,50,checkpoints/reliability_v1/LC-0200.json,28a801bc71738496629ba5ec7aeea3074878b7474474737e0c852c98ba07ab93,28213,67,0,PASS
+LC-0201,Linear Regression,Physics-Guided Augmented,2,1,50,checkpoints/reliability_v1/LC-0201.json,e53f82513aa4be8508d09b5ce4eda027bbc7fdf144cfc3adb2b6a55f84ec374a,27811,67,0,PASS
+LC-0202,Ridge Regression,Composition Only,2,1,50,checkpoints/reliability_v1/LC-0202.json,a0294690c6e5d94ca3c7e0ccba793cd120f70984ed9b2bd08f32aa804dd8449e,27233,67,0,PASS
+LC-0203,Ridge Regression,Composition and Heat Treatment,2,1,50,checkpoints/reliability_v1/LC-0203.json,1f8f4415bf5dc8fd78d4a01043cca59ddd9d96f14aab669ed49918ac4e3c2cb3,28156,67,0,PASS
+LC-0204,Ridge Regression,Physics-Guided Augmented,2,1,50,checkpoints/reliability_v1/LC-0204.json,25bad8a85e8ff92b0a364be519c843007da81139395a07131c37e6a2d2474331,27768,67,0,PASS
+LC-0205,Random Forest,Composition Only,2,1,50,checkpoints/reliability_v1/LC-0205.json,09ed893de471fff4daf180ebd8a93147848e48c7b8eeda47908cb9a7b88a6cee,26976,67,0,PASS
+LC-0206,Random Forest,Composition and Heat Treatment,2,1,50,checkpoints/reliability_v1/LC-0206.json,873546a34da576167b90f9a230529eae0ef3a3036662fcdf374a697b5dbc7ca9,27015,67,0,PASS
+LC-0207,Random Forest,Physics-Guided Augmented,2,1,50,checkpoints/reliability_v1/LC-0207.json,906d38c6dcdc62670f2b9d6dfdfd70e3bee5f1e90be66f4d29afe463f34df108,26738,67,0,PASS
+LC-0208,XGBoost,Composition Only,2,1,50,checkpoints/reliability_v1/LC-0208.json,cf26fab36b045644d91d34df6fe2319f57d7fdc6999ce3214bf69cc1816cda10,26321,67,0,PASS
+LC-0209,XGBoost,Composition and Heat Treatment,2,1,50,checkpoints/reliability_v1/LC-0209.json,47bfad3b3b9e436a51e5e90ae70bed0d787ea9c937cc4e509a1ae0d10e96fe04,27388,67,0,PASS
+LC-0210,XGBoost,Physics-Guided Augmented,2,1,50,checkpoints/reliability_v1/LC-0210.json,fc0ae9aab38595b0e744a0dbb8eafb5f80d8a4ce990228fdb37037875deaee2d,26951,67,0,PASS
+LC-0211,SVR,Composition Only,2,1,50,checkpoints/reliability_v1/LC-0211.json,98974edc49f8700cbb597461452039d9144b32d80efe26d3b7fc1c519de3d9b1,26311,67,0,PASS
+LC-0212,SVR,Composition and Heat Treatment,2,1,50,checkpoints/reliability_v1/LC-0212.json,b6e90974d378205474eb1e91bc690c1d60edd152525a9dc05aa41b0046ec1e65,27290,67,0,PASS
+LC-0213,SVR,Physics-Guided Augmented,2,1,50,checkpoints/reliability_v1/LC-0213.json,3f60b37ac039a0c1710fd308e5a4b0f322e7ff8d2ff4132795ba893d4e348faa,26869,67,0,PASS
+LC-0214,GPR,Composition Only,2,1,50,checkpoints/reliability_v1/LC-0214.json,7eddb86eda737f2f53f60c750dbb25940a7895e2615ef72deee18b711d6e28d4,26333,67,0,PASS
+LC-0215,GPR,Composition and Heat Treatment,2,1,50,checkpoints/reliability_v1/LC-0215.json,254e84bea421dedf768ccd23b2bcf3234ed02d9227a4748892368b86944af3f0,27277,67,0,PASS
+LC-0216,GPR,Physics-Guided Augmented,2,1,50,checkpoints/reliability_v1/LC-0216.json,852a037be558060e06fb9489f160ef37f34ca3215c4874037d0d952f4a7fd00e,26876,67,0,PASS
+LC-0217,Linear Regression,Composition Only,2,1,75,checkpoints/reliability_v1/LC-0217.json,0974441f96e212979bd0b30e4b67a7ae5dee8b90b6404594e5e1a0b0fa7d5dc8,27294,67,0,PASS
+LC-0218,Linear Regression,Composition and Heat Treatment,2,1,75,checkpoints/reliability_v1/LC-0218.json,717023e731c10ffd0fd6685c26f3f0b688873438ea6a14c3f719612981608add,28234,67,0,PASS
+LC-0219,Linear Regression,Physics-Guided Augmented,2,1,75,checkpoints/reliability_v1/LC-0219.json,c64c76315a45b2c45812f97bf7ecf75cb13242b9ff9e88b50786d2623d011446,27809,67,0,PASS
+LC-0220,Ridge Regression,Composition Only,2,1,75,checkpoints/reliability_v1/LC-0220.json,598d3e5de2605460c8d94279726e819daa31b248dccef8bc2852eda18188f57c,27231,67,0,PASS
+LC-0221,Ridge Regression,Composition and Heat Treatment,2,1,75,checkpoints/reliability_v1/LC-0221.json,f99a548c5ab208acc489d0b0149ef3fc4095b7b645c7d28abf80181bad92a965,28189,67,0,PASS
+LC-0222,Ridge Regression,Physics-Guided Augmented,2,1,75,checkpoints/reliability_v1/LC-0222.json,2f8b1ac43e75bd38baf003147c334471260708f3c71f41dba5fb229ec1352a25,27771,67,0,PASS
+LC-0223,Random Forest,Composition Only,2,1,75,checkpoints/reliability_v1/LC-0223.json,cf398c9c7ece3d290e2f2afd9e85dce0688e384be8d4b1c3118cf1bb925ce36b,26979,67,0,PASS
+LC-0224,Random Forest,Composition and Heat Treatment,2,1,75,checkpoints/reliability_v1/LC-0224.json,332d4c1e3b4b0bb324398df424093ddb32aaf50266371bd925d50f63dfc4adf9,27115,67,0,PASS
+LC-0225,Random Forest,Physics-Guided Augmented,2,1,75,checkpoints/reliability_v1/LC-0225.json,8b468f15cff31576877ed267a3c9eb0b5201d2f068c34633b2f57a0c017b6a81,26626,67,0,PASS
+LC-0226,XGBoost,Composition Only,2,1,75,checkpoints/reliability_v1/LC-0226.json,923dbe1387301aa8c9dea657f6f277f173e56d423a809743aed7239e0749d240,26324,67,0,PASS
+LC-0227,XGBoost,Composition and Heat Treatment,2,1,75,checkpoints/reliability_v1/LC-0227.json,21768c627189d4fc2ebf55b7c82ea3d0f0f8aea82ac5a6b93c8e057fe15a9cdf,27345,67,0,PASS
+LC-0228,XGBoost,Physics-Guided Augmented,2,1,75,checkpoints/reliability_v1/LC-0228.json,02b9a637f096a9ae307c38d84254c4fa476bd088ea4b9fc497ed8fa7c5df227c,26995,67,0,PASS
+LC-0229,SVR,Composition Only,2,1,75,checkpoints/reliability_v1/LC-0229.json,7a394ccbc69daace0c0295f4f75b4909c85ca4cc7e2f8a08a13b7a616b80d601,26322,67,0,PASS
+LC-0230,SVR,Composition and Heat Treatment,2,1,75,checkpoints/reliability_v1/LC-0230.json,5ea8faf19c50c1aad297a4313675cbe40e7e4e11aac6aa4f709b44682d43027a,27286,67,0,PASS
+LC-0231,SVR,Physics-Guided Augmented,2,1,75,checkpoints/reliability_v1/LC-0231.json,003423f3756bb395147322f43dfeb616a01450d3543e67f6341dd16e0afe2648,26860,67,0,PASS
+LC-0232,GPR,Composition Only,2,1,75,checkpoints/reliability_v1/LC-0232.json,05aea16453d0886fc75f929959b6e066d4b9afdca61493630854d2249143aea2,26310,67,0,PASS
+LC-0233,GPR,Composition and Heat Treatment,2,1,75,checkpoints/reliability_v1/LC-0233.json,9cbeca6b3d83ac5f65495b22f551d5d8c1f5a4fb91eedb1c54bedeb5aa297f66,27252,67,0,PASS
+LC-0234,GPR,Physics-Guided Augmented,2,1,75,checkpoints/reliability_v1/LC-0234.json,b5d3bc2668f66ef5da5708d3a58723aec69c447eaa47b393b86a7406a59f1bb5,26867,67,0,PASS
+LC-0235,Linear Regression,Composition Only,2,2,25,checkpoints/reliability_v1/LC-0235.json,4311aaf93e965305eeda203bed4cac203338ed22496b8bca9d1ec6d781881f2d,27287,67,0,PASS
+LC-0236,Linear Regression,Composition and Heat Treatment,2,2,25,checkpoints/reliability_v1/LC-0236.json,58b138a8d21a3ad6f3590bedb891219c860dc5740ec8fc94ce59614c34411685,28243,67,0,PASS
+LC-0237,Linear Regression,Physics-Guided Augmented,2,2,25,checkpoints/reliability_v1/LC-0237.json,3ce306b4c58d1d652181d286034be960a8cf9241844db789c9639858a92b50a8,27835,67,0,PASS
+LC-0238,Ridge Regression,Composition Only,2,2,25,checkpoints/reliability_v1/LC-0238.json,20a78b45bc050cbde792b9b7f7c6bdbf25cf1d106ad09f1cbadfba51cfe671fe,27213,67,0,PASS
+LC-0239,Ridge Regression,Composition and Heat Treatment,2,2,25,checkpoints/reliability_v1/LC-0239.json,2f8515ff737f6e3710690a5b4805e4be39aa18aa6b273fca203860fcfab7fe4b,28163,67,0,PASS
+LC-0240,Ridge Regression,Physics-Guided Augmented,2,2,25,checkpoints/reliability_v1/LC-0240.json,1d38824b268ff6176031ab9a2df1f72af77460f7c58d2f6d81de392e6a7a126b,27751,67,0,PASS
+LC-0241,Random Forest,Composition Only,2,2,25,checkpoints/reliability_v1/LC-0241.json,ea2711480835563248545aca04dd49d062c35956e3059678b61f183b4560b04d,26920,67,0,PASS
+LC-0242,Random Forest,Composition and Heat Treatment,2,2,25,checkpoints/reliability_v1/LC-0242.json,8e111ac8cfdde5c719af475c508de9de89dda1d4b1a1862691f4e824a9cfcbc2,27139,67,0,PASS
+LC-0243,Random Forest,Physics-Guided Augmented,2,2,25,checkpoints/reliability_v1/LC-0243.json,715f583efb0ba79a63b2d0e2f624b164785ab80823ad62d9f0a20aaa7ce78d99,26721,67,0,PASS
+LC-0244,XGBoost,Composition Only,2,2,25,checkpoints/reliability_v1/LC-0244.json,2e3411eaced812fb7ff83a92db44d28d36730fb1194db6d38460a28cd6d4e922,26489,67,0,PASS
+LC-0245,XGBoost,Composition and Heat Treatment,2,2,25,checkpoints/reliability_v1/LC-0245.json,7c9d0986a0ea84dbe81ecba482ee34aa25befc3c7896d2c05eee0f588f1233b0,27263,67,0,PASS
+LC-0246,XGBoost,Physics-Guided Augmented,2,2,25,checkpoints/reliability_v1/LC-0246.json,ce135faa710b224be891cf4532986da6b84b81f2d47721364395535eac80deb5,26941,67,0,PASS
+LC-0247,SVR,Composition Only,2,2,25,checkpoints/reliability_v1/LC-0247.json,ad688d50a59c4bf79532a827b529345fd23824e32d3efe6ea33315533078837e,26304,67,0,PASS
+LC-0248,SVR,Composition and Heat Treatment,2,2,25,checkpoints/reliability_v1/LC-0248.json,978a21587b96994cb397bc3560d305bac4aaa56f91690100cbfcccaf63c1c67f,27293,67,0,PASS
+LC-0249,SVR,Physics-Guided Augmented,2,2,25,checkpoints/reliability_v1/LC-0249.json,0674bf84f3f9a4add7dfcbc87b0c1816f4f46383982688058c3be586d4256876,26852,67,0,PASS
+LC-0250,GPR,Composition Only,2,2,25,checkpoints/reliability_v1/LC-0250.json,9c1c71e3322adcdce1f82496c74e0eabc7389d28689709a0c3bd27867971a259,26260,67,0,PASS
+LC-0251,GPR,Composition and Heat Treatment,2,2,25,checkpoints/reliability_v1/LC-0251.json,4d038dbe654498e40895d77598dd1acbb0dfdcf1ed9f324f59fc6824ce277964,27206,67,0,PASS
+LC-0252,GPR,Physics-Guided Augmented,2,2,25,checkpoints/reliability_v1/LC-0252.json,f9004160a655d2c48a3d2a0341da9ebce5b681691c5ffbe5581c386167b64164,26777,67,0,PASS
+LC-0253,Linear Regression,Composition Only,2,2,50,checkpoints/reliability_v1/LC-0253.json,fa13515fee547e9307d1aa068467929ab4971dffa618e44eccd57cff796f56ce,27279,67,0,PASS
+LC-0254,Linear Regression,Composition and Heat Treatment,2,2,50,checkpoints/reliability_v1/LC-0254.json,ee750050bb6a53af1f6da7dbeee3ceab59dc18c5c1dc18a0ca2f5234d1561f1e,28229,67,0,PASS
+LC-0255,Linear Regression,Physics-Guided Augmented,2,2,50,checkpoints/reliability_v1/LC-0255.json,45f2c05ecdcca56abd700357d9413b69d2bc51507988c00f76c12823d9a71e3b,27838,67,0,PASS
+LC-0256,Ridge Regression,Composition Only,2,2,50,checkpoints/reliability_v1/LC-0256.json,da37cc45ebe5e7150eaaab7d060dfa6252f52c54fc4b7993c8bce3a65a774b91,27232,67,0,PASS
+LC-0257,Ridge Regression,Composition and Heat Treatment,2,2,50,checkpoints/reliability_v1/LC-0257.json,08867cb948cd0dfc65909e79895240c5fd9195ad7a030d2e3d61def5077e9008,28148,67,0,PASS
+LC-0258,Ridge Regression,Physics-Guided Augmented,2,2,50,checkpoints/reliability_v1/LC-0258.json,bf8a78123abfe009ee516c4d52ece1e84c12ad7e9d48efbc7b46a52d36a29534,27744,67,0,PASS
+LC-0259,Random Forest,Composition Only,2,2,50,checkpoints/reliability_v1/LC-0259.json,93cecd348451447878df1b5dc444ebf6602294b76e3919144bff1588e99eb0b9,26972,67,0,PASS
+LC-0260,Random Forest,Composition and Heat Treatment,2,2,50,checkpoints/reliability_v1/LC-0260.json,66bca91c851895707bfc20d4b46ea6d29c66c1e4674ca22ee9e976bb710e7ba1,27086,67,0,PASS
+LC-0261,Random Forest,Physics-Guided Augmented,2,2,50,checkpoints/reliability_v1/LC-0261.json,a5ecca1b8033a4eec456476e7bd5e229ef81b7e28bff42ee543a125c1d0fff0c,26684,67,0,PASS
+LC-0262,XGBoost,Composition Only,2,2,50,checkpoints/reliability_v1/LC-0262.json,831e54cbda2bcfc24e0e805d474fbb25ca11213096d1282ba2ce265f95be0dda,26344,67,0,PASS
+LC-0263,XGBoost,Composition and Heat Treatment,2,2,50,checkpoints/reliability_v1/LC-0263.json,1b9703b2c5f83e3cfdc32533b92624e799957c74b5aa399663fc7e1067f2e8bd,27351,67,0,PASS
+LC-0264,XGBoost,Physics-Guided Augmented,2,2,50,checkpoints/reliability_v1/LC-0264.json,0018f532e18abda349f0387786506827e957272bb19a872be647ad4ce503e0dd,26977,67,0,PASS
+LC-0265,SVR,Composition Only,2,2,50,checkpoints/reliability_v1/LC-0265.json,ebd4c36ad70cb9a660c066c6ba242df9f1795f08bb5916efd94b108a1dfe6ca9,26294,67,0,PASS
+LC-0266,SVR,Composition and Heat Treatment,2,2,50,checkpoints/reliability_v1/LC-0266.json,5c43db9ce48ae46fe165366aedf8fa6132ffc3304e0edbd5cd4492ce3c69af49,27283,67,0,PASS
+LC-0267,SVR,Physics-Guided Augmented,2,2,50,checkpoints/reliability_v1/LC-0267.json,79266614d048264917a647d93eaa4862afa45969263e7ba4b22daa4096854140,26864,67,0,PASS
+LC-0268,GPR,Composition Only,2,2,50,checkpoints/reliability_v1/LC-0268.json,9558b1cf1fefe0d72fd15190f8798b1dd865b9b3c6cc7efe6e4ebcde3813ed89,26312,67,0,PASS
+LC-0269,GPR,Composition and Heat Treatment,2,2,50,checkpoints/reliability_v1/LC-0269.json,340357e28e3f40b2809ec3ec82f7d9bfae13fb3784fa98a1da5d9577798ad73e,27288,67,0,PASS
+LC-0270,GPR,Physics-Guided Augmented,2,2,50,checkpoints/reliability_v1/LC-0270.json,ba92cd194210f09593b705bc7310f735a2b0a4fcb76e9590286b85887dddae84,26872,67,0,PASS
+LC-0271,Linear Regression,Composition Only,2,2,75,checkpoints/reliability_v1/LC-0271.json,cc7ae74ea129764f02bd17a1167669926e7d610c251b790d59451ddde8010cdf,27277,67,0,PASS
+LC-0272,Linear Regression,Composition and Heat Treatment,2,2,75,checkpoints/reliability_v1/LC-0272.json,bca141018699f7cb899b71d116bc41cdc1ff9376b32164b7fe1f04e24cf9d94d,28234,67,0,PASS
+LC-0273,Linear Regression,Physics-Guided Augmented,2,2,75,checkpoints/reliability_v1/LC-0273.json,79a024b5ae38f2df33663659b7fa35eab60545949beb53e516c6f78dceb5c987,27826,67,0,PASS
+LC-0274,Ridge Regression,Composition Only,2,2,75,checkpoints/reliability_v1/LC-0274.json,bc22f0e1a531417ea3987e08e66fa1600453a30ca2bb17fe0b8b05d1dbb2aff5,27184,67,0,PASS
+LC-0275,Ridge Regression,Composition and Heat Treatment,2,2,75,checkpoints/reliability_v1/LC-0275.json,e211d4a30928b90c9110f53c535b0060b7d82027a2af0f86e7390ef7744131a6,28186,67,0,PASS
+LC-0276,Ridge Regression,Physics-Guided Augmented,2,2,75,checkpoints/reliability_v1/LC-0276.json,f06b0590f0c766ac9dce8010e8f011c2ee7aba79810babf889feeeaaf7b230a2,27756,67,0,PASS
+LC-0277,Random Forest,Composition Only,2,2,75,checkpoints/reliability_v1/LC-0277.json,b73a22400603140b98309a321389a208679f6426e30b3dcacbe400de0f6b38ed,26993,67,0,PASS
+LC-0278,Random Forest,Composition and Heat Treatment,2,2,75,checkpoints/reliability_v1/LC-0278.json,352a42d89a16016cd0b5799e1a7ee89cf45867b6f1f3d3f9d217128682c16764,27018,67,0,PASS
+LC-0279,Random Forest,Physics-Guided Augmented,2,2,75,checkpoints/reliability_v1/LC-0279.json,136a098da9a9aca45cc9da4e194c79260859061091d22f92a2ee0509cf968a04,26803,67,0,PASS
+LC-0280,XGBoost,Composition Only,2,2,75,checkpoints/reliability_v1/LC-0280.json,8bd93546beac2f9b0635c15698c9d0cbce9be70907ddf00a1f04743973e9b47a,26349,67,0,PASS
+LC-0281,XGBoost,Composition and Heat Treatment,2,2,75,checkpoints/reliability_v1/LC-0281.json,45ecdfc73770d4046ed1d3fb62c171fc41ae52ef620347b6ecc9f317bc49e081,27344,67,0,PASS
+LC-0282,XGBoost,Physics-Guided Augmented,2,2,75,checkpoints/reliability_v1/LC-0282.json,eb7f089a4aa40e2264b9864091c8d2d8c2810ab948ca3b66bc8765c7c9c43d22,26968,67,0,PASS
+LC-0283,SVR,Composition Only,2,2,75,checkpoints/reliability_v1/LC-0283.json,b7ab74ff552857536bf304618efaed47bcd4a08b4ab81d999ec1d8167d6251c5,26323,67,0,PASS
+LC-0284,SVR,Composition and Heat Treatment,2,2,75,checkpoints/reliability_v1/LC-0284.json,710e3e309972122b8da07138ade2970938b85f9ff117ec247950876b53630579,27296,67,0,PASS
+LC-0285,SVR,Physics-Guided Augmented,2,2,75,checkpoints/reliability_v1/LC-0285.json,cc565abe94738c4e4c5ddc1b44e19c00e2baeecf04e9a008862bf56f19b097e2,26874,67,0,PASS
+LC-0286,GPR,Composition Only,2,2,75,checkpoints/reliability_v1/LC-0286.json,38a1e97d05a81214031abb12475b437c27c90cfc20f2c905e9012e0ebe98e7b1,26305,67,0,PASS
+LC-0287,GPR,Composition and Heat Treatment,2,2,75,checkpoints/reliability_v1/LC-0287.json,cfa1a9d679932f2c49395b924096cae718d1e6497a662ad43debbccbe1185219,27278,67,0,PASS
+LC-0288,GPR,Physics-Guided Augmented,2,2,75,checkpoints/reliability_v1/LC-0288.json,c6605bf7a6c0dbea9a20d14a93111b4c3532a6ee279e99a97d79b830cbcd90af,26857,67,0,PASS
+LC-0289,Linear Regression,Composition Only,2,3,25,checkpoints/reliability_v1/LC-0289.json,6cebf036b39365efa5932d92315e69311b78208764d7c6a19df5b2e7f7bab952,27259,67,0,PASS
+LC-0290,Linear Regression,Composition and Heat Treatment,2,3,25,checkpoints/reliability_v1/LC-0290.json,40c6fbeb87c59ec75b4c078d23f21e30851338fe4628e2729c56b406c6eef222,28227,67,0,PASS
+LC-0291,Linear Regression,Physics-Guided Augmented,2,3,25,checkpoints/reliability_v1/LC-0291.json,b045143f2c1b95a0f149c3759a095d1a17fbd3b3d2f52fea8407f99adf481f3b,27826,67,0,PASS
+LC-0292,Ridge Regression,Composition Only,2,3,25,checkpoints/reliability_v1/LC-0292.json,bd1e79dc5d5df51bf9a0a74d656cc88b66182ca30e2f1b84942022e5a68633d3,27225,67,0,PASS
+LC-0293,Ridge Regression,Composition and Heat Treatment,2,3,25,checkpoints/reliability_v1/LC-0293.json,b5f515c3385761a2de7f8db0497047a125de7eada21e67d77aa0430ab7a1226b,28171,67,0,PASS
+LC-0294,Ridge Regression,Physics-Guided Augmented,2,3,25,checkpoints/reliability_v1/LC-0294.json,3b727e6e98e0597693af87e5838c9e928db6348dc717863cd74e6e2f14cf76fb,27746,67,0,PASS
+LC-0295,Random Forest,Composition Only,2,3,25,checkpoints/reliability_v1/LC-0295.json,370683d939a55079dd2be385be55bf93ba05a530ac8b2f15a91e3dd4928511e8,27003,67,0,PASS
+LC-0296,Random Forest,Composition and Heat Treatment,2,3,25,checkpoints/reliability_v1/LC-0296.json,576e1d968319c76ba52d31a88a19eaedb4cffb59d5032f556b9fbe34eaaaf2de,27057,67,0,PASS
+LC-0297,Random Forest,Physics-Guided Augmented,2,3,25,checkpoints/reliability_v1/LC-0297.json,cc286cd9c90fc70ae82706daac1ff5e6b847b3c8bb3f15689c43a1db34c6a3bb,26725,67,0,PASS
+LC-0298,XGBoost,Composition Only,2,3,25,checkpoints/reliability_v1/LC-0298.json,8ca5769b5172d8f51a47c58e24215bfffc25cfe1d6b2878447af1c851d0e9fb5,26397,67,0,PASS
+LC-0299,XGBoost,Composition and Heat Treatment,2,3,25,checkpoints/reliability_v1/LC-0299.json,02e451883e103c0a329e34e6f7c96e371cbdf2e2b694ec17a92d666300219161,27390,67,0,PASS
+LC-0300,XGBoost,Physics-Guided Augmented,2,3,25,checkpoints/reliability_v1/LC-0300.json,95b966322ffeef7059e6179bd5ce50ac4b5d853781096130d7030d961ea9d5cb,26995,67,0,PASS
+LC-0301,SVR,Composition Only,2,3,25,checkpoints/reliability_v1/LC-0301.json,212d1a831eb40d6d745b32146ce681eaf6ae854be67db647048b53277a4e52ae,26304,67,0,PASS
+LC-0302,SVR,Composition and Heat Treatment,2,3,25,checkpoints/reliability_v1/LC-0302.json,36dc94c0a2444a2a7ce1562ff524d6227fe4ad6e5609881a866ecbc847963a82,27252,67,0,PASS
+LC-0303,SVR,Physics-Guided Augmented,2,3,25,checkpoints/reliability_v1/LC-0303.json,82f487a71eb7d59a8c516b2556a20a9ae1049cb1712ea0b7f2cd9404680fa813,26865,67,0,PASS
+LC-0304,GPR,Composition Only,2,3,25,checkpoints/reliability_v1/LC-0304.json,b19cdc3e292a8a4478a294ac69fd0591a84d354aa90b890c00140785da25a8d4,26323,67,0,PASS
+LC-0305,GPR,Composition and Heat Treatment,2,3,25,checkpoints/reliability_v1/LC-0305.json,7f6ace40b417d5423a978710cc3ba7dd58831f33031f4aacaf3fb72223a7e406,27279,67,0,PASS
+LC-0306,GPR,Physics-Guided Augmented,2,3,25,checkpoints/reliability_v1/LC-0306.json,bacb8abf50c8650878f92fc94c44b4fa3fdf5beaa9d4668d770a9d9f0228fea3,26884,67,0,PASS
+LC-0307,Linear Regression,Composition Only,2,3,50,checkpoints/reliability_v1/LC-0307.json,5f357e446d60a82ca2a05e14db80443e2dc17342a4158646d42b91a73d08f03e,27296,67,0,PASS
+LC-0308,Linear Regression,Composition and Heat Treatment,2,3,50,checkpoints/reliability_v1/LC-0308.json,bf6cf4de15e6a6269efc87554a96b723ca37f430dfe97e13baabcd457de5e8ee,28223,67,0,PASS
+LC-0309,Linear Regression,Physics-Guided Augmented,2,3,50,checkpoints/reliability_v1/LC-0309.json,1398f702afb0b6d543da6fa841350b129f3ab2214c354c23500403927e3f65e9,27821,67,0,PASS
+LC-0310,Ridge Regression,Composition Only,2,3,50,checkpoints/reliability_v1/LC-0310.json,e1cc4fe704ab1d32a6f002b1e4c4dfa89ff0635b070d94e414dac557ee52ac9e,27214,67,0,PASS
+LC-0311,Ridge Regression,Composition and Heat Treatment,2,3,50,checkpoints/reliability_v1/LC-0311.json,e9805e432757fbea00e74439bcd59ec7d8799c4c5f1b1f8e20cc2f71a48c8b19,28168,67,0,PASS
+LC-0312,Ridge Regression,Physics-Guided Augmented,2,3,50,checkpoints/reliability_v1/LC-0312.json,71a43798518478526ad77889393b2bf098313348f4e2f316741684ce550d7761,27761,67,0,PASS
+LC-0313,Random Forest,Composition Only,2,3,50,checkpoints/reliability_v1/LC-0313.json,b32ec219642209ded045fcef556c55dd975520fb4616382b7539add8ce171ec6,26915,67,0,PASS
+LC-0314,Random Forest,Composition and Heat Treatment,2,3,50,checkpoints/reliability_v1/LC-0314.json,9d894083c49b881dbf16429a9d7ef5648c8f6d5a4df970329179a6f3284d40b1,27180,67,0,PASS
+LC-0315,Random Forest,Physics-Guided Augmented,2,3,50,checkpoints/reliability_v1/LC-0315.json,e2ac4b56ba1f12ff962de1b241281feb156d7e75866f4f066ef06e3951a47fd4,26714,67,0,PASS
+LC-0316,XGBoost,Composition Only,2,3,50,checkpoints/reliability_v1/LC-0316.json,3e0221797d7bb99d456fa16a459ee5645469f746720fdd0db26bd40220fe4ccf,26496,67,0,PASS
+LC-0317,XGBoost,Composition and Heat Treatment,2,3,50,checkpoints/reliability_v1/LC-0317.json,7542cde60323f75f0944d0305d689429502b1b15563f23fae307ee1def120d40,27357,67,0,PASS
+LC-0318,XGBoost,Physics-Guided Augmented,2,3,50,checkpoints/reliability_v1/LC-0318.json,c3c15238924e0419787fb4edbfca7ad0b1f2184b454a08a6589a9975ab900865,26959,67,0,PASS
+LC-0319,SVR,Composition Only,2,3,50,checkpoints/reliability_v1/LC-0319.json,42b68e387a576bc0e5bf0ef183acff8fda5c10d2ed353a6d9689173f535b2031,26289,67,0,PASS
+LC-0320,SVR,Composition and Heat Treatment,2,3,50,checkpoints/reliability_v1/LC-0320.json,0e43f4f2fd5437ff127508baf87c674478972190133d3a338b4fc2292cef0eab,27267,67,0,PASS
+LC-0321,SVR,Physics-Guided Augmented,2,3,50,checkpoints/reliability_v1/LC-0321.json,48a82e0229b8b1eaf7a224343dff4d950a91cad56803125e3abde9ab1dbc2290,26869,67,0,PASS
+LC-0322,GPR,Composition Only,2,3,50,checkpoints/reliability_v1/LC-0322.json,9e46fc554d40dd5c633b3977abd64d00e6f5c165e15b2fced407089d2fbb876e,26306,67,0,PASS
+LC-0323,GPR,Composition and Heat Treatment,2,3,50,checkpoints/reliability_v1/LC-0323.json,47acc34fbb66e3fd6a1e4b68523f0a7db4996149153cfce6048ed09cfdc60768,27261,67,0,PASS
+LC-0324,GPR,Physics-Guided Augmented,2,3,50,checkpoints/reliability_v1/LC-0324.json,847a90af0d395b339e666f23f9de2acbf06f37afc39ecffbcb98a5a2c93d0af4,26868,67,0,PASS
+LC-0325,Linear Regression,Composition Only,2,3,75,checkpoints/reliability_v1/LC-0325.json,506244499a929667e043b8f38f34625b5b61e45273ff0b7f8617e2b8b9999a55,27250,67,0,PASS
+LC-0326,Linear Regression,Composition and Heat Treatment,2,3,75,checkpoints/reliability_v1/LC-0326.json,cddaa8b4bebb725c6bd8c9b0b143ff86494c2864f18b208f78ff3e2a7ef1fdf6,28246,67,0,PASS
+LC-0327,Linear Regression,Physics-Guided Augmented,2,3,75,checkpoints/reliability_v1/LC-0327.json,157ed394e91de2184ad4407b73847e833cbbc7bf2fdeed5a899c907b5f08b04f,27815,67,0,PASS
+LC-0328,Ridge Regression,Composition Only,2,3,75,checkpoints/reliability_v1/LC-0328.json,76b1c9bacd48ea3bdf7e417004bd15e9cba016900c4b0f3252fb0f900b0e88ac,27209,67,0,PASS
+LC-0329,Ridge Regression,Composition and Heat Treatment,2,3,75,checkpoints/reliability_v1/LC-0329.json,c2ac65fbae91e87ad0a901100478f94a09e414fa851293bac870541521be49d4,28173,67,0,PASS
+LC-0330,Ridge Regression,Physics-Guided Augmented,2,3,75,checkpoints/reliability_v1/LC-0330.json,91a70702e8f64b79f521f81e3b2e8a036d2157afaf964fcbf1856476d9d7fcac,27755,67,0,PASS
+LC-0331,Random Forest,Composition Only,2,3,75,checkpoints/reliability_v1/LC-0331.json,32a300eaa55df97dbb11d5a4e49697a0a767bf9a35e0ff418b9d3e7ca1988f4a,27006,67,0,PASS
+LC-0332,Random Forest,Composition and Heat Treatment,2,3,75,checkpoints/reliability_v1/LC-0332.json,cbb6cdbeb4dea2350e7148217314e02be64510366253afa1c54349b18ffcd1d3,27167,67,0,PASS
+LC-0333,Random Forest,Physics-Guided Augmented,2,3,75,checkpoints/reliability_v1/LC-0333.json,78d8f8636864ef070a85c13a41c2ee0823bb5cb54ca0f2b99ce0cefba1501eb6,26741,67,0,PASS
+LC-0334,XGBoost,Composition Only,2,3,75,checkpoints/reliability_v1/LC-0334.json,735e987c02033840a68b0527c26a73c086afba86966e39e4884ce459717125fe,26360,67,0,PASS
+LC-0335,XGBoost,Composition and Heat Treatment,2,3,75,checkpoints/reliability_v1/LC-0335.json,0787f004340e58eefc952fd5f3a5f8e261ff79369949107f2ba64d960bf8288d,27395,67,0,PASS
+LC-0336,XGBoost,Physics-Guided Augmented,2,3,75,checkpoints/reliability_v1/LC-0336.json,34135b234187e7d981e66d3a53acb87b59015ff62a3a44520f83f12597ac3cba,26903,67,0,PASS
+LC-0337,SVR,Composition Only,2,3,75,checkpoints/reliability_v1/LC-0337.json,ef980f8d4c71d2aecdc75cc55f15f3ceb7a37b6148509729cc3ffdfd0110c74f,26309,67,0,PASS
+LC-0338,SVR,Composition and Heat Treatment,2,3,75,checkpoints/reliability_v1/LC-0338.json,b96731d688a0a76bcba365b49deb02c72518014c80c99f155816d9b72ccb141f,27280,67,0,PASS
+LC-0339,SVR,Physics-Guided Augmented,2,3,75,checkpoints/reliability_v1/LC-0339.json,e19b67f6b9b868c0d80c9ec6ad805afa4f5790b1f9dafe94a10b307db7417429,26869,67,0,PASS
+LC-0340,GPR,Composition Only,2,3,75,checkpoints/reliability_v1/LC-0340.json,67e9342b0e7eac93ad526f4fe174b1f52d48494deaf072681143cad196645781,26301,67,0,PASS
+LC-0341,GPR,Composition and Heat Treatment,2,3,75,checkpoints/reliability_v1/LC-0341.json,2eeba18cb3cc9d92b370d550213ac03e0c92bc6bbbe9d85d97523c8385cb9ad2,27266,67,0,PASS
+LC-0342,GPR,Physics-Guided Augmented,2,3,75,checkpoints/reliability_v1/LC-0342.json,5ae0b465a4ba57b7921fa30e917b0d7c6addd85dd41f956f39ab9f94e45f86c5,26857,67,0,PASS
+LC-0361,Linear Regression,Composition Only,3,1,25,checkpoints/reliability_v1/LC-0361.json,13e5ad39c2c561c6fc69e90a67c6f2a055cd5e48802bc0288a67234ea3442dea,28423,70,0,PASS
+LC-0362,Linear Regression,Composition and Heat Treatment,3,1,25,checkpoints/reliability_v1/LC-0362.json,6e82173c2068923cb9ec2a6d3bf7e94c5984729364d4ead6ed0925204b29ce6b,29459,70,0,PASS
+LC-0363,Linear Regression,Physics-Guided Augmented,3,1,25,checkpoints/reliability_v1/LC-0363.json,26e0238263d5016f5c4864c05bc173538c45cba97e886af59811cfda50ef2e66,29022,70,0,PASS
+LC-0364,Ridge Regression,Composition Only,3,1,25,checkpoints/reliability_v1/LC-0364.json,72dc8829b7aeb4e32ef408a9fccded82801ef41aa880274f5618e3a05a401a08,28336,70,0,PASS
+LC-0365,Ridge Regression,Composition and Heat Treatment,3,1,25,checkpoints/reliability_v1/LC-0365.json,098a2939156fa47dba51e5fbc1f7901e3a2727e53adc99c0dcb5024ce0afe1f0,29385,70,0,PASS
+LC-0366,Ridge Regression,Physics-Guided Augmented,3,1,25,checkpoints/reliability_v1/LC-0366.json,07492e5ea881397c2064f5bf9fb91a8038cf292c537c3df576b3122abb87302e,28970,70,0,PASS
+LC-0367,Random Forest,Composition Only,3,1,25,checkpoints/reliability_v1/LC-0367.json,c57b55d4006260235184cf886fb432b90977c8617363147064484ca96a2be00f,28147,70,0,PASS
+LC-0368,Random Forest,Composition and Heat Treatment,3,1,25,checkpoints/reliability_v1/LC-0368.json,973710e25e6b18d54128c1668aeb69ee925716c428e41b852990e1ec5e6599ea,28327,70,0,PASS
+LC-0369,Random Forest,Physics-Guided Augmented,3,1,25,checkpoints/reliability_v1/LC-0369.json,2ab4d4ab3df5c6af4fd327823e88787437606b37f4550f27ba4e89d5e6bdc8b4,27785,70,0,PASS
+LC-0370,XGBoost,Composition Only,3,1,25,checkpoints/reliability_v1/LC-0370.json,6c67f89d4a47c23182284ccd5981a99edffefb0318ffc25e84560611c010fa45,27583,70,0,PASS
+LC-0371,XGBoost,Composition and Heat Treatment,3,1,25,checkpoints/reliability_v1/LC-0371.json,37ad548ab59e661b8d6ac8b364e9e0978a3b97d3aa98ac1099c6d6d229f0140a,28516,70,0,PASS
+LC-0372,XGBoost,Physics-Guided Augmented,3,1,25,checkpoints/reliability_v1/LC-0372.json,3db3b5ee0915ccf6de3483d0d93a5aebd19f51b1133b8100880d438420e1a6ef,28093,70,0,PASS
+LC-0373,SVR,Composition Only,3,1,25,checkpoints/reliability_v1/LC-0373.json,18c103520f516347c68588a872e73071badff39bb4777c6d67f21cf5774d4dbf,27442,70,0,PASS
+LC-0374,SVR,Composition and Heat Treatment,3,1,25,checkpoints/reliability_v1/LC-0374.json,505849397e48e113b21210f65bdc4a5072ab83ff07ec09defb3c95d2d3bc9fcf,28421,70,0,PASS
+LC-0375,SVR,Physics-Guided Augmented,3,1,25,checkpoints/reliability_v1/LC-0375.json,9b9090dc6eeceecc6627470b3a0b1ef56157f31b63b3dfe1ea9bd441da113087,28004,70,0,PASS
+LC-0376,GPR,Composition Only,3,1,25,checkpoints/reliability_v1/LC-0376.json,74096972657ed13cef518b875a72f050af29479994c0eb2bf59d4e94f73b70f9,27439,70,0,PASS
+LC-0377,GPR,Composition and Heat Treatment,3,1,25,checkpoints/reliability_v1/LC-0377.json,f42fe5c8fa9eda0d6ab80e11277e6787f2034d29aecdb8e7e085176d8a5cfc67,28445,70,0,PASS
+LC-0378,GPR,Physics-Guided Augmented,3,1,25,checkpoints/reliability_v1/LC-0378.json,62b2127abdebe7e614ff41066c3dc512c7a967e1510d9c8d58257d9c916b2f08,28025,70,0,PASS
+LC-0379,Linear Regression,Composition Only,3,1,50,checkpoints/reliability_v1/LC-0379.json,095b782ab90daae1929b37f5d51408cd2b93129846060bacff8180cf3db97cd6,28428,70,0,PASS
+LC-0380,Linear Regression,Composition and Heat Treatment,3,1,50,checkpoints/reliability_v1/LC-0380.json,56b5a338e55a97a23f3fe94e8e0411e9906350b62fce8f3584805cc6c0cf5996,29414,70,0,PASS
+LC-0381,Linear Regression,Physics-Guided Augmented,3,1,50,checkpoints/reliability_v1/LC-0381.json,cd689d4e9811d10c93154534d239ac0e0e18d1902834c96257c542d28d5fb674,28987,70,0,PASS
+LC-0382,Ridge Regression,Composition Only,3,1,50,checkpoints/reliability_v1/LC-0382.json,7b5e65f77a5e516990f2a5785832fcc5a70081063e0f2bf5d07c4a6b5d7bf6e3,28376,70,0,PASS
+LC-0383,Ridge Regression,Composition and Heat Treatment,3,1,50,checkpoints/reliability_v1/LC-0383.json,1613d103d774e172cde1f6684743dd4eeab9f932f09b015e78e684a1758ba927,29368,70,0,PASS
+LC-0384,Ridge Regression,Physics-Guided Augmented,3,1,50,checkpoints/reliability_v1/LC-0384.json,c1b80d078fd1577059fa1dc5f0966ac539a7400c418d11217b6f89c76ec0c40d,28945,70,0,PASS
+LC-0385,Random Forest,Composition Only,3,1,50,checkpoints/reliability_v1/LC-0385.json,28e2a18f10f8a12edf57ece400f0f2094114b7f4072879ce7cca050bdf0e86ab,28124,70,0,PASS
+LC-0386,Random Forest,Composition and Heat Treatment,3,1,50,checkpoints/reliability_v1/LC-0386.json,0209140c78b5c6c111ff481f6bfcabb953c5eaad7e8b0c322fbdb69bcd8ea739,28316,70,0,PASS
+LC-0387,Random Forest,Physics-Guided Augmented,3,1,50,checkpoints/reliability_v1/LC-0387.json,271f3a6c1df378044083fe086be8ebebf8600f7581f5a05187db2a1a274cbbda,27831,70,0,PASS
+LC-0388,XGBoost,Composition Only,3,1,50,checkpoints/reliability_v1/LC-0388.json,8265dfc74e580181da5cdaa625501903e87a659888b281f494081ff02fd57535,27597,70,0,PASS
+LC-0389,XGBoost,Composition and Heat Treatment,3,1,50,checkpoints/reliability_v1/LC-0389.json,c1733ab7ed27e2700a66ed347524e7aa2f8c430ccf5de18af25f8ddaa1620efc,28541,70,0,PASS
+LC-0390,XGBoost,Physics-Guided Augmented,3,1,50,checkpoints/reliability_v1/LC-0390.json,23cae8d214c8a8016116734e937315d36107feabd64324eeeb510d31425c0dbe,28138,70,0,PASS
+LC-0391,SVR,Composition Only,3,1,50,checkpoints/reliability_v1/LC-0391.json,982b2e7834b9a66e468b7ce51d6e25368dc720c23d12f0248a9120be4e2bfb09,27417,70,0,PASS
+LC-0392,SVR,Composition and Heat Treatment,3,1,50,checkpoints/reliability_v1/LC-0392.json,a3aae773e887fae3157c7f171a7591cc4ef61a7fa6a9041ab0a308945829cbea,28474,70,0,PASS
+LC-0393,SVR,Physics-Guided Augmented,3,1,50,checkpoints/reliability_v1/LC-0393.json,5e28d1f862e5793c10edda10c986c7a9558437330e109c208640435ae7c68bb8,28035,70,0,PASS
+LC-0394,GPR,Composition Only,3,1,50,checkpoints/reliability_v1/LC-0394.json,7b91c25e4a85709b4e052f78676bf965127c62e266b6c1021f5ee894ca560d09,27443,70,0,PASS
+LC-0395,GPR,Composition and Heat Treatment,3,1,50,checkpoints/reliability_v1/LC-0395.json,1e723d6e98f3dcfcde36133905790cda7d948d55d2ca4a5d260538dabd59ef60,28460,70,0,PASS
+LC-0396,GPR,Physics-Guided Augmented,3,1,50,checkpoints/reliability_v1/LC-0396.json,078f6f3a8c89f355f88f0fd48a546419cf095359bd8c437bc39861b2df4bac45,28031,70,0,PASS
+LC-0397,Linear Regression,Composition Only,3,1,75,checkpoints/reliability_v1/LC-0397.json,f3372cfbdc2471dc383828f720f307cd2a89598945b7c63cc6be4fcffcc5a872,28451,70,0,PASS
+LC-0398,Linear Regression,Composition and Heat Treatment,3,1,75,checkpoints/reliability_v1/LC-0398.json,e217e25dfd81ef77ec927e2731801266e637fc40ef4e046d6c18a27aed38cb34,29441,70,0,PASS
+LC-0399,Linear Regression,Physics-Guided Augmented,3,1,75,checkpoints/reliability_v1/LC-0399.json,921b662e59891be10bab3985a8d17045daa898ca093acc87f32d34a2a29f5ceb,29033,70,0,PASS
+LC-0400,Ridge Regression,Composition Only,3,1,75,checkpoints/reliability_v1/LC-0400.json,33077d9dd6ef5bf4affac0498883fc08466ce9579d792479269278f74d715cd9,28377,70,0,PASS
+LC-0401,Ridge Regression,Composition and Heat Treatment,3,1,75,checkpoints/reliability_v1/LC-0401.json,2c08c1b4ee57f20401b7d7555e9cbbacc5119534fad810ecf08e073b721c4a0d,29375,70,0,PASS
+LC-0402,Ridge Regression,Physics-Guided Augmented,3,1,75,checkpoints/reliability_v1/LC-0402.json,0121ab44968c593698b849b4c26bdbd004b4ede18156aa5365fb0dffa5701a2a,28941,70,0,PASS
+LC-0403,Random Forest,Composition Only,3,1,75,checkpoints/reliability_v1/LC-0403.json,c73294961cd1faa5ebc4a6b7fbe3cf892c0765699a24808bd66416406e39c247,28116,70,0,PASS
+LC-0404,Random Forest,Composition and Heat Treatment,3,1,75,checkpoints/reliability_v1/LC-0404.json,0ae33bf2c6787164cb2937d4768cb087c15cba2b1d421ad1d39b14520af40d39,28297,70,0,PASS
+LC-0405,Random Forest,Physics-Guided Augmented,3,1,75,checkpoints/reliability_v1/LC-0405.json,7d9d710a104c5dac5bfb9f5b156b254b33431207605673a1300c55ec5df3063e,27945,70,0,PASS
+LC-0406,XGBoost,Composition Only,3,1,75,checkpoints/reliability_v1/LC-0406.json,689d3f49bd6a0db9120518827d0dac72b07a8f7e208c91351a3f01e3266f9f27,27510,70,0,PASS
+LC-0407,XGBoost,Composition and Heat Treatment,3,1,75,checkpoints/reliability_v1/LC-0407.json,a43a302b7a2d15eb510443e836b039d6f17cac65319381c575586b61331bbeae,28541,70,0,PASS
+LC-0408,XGBoost,Physics-Guided Augmented,3,1,75,checkpoints/reliability_v1/LC-0408.json,2e13fcda90ee6438b7bab711541256468ece9e91a9ec5b9d3d1d477f160fdcfe,28130,70,0,PASS
+LC-0409,SVR,Composition Only,3,1,75,checkpoints/reliability_v1/LC-0409.json,7223fdde89fd0e1d0c9d10c4d7c9a359f06cbf8ef7e2eec5e14c57fb6326a388,27452,70,0,PASS
+LC-0410,SVR,Composition and Heat Treatment,3,1,75,checkpoints/reliability_v1/LC-0410.json,807c3ecdf23822c184f780722f7fabd2a2aaeaa20e2907425eb83ad2ed7213a3,28456,70,0,PASS
+LC-0411,SVR,Physics-Guided Augmented,3,1,75,checkpoints/reliability_v1/LC-0411.json,0154d1c38f426ffa2f217db170e6d595e43990b822ee3bfabafa6c89c59bc3cd,28034,70,0,PASS
+LC-0412,GPR,Composition Only,3,1,75,checkpoints/reliability_v1/LC-0412.json,9061d177cde574ffa68e99360f39b3d2b9a1393b7297c438687ed0d8216dff5c,27453,70,0,PASS
+LC-0413,GPR,Composition and Heat Treatment,3,1,75,checkpoints/reliability_v1/LC-0413.json,6a907607ac9a579682fa6f336f57374003a8cc954e1a0a8ede423214e0641cde,28454,70,0,PASS
+LC-0414,GPR,Physics-Guided Augmented,3,1,75,checkpoints/reliability_v1/LC-0414.json,4a2178453307e1509ca62901e815d9112b911ed533a58cdae64642a7e3442a82,28008,70,0,PASS
+LC-0415,Linear Regression,Composition Only,3,2,25,checkpoints/reliability_v1/LC-0415.json,7f0aa4a58ec975376b0967943cef4c083d9cfa5abc2b0f4bbe4d703c790a5f7b,28433,70,0,PASS
+LC-0416,Linear Regression,Composition and Heat Treatment,3,2,25,checkpoints/reliability_v1/LC-0416.json,699ee80cb59ed4d7ebbc1c28fe2f71e9332991a75671e98b9459a741f921635c,29448,70,0,PASS
+LC-0417,Linear Regression,Physics-Guided Augmented,3,2,25,checkpoints/reliability_v1/LC-0417.json,8fa846c0eb8eee9278a2d63808adfbac4cf0e550d2d016dd4578dc59b08b4302,29007,70,0,PASS
+LC-0418,Ridge Regression,Composition Only,3,2,25,checkpoints/reliability_v1/LC-0418.json,82dc0c1c68b0075150c046b3e276a863a1b40cbcde06fb1dcc413ea08246f0a5,28364,70,0,PASS
+LC-0419,Ridge Regression,Composition and Heat Treatment,3,2,25,checkpoints/reliability_v1/LC-0419.json,1502319ac6257dc40f1da0f39f918d21f9873e6927f0cb76e8a836e14f6d6dd2,29359,70,0,PASS
+LC-0420,Ridge Regression,Physics-Guided Augmented,3,2,25,checkpoints/reliability_v1/LC-0420.json,f1bddc98a757239dd1efaea6894f0b8f7116b530bde5c6e289b8577be532d158,28951,70,0,PASS
+LC-0421,Random Forest,Composition Only,3,2,25,checkpoints/reliability_v1/LC-0421.json,8b02936c802687a24a03889d8ac43926158f5023a7cba9fe819a286d4994122d,28148,70,0,PASS
+LC-0422,Random Forest,Composition and Heat Treatment,3,2,25,checkpoints/reliability_v1/LC-0422.json,e9c4ebfb1aabc4f2f5fe09bb235362c1b10bfb0d2f2cfa1eaaf76f40d2b14dff,28318,70,0,PASS
+LC-0423,Random Forest,Physics-Guided Augmented,3,2,25,checkpoints/reliability_v1/LC-0423.json,d8861a65520c7e42845ea8599ba87ca915ca138693ecc5ac398759a14a34e74c,27822,70,0,PASS
+LC-0424,XGBoost,Composition Only,3,2,25,checkpoints/reliability_v1/LC-0424.json,2694d26dbbe18b14d555f68bf5369889632ce9576aa1e79613e029677b728237,27553,70,0,PASS
+LC-0425,XGBoost,Composition and Heat Treatment,3,2,25,checkpoints/reliability_v1/LC-0425.json,eff76401c61d28a356a3a3245dd4508344956eee0e82577b13c88e00daf40d71,28536,70,0,PASS
+LC-0426,XGBoost,Physics-Guided Augmented,3,2,25,checkpoints/reliability_v1/LC-0426.json,6689d4a198cc5ed70f92fbafce89755760c6017a5da86d5361d84c4caa8766eb,28064,70,0,PASS
+LC-0427,SVR,Composition Only,3,2,25,checkpoints/reliability_v1/LC-0427.json,ad42ea0cf924fff69649ed77e0bc3513c632bd4148ec0994e78202922ca14834,27453,70,0,PASS
+LC-0428,SVR,Composition and Heat Treatment,3,2,25,checkpoints/reliability_v1/LC-0428.json,0540060d6a1873902866b9f9a0365441aeb62de7f912d24290fa2c8c8d2e6bd2,28436,70,0,PASS
+LC-0429,SVR,Physics-Guided Augmented,3,2,25,checkpoints/reliability_v1/LC-0429.json,a287ac6e615b5c48bdaf1c2fbc07c3f488f6b49222e135f5da12065dad51f90e,28002,70,0,PASS
+LC-0430,GPR,Composition Only,3,2,25,checkpoints/reliability_v1/LC-0430.json,6cf443d36643b699f7a47dfce92aafdd37b2297f62520dc2e0013c91a6d257d8,27435,70,0,PASS
+LC-0431,GPR,Composition and Heat Treatment,3,2,25,checkpoints/reliability_v1/LC-0431.json,864ac034cca34717dea455778445ef047987f4c59b4555bc8b8f6616619f535c,28415,70,0,PASS
+LC-0432,GPR,Physics-Guided Augmented,3,2,25,checkpoints/reliability_v1/LC-0432.json,05be819c383c73168338088e7eeaefb12f9793f98836144f45c09301ae0a7494,27977,70,0,PASS
+LC-0433,Linear Regression,Composition Only,3,2,50,checkpoints/reliability_v1/LC-0433.json,6a8b1c056863695a29931afbaadd881f2c855c4ef13b2fea1fb83777c87e37b3,28405,70,0,PASS
+LC-0434,Linear Regression,Composition and Heat Treatment,3,2,50,checkpoints/reliability_v1/LC-0434.json,66af079766659a1628354358a02a965300b8b1f4fc533facdfea98744f4f7777,29432,70,0,PASS
+LC-0435,Linear Regression,Physics-Guided Augmented,3,2,50,checkpoints/reliability_v1/LC-0435.json,baad1ace45502fd28878e29246e33c1d8c2d3c7337924d377ad0d4c326fbd1c2,29017,70,0,PASS
+LC-0436,Ridge Regression,Composition Only,3,2,50,checkpoints/reliability_v1/LC-0436.json,8798d3bdfcc89b38d26b7747ddd539d099b68f9f9fc7d63260a7f91022e801b8,28345,70,0,PASS
+LC-0437,Ridge Regression,Composition and Heat Treatment,3,2,50,checkpoints/reliability_v1/LC-0437.json,93365c34119859c72d50ccafc5a32e0b684bc27c1de3e830c014bfe8575a3ecd,29365,70,0,PASS
+LC-0438,Ridge Regression,Physics-Guided Augmented,3,2,50,checkpoints/reliability_v1/LC-0438.json,4cbcf23bf6ad68170d14e0e92d14b1ab7ea7c9b70d1cb669356bb10ddb71fb0d,28934,70,0,PASS
+LC-0439,Random Forest,Composition Only,3,2,50,checkpoints/reliability_v1/LC-0439.json,130de5a3c7178565373a6d9218af8a80135f8f6070400edb575d0d8d25a063d9,28148,70,0,PASS
+LC-0440,Random Forest,Composition and Heat Treatment,3,2,50,checkpoints/reliability_v1/LC-0440.json,585e6ada9faa3a03761fae6dced000330a4720a5ee094b2899e70989e15d4886,28238,70,0,PASS
+LC-0441,Random Forest,Physics-Guided Augmented,3,2,50,checkpoints/reliability_v1/LC-0441.json,7f705652ebc54186f725b14fb20e8d4900ab2d0282711f2889ed6c1598bd3a9a,27900,70,0,PASS
+LC-0442,XGBoost,Composition Only,3,2,50,checkpoints/reliability_v1/LC-0442.json,347f9a851263d6dca4436b6900e025ec9b71c0a5be634ebec111f085545fd287,27649,70,0,PASS
+LC-0443,XGBoost,Composition and Heat Treatment,3,2,50,checkpoints/reliability_v1/LC-0443.json,71947fa1ee1edeed8c324121379e3fe27d71b58c6bcfb0b4864b44441b88f516,28530,70,0,PASS
+LC-0444,XGBoost,Physics-Guided Augmented,3,2,50,checkpoints/reliability_v1/LC-0444.json,f5391c8d1493fa50497090bc4f350133ae09df1e432fd52ac364e22f64d3a55d,28145,70,0,PASS
+LC-0445,SVR,Composition Only,3,2,50,checkpoints/reliability_v1/LC-0445.json,bb48b42a598451092c9ad08bd032fff169cf9215d60699eae72897f81ae99c8a,27425,70,0,PASS
+LC-0446,SVR,Composition and Heat Treatment,3,2,50,checkpoints/reliability_v1/LC-0446.json,a9a72351f789653ef56cc94257e8c8d3115a924e8597fce289860b7680553dc4,28446,70,0,PASS
+LC-0447,SVR,Physics-Guided Augmented,3,2,50,checkpoints/reliability_v1/LC-0447.json,595ac7d0251bc45b03c5d2452bfd6a7fb2521e0d6aa7e9cd8f792e21c1866f0d,28006,70,0,PASS
+LC-0448,GPR,Composition Only,3,2,50,checkpoints/reliability_v1/LC-0448.json,8ec54fd4e8db055ec1102f7f34a5a9ccc8dfebac1728a666fa49ecd51b3542fc,27436,70,0,PASS
+LC-0449,GPR,Composition and Heat Treatment,3,2,50,checkpoints/reliability_v1/LC-0449.json,9e56bca7513d328cad65256d97afa2156aa0e922b4e5f333e63f54fc2e909282,28448,70,0,PASS
+LC-0450,GPR,Physics-Guided Augmented,3,2,50,checkpoints/reliability_v1/LC-0450.json,ba8582f426a81dab28771b5c4139ddf0c9f896864111fe554e4a491eed113ab2,28002,70,0,PASS
+LC-0451,Linear Regression,Composition Only,3,2,75,checkpoints/reliability_v1/LC-0451.json,4a21f36d3b6ed1286f37ac225c2b082e13886a740d73399d3c3def1a935a3373,28444,70,0,PASS
+LC-0452,Linear Regression,Composition and Heat Treatment,3,2,75,checkpoints/reliability_v1/LC-0452.json,e1d2719c1ad4abd7b5fb6ed3411b48dce7b2e0fef22cc20bd630e5bb263fe17c,29423,70,0,PASS
+LC-0453,Linear Regression,Physics-Guided Augmented,3,2,75,checkpoints/reliability_v1/LC-0453.json,0ef704482dce2e37e6db194ec272b5015d854aa07843d83a7306c99ea1449456,29014,70,0,PASS
+LC-0454,Ridge Regression,Composition Only,3,2,75,checkpoints/reliability_v1/LC-0454.json,9d135ba0636a054caea89509f7bff5eec9cb8ccf791f788177381b5f7bf6c013,28368,70,0,PASS
+LC-0455,Ridge Regression,Composition and Heat Treatment,3,2,75,checkpoints/reliability_v1/LC-0455.json,d81e6c0237f87c05ed6f1a6fd991668f0a78d179c59875be30d0cdbf60ea925b,29355,70,0,PASS
+LC-0456,Ridge Regression,Physics-Guided Augmented,3,2,75,checkpoints/reliability_v1/LC-0456.json,1d77aed352d714817a00def796fbddea00b6ac9f86a3e38304566a2d35ab1f2d,28955,70,0,PASS
+LC-0457,Random Forest,Composition Only,3,2,75,checkpoints/reliability_v1/LC-0457.json,ffcf6a82ad3f97441ebf187137ff803a8e7e98ea857a50ff0f0ecd2f61754fc6,28107,70,0,PASS
+LC-0458,Random Forest,Composition and Heat Treatment,3,2,75,checkpoints/reliability_v1/LC-0458.json,32447f1ab4afbcf8968e79149c3b646e5af5294110876f6edb64c9770a2f9ef6,28374,70,0,PASS
+LC-0459,Random Forest,Physics-Guided Augmented,3,2,75,checkpoints/reliability_v1/LC-0459.json,02b4f73a20bf78d6a93642679a48a4850ab46e1932db10c6f63fb11c312f964d,27885,70,0,PASS
+LC-0460,XGBoost,Composition Only,3,2,75,checkpoints/reliability_v1/LC-0460.json,677635a4d600ae9b1015ab74ef17dd10b12d7d855c3ea6444677e138559b4942,27550,70,0,PASS
+LC-0461,XGBoost,Composition and Heat Treatment,3,2,75,checkpoints/reliability_v1/LC-0461.json,f7434029b93eb8e8f4c9ef686b4cd6bab4373c18a4b6ed78f4f772afdcc56c1e,28496,70,0,PASS
+LC-0462,XGBoost,Physics-Guided Augmented,3,2,75,checkpoints/reliability_v1/LC-0462.json,5abccccb96b45fb5a8c4ddb2f298aa41b2ebd19721ff2c97ac883b2a1aae443c,28151,70,0,PASS
+LC-0463,SVR,Composition Only,3,2,75,checkpoints/reliability_v1/LC-0463.json,8f7dd96e29d52ab1b4c98c1513da5a785f383285b9c6953faddb47231648d292,27441,70,0,PASS
+LC-0464,SVR,Composition and Heat Treatment,3,2,75,checkpoints/reliability_v1/LC-0464.json,2d846244ed631fab273cbc340e90371e34c9455443eb989066c26cb85be0677e,28429,70,0,PASS
+LC-0465,SVR,Physics-Guided Augmented,3,2,75,checkpoints/reliability_v1/LC-0465.json,82ea6137ef400f4d059d69e9ca76b7d772b650c16eb6af7dd1265cad8819bcf3,28029,70,0,PASS
+LC-0466,GPR,Composition Only,3,2,75,checkpoints/reliability_v1/LC-0466.json,dfd2627916840ae458e411f92be0f00be5f76f4266f1f610c2dab29bb1823533,27423,70,0,PASS
+LC-0467,GPR,Composition and Heat Treatment,3,2,75,checkpoints/reliability_v1/LC-0467.json,6e1052686b753cab5a22154c9baed80732ba521381fe0dd012dc66711a241ec4,28448,70,0,PASS
+LC-0468,GPR,Physics-Guided Augmented,3,2,75,checkpoints/reliability_v1/LC-0468.json,1d4c141b7a2701828d05b4b7486a3c064ab44d1a2e340d9f61117c18f1833451,27986,70,0,PASS
+LC-0469,Linear Regression,Composition Only,3,3,25,checkpoints/reliability_v1/LC-0469.json,b2dbaabb63b46ab49bd8b68ad0d8765f4365caff6483e8024830f80860ba41de,28375,70,0,PASS
+LC-0470,Linear Regression,Composition and Heat Treatment,3,3,25,checkpoints/reliability_v1/LC-0470.json,57a930921b1aa62acf743267d88088eb1de99c4810e4eaf5537078acf6a6f937,29419,70,0,PASS
+LC-0471,Linear Regression,Physics-Guided Augmented,3,3,25,checkpoints/reliability_v1/LC-0471.json,fd0a66314555244715b9de5e782aa71f4e4939bc1223d6a22207a07f4768e1ab,28993,70,0,PASS
+LC-0472,Ridge Regression,Composition Only,3,3,25,checkpoints/reliability_v1/LC-0472.json,9e53ea014f2738dc023adf9ee0ada951192a0694715cf103e736b931b7935aa7,28339,70,0,PASS
+LC-0473,Ridge Regression,Composition and Heat Treatment,3,3,25,checkpoints/reliability_v1/LC-0473.json,ef6521730a8b6f205ff5db6e5afb2a32149da2c37fc831e78256da5cf6c661f6,29361,70,0,PASS
+LC-0474,Ridge Regression,Physics-Guided Augmented,3,3,25,checkpoints/reliability_v1/LC-0474.json,423a36e48c83a29cb611a1d153886f7c04e463c7153383a3678027cdfe0de776,28939,70,0,PASS
+LC-0475,Random Forest,Composition Only,3,3,25,checkpoints/reliability_v1/LC-0475.json,96fbc78f6dd714c118f8dcd3bf5125bc744b0a7657fe47aba93ab6121c1af27d,28146,70,0,PASS
+LC-0476,Random Forest,Composition and Heat Treatment,3,3,25,checkpoints/reliability_v1/LC-0476.json,062dd8bef9742586dfd406b9d916e7bdcbc2b93c3fbea290ccda05437b02d960,28315,70,0,PASS
+LC-0477,Random Forest,Physics-Guided Augmented,3,3,25,checkpoints/reliability_v1/LC-0477.json,c78201af081ad287e61bc9ed17aafa17f93dd43591969d05b0be651d662c0899,27770,70,0,PASS
+LC-0478,XGBoost,Composition Only,3,3,25,checkpoints/reliability_v1/LC-0478.json,f7962edcbc28a5d324fcf0eb234f6a3e6f9ed5b71f4140230253a5df8138e0e8,27681,70,0,PASS
+LC-0479,XGBoost,Composition and Heat Treatment,3,3,25,checkpoints/reliability_v1/LC-0479.json,4cd39ba1bf69d0edd628d8d5e9abb7207051fc6e4b90230c459b54edec7cff31,28560,70,0,PASS
+LC-0480,XGBoost,Physics-Guided Augmented,3,3,25,checkpoints/reliability_v1/LC-0480.json,f61976f392d398f9baa04a603c777d5089aefe1b75fca634f6d87fb40267bed9,28083,70,0,PASS
+LC-0481,SVR,Composition Only,3,3,25,checkpoints/reliability_v1/LC-0481.json,c7425fc919668ce8aa0db766e976bbb343080d06bd365641ae38fee553963e66,27444,70,0,PASS
+LC-0482,SVR,Composition and Heat Treatment,3,3,25,checkpoints/reliability_v1/LC-0482.json,d80e27f041c075b5a895cde54079667ddbd6875c7cb0ba203926f5f5635ce86e,28428,70,0,PASS
+LC-0483,SVR,Physics-Guided Augmented,3,3,25,checkpoints/reliability_v1/LC-0483.json,27dd3e8f0047cbe77089438b826126bac754eaa0093c667694083d76022f1587,28004,70,0,PASS
+LC-0484,GPR,Composition Only,3,3,25,checkpoints/reliability_v1/LC-0484.json,4c22f856b1e38db670080f65625d4a2f4ab0c9b6d8a53c14a26fdf7f556a4098,27411,70,0,PASS
+LC-0485,GPR,Composition and Heat Treatment,3,3,25,checkpoints/reliability_v1/LC-0485.json,daf048080d3ca42092fef326abe2c06c979e68aa6b41fd63842b27bc8a81f591,28439,70,0,PASS
+LC-0486,GPR,Physics-Guided Augmented,3,3,25,checkpoints/reliability_v1/LC-0486.json,6ce52e387898f7a567dbcd3c0e796a680c073d467380770ec0c5ae8030dbd1d1,27994,70,0,PASS
+LC-0487,Linear Regression,Composition Only,3,3,50,checkpoints/reliability_v1/LC-0487.json,6f402e74cbcd0db374feb9b70acc0f8c54a1a04e18d9f99dcef29a16f341f97c,28437,70,0,PASS
+LC-0488,Linear Regression,Composition and Heat Treatment,3,3,50,checkpoints/reliability_v1/LC-0488.json,24a3603650594c0af90057aae61bb5fcddf5876052c385d45ca27d3705779b7f,29429,70,0,PASS
+LC-0489,Linear Regression,Physics-Guided Augmented,3,3,50,checkpoints/reliability_v1/LC-0489.json,2300c8ac0d178bc5ca132049300611a50bb28598ad903a91a74327f76dea7e91,29025,70,0,PASS
+LC-0490,Ridge Regression,Composition Only,3,3,50,checkpoints/reliability_v1/LC-0490.json,fc824ffe12fb7abe5f2cc86301fe35c2255bb8587f24dd503470ced98eaf7305,28317,70,0,PASS
+LC-0491,Ridge Regression,Composition and Heat Treatment,3,3,50,checkpoints/reliability_v1/LC-0491.json,244c7824284743046bce593c54cdf5cf10385887af3b6a46bdb1d11825b5bd1d,29352,70,0,PASS
+LC-0492,Ridge Regression,Physics-Guided Augmented,3,3,50,checkpoints/reliability_v1/LC-0492.json,3a5df69c52512b983f9630f239a1a8bc223c4a6a3b55fead74443caf7828f61c,28943,70,0,PASS
+LC-0493,Random Forest,Composition Only,3,3,50,checkpoints/reliability_v1/LC-0493.json,ef42a777d3d079b6a1a1d282c02c51d3adcbbab8991a6298ea27e2289cb4e8b8,28149,70,0,PASS
+LC-0494,Random Forest,Composition and Heat Treatment,3,3,50,checkpoints/reliability_v1/LC-0494.json,c5fb6c83171848b8f584039eb5f9c379e5f11102a7a45b08d69c723209ac4e3f,28266,70,0,PASS
+LC-0495,Random Forest,Physics-Guided Augmented,3,3,50,checkpoints/reliability_v1/LC-0495.json,8bc42dd7c5f1a64e1dacf1bc7632641921cec0438315843a4b84cefd4130cf75,27850,70,0,PASS
+LC-0496,XGBoost,Composition Only,3,3,50,checkpoints/reliability_v1/LC-0496.json,f1d48a2958fe222afd5f9f71c5ed8b2aac03b084f1eb9892f518c3c8429d9668,27661,70,0,PASS
+LC-0497,XGBoost,Composition and Heat Treatment,3,3,50,checkpoints/reliability_v1/LC-0497.json,efc72edec4f3fb182963d07b2e714bdeb2b0cb16d679873a0160a816fd45a55f,28472,70,0,PASS
+LC-0498,XGBoost,Physics-Guided Augmented,3,3,50,checkpoints/reliability_v1/LC-0498.json,747b22deb04f7ef882f8cb8e298ebb1f6d66292c3ad778d770b53d1ba833a0b4,28088,70,0,PASS
+LC-0499,SVR,Composition Only,3,3,50,checkpoints/reliability_v1/LC-0499.json,11b00082cafeacbe0c67d609710c01848735eeb9419cd2218b19c8921c0dca8b,27418,70,0,PASS
+LC-0500,SVR,Composition and Heat Treatment,3,3,50,checkpoints/reliability_v1/LC-0500.json,ea0efd22a8133df7f3435a023aacf7283e9df6687081b668580f2dd4d20c4d00,28429,70,0,PASS
+LC-0501,SVR,Physics-Guided Augmented,3,3,50,checkpoints/reliability_v1/LC-0501.json,e401a3903063fbd46f76eb7fa6a109680a2b1702af4afb85de7c9b81ae2a6f15,28011,70,0,PASS
+LC-0502,GPR,Composition Only,3,3,50,checkpoints/reliability_v1/LC-0502.json,ab9163db33dd46a8956d65bc9694fe6e8e4e4d187a60e1c9d03d7a957b454f3b,27415,70,0,PASS
+LC-0503,GPR,Composition and Heat Treatment,3,3,50,checkpoints/reliability_v1/LC-0503.json,c9f6cb461bcc1db0ac47ca0a8f41820b2390b1dc124e02a8d29033456e7fe877,28431,70,0,PASS
+LC-0504,GPR,Physics-Guided Augmented,3,3,50,checkpoints/reliability_v1/LC-0504.json,3546617ae5c3e03aae4a7ef8d37497fe4350e829dfc15b1bdbddacdb90f0e916,27984,70,0,PASS
+LC-0505,Linear Regression,Composition Only,3,3,75,checkpoints/reliability_v1/LC-0505.json,6ceb15f4c03c91d77b3fc1e8185a653374ecd3ec3d0f93a4845c4dd5a35eb06c,28453,70,0,PASS
+LC-0506,Linear Regression,Composition and Heat Treatment,3,3,75,checkpoints/reliability_v1/LC-0506.json,185318b67efdd02e869969b9040e667528f57c74aa890bc66dec55a25ccae6dc,29442,70,0,PASS
+LC-0507,Linear Regression,Physics-Guided Augmented,3,3,75,checkpoints/reliability_v1/LC-0507.json,a43a04e7b78bfeb5dcb246a89c767d0b3c1494763e5b41bf67c2c7b4e9ac684e,29017,70,0,PASS
+LC-0508,Ridge Regression,Composition Only,3,3,75,checkpoints/reliability_v1/LC-0508.json,67c14fca00d8e9aefa2f9d0987b7eb34e175919d077c93de54c498e6b7348d4e,28370,70,0,PASS
+LC-0509,Ridge Regression,Composition and Heat Treatment,3,3,75,checkpoints/reliability_v1/LC-0509.json,7fd3131c9b3b3b3cb7f7f44127816785b240a51aa67156a0d8a3ea6d62f6dc5b,29359,70,0,PASS
+LC-0510,Ridge Regression,Physics-Guided Augmented,3,3,75,checkpoints/reliability_v1/LC-0510.json,1cf1ac0e329b78bed5df83a94324f087eaf6220a7324b8969e452e1e69702226,28948,70,0,PASS
+LC-0511,Random Forest,Composition Only,3,3,75,checkpoints/reliability_v1/LC-0511.json,981ac7c3a12a91af76501ced58fe6062489c7364fa360b6ee06736658c8bf2a9,28097,70,0,PASS
+LC-0512,Random Forest,Composition and Heat Treatment,3,3,75,checkpoints/reliability_v1/LC-0512.json,b303899cc550f297e6fb8ae1ff1310d663cea8650e15346c922b0037fb685cef,28325,70,0,PASS
+LC-0513,Random Forest,Physics-Guided Augmented,3,3,75,checkpoints/reliability_v1/LC-0513.json,5b7c29babc188b849332063ff17b465660b01c55719d6300739628ecf4e4168c,27869,70,0,PASS
+LC-0514,XGBoost,Composition Only,3,3,75,checkpoints/reliability_v1/LC-0514.json,39f254f933856541fa143aa1861864558b53770c8a267a1cb9558eed978bd8b3,27640,70,0,PASS
+LC-0515,XGBoost,Composition and Heat Treatment,3,3,75,checkpoints/reliability_v1/LC-0515.json,09f37c60855f434b80f3d04e9c69bafea33f18efb0a0337dc0667fb548a823d7,28563,70,0,PASS
+LC-0516,XGBoost,Physics-Guided Augmented,3,3,75,checkpoints/reliability_v1/LC-0516.json,3d6f51bdb3e9eae2430197716a3b4648da3468830a4aa80e336db8aacd8834f1,28136,70,0,PASS
+LC-0517,SVR,Composition Only,3,3,75,checkpoints/reliability_v1/LC-0517.json,0b1ac0c059c62d2e62ebcb692b817c9caa86f513d5896901e45be5f5bb9090bf,27409,70,0,PASS
+LC-0518,SVR,Composition and Heat Treatment,3,3,75,checkpoints/reliability_v1/LC-0518.json,3c8f43765bb0fa77d23bfc6b979ab3be01328d526eccd6f907926b0f9b13cf65,28425,70,0,PASS
+LC-0519,SVR,Physics-Guided Augmented,3,3,75,checkpoints/reliability_v1/LC-0519.json,0897d6cf224fc0acce404cf53e4f3a755e6bd4311a85ad91afbb27fa94916b3c,28019,70,0,PASS
+LC-0520,GPR,Composition Only,3,3,75,checkpoints/reliability_v1/LC-0520.json,840701854840a8b06c1deeaac748f77c2d3c884e705772d020716b3282933e99,27435,70,0,PASS
+LC-0521,GPR,Composition and Heat Treatment,3,3,75,checkpoints/reliability_v1/LC-0521.json,6435549a44c5fe7d85f71d35aeddf0bf8704657afe76b9e7eb91394acbc1c423,28447,70,0,PASS
+LC-0522,GPR,Physics-Guided Augmented,3,3,75,checkpoints/reliability_v1/LC-0522.json,5d668f1e0766416e6a1e4c1e3beb447537e09af0e3b186e892c7e5ab6b384f56,27994,70,0,PASS
+LC-0541,Linear Regression,Composition Only,4,1,25,checkpoints/reliability_v1/LC-0541.json,2a135f3b632f519063d94088edf8fbc0a8b6e2a7872b1731fdbe1cf9f68aed71,30375,75,0,PASS
+LC-0542,Linear Regression,Composition and Heat Treatment,4,1,25,checkpoints/reliability_v1/LC-0542.json,3df0c502c55d688bd83c6b10c3b1ab445d3f2f26999b81a33f52fceaa5f3793a,31463,75,0,PASS
+LC-0543,Linear Regression,Physics-Guided Augmented,4,1,25,checkpoints/reliability_v1/LC-0543.json,f2ec36d990cd3f4ffec862e16aba2c1e4850c1110b1d461795611581cccd05ff,31007,75,0,PASS
+LC-0544,Ridge Regression,Composition Only,4,1,25,checkpoints/reliability_v1/LC-0544.json,7c6edd63c0f25955aea80aff6be2a19e5775fa560ff9bc459f2b6c2f9c827800,30308,75,0,PASS
+LC-0545,Ridge Regression,Composition and Heat Treatment,4,1,25,checkpoints/reliability_v1/LC-0545.json,5a93e5625db405924d85e095208b9f9583b353a0d005055fc9309ff0836beb10,31378,75,0,PASS
+LC-0546,Ridge Regression,Physics-Guided Augmented,4,1,25,checkpoints/reliability_v1/LC-0546.json,3c7f15f688030c2691653df01fff74b3a69c615e6cb26c7a0b8484516862df1a,30913,75,0,PASS
+LC-0547,Random Forest,Composition Only,4,1,25,checkpoints/reliability_v1/LC-0547.json,891eef8c5354763db1e93d5e3db5fcca3fa3f5759b9b56eabe49b0ec09a9e3b9,30023,75,0,PASS
+LC-0548,Random Forest,Composition and Heat Treatment,4,1,25,checkpoints/reliability_v1/LC-0548.json,8631a43971a336bd837c1341d7d6904536c9906dd20f9af9172ac78f90cd87d9,30132,75,0,PASS
+LC-0549,Random Forest,Physics-Guided Augmented,4,1,25,checkpoints/reliability_v1/LC-0549.json,20f85e6319ad37a25012b01021f0556b79412b94bea396e3eb73b8d25051d511,29789,75,0,PASS
+LC-0550,XGBoost,Composition Only,4,1,25,checkpoints/reliability_v1/LC-0550.json,00e5fd0f6ceb83bf06e4235608796d68b5bad06198cd6a903683cc3e81cd3a05,29366,75,0,PASS
+LC-0551,XGBoost,Composition and Heat Treatment,4,1,25,checkpoints/reliability_v1/LC-0551.json,c15d545c0259768b51637789ff57811389e861e1090f318570ad9a4d7786ba89,30471,75,0,PASS
+LC-0552,XGBoost,Physics-Guided Augmented,4,1,25,checkpoints/reliability_v1/LC-0552.json,40bd71f7afed31133546d379f141fe392e25981a7b796b56d09c2df7a587e819,29994,75,0,PASS
+LC-0553,SVR,Composition Only,4,1,25,checkpoints/reliability_v1/LC-0553.json,9dc845c36e2656a2119ed21c38afe9f3aaf33cef15df7e1fe1f1302447cda211,29257,75,0,PASS
+LC-0554,SVR,Composition and Heat Treatment,4,1,25,checkpoints/reliability_v1/LC-0554.json,3d04eb8812c0fd3ee5072c191b328603c674178e8a556fd059f802105f108512,30360,75,0,PASS
+LC-0555,SVR,Physics-Guided Augmented,4,1,25,checkpoints/reliability_v1/LC-0555.json,b228e65b935e9db80e870e3a1165b6958f68c4d80ab6685009fd3b4b57198130,29923,75,0,PASS
+LC-0556,GPR,Composition Only,4,1,25,checkpoints/reliability_v1/LC-0556.json,b3390277ac0fc45e83fe3f0ef1437c40b0e469542758716966375e7a56f5158e,29283,75,0,PASS
+LC-0557,GPR,Composition and Heat Treatment,4,1,25,checkpoints/reliability_v1/LC-0557.json,bf99b6120842a6ddfd0acc4ffc9d0b07b0b4faf7ae008ac6ac5caee03c37c545,30359,75,0,PASS
+LC-0558,GPR,Physics-Guided Augmented,4,1,25,checkpoints/reliability_v1/LC-0558.json,1168629b1505eee27056d2462f88897cc63cda5c570bc178078a69cc1b3ae2dc,29905,75,0,PASS
+LC-0559,Linear Regression,Composition Only,4,1,50,checkpoints/reliability_v1/LC-0559.json,8a3e9e4067c68344b87de25f9fb99dcbff4b9066adb0efd377b6eb38c4dafa00,30366,75,0,PASS
+LC-0560,Linear Regression,Composition and Heat Treatment,4,1,50,checkpoints/reliability_v1/LC-0560.json,67f940d645ded3372dfe3273611a27dd9a3b7ccb79e8ca7b82d2b8dc9ccbe4b4,31437,75,0,PASS
+LC-0561,Linear Regression,Physics-Guided Augmented,4,1,50,checkpoints/reliability_v1/LC-0561.json,f6ec070b18014871dc44d3d9bd3d295bb30fff1986120d0075a073e840690758,30974,75,0,PASS
+LC-0562,Ridge Regression,Composition Only,4,1,50,checkpoints/reliability_v1/LC-0562.json,9c5f744494bd51561b18ccfb088ed36038c07b305d2266cbc5bfc80157c25afd,30297,75,0,PASS
+LC-0563,Ridge Regression,Composition and Heat Treatment,4,1,50,checkpoints/reliability_v1/LC-0563.json,efaffe7508e0166acc53aef1e0a2f0f71510a266102657bf52b80294e36264cf,31343,75,0,PASS
+LC-0564,Ridge Regression,Physics-Guided Augmented,4,1,50,checkpoints/reliability_v1/LC-0564.json,c7483bda08afea5bc2bca8c039850f611abe203bdf2d2a53d46133f0490300d7,30907,75,0,PASS
+LC-0565,Random Forest,Composition Only,4,1,50,checkpoints/reliability_v1/LC-0565.json,ab04d4154fe6e75d672470210d08c8050121f9b45e8306ba0f219f3c7bdcccbd,29995,75,0,PASS
+LC-0566,Random Forest,Composition and Heat Treatment,4,1,50,checkpoints/reliability_v1/LC-0566.json,5cc72199a44f27c454c88b1ea1de623384bf6aed463181ca225389da7b92c023,30276,75,0,PASS
+LC-0567,Random Forest,Physics-Guided Augmented,4,1,50,checkpoints/reliability_v1/LC-0567.json,62d74b4aeddd9f1adbbb8ee375f9a72bcdc62510fb7026d53cf8593cec532e40,29749,75,0,PASS
+LC-0568,XGBoost,Composition Only,4,1,50,checkpoints/reliability_v1/LC-0568.json,6933a0d2ca2be92d07009415e286779fc1bdca1de23558e98cfec72f07c2bbcf,29348,75,0,PASS
+LC-0569,XGBoost,Composition and Heat Treatment,4,1,50,checkpoints/reliability_v1/LC-0569.json,13ca0253a6f08e94f3711091393317f85343cc4a028e138174299f57db938b6a,30471,75,0,PASS
+LC-0570,XGBoost,Physics-Guided Augmented,4,1,50,checkpoints/reliability_v1/LC-0570.json,852be57a01dd5958e2ac165ea0a84a90a5a4c0f0f4254c45d7d07b0476f169c6,29945,75,0,PASS
+LC-0571,SVR,Composition Only,4,1,50,checkpoints/reliability_v1/LC-0571.json,c1b3277f050cb54c3b16d9ab53f7d86ba5e2e3224c4375f49ad16d03cfb6601a,29291,75,0,PASS
+LC-0572,SVR,Composition and Heat Treatment,4,1,50,checkpoints/reliability_v1/LC-0572.json,5168b687aef3765c025422e55274609f307f1e6abb1b8d1f26e415b5040b75b7,30377,75,0,PASS
+LC-0573,SVR,Physics-Guided Augmented,4,1,50,checkpoints/reliability_v1/LC-0573.json,b815f64b199eed272bdbc28938a1494220da632e87080fafbb0107757e22dab0,29933,75,0,PASS
+LC-0574,GPR,Composition Only,4,1,50,checkpoints/reliability_v1/LC-0574.json,5e9e6f9efdada3f5cfca7073ef878d9ff88c8c9058f9df1c3e87d18d99317a58,29264,75,0,PASS
+LC-0575,GPR,Composition and Heat Treatment,4,1,50,checkpoints/reliability_v1/LC-0575.json,e7b0ce331507abd512be3e73489f692133651c8a704714bf2ff38f31ef974001,30363,75,0,PASS
+LC-0576,GPR,Physics-Guided Augmented,4,1,50,checkpoints/reliability_v1/LC-0576.json,66ce17fffb35c493550e7eb003b1b72f869b0944623c859c422a18c25225e023,29905,75,0,PASS
+LC-0577,Linear Regression,Composition Only,4,1,75,checkpoints/reliability_v1/LC-0577.json,1e67141b2806bbf6676f1e55b5d179b7985cfd0ed3e4715d909b8a885ba87287,30356,75,0,PASS
+LC-0578,Linear Regression,Composition and Heat Treatment,4,1,75,checkpoints/reliability_v1/LC-0578.json,974172c682d8e8dec297f310ac0184a4ff4d7a14c5928387a46d4a15b2e2a17f,31455,75,0,PASS
+LC-0579,Linear Regression,Physics-Guided Augmented,4,1,75,checkpoints/reliability_v1/LC-0579.json,9728cfc5e04b694e84fb6e4929cb62e07825d7016ffa1c43100f44d5f7b82605,30993,75,0,PASS
+LC-0580,Ridge Regression,Composition Only,4,1,75,checkpoints/reliability_v1/LC-0580.json,f18a72a781c53b5bd73d0ceff770cfec7bead80ab295438ac4dbc504975d5094,30296,75,0,PASS
+LC-0581,Ridge Regression,Composition and Heat Treatment,4,1,75,checkpoints/reliability_v1/LC-0581.json,fc89d9182e59c10afd50f49e0f4c1500e86246815e80ea06002338042a257a98,31374,75,0,PASS
+LC-0582,Ridge Regression,Physics-Guided Augmented,4,1,75,checkpoints/reliability_v1/LC-0582.json,b0370341b3949b1da37883dc26baa2f73c30c1dce4214e7bc326a8965fcbd2dc,30869,75,0,PASS
+LC-0583,Random Forest,Composition Only,4,1,75,checkpoints/reliability_v1/LC-0583.json,29b3224feed7cde39491ccb85d1712e93cc8c37f6ef94c3a893d2820f99de97a,30020,75,0,PASS
+LC-0584,Random Forest,Composition and Heat Treatment,4,1,75,checkpoints/reliability_v1/LC-0584.json,1e5b51183c51848221d226f2fba7655e0767bfbdb644e62df39879984821bc3c,30245,75,0,PASS
+LC-0585,Random Forest,Physics-Guided Augmented,4,1,75,checkpoints/reliability_v1/LC-0585.json,6f6742a94dc28e1b8e3a961310efad8df11d409bdd48503c467023381c3d14f5,29788,75,0,PASS
+LC-0586,XGBoost,Composition Only,4,1,75,checkpoints/reliability_v1/LC-0586.json,d8bc0ba7e543c49732ef79dce806f68cb5cf0751d614538c2702e0274ccdd199,29392,75,0,PASS
+LC-0587,XGBoost,Composition and Heat Treatment,4,1,75,checkpoints/reliability_v1/LC-0587.json,f17f15c2ceb3cedb4e8853e71e20cf9eada637bd64589831cea6b75257fbcdbd,30465,75,0,PASS
+LC-0588,XGBoost,Physics-Guided Augmented,4,1,75,checkpoints/reliability_v1/LC-0588.json,8c4bbdfd771f5154a7c57b4a82cda66fd333fb6eeb8117d08eaba2b1e2f25554,30045,75,0,PASS
+LC-0589,SVR,Composition Only,4,1,75,checkpoints/reliability_v1/LC-0589.json,ec531f375bdd2895d6393181bc86c83b283a254af273b66c3742873d57ddabb8,29303,75,0,PASS
+LC-0590,SVR,Composition and Heat Treatment,4,1,75,checkpoints/reliability_v1/LC-0590.json,8ba9a42245a5836c0f6c8d0365de4b87e1e2070ebe48309a7aaa4bf4154125c8,30389,75,0,PASS
+LC-0591,SVR,Physics-Guided Augmented,4,1,75,checkpoints/reliability_v1/LC-0591.json,2759e42391f400e15d8e3abceb7f2a9a46792abc70453a137d030ec0e85598e1,29933,75,0,PASS
+LC-0592,GPR,Composition Only,4,1,75,checkpoints/reliability_v1/LC-0592.json,f17617682028d32f1d1f341c7c717c47d5cb94bba10e5dc4030afb6a0364fb7c,29284,75,0,PASS
+LC-0593,GPR,Composition and Heat Treatment,4,1,75,checkpoints/reliability_v1/LC-0593.json,6fd62db95656fcad3458ad0d5ba5e5dfe3efb5a373929b1af4f6688898efe920,30350,75,0,PASS
+LC-0594,GPR,Physics-Guided Augmented,4,1,75,checkpoints/reliability_v1/LC-0594.json,5b37e8d6a170af690cc5cf8d0677d912a3d2dea7effad769f133fbdf3b81b1fc,29909,75,0,PASS
+LC-0595,Linear Regression,Composition Only,4,2,25,checkpoints/reliability_v1/LC-0595.json,cef294dc792e683092efd42ff86e8020b9b4198419ccb98303b3af7d15b1dc78,30350,75,0,PASS
+LC-0596,Linear Regression,Composition and Heat Treatment,4,2,25,checkpoints/reliability_v1/LC-0596.json,ec2e1f180a6b6cfed5eb4c85d558843eeb138217401b7af0f01adfe04cc38228,31464,75,0,PASS
+LC-0597,Linear Regression,Physics-Guided Augmented,4,2,25,checkpoints/reliability_v1/LC-0597.json,ef9b14b5b6cb997b726ff116389d5f1a7e42586fe7540c80c8b1b4a60384a64f,30993,75,0,PASS
+LC-0598,Ridge Regression,Composition Only,4,2,25,checkpoints/reliability_v1/LC-0598.json,905392d2fe2c4f2c59f745986cb63dc520db3238fc2702433acdf3acc777d41c,30282,75,0,PASS
+LC-0599,Ridge Regression,Composition and Heat Treatment,4,2,25,checkpoints/reliability_v1/LC-0599.json,be50c44b6a9336c950950ace05b58eab2e3a2c9438a8f27571ce78717a7654f5,31358,75,0,PASS
+LC-0600,Ridge Regression,Physics-Guided Augmented,4,2,25,checkpoints/reliability_v1/LC-0600.json,5c60d1925ed3784377d8af23bafce4354ffba45eec408f0b2b050d61e5e1098f,30906,75,0,PASS
+LC-0601,Random Forest,Composition Only,4,2,25,checkpoints/reliability_v1/LC-0601.json,30753cf65bd11114f1c2bd5d44ebe064b552e8f09bba8b4b7494249b6d44b075,30037,75,0,PASS
+LC-0602,Random Forest,Composition and Heat Treatment,4,2,25,checkpoints/reliability_v1/LC-0602.json,84f3765cac03dae51b6ac23efc833b68751d8932508938a645a4b90a4decd7a7,30296,75,0,PASS
+LC-0603,Random Forest,Physics-Guided Augmented,4,2,25,checkpoints/reliability_v1/LC-0603.json,e4b8f4a6e7c634ee1ac09e150fd4c69475cde2bba399ff8ce01e35146584de14,29726,75,0,PASS
+LC-0604,XGBoost,Composition Only,4,2,25,checkpoints/reliability_v1/LC-0604.json,445a218e67d5d30316b7e5ca3b15bb3682389757b3ebdaa12f8a2fedd20458a8,29396,75,0,PASS
+LC-0605,XGBoost,Composition and Heat Treatment,4,2,25,checkpoints/reliability_v1/LC-0605.json,3dc0123efe390e2f566a86bbc285f6b104735d35838fe88eef4000cfd59e566f,30476,75,0,PASS
+LC-0606,XGBoost,Physics-Guided Augmented,4,2,25,checkpoints/reliability_v1/LC-0606.json,56403ec1bbb4aa1aee91e26dae75d036815f0eb63a5722880cdaa486f616df7e,30004,75,0,PASS
+LC-0607,SVR,Composition Only,4,2,25,checkpoints/reliability_v1/LC-0607.json,52b4f3fb5d6e1f4ab6a58186f7da242c581d420e18985209e26627362dddce21,29314,75,0,PASS
+LC-0608,SVR,Composition and Heat Treatment,4,2,25,checkpoints/reliability_v1/LC-0608.json,77ea22992bda12b555e07e0a81e7b9f7162e22f73253eb9256149e7d090bcfee,30351,75,0,PASS
+LC-0609,SVR,Physics-Guided Augmented,4,2,25,checkpoints/reliability_v1/LC-0609.json,5dd26de9bec0d77fb8dc7714cd41666ddc2a97617a677e254cfdce8ae03a3e19,29909,75,0,PASS
+LC-0610,GPR,Composition Only,4,2,25,checkpoints/reliability_v1/LC-0610.json,d8548b4e8d3f1dee04a9ad29ac16094ef5c54743e6803eff6d98b34390441b77,29274,75,0,PASS
+LC-0611,GPR,Composition and Heat Treatment,4,2,25,checkpoints/reliability_v1/LC-0611.json,c426e0212e02e2e070fcbae7699d619652b7ddf0fdd3c521cd7904f029bd31c7,30345,75,0,PASS
+LC-0612,GPR,Physics-Guided Augmented,4,2,25,checkpoints/reliability_v1/LC-0612.json,0002e9adbe9b92663807207aefb9cdd84324b214f904dd0705e2a207fb051a21,29879,75,0,PASS
+LC-0613,Linear Regression,Composition Only,4,2,50,checkpoints/reliability_v1/LC-0613.json,1d62de759b3cb9e00d5aa80fd5e551fef9335ba8a5712c4d5b66e8a8132af659,30382,75,0,PASS
+LC-0614,Linear Regression,Composition and Heat Treatment,4,2,50,checkpoints/reliability_v1/LC-0614.json,a0fbb0ab1b6070c8e9ea0d7166515692d60e3d88e8503fad87d6e3ee4ef4cb79,31434,75,0,PASS
+LC-0615,Linear Regression,Physics-Guided Augmented,4,2,50,checkpoints/reliability_v1/LC-0615.json,39ec0ac0da1ebf3de6193f2d1131ac99e458ca30db65621cdba5e8d259a6ac01,30988,75,0,PASS
+LC-0616,Ridge Regression,Composition Only,4,2,50,checkpoints/reliability_v1/LC-0616.json,736f3ac115085f16304b6c84159c2905a159cb43bfc92435366d3f93dca596a2,30317,75,0,PASS
+LC-0617,Ridge Regression,Composition and Heat Treatment,4,2,50,checkpoints/reliability_v1/LC-0617.json,fcdbbc7e11fdd39ffa7ce52a5542e10cc83bcfef72b952adc99bef661e1cb3ec,31368,75,0,PASS
+LC-0618,Ridge Regression,Physics-Guided Augmented,4,2,50,checkpoints/reliability_v1/LC-0618.json,32aac5d541d9e44710f31e1b4cdccff388cc4a4b4022cd0ea60fe10d493f2f33,30909,75,0,PASS
+LC-0619,Random Forest,Composition Only,4,2,50,checkpoints/reliability_v1/LC-0619.json,eecbc558f1d6f4e6f8b61e46065778626ce16188c37542b96eb81bdb852fece3,30036,75,0,PASS
+LC-0620,Random Forest,Composition and Heat Treatment,4,2,50,checkpoints/reliability_v1/LC-0620.json,edcef3dba5ad47b3d10aa501e8c35ff16aa889fe6587dedf47dbdff01d92dd92,30120,75,0,PASS
+LC-0621,Random Forest,Physics-Guided Augmented,4,2,50,checkpoints/reliability_v1/LC-0621.json,f2ce6681b5fd5fd73cf41f1e67337dd34f984d61efba37f12ae8e82dc99919cf,29745,75,0,PASS
+LC-0622,XGBoost,Composition Only,4,2,50,checkpoints/reliability_v1/LC-0622.json,2d9ad2ffa749a02bfa694a25262bd29f4890ff0af43ad92d733ceb666209431f,29383,75,0,PASS
+LC-0623,XGBoost,Composition and Heat Treatment,4,2,50,checkpoints/reliability_v1/LC-0623.json,5a4d4dd7b44c9c50f49bbc5e94fc86d1930602b9785dbba61a2a98ab1bcc2d95,30421,75,0,PASS
+LC-0624,XGBoost,Physics-Guided Augmented,4,2,50,checkpoints/reliability_v1/LC-0624.json,7f5e13db8af03f9a223d230202a9831660b24ea4f448cf4489be864668afab04,29923,75,0,PASS
+LC-0625,SVR,Composition Only,4,2,50,checkpoints/reliability_v1/LC-0625.json,93850c658a062a2811bf498a11bd3eac3a35f7bd5d2950ef0277ff8b80db3876,29296,75,0,PASS
+LC-0626,SVR,Composition and Heat Treatment,4,2,50,checkpoints/reliability_v1/LC-0626.json,c51dec32c0230ad124bd2d5727e26723beaa9ab985afb76d35e400465c691db4,30363,75,0,PASS
+LC-0627,SVR,Physics-Guided Augmented,4,2,50,checkpoints/reliability_v1/LC-0627.json,af052b481ea5014ffe1795eca9e7ed2fdf2939433381843c699ef7b3562bbdc2,29906,75,0,PASS
+LC-0628,GPR,Composition Only,4,2,50,checkpoints/reliability_v1/LC-0628.json,cd0b7f6590168437a14652d188726f1939d97870b93b3292f0dc89760bbb2a6d,29307,75,0,PASS
+LC-0629,GPR,Composition and Heat Treatment,4,2,50,checkpoints/reliability_v1/LC-0629.json,8d5b1e4c7ddeb5d16890a8b8968510945288c0da865dbd86377734811d48584c,30355,75,0,PASS
+LC-0630,GPR,Physics-Guided Augmented,4,2,50,checkpoints/reliability_v1/LC-0630.json,ae3681dcc18e524653b3c87579dc6d03dd5da53cfe95eccd81a1da75f9a8520b,29911,75,0,PASS
+LC-0631,Linear Regression,Composition Only,4,2,75,checkpoints/reliability_v1/LC-0631.json,fdbbd0d20e6a5dc30306154e35902ef7fa3dfd124b6c304ecf4ed1c33d63dee6,30352,75,0,PASS
+LC-0632,Linear Regression,Composition and Heat Treatment,4,2,75,checkpoints/reliability_v1/LC-0632.json,0caab3d29583ad9ff88c91ec26a1cfdf5a73498ab340526618f3a4b00561eac1,31432,75,0,PASS
+LC-0633,Linear Regression,Physics-Guided Augmented,4,2,75,checkpoints/reliability_v1/LC-0633.json,66557e90d65c930ff604e2a198ebb55d994a766d73fd809511864796917f47e5,30964,75,0,PASS
+LC-0634,Ridge Regression,Composition Only,4,2,75,checkpoints/reliability_v1/LC-0634.json,692c4bb14482f2841fd32504c9ea6e6e63b25667ca118ca1b0c5f72a14c8356b,30286,75,0,PASS
+LC-0635,Ridge Regression,Composition and Heat Treatment,4,2,75,checkpoints/reliability_v1/LC-0635.json,ba84a6ac397f87ced0ccf1b08f5e2ea3742c64d85292806ed1a47f6ec2a436b0,31366,75,0,PASS
+LC-0636,Ridge Regression,Physics-Guided Augmented,4,2,75,checkpoints/reliability_v1/LC-0636.json,a47e6bb43d132f41ce7c3fad13751f5440a6966ad6ee22d2e597c7925307b21e,30919,75,0,PASS
+LC-0637,Random Forest,Composition Only,4,2,75,checkpoints/reliability_v1/LC-0637.json,cd04f31e446eb4270244b039890fdc14b0c9018bc3f8012925369c9a3e600690,30020,75,0,PASS
+LC-0638,Random Forest,Composition and Heat Treatment,4,2,75,checkpoints/reliability_v1/LC-0638.json,3f914636b2ba8e2a192d4b460f08c39f187ad21c8a582f1a7b52912e28f13d6f,30252,75,0,PASS
+LC-0639,Random Forest,Physics-Guided Augmented,4,2,75,checkpoints/reliability_v1/LC-0639.json,62a5055965e3d9f0bd261b140584a4d5050687848baf3cda8e7ebce6b9edc695,29810,75,0,PASS
+LC-0640,XGBoost,Composition Only,4,2,75,checkpoints/reliability_v1/LC-0640.json,bba8c2711d9cefb9c3c610726b11f75d681f188cb2faba64695491d10b722b2b,29267,75,0,PASS
+LC-0641,XGBoost,Composition and Heat Treatment,4,2,75,checkpoints/reliability_v1/LC-0641.json,07e71517cc56127c46f3f53e2487c3a1e74e8df247be6b50536f1c7169ea9112,30489,75,0,PASS
+LC-0642,XGBoost,Physics-Guided Augmented,4,2,75,checkpoints/reliability_v1/LC-0642.json,4e9efc852e71e067274d4f8299730a38d8630c14eca0554a0d48b6bfb01bd86a,30031,75,0,PASS
+LC-0643,SVR,Composition Only,4,2,75,checkpoints/reliability_v1/LC-0643.json,ef6640e0fc6a03ac93608b01cc5eecf87d057eba1656a14ac2b3e77adcbc6658,29279,75,0,PASS
+LC-0644,SVR,Composition and Heat Treatment,4,2,75,checkpoints/reliability_v1/LC-0644.json,806242286d21fe75857f04f687d9faad90598a8f2f9c934160249db32c5bdca4,30383,75,0,PASS
+LC-0645,SVR,Physics-Guided Augmented,4,2,75,checkpoints/reliability_v1/LC-0645.json,26123cc414c46d7921a422278c90839412f3e2612dafc511e7693a98f21ec02e,29928,75,0,PASS
+LC-0646,GPR,Composition Only,4,2,75,checkpoints/reliability_v1/LC-0646.json,6a0146c9b8f4f8944b4b51cb41d8b08f6a2c117e5a486c75fc5e2a2108719c5f,29284,75,0,PASS
+LC-0647,GPR,Composition and Heat Treatment,4,2,75,checkpoints/reliability_v1/LC-0647.json,54a3b5010f998869befa237c4094f5ebaf262cf9f584e52d05613e7fac140ccf,30371,75,0,PASS
+LC-0648,GPR,Physics-Guided Augmented,4,2,75,checkpoints/reliability_v1/LC-0648.json,2b5bf7de8f3e6ac8180ac04061de441c948c03cfdcf12dd4482ad3b529c08143,29892,75,0,PASS
+LC-0649,Linear Regression,Composition Only,4,3,25,checkpoints/reliability_v1/LC-0649.json,adafe6c5178d6a4f7f882fd0736a19b4458f9758a3caf020b5c68e373a318064,30356,75,0,PASS
+LC-0650,Linear Regression,Composition and Heat Treatment,4,3,25,checkpoints/reliability_v1/LC-0650.json,a695232f72725d7da3ec7a484adbba43e7e3cd75a12331cf872ff26146798125,31421,75,0,PASS
+LC-0651,Linear Regression,Physics-Guided Augmented,4,3,25,checkpoints/reliability_v1/LC-0651.json,15e2196372764d2b2b7827d506602dab190a6de467d1aae266873bc872ac2026,30975,75,0,PASS
+LC-0652,Ridge Regression,Composition Only,4,3,25,checkpoints/reliability_v1/LC-0652.json,7e674bf5f900bd870bac59008dc902f44f15fc297bb9ed44488d3058989f2dbe,30281,75,0,PASS
+LC-0653,Ridge Regression,Composition and Heat Treatment,4,3,25,checkpoints/reliability_v1/LC-0653.json,43f42ec13ce7320768b291a29e71d8f01e7127cfb90934244fd337135338ae26,31345,75,0,PASS
+LC-0654,Ridge Regression,Physics-Guided Augmented,4,3,25,checkpoints/reliability_v1/LC-0654.json,53aa14d31b977a000ba7743eb04ca0e603289f28fd54e9f47b19deebd19e986a,30894,75,0,PASS
+LC-0655,Random Forest,Composition Only,4,3,25,checkpoints/reliability_v1/LC-0655.json,97b21465f6fa2cbda71a8963345fada6dffd2432879870d30f783f7c610282f7,30053,75,0,PASS
+LC-0656,Random Forest,Composition and Heat Treatment,4,3,25,checkpoints/reliability_v1/LC-0656.json,212ac173f604e40ea132bb2fdd790629d58e16556b05cb972c620042291509a8,30199,75,0,PASS
+LC-0657,Random Forest,Physics-Guided Augmented,4,3,25,checkpoints/reliability_v1/LC-0657.json,08bbcd834e2c7e3f6c3075fd12049c97769e67e22717c94bc010fa9f7eacbd5c,29633,75,0,PASS
+LC-0658,XGBoost,Composition Only,4,3,25,checkpoints/reliability_v1/LC-0658.json,b9b2238aba0ee012ab0ef92116e63cf7bd22f64d859ac04e69d6a3ff6bf2f889,29491,75,0,PASS
+LC-0659,XGBoost,Composition and Heat Treatment,4,3,25,checkpoints/reliability_v1/LC-0659.json,74bb48765aa22ea56fe3f39d010eeb15ccc6b14e94091fa2361df465e7603094,30568,75,0,PASS
+LC-0660,XGBoost,Physics-Guided Augmented,4,3,25,checkpoints/reliability_v1/LC-0660.json,429f4e7bc52ba7ddd369c425b6d5a311bf84dfa39c719d61d279033445fc05a7,30036,75,0,PASS
+LC-0661,SVR,Composition Only,4,3,25,checkpoints/reliability_v1/LC-0661.json,8d1d1a125de00cce76636c585c96b442ac018852980c135c271269d2b6ed477e,29269,75,0,PASS
+LC-0662,SVR,Composition and Heat Treatment,4,3,25,checkpoints/reliability_v1/LC-0662.json,a0ffd7b15ed2079ecb15a03d8c4633bfb60e1b4323c7e732b60102b586581585,30340,75,0,PASS
+LC-0663,SVR,Physics-Guided Augmented,4,3,25,checkpoints/reliability_v1/LC-0663.json,961fbc56df4eeb48b6a7d722db394674e75b37fdad9938bcab7d4d7e3518a8ef,29899,75,0,PASS
+LC-0664,GPR,Composition Only,4,3,25,checkpoints/reliability_v1/LC-0664.json,1e5dff1eec99dfb8ee629a778059a45f3632d5ca034f579a162353ff2fbd53f1,29240,75,0,PASS
+LC-0665,GPR,Composition and Heat Treatment,4,3,25,checkpoints/reliability_v1/LC-0665.json,cc4ad9a2eb9ea72f7701ce3a1cb2992999f58a9bafb3dbbc2bddd40654212b7b,30350,75,0,PASS
+LC-0666,GPR,Physics-Guided Augmented,4,3,25,checkpoints/reliability_v1/LC-0666.json,fa8a442b9bbc0d39f00550a2e7aa9e364bfe7d91dd0e8575efcd9e0b1051ac98,29891,75,0,PASS
+LC-0667,Linear Regression,Composition Only,4,3,50,checkpoints/reliability_v1/LC-0667.json,aac64aacd383ac27b889b1295f4b33bda06f4ac1be65408a13127a2557b4cb54,30382,75,0,PASS
+LC-0668,Linear Regression,Composition and Heat Treatment,4,3,50,checkpoints/reliability_v1/LC-0668.json,ca0dddb0b0417fdf3326658737dc9b80adbe743d8c979a57bf9b1527c5687eef,31460,75,0,PASS
+LC-0669,Linear Regression,Physics-Guided Augmented,4,3,50,checkpoints/reliability_v1/LC-0669.json,3579663dcc332bb576f2110e8ff7fc13e7d3ff5a2e0b263ba4c3133c8863dcb3,31004,75,0,PASS
+LC-0670,Ridge Regression,Composition Only,4,3,50,checkpoints/reliability_v1/LC-0670.json,51802b602f2c3febfaf0429f69fb306852d7721e7aeca88444da645abbcf96c3,30276,75,0,PASS
+LC-0671,Ridge Regression,Composition and Heat Treatment,4,3,50,checkpoints/reliability_v1/LC-0671.json,8b751b304b48273428b6d3de34cb69140c3f5d14ac8f175e48c793d542812e57,31389,75,0,PASS
+LC-0672,Ridge Regression,Physics-Guided Augmented,4,3,50,checkpoints/reliability_v1/LC-0672.json,93ef652d5ff9d3882c7f4d44a02c68cc5e2ee3c48d5d8b1213212b4005fbaf8e,30914,75,0,PASS
+LC-0673,Random Forest,Composition Only,4,3,50,checkpoints/reliability_v1/LC-0673.json,fd7330812e98d0e7c14464f2834d435e19da8922d24ee463c5e5155a16d3655c,30035,75,0,PASS
+LC-0674,Random Forest,Composition and Heat Treatment,4,3,50,checkpoints/reliability_v1/LC-0674.json,1b129f66acad9315f1013d08501c1cfee30684e796d00429ffd8417bcec9f63b,30200,75,0,PASS
+LC-0675,Random Forest,Physics-Guided Augmented,4,3,50,checkpoints/reliability_v1/LC-0675.json,0c448a0e779ecafc42513e7bda365adaa63c1280c729d1b0dcc4d1c8d93cc9b7,29770,75,0,PASS
+LC-0676,XGBoost,Composition Only,4,3,50,checkpoints/reliability_v1/LC-0676.json,bd421ae50339dac4142d4e8669fdfaa47907d46cd65a039c40937e4e789ce3e6,29426,75,0,PASS
+LC-0677,XGBoost,Composition and Heat Treatment,4,3,50,checkpoints/reliability_v1/LC-0677.json,015bcc112d13761b3cd043ed08add05cc5427a2d941ec172d09b09ad995b72f0,30450,75,0,PASS
+LC-0678,XGBoost,Physics-Guided Augmented,4,3,50,checkpoints/reliability_v1/LC-0678.json,9234b7e5c964d8fb8071512d89429a4b2c6f947687a2c8adb8015f2ac4c9327c,30011,75,0,PASS
+LC-0679,SVR,Composition Only,4,3,50,checkpoints/reliability_v1/LC-0679.json,346ed338ff37e333a424e72267b15c39cb66181f37ac4204d6630e1b40519e19,29287,75,0,PASS
+LC-0680,SVR,Composition and Heat Treatment,4,3,50,checkpoints/reliability_v1/LC-0680.json,7b093a06bcd83f2bdded26b72b438ba00481721b5f9ffff5b8fb4099a3157af6,30355,75,0,PASS
+LC-0681,SVR,Physics-Guided Augmented,4,3,50,checkpoints/reliability_v1/LC-0681.json,5e201a697dcb75b2867911f639ffa9486d4653b88e037d36ec0971a5ab698747,29914,75,0,PASS
+LC-0682,GPR,Composition Only,4,3,50,checkpoints/reliability_v1/LC-0682.json,b5f1a2449f73a20b150ad72771c4af449cc3f34a9a3bf710eb6d14d3c008d2b2,29279,75,0,PASS
+LC-0683,GPR,Composition and Heat Treatment,4,3,50,checkpoints/reliability_v1/LC-0683.json,3937fff788ef46b424061cd0ccecd4cf77003a39f8a5161964e808c4e1042364,30364,75,0,PASS
+LC-0684,GPR,Physics-Guided Augmented,4,3,50,checkpoints/reliability_v1/LC-0684.json,cb528324a8b98b0e32aa493025e0bef1ccdff3824d21bea1135028058aac921d,29900,75,0,PASS
+LC-0685,Linear Regression,Composition Only,4,3,75,checkpoints/reliability_v1/LC-0685.json,937b3ed45551892a6d59c58236b3ff2fae826b341c4a494ad0d1648ad2b79b43,30366,75,0,PASS
+LC-0686,Linear Regression,Composition and Heat Treatment,4,3,75,checkpoints/reliability_v1/LC-0686.json,d31ab5bddeea820fb986366c789b89eb88a382116166b4b8d465461a8c8491d8,31425,75,0,PASS
+LC-0687,Linear Regression,Physics-Guided Augmented,4,3,75,checkpoints/reliability_v1/LC-0687.json,f4821b5dbca362911c24e4ea7ea0da15121895947fd01c980bac0edebe4d8090,30973,75,0,PASS
+LC-0688,Ridge Regression,Composition Only,4,3,75,checkpoints/reliability_v1/LC-0688.json,5ae3197e7b39978db7832386a29c52b68ef1ee131ba39d95d553cd19b459a0f3,30275,75,0,PASS
+LC-0689,Ridge Regression,Composition and Heat Treatment,4,3,75,checkpoints/reliability_v1/LC-0689.json,aef3e626cd46daedc0e5925f6c9222f75c396b3c346a51d44b7580fae6143b33,31370,75,0,PASS
+LC-0690,Ridge Regression,Physics-Guided Augmented,4,3,75,checkpoints/reliability_v1/LC-0690.json,5762ecf985651432b38cad1bcdacadcc9c0cf3b42c9480088521f11e78a85aa0,30918,75,0,PASS
+LC-0691,Random Forest,Composition Only,4,3,75,checkpoints/reliability_v1/LC-0691.json,1d3eafd7494ea3c01e59d87ef0cfed17c921161a37623606f68ba2a70b49d62c,30047,75,0,PASS
+LC-0692,Random Forest,Composition and Heat Treatment,4,3,75,checkpoints/reliability_v1/LC-0692.json,fd47f30e9cb4eb556e8038c634eec310dddeb8b0b87aaa289fc0690bff1df24f,30199,75,0,PASS
+LC-0693,Random Forest,Physics-Guided Augmented,4,3,75,checkpoints/reliability_v1/LC-0693.json,d99377e8c7c24572b478c254656a3dc1c2ef8468dcf5eb7bfc49716787b390e0,29737,75,0,PASS
+LC-0694,XGBoost,Composition Only,4,3,75,checkpoints/reliability_v1/LC-0694.json,47739367670f9373bec038bab213cb740a3f013abde13b490690ec6dd1757db9,29379,75,0,PASS
+LC-0695,XGBoost,Composition and Heat Treatment,4,3,75,checkpoints/reliability_v1/LC-0695.json,2c4d508fd1b125f631d8fb0eb8451cd8d19eaa79a469d8ba58718ff4f0efa2fc,30512,75,0,PASS
+LC-0696,XGBoost,Physics-Guided Augmented,4,3,75,checkpoints/reliability_v1/LC-0696.json,6d14f92d10f523a8ec937d444ae3e9a39c36fc50dbdb65ba87041ede53f32a11,30012,75,0,PASS
+LC-0697,SVR,Composition Only,4,3,75,checkpoints/reliability_v1/LC-0697.json,0df5c80588b80811e2c63a089d30618ee00e9fe8b79a6bce1614eccddb1cf92c,29290,75,0,PASS
+LC-0698,SVR,Composition and Heat Treatment,4,3,75,checkpoints/reliability_v1/LC-0698.json,6a23c6027f8fd565c1c76c45d8fbd8c274ec998ff7e6da018e16e36846336eda,30375,75,0,PASS
+LC-0699,SVR,Physics-Guided Augmented,4,3,75,checkpoints/reliability_v1/LC-0699.json,ab1b159ec75c0387398cd32ae1a023e56e2740792c3e6c4e014bfe52ca424845,29947,75,0,PASS
+LC-0700,GPR,Composition Only,4,3,75,checkpoints/reliability_v1/LC-0700.json,f0269c1784dc9fe1266657dd2402c61de2a88640b63cfc71f3532254d6423960,29276,75,0,PASS
+LC-0701,GPR,Composition and Heat Treatment,4,3,75,checkpoints/reliability_v1/LC-0701.json,452b172847b387b57d9d29b2315e995a9864e8f2f580187f90f3c3b990d8c96f,30374,75,0,PASS
+LC-0702,GPR,Physics-Guided Augmented,4,3,75,checkpoints/reliability_v1/LC-0702.json,e0b3d5a9b7597e2d5fcbf1db03061718f4b775ad01277668a346a85612cf718e,29924,75,0,PASS
+LC-0721,Linear Regression,Composition Only,5,1,25,checkpoints/reliability_v1/LC-0721.json,a3eec76c19885d09336116add58a1b803703c401d9edba3d3fcb9ee2b7d39ce5,26902,66,0,PASS
+LC-0722,Linear Regression,Composition and Heat Treatment,5,1,25,checkpoints/reliability_v1/LC-0722.json,81a6dafb1a9c6cb4a6b71cb67d19b0860d3fc215d1289dd5d19cd4c053ac4c09,27828,66,0,PASS
+LC-0723,Linear Regression,Physics-Guided Augmented,5,1,25,checkpoints/reliability_v1/LC-0723.json,6c1de582a2bee32cbef65662635a60fba5a221c4f5ed93872929949a944234d3,27424,66,0,PASS
+LC-0724,Ridge Regression,Composition Only,5,1,25,checkpoints/reliability_v1/LC-0724.json,69308fda5ea4dd2d7d5a23a309efe015eaaaa4ce2c57094b17832735e1b8eed1,26828,66,0,PASS
+LC-0725,Ridge Regression,Composition and Heat Treatment,5,1,25,checkpoints/reliability_v1/LC-0725.json,a254e8776f07263a54ec72a18fa06740b3ed211001729d051d1ef01a13af09ee,27792,66,0,PASS
+LC-0726,Ridge Regression,Physics-Guided Augmented,5,1,25,checkpoints/reliability_v1/LC-0726.json,8512c0af150b8b7df67d9ea878c21ec75f6ee389265c3e93344260779886e002,27363,66,0,PASS
+LC-0727,Random Forest,Composition Only,5,1,25,checkpoints/reliability_v1/LC-0727.json,173af39de3994fad0cd03e35b48ed799874b639f018516615769257cac1c385d,26583,66,0,PASS
+LC-0728,Random Forest,Composition and Heat Treatment,5,1,25,checkpoints/reliability_v1/LC-0728.json,991e9da5ae639099be80420456ff93f759412c438f73b1b26caa23810bab1226,26747,66,0,PASS
+LC-0729,Random Forest,Physics-Guided Augmented,5,1,25,checkpoints/reliability_v1/LC-0729.json,b8954d68669d586ef4a53cf8f8ed9bbf1b9d80d72f486337c88009e5cc55a25c,26408,66,0,PASS
+LC-0730,XGBoost,Composition Only,5,1,25,checkpoints/reliability_v1/LC-0730.json,4919cd8e026beca8ff79ee63f17cb9eac25ee431684ce4a84e1f9ba0916e5693,26047,66,0,PASS
+LC-0731,XGBoost,Composition and Heat Treatment,5,1,25,checkpoints/reliability_v1/LC-0731.json,31de661b29848da944bb0b649dd3384e4c06cd15bf1a80e549b8541f1cc37cd9,26893,66,0,PASS
+LC-0732,XGBoost,Physics-Guided Augmented,5,1,25,checkpoints/reliability_v1/LC-0732.json,6922d869cd906065d01b25b611e333ee967f94838e6072d9bd8ed9c668a9ee1b,26537,66,0,PASS
+LC-0733,SVR,Composition Only,5,1,25,checkpoints/reliability_v1/LC-0733.json,e7afafbcac81a624c65c22d24cda6ab27274589c75b7167416261393cf5e5e81,25933,66,0,PASS
+LC-0734,SVR,Composition and Heat Treatment,5,1,25,checkpoints/reliability_v1/LC-0734.json,1851b120b0e6c79e410199fc45901c0de42c8ddb0e5fa04eb55fae88bbb47038,26875,66,0,PASS
+LC-0735,SVR,Physics-Guided Augmented,5,1,25,checkpoints/reliability_v1/LC-0735.json,68e4e80eae8339a7ae269c1b1d41be0d2127e416f916b7154e93afeffe60879c,26473,66,0,PASS
+LC-0736,GPR,Composition Only,5,1,25,checkpoints/reliability_v1/LC-0736.json,21023324bdc328e7bbf54c75f85f746c649da82c6ab6b6363b4fadd6e36bb295,25939,66,0,PASS
+LC-0737,GPR,Composition and Heat Treatment,5,1,25,checkpoints/reliability_v1/LC-0737.json,75f3d055531afc0822f1cb168254efe73eb723a52501ce18a55ee732f3f89d90,26893,66,0,PASS
+LC-0738,GPR,Physics-Guided Augmented,5,1,25,checkpoints/reliability_v1/LC-0738.json,258fd7ec8fabc5528ec858370f096964feca2bbaa943d7347ca1ea210f8b95ac,26466,66,0,PASS
+LC-0739,Linear Regression,Composition Only,5,1,50,checkpoints/reliability_v1/LC-0739.json,6797e1aa8a5a0a598f532b365e62924e796c19e06ef52977a51e2e20eb61a46b,26874,66,0,PASS
+LC-0740,Linear Regression,Composition and Heat Treatment,5,1,50,checkpoints/reliability_v1/LC-0740.json,058bcd6d1576d22866a20f16009af0679412ef20776c9e3a97a0ed2dce9cfcfc,27821,66,0,PASS
+LC-0741,Linear Regression,Physics-Guided Augmented,5,1,50,checkpoints/reliability_v1/LC-0741.json,b21480cd503129f5365ae505df615bd30a2ff8f9c24678b5bdd5a145b0f19027,27404,66,0,PASS
+LC-0742,Ridge Regression,Composition Only,5,1,50,checkpoints/reliability_v1/LC-0742.json,175efd099a9a54d949e81819fb7f5239afb31f587210844b2232912ed9b1cb99,26802,66,0,PASS
+LC-0743,Ridge Regression,Composition and Heat Treatment,5,1,50,checkpoints/reliability_v1/LC-0743.json,8020c677021bd791ccdf7e0dea2a17e35a02962dbfaa8c5491492f3728d0b820,27757,66,0,PASS
+LC-0744,Ridge Regression,Physics-Guided Augmented,5,1,50,checkpoints/reliability_v1/LC-0744.json,b3fbadb03fbd96f42cc300295aa3c1ccf2f949049eee24cbf22b08c5541c1720,27324,66,0,PASS
+LC-0745,Random Forest,Composition Only,5,1,50,checkpoints/reliability_v1/LC-0745.json,ddcf49199a37c009c2634e06132741951a864d20b449bb4595f9d1dcf3cadcf9,26568,66,0,PASS
+LC-0746,Random Forest,Composition and Heat Treatment,5,1,50,checkpoints/reliability_v1/LC-0746.json,17573d9a597863b711c2ef696d5fa11c80b2372a79c04487851f79153182fa6b,26828,66,0,PASS
+LC-0747,Random Forest,Physics-Guided Augmented,5,1,50,checkpoints/reliability_v1/LC-0747.json,c0c7cb3d7edf4773842597339a6a5d51a77a435b80417e8b59f4f28c3cf33409,26206,66,0,PASS
+LC-0748,XGBoost,Composition Only,5,1,50,checkpoints/reliability_v1/LC-0748.json,bcf8180a5ce3a69ccff679f3ab8f98796a94eee6408daab4bf0a44ce859598f1,26023,66,0,PASS
+LC-0749,XGBoost,Composition and Heat Treatment,5,1,50,checkpoints/reliability_v1/LC-0749.json,cb1065a8df844e52e9a56ced9ee4a9c3ea4a1da3203a0878017ef49371f6a3c8,27008,66,0,PASS
+LC-0750,XGBoost,Physics-Guided Augmented,5,1,50,checkpoints/reliability_v1/LC-0750.json,91c70c83a86b2ff37cb6b5af8cea3c16b8aea62d1a6ea36a2bec20190355e72d,26570,66,0,PASS
+LC-0751,SVR,Composition Only,5,1,50,checkpoints/reliability_v1/LC-0751.json,e3387926ff6680f27d25181f41396bc574f341790904ddf7c30b4e8c0647c0e0,25930,66,0,PASS
+LC-0752,SVR,Composition and Heat Treatment,5,1,50,checkpoints/reliability_v1/LC-0752.json,ebd7252dd8ea625c7038bcccaefaf7f19cef9f7edd8a25a1ef2db52349d22577,26889,66,0,PASS
+LC-0753,SVR,Physics-Guided Augmented,5,1,50,checkpoints/reliability_v1/LC-0753.json,51e333613eeffdb4a70080994b6f3e6674ff07c883058077e211fd3f147c444e,26493,66,0,PASS
+LC-0754,GPR,Composition Only,5,1,50,checkpoints/reliability_v1/LC-0754.json,3bcd519cbae6bb94b5fea87ac0a6f3e0fdade31c0b330f54f55bd79f9358b19c,25941,66,0,PASS
+LC-0755,GPR,Composition and Heat Treatment,5,1,50,checkpoints/reliability_v1/LC-0755.json,c211e7a1bf8cace377f173d7ead616ece7880e1ceb1e4f45209f9c2627b9fbc1,26880,66,0,PASS
+LC-0756,GPR,Physics-Guided Augmented,5,1,50,checkpoints/reliability_v1/LC-0756.json,541edd997b53fb7d6607485ab33ea8f1fe78d7325f81104a290ea9827b760955,26495,66,0,PASS
+LC-0757,Linear Regression,Composition Only,5,1,75,checkpoints/reliability_v1/LC-0757.json,ae03c8bada4101d6c3d4224aae85b2bbce23e4394c913d954fd214546f0c72ee,26855,66,0,PASS
+LC-0758,Linear Regression,Composition and Heat Treatment,5,1,75,checkpoints/reliability_v1/LC-0758.json,27c040315e5d9f99c6102b72b4985b2b89eaa6a8116e4ec29a19c6942e51a6e6,27855,66,0,PASS
+LC-0759,Linear Regression,Physics-Guided Augmented,5,1,75,checkpoints/reliability_v1/LC-0759.json,933b4d767d58e07b3f6fe8c1736b5360b20668d2af6275d61304aabb160a3879,27411,66,0,PASS
+LC-0760,Ridge Regression,Composition Only,5,1,75,checkpoints/reliability_v1/LC-0760.json,7eb51d66fad3af892585c71b34130cb0c46dba3281422443b9dd054f2570482a,26829,66,0,PASS
+LC-0761,Ridge Regression,Composition and Heat Treatment,5,1,75,checkpoints/reliability_v1/LC-0761.json,ebea6ed0b7f5fcf5ebb9cdf03413d0129862e817b3ab590c8b33474fa05b0bea,27759,66,0,PASS
+LC-0762,Ridge Regression,Physics-Guided Augmented,5,1,75,checkpoints/reliability_v1/LC-0762.json,6eed850cba0ddd7d77e5e321cbe6ab177dca28f50c6c245c0475bb3d602d7c4a,27348,66,0,PASS
+LC-0763,Random Forest,Composition Only,5,1,75,checkpoints/reliability_v1/LC-0763.json,98a14f1c18fcacc356b239228cf9128d7d43345c4ef7a13e686de1eb92e4ef85,26560,66,0,PASS
+LC-0764,Random Forest,Composition and Heat Treatment,5,1,75,checkpoints/reliability_v1/LC-0764.json,e8f8f707431efc1d698a195e3728f16771a61aaa00062722b893c500e897cf22,26747,66,0,PASS
+LC-0765,Random Forest,Physics-Guided Augmented,5,1,75,checkpoints/reliability_v1/LC-0765.json,a54f73976ae045b31bb3bf64af1e401ab00d8768776e3673ff97a2b55ec4ca39,26333,66,0,PASS
+LC-0766,XGBoost,Composition Only,5,1,75,checkpoints/reliability_v1/LC-0766.json,6d940ecc77dd4ece6e6e660ae28fd01c398144009c9a8293d00c0c0cb574c9dc,26043,66,0,PASS
+LC-0767,XGBoost,Composition and Heat Treatment,5,1,75,checkpoints/reliability_v1/LC-0767.json,90752f6ac9d8fb5f5f41d4676664cdf599fa4b4e936eab01078755faa059c223,26978,66,0,PASS
+LC-0768,XGBoost,Physics-Guided Augmented,5,1,75,checkpoints/reliability_v1/LC-0768.json,9aa612dc9215a8bdeeea24e59e4ad824e88a25670593d8efb9f709b2bb35603b,26612,66,0,PASS
+LC-0769,SVR,Composition Only,5,1,75,checkpoints/reliability_v1/LC-0769.json,f7672d3c6240b33bb03747ef3034fad66e3ea088252209c4d4bb3953b501ae7c,25941,66,0,PASS
+LC-0770,SVR,Composition and Heat Treatment,5,1,75,checkpoints/reliability_v1/LC-0770.json,1a4311fd6c3fd93e8ec3bc2d65ee798b12f16c1da946708e64feaf2d6dcdc6a8,26874,66,0,PASS
+LC-0771,SVR,Physics-Guided Augmented,5,1,75,checkpoints/reliability_v1/LC-0771.json,f4568f8dc2863344d428da14dbbeb9454a56bd1fd1c066363c09aa106585f2de,26465,66,0,PASS
+LC-0772,GPR,Composition Only,5,1,75,checkpoints/reliability_v1/LC-0772.json,8bf1cc45d5b88923f78164255fabac9cbe53a1e85864911b701c6f6062a02320,25930,66,0,PASS
+LC-0773,GPR,Composition and Heat Treatment,5,1,75,checkpoints/reliability_v1/LC-0773.json,23313e91a785d53cfe91731b63dd9c3ccc4be9e0e769f3df44f1d757c6701ef4,26879,66,0,PASS
+LC-0774,GPR,Physics-Guided Augmented,5,1,75,checkpoints/reliability_v1/LC-0774.json,f3c05ccc685ce84fa01c4689339bd8a80cb6c5df698805cf7341182dcf7123cc,26468,66,0,PASS
+LC-0775,Linear Regression,Composition Only,5,2,25,checkpoints/reliability_v1/LC-0775.json,8745b37d5cc43327cae01f84ec8689b003ed7c38fcde84a051e8c25c34c808d2,26896,66,0,PASS
+LC-0776,Linear Regression,Composition and Heat Treatment,5,2,25,checkpoints/reliability_v1/LC-0776.json,7491d0089963f75dd451b9902df817d184ec2cd775c955c242bc3e36cb8421da,27832,66,0,PASS
+LC-0777,Linear Regression,Physics-Guided Augmented,5,2,25,checkpoints/reliability_v1/LC-0777.json,7529e8d62967d8eca774208d9c436f6b511dc79aad16d36591a42987feddf3e8,27420,66,0,PASS
+LC-0778,Ridge Regression,Composition Only,5,2,25,checkpoints/reliability_v1/LC-0778.json,9467b9cf5ca01396e78422e6df606b528996a225d7067822f19cee9eaca2d0d5,26788,66,0,PASS
+LC-0779,Ridge Regression,Composition and Heat Treatment,5,2,25,checkpoints/reliability_v1/LC-0779.json,59fbd7487d8dc6a4a47c9b5d0efeca94584ffb1db02ec8a06ab3bebe08bf4bdb,27753,66,0,PASS
+LC-0780,Ridge Regression,Physics-Guided Augmented,5,2,25,checkpoints/reliability_v1/LC-0780.json,91fde8eb26d6ff70631181f289d3731a0dd39540b2d200527751f31576f7709d,27362,66,0,PASS
+LC-0781,Random Forest,Composition Only,5,2,25,checkpoints/reliability_v1/LC-0781.json,fec7b3dd7b6050861c0bbe4dbf11030e3012d34acd0ffc5e751ee302b4f90ebb,26549,66,0,PASS
+LC-0782,Random Forest,Composition and Heat Treatment,5,2,25,checkpoints/reliability_v1/LC-0782.json,6e538dc3f53b9d56c4823bf5b43453bc9c1661a075e59abc273ebca539530da7,26817,66,0,PASS
+LC-0783,Random Forest,Physics-Guided Augmented,5,2,25,checkpoints/reliability_v1/LC-0783.json,74ed2426740f7ab1a418ce1f035aac085da5ee0909d0abcc29749844a824e4f6,26367,66,0,PASS
+LC-0784,XGBoost,Composition Only,5,2,25,checkpoints/reliability_v1/LC-0784.json,807907405da635cac31aba4d750d6cfadfb9cffc7ca2006cafb3a21d4db5c9cf,26146,66,0,PASS
+LC-0785,XGBoost,Composition and Heat Treatment,5,2,25,checkpoints/reliability_v1/LC-0785.json,e71870577a70e9ee0e6a3c382ca5a64e20de14ca669b21c3499961d19bb62f50,27015,66,0,PASS
+LC-0786,XGBoost,Physics-Guided Augmented,5,2,25,checkpoints/reliability_v1/LC-0786.json,d255c29dc10589e63e88566df718575d5ee6b05f8d1f5bbce7dae8ece9d9f5f6,26604,66,0,PASS
+LC-0787,SVR,Composition Only,5,2,25,checkpoints/reliability_v1/LC-0787.json,a2f124d8bf6591af75f4a513e0bc4a3823a39b9c15441d462da7fed983834cf3,25938,66,0,PASS
+LC-0788,SVR,Composition and Heat Treatment,5,2,25,checkpoints/reliability_v1/LC-0788.json,10493feb75582760803076de7d7ed73c9d6b8a35abf69c621948ccbb5b64a8b9,26903,66,0,PASS
+LC-0789,SVR,Physics-Guided Augmented,5,2,25,checkpoints/reliability_v1/LC-0789.json,b1309d871270769c988d8e3430df69b225a060cbc7fba5122d72060a0434779e,26457,66,0,PASS
+LC-0790,GPR,Composition Only,5,2,25,checkpoints/reliability_v1/LC-0790.json,5323af28ef0ad3f9a245663bd36ca0f5f099a6558ced227cdd1cc69e62c0b12c,25947,66,0,PASS
+LC-0791,GPR,Composition and Heat Treatment,5,2,25,checkpoints/reliability_v1/LC-0791.json,2b353ec3fb8a1b9941f3948fa40d7ce55aa232a593b3f184972d6d5879d7f103,26883,66,0,PASS
+LC-0792,GPR,Physics-Guided Augmented,5,2,25,checkpoints/reliability_v1/LC-0792.json,8e189a64b292420f25eaac7f4375741804175c021e675461f5dc6bdb97556e7d,26470,66,0,PASS
+LC-0793,Linear Regression,Composition Only,5,2,50,checkpoints/reliability_v1/LC-0793.json,f5a6f7708269af2b1f14fae906c75220eacb7253398924fe57819c21b47a93c6,26921,66,0,PASS
+LC-0794,Linear Regression,Composition and Heat Treatment,5,2,50,checkpoints/reliability_v1/LC-0794.json,71887e1b3a9bc01d84b63a5cf9ae05c71c44b32040d28aa572477537a89d30cb,27817,66,0,PASS
+LC-0795,Linear Regression,Physics-Guided Augmented,5,2,50,checkpoints/reliability_v1/LC-0795.json,178ff214b20eef9a7414508dbce9f71bf276e150f0c50457bb687c7fee381506,27404,66,0,PASS
+LC-0796,Ridge Regression,Composition Only,5,2,50,checkpoints/reliability_v1/LC-0796.json,4881170f18176d7aacdfe756c4d3328e95128767811dc597891ba4a7c6c28ee9,26811,66,0,PASS
+LC-0797,Ridge Regression,Composition and Heat Treatment,5,2,50,checkpoints/reliability_v1/LC-0797.json,f4f1041c246236e26320cbf1b326c36a4d9e1865519672e466a2371645f92777,27733,66,0,PASS
+LC-0798,Ridge Regression,Physics-Guided Augmented,5,2,50,checkpoints/reliability_v1/LC-0798.json,959a9ce1076f7f158798a33ea8cead5fe6bf768c3d7f075c2eef3837b404e3fb,27333,66,0,PASS
+LC-0799,Random Forest,Composition Only,5,2,50,checkpoints/reliability_v1/LC-0799.json,0fb59ad44ac0593a6ef0f1e33c3b35912238c77a6e1a72c0b6cb2c1756402bed,26534,66,0,PASS
+LC-0800,Random Forest,Composition and Heat Treatment,5,2,50,checkpoints/reliability_v1/LC-0800.json,034863531ed1a827f6232a8dadc656dd3b23462ff4c000e25f3b45df0f58336b,26849,66,0,PASS
+LC-0801,Random Forest,Physics-Guided Augmented,5,2,50,checkpoints/reliability_v1/LC-0801.json,7275d6864ecdae3a7618c16e2e783c82a96ee949e31968aca08f48074b99aa4c,26427,66,0,PASS
+LC-0802,XGBoost,Composition Only,5,2,50,checkpoints/reliability_v1/LC-0802.json,0728d317d3d42a4bd68d697e6393f60d9abd17b1bd5874f5a68bb10b65769fc2,26072,66,0,PASS
+LC-0803,XGBoost,Composition and Heat Treatment,5,2,50,checkpoints/reliability_v1/LC-0803.json,964e1d818462d559d6ca231621116cdf36086fb1eb71ba67cfbf2a55f52f9138,26947,66,0,PASS
+LC-0804,XGBoost,Physics-Guided Augmented,5,2,50,checkpoints/reliability_v1/LC-0804.json,e615f7d4a643bb6fca56b855ba9115df1795acf9e35918c66ad4bf3d454f9533,26572,66,0,PASS
+LC-0805,SVR,Composition Only,5,2,50,checkpoints/reliability_v1/LC-0805.json,8c9fb624e98fd43c4545660b0fcb33bd46f90d69c67896130f8b5273c17ab505,25916,66,0,PASS
+LC-0806,SVR,Composition and Heat Treatment,5,2,50,checkpoints/reliability_v1/LC-0806.json,f6a1d145c266a12496af43067c400e6d8acb9a874afc2d53af27727d0ac4c4e9,26865,66,0,PASS
+LC-0807,SVR,Physics-Guided Augmented,5,2,50,checkpoints/reliability_v1/LC-0807.json,9a4078744065827a1d72329eff9fff363f81e0bab05516b47c34d9884e4fc01b,26482,66,0,PASS
+LC-0808,GPR,Composition Only,5,2,50,checkpoints/reliability_v1/LC-0808.json,3d4464ddff375499cea525735b343d3720d003eaa7202c4142df2547617a53ae,25966,66,0,PASS
+LC-0809,GPR,Composition and Heat Treatment,5,2,50,checkpoints/reliability_v1/LC-0809.json,04f786cc302dca43d8f155c19ef25abcfbd3ebc56874d6874988a02d903cafaf,26877,66,0,PASS
+LC-0810,GPR,Physics-Guided Augmented,5,2,50,checkpoints/reliability_v1/LC-0810.json,a0671117fc81013db971a4a427a7dfee7f2cdc448d64ee0cfed3a2dee3741540,26484,66,0,PASS
+LC-0811,Linear Regression,Composition Only,5,2,75,checkpoints/reliability_v1/LC-0811.json,e65249b4407d4833d6d4c455d458bffbe6ee1f0b764f6595edc4af6c345a2056,26888,66,0,PASS
+LC-0812,Linear Regression,Composition and Heat Treatment,5,2,75,checkpoints/reliability_v1/LC-0812.json,a5672b2374a747bdb7718aa9e679aad556e66952e32f27ae9e08d51ae587bbbb,27830,66,0,PASS
+LC-0813,Linear Regression,Physics-Guided Augmented,5,2,75,checkpoints/reliability_v1/LC-0813.json,1c1f668bade4ccdf79281ab11f60591e5ad6d6d408be7293678efef3bcf72955,27424,66,0,PASS
+LC-0814,Ridge Regression,Composition Only,5,2,75,checkpoints/reliability_v1/LC-0814.json,76e65b49a17d70fd07f721f4f696dc49bb93060e78c4a44624f0e9e99c97ddec,26811,66,0,PASS
+LC-0815,Ridge Regression,Composition and Heat Treatment,5,2,75,checkpoints/reliability_v1/LC-0815.json,1cebbea63ab34d34302d57fdbf1bdcb369d25a6cfad97260bae8b5fd24e2988f,27762,66,0,PASS
+LC-0816,Ridge Regression,Physics-Guided Augmented,5,2,75,checkpoints/reliability_v1/LC-0816.json,bd674a752c3ad895fbb535734f49c4b27c8fb72dbbf9b5ccdf2659e745fd1a22,27363,66,0,PASS
+LC-0817,Random Forest,Composition Only,5,2,75,checkpoints/reliability_v1/LC-0817.json,b9fc3d7296bb16115fff3d92f2189b48d6b5ed32a9a9c2856e952b7f4d1d0aa2,26576,66,0,PASS
+LC-0818,Random Forest,Composition and Heat Treatment,5,2,75,checkpoints/reliability_v1/LC-0818.json,935b775d37c4ea85ebb2dfd1df671e71d9018e3532268d277de9b21837fe63e6,26882,66,0,PASS
+LC-0819,Random Forest,Physics-Guided Augmented,5,2,75,checkpoints/reliability_v1/LC-0819.json,5f2416c41c6be574f71e405e2fa6111c572e5e89d604ed3a4db3864c3959a00d,26413,66,0,PASS
+LC-0820,XGBoost,Composition Only,5,2,75,checkpoints/reliability_v1/LC-0820.json,68f287cf8571e3eeb28c4cac72bcd0a8261541515ad41e600a0e8cfa48b50440,26115,66,0,PASS
+LC-0821,XGBoost,Composition and Heat Treatment,5,2,75,checkpoints/reliability_v1/LC-0821.json,0cd0db1f3181b52d796f6ce5ad2b69a608b793ebd5adbdcd54d377588c00c26c,27007,66,0,PASS
+LC-0822,XGBoost,Physics-Guided Augmented,5,2,75,checkpoints/reliability_v1/LC-0822.json,be732fd3472803df33171257e90255635c8f5dd24e27c50faf233f1e01d31a30,26569,66,0,PASS
+LC-0823,SVR,Composition Only,5,2,75,checkpoints/reliability_v1/LC-0823.json,c4b7a8305e119b24bce90e203636f244946cc86a082ff0e24a318a71a54b59ec,25922,66,0,PASS
+LC-0824,SVR,Composition and Heat Treatment,5,2,75,checkpoints/reliability_v1/LC-0824.json,945ab892ec92579ce4079403e48fad2cd89bf0935aa40b49b34127a0adf330b3,26889,66,0,PASS
+LC-0825,SVR,Physics-Guided Augmented,5,2,75,checkpoints/reliability_v1/LC-0825.json,b14100a4cc6c466a562b9a922fb12c348b51c654241b9fbc4d168b7f63ea4e89,26487,66,0,PASS
+LC-0826,GPR,Composition Only,5,2,75,checkpoints/reliability_v1/LC-0826.json,72ec0acc065a6e818003b8dd3d5d0fef08c40447c731e05763fdb4245c74f98f,25932,66,0,PASS
+LC-0827,GPR,Composition and Heat Treatment,5,2,75,checkpoints/reliability_v1/LC-0827.json,fa5efc6240093fca6b5b66e24ae9d32bc78e46051212e90c13bece1d44499ddc,26878,66,0,PASS
+LC-0828,GPR,Physics-Guided Augmented,5,2,75,checkpoints/reliability_v1/LC-0828.json,c18225ab0b2ac9030425d551a833fb446f4feff453dc41790cc79a316e82228b,26492,66,0,PASS
+LC-0829,Linear Regression,Composition Only,5,3,25,checkpoints/reliability_v1/LC-0829.json,98022e1c6d1f702fef608d9f7d21f99e4c79fd0c2aa8165a39e512218f2124d5,26850,66,0,PASS
+LC-0830,Linear Regression,Composition and Heat Treatment,5,3,25,checkpoints/reliability_v1/LC-0830.json,b5e3617c3159fe3841dbb943dafe982d57011bd4513c2b0b8b3b95a08f936c40,27824,66,0,PASS
+LC-0831,Linear Regression,Physics-Guided Augmented,5,3,25,checkpoints/reliability_v1/LC-0831.json,0eed6922ae2985b570caf6aec96e7e20a335ab262604668818a0a2124d1c8dd4,27423,66,0,PASS
+LC-0832,Ridge Regression,Composition Only,5,3,25,checkpoints/reliability_v1/LC-0832.json,8433262f0f19563b17bddd03e8969fa428fca2b7bd5d8aa3dc17b4b1a7865fe3,26830,66,0,PASS
+LC-0833,Ridge Regression,Composition and Heat Treatment,5,3,25,checkpoints/reliability_v1/LC-0833.json,a8feb745643959aa32485d4a551f428b73500015189c5e16a0f5f288ecd31099,27757,66,0,PASS
+LC-0834,Ridge Regression,Physics-Guided Augmented,5,3,25,checkpoints/reliability_v1/LC-0834.json,3fdd5ac443cb541ef72b12da78d98a47cc4f6d65c9fd0867c7213d4aae8b3940,27364,66,0,PASS
+LC-0835,Random Forest,Composition Only,5,3,25,checkpoints/reliability_v1/LC-0835.json,90231a4f77d1a9b5536e0b60ff4abfdd947d80fd83f54cdede226e5063a9b4d0,26561,66,0,PASS
+LC-0836,Random Forest,Composition and Heat Treatment,5,3,25,checkpoints/reliability_v1/LC-0836.json,59309ad43bb238dfeea6d6089424207f053326ae02187da5edb49bff8cf8c7a3,26827,66,0,PASS
+LC-0837,Random Forest,Physics-Guided Augmented,5,3,25,checkpoints/reliability_v1/LC-0837.json,6f8e9aa73e8aac66c789884548819777e26fd535b868c8f34c0b74a26e3be6a8,26389,66,0,PASS
+LC-0838,XGBoost,Composition Only,5,3,25,checkpoints/reliability_v1/LC-0838.json,09b7fe6b52b0343bc05dd540de8a4107872610e9d1f5b12df4bef6ae1e73365f,26093,66,0,PASS
+LC-0839,XGBoost,Composition and Heat Treatment,5,3,25,checkpoints/reliability_v1/LC-0839.json,a09996e64b72b1aa3e5f591335c04b48ec5fac72deee500acd77af7bcfb18fc1,26995,66,0,PASS
+LC-0840,XGBoost,Physics-Guided Augmented,5,3,25,checkpoints/reliability_v1/LC-0840.json,ffd61da1533032272f37f112b64810b95872208c29618d2326d5ca2ed5c44daf,26525,66,0,PASS
+LC-0841,SVR,Composition Only,5,3,25,checkpoints/reliability_v1/LC-0841.json,2f252ce1e2e655f5aa3c795b2cf421a502e4ef85e59e9d9a397b2c4e37fc1478,25957,66,0,PASS
+LC-0842,SVR,Composition and Heat Treatment,5,3,25,checkpoints/reliability_v1/LC-0842.json,b89be989f17c17b922414980c9ff25e7f0e32ac1a0338beb9f3c2e33b76a3e86,26873,66,0,PASS
+LC-0843,SVR,Physics-Guided Augmented,5,3,25,checkpoints/reliability_v1/LC-0843.json,a3e0dbd09584b06559eff0e5161f3a195bb6694e5e18bad523a2efafa8da1263,26488,66,0,PASS
+LC-0844,GPR,Composition Only,5,3,25,checkpoints/reliability_v1/LC-0844.json,c82ad5f5ceac956484370a3ac383a8838738d6aa47d45b6955436599628d966e,25936,66,0,PASS
+LC-0845,GPR,Composition and Heat Treatment,5,3,25,checkpoints/reliability_v1/LC-0845.json,16824bd5b2db16b41688ad95d3a5cba0722d3e2deee29521649a29469ea8b434,26875,66,0,PASS
+LC-0846,GPR,Physics-Guided Augmented,5,3,25,checkpoints/reliability_v1/LC-0846.json,ccf6c6a404b2da23d819c4a002fde5430136f6a792525a95517786ac896e2ed4,26480,66,0,PASS
+LC-0847,Linear Regression,Composition Only,5,3,50,checkpoints/reliability_v1/LC-0847.json,5c7ccff206f5e88dca6c26958c52f7fe47f6e49d398007c6579e2403eb221c30,26888,66,0,PASS
+LC-0848,Linear Regression,Composition and Heat Treatment,5,3,50,checkpoints/reliability_v1/LC-0848.json,d3110f9fc63dbfd55351fbf30cabe195672f9471b2bc35f986c37e5570502576,27834,66,0,PASS
+LC-0849,Linear Regression,Physics-Guided Augmented,5,3,50,checkpoints/reliability_v1/LC-0849.json,b3e1dc4093b57052aa9cd97269a9a51f1d318f5708f82cdb0cd633221d5f665a,27404,66,0,PASS
+LC-0850,Ridge Regression,Composition Only,5,3,50,checkpoints/reliability_v1/LC-0850.json,f447fd56af3e1f6c68caae4715154101f1018e18b264caa04230e5b335a7e425,26808,66,0,PASS
+LC-0851,Ridge Regression,Composition and Heat Treatment,5,3,50,checkpoints/reliability_v1/LC-0851.json,8d98f32cf9c1a816bb475a039d1f20cbf09cf6e0cc7eeab807cdba45abb094f2,27770,66,0,PASS
+LC-0852,Ridge Regression,Physics-Guided Augmented,5,3,50,checkpoints/reliability_v1/LC-0852.json,a0a010893da15e325607f6c6c44501904115bc527017379fafde9272af8c4a59,27358,66,0,PASS
+LC-0853,Random Forest,Composition Only,5,3,50,checkpoints/reliability_v1/LC-0853.json,4d7e0f9e0a03032ed7c6ddf921fdbcc311e2d6fbb68154b679e5acefe9a2efe6,26578,66,0,PASS
+LC-0854,Random Forest,Composition and Heat Treatment,5,3,50,checkpoints/reliability_v1/LC-0854.json,7f5c4607a8cd9d8b9e5b56e2eaaacc2616b439db40b29d71fa1fe10a5ac37ec9,26789,66,0,PASS
+LC-0855,Random Forest,Physics-Guided Augmented,5,3,50,checkpoints/reliability_v1/LC-0855.json,7e98b9e1eda5d7d93ad75cd64daafd2bfbb35feb495c890dee126ec919e07b9e,26386,66,0,PASS
+LC-0856,XGBoost,Composition Only,5,3,50,checkpoints/reliability_v1/LC-0856.json,d215b9a5cadb7cce69bd87eb7bc7a1890337892e36ba2ccf0554840d1160acc0,26071,66,0,PASS
+LC-0857,XGBoost,Composition and Heat Treatment,5,3,50,checkpoints/reliability_v1/LC-0857.json,21e5b3dc20923dea992ef0bfb290a72088a109352fd3196efc01b59808fd1d1c,26927,66,0,PASS
+LC-0858,XGBoost,Physics-Guided Augmented,5,3,50,checkpoints/reliability_v1/LC-0858.json,9ace51f4c4abf430351b750d204a7fd1dcf17354f8cea9a8e99256732a6e0275,26555,66,0,PASS
+LC-0859,SVR,Composition Only,5,3,50,checkpoints/reliability_v1/LC-0859.json,f3629b3b41a0c8bb8f0b7cb7b658e2c8941377c72eb346246dc9a28046ca43d7,25930,66,0,PASS
+LC-0860,SVR,Composition and Heat Treatment,5,3,50,checkpoints/reliability_v1/LC-0860.json,ad68e48593d1644b7c5844bd8d693312d7176d9c11697bb25464b942b6e1efe3,26878,66,0,PASS
+LC-0861,SVR,Physics-Guided Augmented,5,3,50,checkpoints/reliability_v1/LC-0861.json,8e63b6fe191ea9cc6839500887379e2913c22603bda1c7ea6d3b580539c51fd1,26471,66,0,PASS
+LC-0862,GPR,Composition Only,5,3,50,checkpoints/reliability_v1/LC-0862.json,f14073f1dd19718326eafd0e5aeee0a84c07b09a15c42342551becb98c4248bc,25918,66,0,PASS
+LC-0863,GPR,Composition and Heat Treatment,5,3,50,checkpoints/reliability_v1/LC-0863.json,b1631d6403e949e90778a0fd091d90b2ff551b214b21c5c98b206b140cef4a3e,26867,66,0,PASS
+LC-0864,GPR,Physics-Guided Augmented,5,3,50,checkpoints/reliability_v1/LC-0864.json,e00ca9053b958b261f054fb22eb390c39fadb35d6fa8b9d1e8739925e938dc71,26477,66,0,PASS
+LC-0865,Linear Regression,Composition Only,5,3,75,checkpoints/reliability_v1/LC-0865.json,cb34b09422c3c2372ae397dcb759e2ba10b76673b1fa80789332dc4fc4d06930,26901,66,0,PASS
+LC-0866,Linear Regression,Composition and Heat Treatment,5,3,75,checkpoints/reliability_v1/LC-0866.json,63081afabc93087d1c3fdb705203e9ec44d8aa39513335271149d60f47dbe09d,27827,66,0,PASS
+LC-0867,Linear Regression,Physics-Guided Augmented,5,3,75,checkpoints/reliability_v1/LC-0867.json,343452e90e39eeeb554f1f7833ee52fe7b45e20fd8490161a3a35b6be3315bed,27403,66,0,PASS
+LC-0868,Ridge Regression,Composition Only,5,3,75,checkpoints/reliability_v1/LC-0868.json,6774c34d9507757237ce86ebf97477ec5b8229670bffff29b5f72c6faa7df23e,26798,66,0,PASS
+LC-0869,Ridge Regression,Composition and Heat Treatment,5,3,75,checkpoints/reliability_v1/LC-0869.json,04b6b65874e15bc8e2ee6b935e55ee2243cb715b2c003ab959f3479b8674b9b4,27769,66,0,PASS
+LC-0870,Ridge Regression,Physics-Guided Augmented,5,3,75,checkpoints/reliability_v1/LC-0870.json,c8469ae1d5674766aba48e506e7726a0caccbb08a921b5e60273e4e31ba4d0f7,27353,66,0,PASS
+LC-0871,Random Forest,Composition Only,5,3,75,checkpoints/reliability_v1/LC-0871.json,d73aafa9ceb61659e521d12f9170cd48126588ae1955e931cb0bf20ad5afcd4d,26602,66,0,PASS
+LC-0872,Random Forest,Composition and Heat Treatment,5,3,75,checkpoints/reliability_v1/LC-0872.json,f2aa6c61a8d79637f48fe334344fcc3bf05654082bc9fe4d30589a09901c1d26,26672,66,0,PASS
+LC-0873,Random Forest,Physics-Guided Augmented,5,3,75,checkpoints/reliability_v1/LC-0873.json,85ca7c5f5b02ef48bcf3c008403d5fb27c208ecd3adcf462ec5eec395fd4e245,26433,66,0,PASS
+LC-0874,XGBoost,Composition Only,5,3,75,checkpoints/reliability_v1/LC-0874.json,b101e6f5741b0e1e7fb2da09ef65450cbbc47a88c007b7367b5e16845b1a1298,26111,66,0,PASS
+LC-0875,XGBoost,Composition and Heat Treatment,5,3,75,checkpoints/reliability_v1/LC-0875.json,d6b088faa69150376fbe3102724bdcdbce82bbd3db3647927f90ceb145a37660,26953,66,0,PASS
+LC-0876,XGBoost,Physics-Guided Augmented,5,3,75,checkpoints/reliability_v1/LC-0876.json,856c677702fe8b68506537f04f895edbc242f8255cf68bba01bfbde94ce25eb1,26578,66,0,PASS
+LC-0877,SVR,Composition Only,5,3,75,checkpoints/reliability_v1/LC-0877.json,85a94c01715c898c99264bb5584776afa7d06ceae28d8854baa5392db0935f3d,25909,66,0,PASS
+LC-0878,SVR,Composition and Heat Treatment,5,3,75,checkpoints/reliability_v1/LC-0878.json,8bbe06d22507fc3c9cd6d5290f80b409a1ad44e7eff94170c59d745514f2a8dd,26856,66,0,PASS
+LC-0879,SVR,Physics-Guided Augmented,5,3,75,checkpoints/reliability_v1/LC-0879.json,b330b52484e343f4a59ba48e23536b0ec84b0ea9c8bcecba6ba00e26d6a93c60,26462,66,0,PASS
+LC-0880,GPR,Composition Only,5,3,75,checkpoints/reliability_v1/LC-0880.json,688f72cca536e579e36242f31a728b6757399191521369a7537e98e37b03dc08,25957,66,0,PASS
+LC-0881,GPR,Composition and Heat Treatment,5,3,75,checkpoints/reliability_v1/LC-0881.json,6e36c87796e42fc1c06df679d3e6cc728e6e65bef296f018b10802bef217a02a,26885,66,0,PASS
+LC-0882,GPR,Physics-Guided Augmented,5,3,75,checkpoints/reliability_v1/LC-0882.json,19bd0ccda7714042201f3a46a9db8e80fb3f6b0a4dc1bac407a7b1117cbfa657,26483,66,0,PASS

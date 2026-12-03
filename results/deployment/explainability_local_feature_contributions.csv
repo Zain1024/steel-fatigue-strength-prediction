@@ -1,0 +1,64 @@
+Treatment Regime,feature_order,feature,display_name,input_value,input_unit,contribution_mpa,absolute_contribution_mpa,direction,importance_rank
+TH + T,19,TT,Tempering temperature,600.0,°C,-180.2640920370803,180.2640920370803,Negative,1
+TH + T,1,C,Carbon,0.42,wt.%,56.18566436141032,56.18566436141032,Positive,2
+TH + T,21,TCr,Tempering cooling rate,24.0,°C/min,41.177139573018,41.177139573018,Positive,3
+TH + T,12,THt,Through-hardening duration,30.0,min,39.72032176610288,39.72032176610288,Positive,4
+TH + T,11,THT,Through-hardening temperature,855.0,°C,39.20485221410572,39.20485221410572,Positive,5
+TH + T,16,DT,Diffusion temperature,30.0,°C,-25.187444750274082,25.187444750274082,Negative,6
+TH + T,7,Cr,Chromium,1.06,wt.%,24.944163331161505,24.944163331161505,Positive,7
+TH + T,14,CT,Carburization temperature,30.0,°C,-24.759334029260543,24.759334029260543,Negative,8
+TH + T,15,Ct,Carburization duration,0.0,min,-18.03160441507267,18.03160441507267,Negative,9
+TH + T,20,Tt,Tempering duration,60.0,min,17.801983354212215,17.801983354212215,Positive,10
+TH + T,18,QmT,Quenching medium temperature,30.0,°C,-13.953859228097846,13.953859228097846,Negative,11
+TH + T,13,THQCr,Through-hardening cooling rate,8.0,°C/min,-9.007114364624558,9.007114364624558,Negative,12
+TH + T,4,P,Phosphorus,0.016,wt.%,-7.655946543731144,7.655946543731144,Negative,13
+TH + T,6,Ni,Nickel,0.03,wt.%,-5.142155190425091,5.142155190425091,Negative,14
+TH + T,17,Dt,Diffusion duration,0.0,min,-4.882886607181175,4.882886607181175,Negative,15
+TH + T,10,NT,Normalizing temperature,870.0,°C,-4.842048750236913,4.842048750236913,Negative,16
+TH + T,5,S,Sulphur,0.014,wt.%,3.0209285115183597,3.0209285115183597,Positive,17
+TH + T,2,Si,Silicon,0.22,wt.%,-2.866705296973139,2.866705296973139,Negative,18
+TH + T,3,Mn,Manganese,0.72,wt.%,2.828610421218808,2.828610421218808,Positive,19
+TH + T,8,Cu,Copper,0.01,wt.%,-2.353490220855292,2.353490220855292,Negative,20
+TH + T,9,Mo,Molybdenum,0.0,wt.%,-1.726201746877414,1.726201746877414,Negative,21
+C + D + T,20,Tt,Tempering duration,120.0,min,182.07175938978332,182.07175938978332,Positive,1
+C + D + T,19,TT,Tempering temperature,160.0,°C,68.89746631163054,68.89746631163054,Positive,2
+C + D + T,16,DT,Diffusion temperature,895.517,°C,56.570495082424266,56.570495082424266,Positive,3
+C + D + T,14,CT,Carburization temperature,930.0,°C,56.241226383777665,56.241226383777665,Positive,4
+C + D + T,15,Ct,Carburization duration,450.0,min,42.94887188845484,42.94887188845484,Positive,5
+C + D + T,1,C,Carbon,0.23,wt.%,-34.496896662879536,34.496896662879536,Negative,6
+C + D + T,18,QmT,Quenching medium temperature,60.0,°C,29.748666568270323,29.748666568270323,Positive,7
+C + D + T,4,P,Phosphorus,0.011,wt.%,23.486384865177587,23.486384865177587,Positive,8
+C + D + T,5,S,Sulphur,0.011,wt.%,-18.129356338242804,18.129356338242804,Negative,9
+C + D + T,17,Dt,Diffusion duration,34.8,min,12.544447116995562,12.544447116995562,Positive,10
+C + D + T,6,Ni,Nickel,0.44,wt.%,12.110859595876173,12.110859595876173,Positive,11
+C + D + T,12,THt,Through-hardening duration,0.0,min,-11.255495955645552,11.255495955645552,Negative,12
+C + D + T,21,TCr,Tempering cooling rate,0.5,°C/min,-10.970543413097156,10.970543413097156,Negative,13
+C + D + T,11,THT,Through-hardening temperature,30.0,°C,-10.77342750683618,10.77342750683618,Negative,14
+C + D + T,7,Cr,Chromium,0.6,wt.%,10.365000266956129,10.365000266956129,Positive,15
+C + D + T,10,NT,Normalizing temperature,930.0,°C,6.625005930796301,6.625005930796301,Positive,16
+C + D + T,3,Mn,Manganese,0.85,wt.%,-6.457049474456344,6.457049474456344,Negative,17
+C + D + T,9,Mo,Molybdenum,0.16,wt.%,5.468850485514505,5.468850485514505,Positive,18
+C + D + T,8,Cu,Copper,0.07,wt.%,4.490210689924526,4.490210689924526,Positive,19
+C + D + T,13,THQCr,Through-hardening cooling rate,0.0,°C/min,4.164417439681465,4.164417439681465,Positive,20
+C + D + T,2,Si,Silicon,0.29,wt.%,2.876489613025575,2.876489613025575,Positive,21
+None of four,20,Tt,Tempering duration,0.0,min,-199.87374274399556,199.87374274399556,Negative,1
+None of four,19,TT,Tempering temperature,30.0,°C,111.36662572544975,111.36662572544975,Positive,2
+None of four,7,Cr,Chromium,0.02,wt.%,-35.30916359811764,35.30916359811764,Negative,3
+None of four,14,CT,Carburization temperature,30.0,°C,-31.48189235451713,31.48189235451713,Negative,4
+None of four,16,DT,Diffusion temperature,30.0,°C,-31.383050332150138,31.383050332150138,Negative,5
+None of four,21,TCr,Tempering cooling rate,0.0,°C/min,-30.20659615992085,30.20659615992085,Negative,6
+None of four,12,THt,Through-hardening duration,0.0,min,-28.46482581045733,28.46482581045733,Negative,7
+None of four,11,THT,Through-hardening temperature,30.0,°C,-28.431424707269553,28.431424707269553,Negative,8
+None of four,15,Ct,Carburization duration,0.0,min,-24.917267473382157,24.917267473382157,Negative,9
+None of four,1,C,Carbon,0.27,wt.%,-21.688767698530786,21.688767698530786,Negative,10
+None of four,4,P,Phosphorus,0.02,wt.%,-15.830438321446445,15.830438321446445,Negative,11
+None of four,18,QmT,Quenching medium temperature,30.0,°C,-15.794807340172488,15.794807340172488,Negative,12
+None of four,5,S,Sulphur,0.021,wt.%,15.108427826724446,15.108427826724446,Positive,13
+None of four,17,Dt,Diffusion duration,0.0,min,-7.661560509814386,7.661560509814386,Negative,14
+None of four,6,Ni,Nickel,0.01,wt.%,-6.9687044054510805,6.9687044054510805,Negative,15
+None of four,13,THQCr,Through-hardening cooling rate,0.0,°C/min,4.842696924943094,4.842696924943094,Positive,16
+None of four,9,Mo,Molybdenum,0.0,wt.%,-3.74264873863709,3.74264873863709,Negative,17
+None of four,3,Mn,Manganese,0.54,wt.%,3.628439053237536,3.628439053237536,Positive,18
+None of four,8,Cu,Copper,0.02,wt.%,-2.1367204690692336,2.1367204690692336,Negative,19
+None of four,10,NT,Normalizing temperature,885.0,°C,-1.7829571805593876,1.7829571805593876,Negative,20
+None of four,2,Si,Silicon,0.25,wt.%,-0.009784316052436163,0.009784316052436163,Negative,21

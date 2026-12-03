@@ -1,0 +1,7 @@
+Model,Eligible_Configurations
+GPR,17
+Linear Regression,17
+Random Forest,17
+Ridge Regression,17
+SVR,17
+XGBoost,17

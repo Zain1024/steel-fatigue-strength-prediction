@@ -1,0 +1,13 @@
+Descriptor,Element,Lower Limit (wt%),Upper Limit (wt%),Observed Minimum (wt%),Observed Maximum (wt%),Below Limit,Above Limit,Outside Observations,Outside Composition Groups,Reference
+CET,C,0.05,0.32,0.18,0.63,0,290,290,101,https://service.dillinger.de/d/de/e-service/tools/schweisstechnik/hilfe/embed_index.shtml
+CET,Si,0.0,0.8,0.17,2.05,0,10,10,7,https://service.dillinger.de/d/de/e-service/tools/schweisstechnik/hilfe/embed_index.shtml
+CET,Mn,0.5,1.9,0.37,1.6,12,0,12,8,https://service.dillinger.de/d/de/e-service/tools/schweisstechnik/hilfe/embed_index.shtml
+CET,Cr,0.0,1.5,0.01,1.14,0,0,0,0,https://service.dillinger.de/d/de/e-service/tools/schweisstechnik/hilfe/embed_index.shtml
+CET,Ni,0.0,2.5,0.01,2.67,0,15,15,5,https://service.dillinger.de/d/de/e-service/tools/schweisstechnik/hilfe/embed_index.shtml
+CET,Mo,0.0,0.75,0.0,0.24,0,0,0,0,https://service.dillinger.de/d/de/e-service/tools/schweisstechnik/hilfe/embed_index.shtml
+CET,Cu,0.0,0.7,0.01,0.26,0,0,0,0,https://service.dillinger.de/d/de/e-service/tools/schweisstechnik/hilfe/embed_index.shtml
+Ms,C,0.0,0.6,0.18,0.63,0,6,6,3,https://www.jmst.org/EN/10.1016/j.jmst.2021.03.020
+Ms,Mn,0.0,4.9,0.37,1.6,0,0,0,0,https://www.jmst.org/EN/10.1016/j.jmst.2021.03.020
+Ms,Cr,0.0,5.0,0.01,1.14,0,0,0,0,https://www.jmst.org/EN/10.1016/j.jmst.2021.03.020
+Ms,Ni,0.0,5.0,0.01,2.67,0,0,0,0,https://www.jmst.org/EN/10.1016/j.jmst.2021.03.020
+Ms,Mo,0.0,5.4,0.0,0.24,0,0,0,0,https://www.jmst.org/EN/10.1016/j.jmst.2021.03.020

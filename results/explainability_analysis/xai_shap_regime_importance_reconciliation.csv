@@ -1,0 +1,481 @@
+Source,Model,Configuration,Feature,Observation Weighting,Composition Group Weighting,Feature Inclusion
+Optimized,Linear Regression,Composition Only,C,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Si,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Mn,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,P,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,S,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Ni,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Cr,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Cu,PASS,PASS,PASS
+Optimized,Linear Regression,Composition Only,Mo,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,C,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Si,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Mn,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,P,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,S,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Ni,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Cr,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Cu,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Mo,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,NT,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,THT,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,THt,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,THQCr,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,CT,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Ct,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,DT,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Dt,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,QmT,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,TT,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,Tt,PASS,PASS,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,TCr,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,C,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Si,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Mn,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,P,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,S,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Ni,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Cr,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Cu,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Mo,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,NT,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,THT,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,THt,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,THQCr,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,CT,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Ct,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,DT,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Dt,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,QmT,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,TT,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Tt,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,TCr,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Carbon_Equivalent_CET,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Hollomon_Jaffe_Parameter,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Martensite_Start_Temperature,PASS,PASS,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,Total_Recorded_Alloying_Content,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,C,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Si,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Mn,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,P,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,S,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Ni,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Cr,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Cu,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Mo,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,NT,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,THT,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,THt,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,THQCr,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,CT,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Ct,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,DT,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Dt,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,QmT,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,TT,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Tt,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,TCr,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Carbon_Equivalent_CET,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Hollomon_Jaffe_Parameter,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Martensite_Start_Temperature,PASS,PASS,PASS
+Adaptive,Linear Regression,Fold-adaptive,Total_Recorded_Alloying_Content,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,C,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Si,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Mn,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,P,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,S,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Ni,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Cr,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Cu,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition Only,Mo,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,C,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Si,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Mn,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,P,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,S,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Ni,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Cr,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Cu,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Mo,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,NT,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,THT,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,THt,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,THQCr,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,CT,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Ct,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,DT,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Dt,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,QmT,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,TT,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,Tt,PASS,PASS,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,TCr,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,C,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Si,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Mn,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,P,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,S,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Ni,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Cr,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Cu,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Mo,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,NT,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,THT,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,THt,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,THQCr,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,CT,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Ct,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,DT,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Dt,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,QmT,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,TT,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Tt,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,TCr,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Carbon_Equivalent_CET,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Hollomon_Jaffe_Parameter,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Martensite_Start_Temperature,PASS,PASS,PASS
+Adaptive,Ridge Regression,Fold-adaptive,Total_Recorded_Alloying_Content,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,C,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Si,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Mn,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,P,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,S,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Ni,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Cr,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Cu,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Mo,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,NT,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,THT,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,THt,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,THQCr,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,CT,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Ct,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,DT,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Dt,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,QmT,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,TT,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Tt,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,TCr,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Carbon_Equivalent_CET,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Hollomon_Jaffe_Parameter,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Martensite_Start_Temperature,PASS,PASS,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,Total_Recorded_Alloying_Content,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,C,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Si,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Mn,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,P,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,S,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Ni,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Cr,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Cu,PASS,PASS,PASS
+Optimized,Random Forest,Composition Only,Mo,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,C,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Si,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Mn,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,P,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,S,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Ni,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Cr,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Cu,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Mo,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,NT,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,THT,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,THt,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,THQCr,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,CT,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Ct,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,DT,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Dt,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,QmT,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,TT,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,Tt,PASS,PASS,PASS
+Optimized,Random Forest,Composition and Heat Treatment,TCr,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,C,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Si,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Mn,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,P,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,S,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Ni,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Cr,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Cu,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Mo,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,NT,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,THT,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,THt,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,THQCr,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,CT,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Ct,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,DT,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Dt,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,QmT,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,TT,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Tt,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,TCr,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Carbon_Equivalent_CET,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Hollomon_Jaffe_Parameter,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Martensite_Start_Temperature,PASS,PASS,PASS
+Optimized,Random Forest,Physics-Guided Augmented,Total_Recorded_Alloying_Content,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,C,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Si,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Mn,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,P,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,S,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Ni,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Cr,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Cu,PASS,PASS,PASS
+Optimized,XGBoost,Composition Only,Mo,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,C,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Si,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Mn,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,P,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,S,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Ni,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Cr,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Cu,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Mo,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,NT,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,THT,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,THt,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,THQCr,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,CT,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Ct,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,DT,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Dt,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,QmT,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,TT,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,Tt,PASS,PASS,PASS
+Optimized,XGBoost,Composition and Heat Treatment,TCr,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,C,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Si,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Mn,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,P,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,S,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Ni,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Cr,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Cu,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Mo,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,NT,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,THT,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,THt,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,THQCr,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,CT,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Ct,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,DT,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Dt,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,QmT,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,TT,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Tt,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,TCr,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Carbon_Equivalent_CET,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Hollomon_Jaffe_Parameter,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Martensite_Start_Temperature,PASS,PASS,PASS
+Adaptive,XGBoost,Fold-adaptive,Total_Recorded_Alloying_Content,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,C,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Si,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Mn,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,P,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,S,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Ni,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Cr,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Cu,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Mo,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,NT,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,THT,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,THt,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,THQCr,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,CT,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Ct,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,DT,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Dt,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,QmT,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,TT,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Tt,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,TCr,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Carbon_Equivalent_CET,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Hollomon_Jaffe_Parameter,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Martensite_Start_Temperature,PASS,PASS,PASS
+Optimized,XGBoost,Physics-Guided Augmented,Total_Recorded_Alloying_Content,PASS,PASS,PASS
+Optimized,SVR,Composition Only,C,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Si,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Mn,PASS,PASS,PASS
+Optimized,SVR,Composition Only,P,PASS,PASS,PASS
+Optimized,SVR,Composition Only,S,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Ni,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Cr,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Cu,PASS,PASS,PASS
+Optimized,SVR,Composition Only,Mo,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,C,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Si,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Mn,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,P,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,S,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Ni,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Cr,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Cu,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Mo,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,NT,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,THT,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,THt,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,THQCr,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,CT,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Ct,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,DT,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Dt,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,QmT,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,TT,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,Tt,PASS,PASS,PASS
+Optimized,SVR,Composition and Heat Treatment,TCr,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,C,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Si,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Mn,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,P,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,S,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Ni,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Cr,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Cu,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Mo,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,NT,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,THT,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,THt,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,THQCr,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,CT,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Ct,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,DT,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Dt,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,QmT,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,TT,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Tt,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,TCr,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Carbon_Equivalent_CET,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Hollomon_Jaffe_Parameter,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Martensite_Start_Temperature,PASS,PASS,PASS
+Optimized,SVR,Physics-Guided Augmented,Total_Recorded_Alloying_Content,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,C,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Si,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Mn,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,P,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,S,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Ni,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Cr,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Cu,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Mo,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,NT,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,THT,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,THt,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,THQCr,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,CT,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Ct,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,DT,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Dt,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,QmT,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,TT,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Tt,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,TCr,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Carbon_Equivalent_CET,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Hollomon_Jaffe_Parameter,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Martensite_Start_Temperature,PASS,PASS,PASS
+Adaptive,SVR,Fold-adaptive,Total_Recorded_Alloying_Content,PASS,PASS,PASS
+Optimized,GPR,Composition Only,C,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Si,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Mn,PASS,PASS,PASS
+Optimized,GPR,Composition Only,P,PASS,PASS,PASS
+Optimized,GPR,Composition Only,S,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Ni,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Cr,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Cu,PASS,PASS,PASS
+Optimized,GPR,Composition Only,Mo,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,C,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Si,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Mn,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,P,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,S,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Ni,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Cr,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Cu,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Mo,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,NT,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,THT,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,THt,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,THQCr,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,CT,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Ct,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,DT,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Dt,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,QmT,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,TT,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,Tt,PASS,PASS,PASS
+Optimized,GPR,Composition and Heat Treatment,TCr,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,C,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Si,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Mn,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,P,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,S,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Ni,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Cr,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Cu,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Mo,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,NT,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,THT,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,THt,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,THQCr,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,CT,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Ct,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,DT,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Dt,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,QmT,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,TT,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Tt,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,TCr,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Carbon_Equivalent_CET,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Hollomon_Jaffe_Parameter,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Martensite_Start_Temperature,PASS,PASS,PASS
+Optimized,GPR,Physics-Guided Augmented,Total_Recorded_Alloying_Content,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,C,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Si,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Mn,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,P,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,S,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Ni,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Cr,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Cu,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Mo,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,NT,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,THT,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,THt,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,THQCr,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,CT,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Ct,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,DT,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Dt,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,QmT,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,TT,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Tt,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,TCr,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Carbon_Equivalent_CET,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Hollomon_Jaffe_Parameter,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Martensite_Start_Temperature,PASS,PASS,PASS
+Adaptive,GPR,Fold-adaptive,Total_Recorded_Alloying_Content,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,C,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Si,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Mn,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,P,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,S,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Ni,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Cr,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Cu,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Mo,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,NT,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,THT,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,THt,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,THQCr,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,CT,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Ct,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,DT,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Dt,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,QmT,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,TT,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Tt,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,TCr,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Carbon_Equivalent_CET,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Hollomon_Jaffe_Parameter,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Martensite_Start_Temperature,PASS,PASS,PASS
+Adaptive,Random Forest,Fold-adaptive,Total_Recorded_Alloying_Content,PASS,PASS,PASS

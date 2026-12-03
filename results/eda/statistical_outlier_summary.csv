@@ -1,0 +1,33 @@
+Feature,Category,Working Unit,Analysis Scope,Observations,Composition Groups,Unique Values,Minimum,Maximum,Q1,Q3,IQR,Lower Boundary,Upper Boundary,Lower Flags,Upper Flags,Total Flags,Flagged Percentage,Status
+C,Chemical Composition,wt.%,All Training Observations,350,124,39,0.18,0.63,0.35,0.43,0.08000000000000002,0.22999999999999995,0.55,26.0,19.0,45.0,12.857142857142856,Evaluated
+Si,Chemical Composition,wt.%,All Training Observations,350,124,24,0.17,2.05,0.2325,0.29,0.05749999999999997,0.14625000000000005,0.3762499999999999,0.0,10.0,10.0,2.857142857142857,Evaluated
+Mn,Chemical Composition,wt.%,All Training Observations,350,124,49,0.37,1.6,0.71,0.82,0.10999999999999999,0.5449999999999999,0.9849999999999999,22.0,51.0,73.0,20.857142857142858,Evaluated
+P,Chemical Composition,wt.%,All Training Observations,350,124,22,0.004,0.031,0.012,0.019,0.006999999999999999,0.0015000000000000013,0.0295,0.0,3.0,3.0,0.8571428571428572,Evaluated
+S,Chemical Composition,wt.%,All Training Observations,350,124,26,0.003,0.03,0.01,0.02,0.01,-0.004999999999999999,0.035,0.0,0.0,0.0,0.0,Evaluated
+Ni,Chemical Composition,wt.%,All Training Observations,350,124,34,0.01,2.67,0.02,0.12,0.09999999999999999,-0.13,0.27,0.0,74.0,74.0,21.142857142857142,Evaluated
+Cr,Chemical Composition,wt.%,All Training Observations,350,124,60,0.01,1.14,0.1,0.97,0.87,-1.2049999999999998,2.275,0.0,0.0,0.0,0.0,Evaluated
+Cu,Chemical Composition,wt.%,All Training Observations,350,124,19,0.01,0.26,0.02,0.1,0.08,-0.09999999999999999,0.22,0.0,1.0,1.0,0.2857142857142857,Evaluated
+Mo,Chemical Composition,wt.%,All Training Observations,350,124,14,0.0,0.24,0.0,0.16,0.16,-0.24,0.4,0.0,0.0,0.0,0.0,Evaluated
+NT,Heat Treatment,°C,All Training Observations,350,124,7,825.0,930.0,865.0,870.0,5.0,857.5,877.5,71.0,60.0,131.0,37.42857142857143,Evaluated
+THT,Heat Treatment,°C,All Training Observations,350,124,5,30.0,865.0,845.0,855.0,10.0,830.0,870.0,72.0,0.0,72.0,20.57142857142857,Evaluated
+THt,Heat Treatment,min,All Training Observations,350,124,2,0.0,30.0,30.0,30.0,0.0,,,,,,,Not evaluated: zero IQR
+THQCr,Heat Treatment,°C/min,All Training Observations,350,124,3,0.0,24.0,8.0,24.0,16.0,-16.0,48.0,0.0,0.0,0.0,0.0,Evaluated
+CT,Heat Treatment,°C,All Training Observations,350,124,2,30.0,930.0,30.0,30.0,0.0,,,,,,,Not evaluated: zero IQR
+Ct,Heat Treatment,min,All Training Observations,350,124,12,0.0,540.0,0.0,0.0,0.0,,,,,,,Not evaluated: zero IQR
+DT,Heat Treatment,°C,All Training Observations,350,124,7,30.0,903.333,30.0,30.0,0.0,,,,,,,Not evaluated: zero IQR
+Dt,Heat Treatment,min,All Training Observations,350,124,7,0.0,70.2,0.0,0.0,0.0,,,,,,,Not evaluated: zero IQR
+QmT,Heat Treatment,°C,All Training Observations,350,124,3,30.0,140.0,30.0,30.0,0.0,,,,,,,Not evaluated: zero IQR
+TT,Heat Treatment,°C,All Training Observations,350,124,13,30.0,680.0,550.0,650.0,100.0,400.0,800.0,45.0,0.0,45.0,12.857142857142856,Evaluated
+Tt,Heat Treatment,min,All Training Observations,350,124,3,0.0,120.0,60.0,60.0,0.0,,,,,,,Not evaluated: zero IQR
+TCr,Heat Treatment,°C/min,All Training Observations,350,124,3,0.0,24.0,24.0,24.0,0.0,,,,,,,Not evaluated: zero IQR
+Fatigue,Target,MPa,All Training Observations,350,124,225,225.0,1190.0,433.5,570.75,137.25,227.625,776.625,1.0,42.0,43.0,12.285714285714286,Evaluated
+THT,Heat Treatment,°C,Applicable Treatment Only,305,106,4,825.0,865.0,845.0,855.0,10.0,830.0,870.0,27.0,0.0,27.0,8.852459016393443,Evaluated
+THt,Heat Treatment,min,Applicable Treatment Only,305,106,1,30.0,30.0,30.0,30.0,0.0,,,,,,,Not evaluated: constant variable
+THQCr,Heat Treatment,°C/min,Applicable Treatment Only,305,106,2,8.0,24.0,8.0,24.0,16.0,-16.0,48.0,0.0,0.0,0.0,0.0,Evaluated
+CT,Heat Treatment,°C,Applicable Treatment Only,36,9,1,930.0,930.0,930.0,930.0,0.0,,,,,,,Not evaluated: constant variable
+Ct,Heat Treatment,min,Applicable Treatment Only,36,9,11,90.0,540.0,290.1,499.8,209.7,-24.449999999999932,814.3499999999999,0.0,0.0,0.0,0.0,Evaluated
+DT,Heat Treatment,°C,Applicable Treatment Only,36,9,6,850.0,903.333,881.807,895.812,14.004999999999995,860.7995000000001,916.8195000000001,8.0,0.0,8.0,22.22222222222222,Evaluated
+Dt,Heat Treatment,min,Applicable Treatment Only,36,9,6,15.0,70.2,25.2,70.2,45.0,-42.3,137.7,0.0,0.0,0.0,0.0,Evaluated
+TT,Heat Treatment,°C,Applicable Treatment Only,341,115,12,160.0,680.0,550.0,650.0,100.0,400.0,800.0,36.0,0.0,36.0,10.557184750733137,Evaluated
+Tt,Heat Treatment,min,Applicable Treatment Only,341,115,2,60.0,120.0,60.0,60.0,0.0,,,,,,,Not evaluated: zero IQR
+TCr,Heat Treatment,°C/min,Applicable Treatment Only,341,115,2,0.5,24.0,24.0,24.0,0.0,,,,,,,Not evaluated: zero IQR

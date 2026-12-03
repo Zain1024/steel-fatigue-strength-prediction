@@ -1,0 +1,4 @@
+Partition,Observations,Observation Percentage,Composition Groups,Group Percentage
+Training,359,82.15102974828376,124,80.0
+Testing,78,17.84897025171625,31,20.0
+Total,437,100.0,155,100.0

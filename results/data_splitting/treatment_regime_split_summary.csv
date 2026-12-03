@@ -1,0 +1,7 @@
+Treatment_Regime,Partition,Observations,Composition_Groups
+C + D + T,test,12,3
+C + D + T,train,36,9
+None of four,test,2,2
+None of four,train,9,9
+TH + T,test,73,26
+TH + T,train,305,106

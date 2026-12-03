@@ -1,0 +1,7 @@
+Model,Outer Folds,Distinct Selected Subsets,Modal Subsets JSON,Modal Subset Frequency (%),Mean Selected Derived Features,Mean Jaccard Similarity,Minimum Jaccard Similarity,Exact Pairwise Agreement (%)
+Linear Regression,5,4,"[""A02""]",40.0,1.8,0.375,0.0,10.0
+Ridge Regression,5,2,"[""A02""]",60.0,0.6,0.4,0.0,40.0
+Random Forest,5,4,"[""A07""]",40.0,1.8,0.3,0.0,10.0
+XGBoost,5,4,"[""A09""]",40.0,2.2,0.4083333333333333,0.0,10.0
+SVR,5,4,"[""A11""]",40.0,2.4,0.4333333333333333,0.0,10.0
+GPR,5,4,"[""A11""]",40.0,2.8,0.55,0.25,10.0

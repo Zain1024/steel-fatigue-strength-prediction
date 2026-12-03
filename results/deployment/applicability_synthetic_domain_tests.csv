@@ -1,0 +1,11 @@
+Test ID,Test Case,Expected Category,Observed Category,Distance,Distance Flag,Range Flag,Verification
+1,Within reference,Within reference,Within reference,0.0,False,False,PASS
+2,Distance flag only,Distance flagged only,Distance flagged only,1.4142135623730951,True,False,PASS
+3,Range flag only,Range flagged only,Range flagged only,0.25,False,True,PASS
+4,Both flags,Both flagged,Both flagged,4.242640687119285,True,True,PASS
+5,Exact distance threshold,Within reference,Within reference,1.0,False,False,PASS
+6,Beyond distance threshold,Distance flagged only,Distance flagged only,1.000001,True,False,PASS
+7,Within lower range tolerance,Within reference,Within reference,4.999999969612645e-09,False,False,PASS
+8,Beyond lower range tolerance,Range flagged only,Range flagged only,2.0000000100495186e-08,False,True,PASS
+9,Within upper range tolerance,Within reference,Within reference,4.999999969612645e-09,False,False,PASS
+10,Beyond upper range tolerance,Range flagged only,Range flagged only,1.999999987845058e-08,False,True,PASS

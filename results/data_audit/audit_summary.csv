@@ -1,0 +1,19 @@
+Check,Result
+Total observations,437
+Total columns,22
+Chemical composition features,9
+Heat-treatment features,12
+Total input features,21
+Target variables,1
+Non-numerical columns,0
+Missing values,0
+Positive infinity values,0
+Negative infinity values,0
+Redundant exact duplicates,0
+Rows with identical inputs,0
+Rows with identical inputs but different outputs,0
+Unique chemical compositions,155
+Repeated chemical compositions,138
+Observations belonging to repeated compositions,420
+Largest composition group,4
+Observations flagged by physical consistency checks,0

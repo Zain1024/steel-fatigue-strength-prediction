@@ -1,0 +1,1171 @@
+Source,Model,Row_ID,Composition_Group,Fold,Treatment_Regime,Actual,Predicted,Residual,Absolute Error,Configuration,Realized Subset ID,Strength Range,Error Rank
+Baseline,Linear Regression,378,154,3,TH + T,855.0,235.31026043457962,619.6897395654204,619.6897395654204,Composition Only,Not applicable,Q4 - Higher strength,1
+Baseline,Linear Regression,396,14,4,C + D + T,1190.0,686.9860253075207,503.01397469247934,503.01397469247934,Composition Only,Not applicable,Q4 - Higher strength,2
+Baseline,Linear Regression,423,11,3,C + D + T,1120.0,645.7357925021979,474.2642074978021,474.2642074978021,Composition Only,Not applicable,Q4 - Higher strength,3
+Baseline,Linear Regression,381,154,3,TH + T,707.0,235.31026043457962,471.6897395654204,471.6897395654204,Composition Only,Not applicable,Q4 - Higher strength,4
+Baseline,Linear Regression,390,14,4,C + D + T,1139.0,686.9860253075207,452.01397469247934,452.01397469247934,Composition Only,Not applicable,Q4 - Higher strength,5
+Baseline,Linear Regression,372,149,2,TH + T,698.0,863.9637642905612,-165.96376429056124,165.96376429056124,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,1
+Baseline,Linear Regression,423,11,3,C + D + T,1120.0,961.463974262001,158.536025737999,158.536025737999,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,2
+Baseline,Linear Regression,421,3,3,C + D + T,838.0,987.070821382021,-149.070821382021,149.070821382021,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,3
+Baseline,Linear Regression,414,11,3,C + D + T,1086.0,949.6537103256393,136.34628967436072,136.34628967436072,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,4
+Baseline,Linear Regression,396,14,4,C + D + T,1190.0,1057.2840361798048,132.71596382019516,132.71596382019516,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,5
+Baseline,Linear Regression,372,149,2,TH + T,698.0,863.6637965006167,-165.66379650061674,165.66379650061674,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,1
+Baseline,Linear Regression,423,11,3,C + D + T,1120.0,965.7910049515488,154.20899504845124,154.20899504845124,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,2
+Baseline,Linear Regression,421,3,3,C + D + T,838.0,983.1932662208613,-145.19326622086135,145.19326622086135,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,3
+Baseline,Linear Regression,414,11,3,C + D + T,1086.0,950.2728406229688,135.72715937703117,135.72715937703117,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,4
+Baseline,Linear Regression,396,14,4,C + D + T,1190.0,1056.9758178882319,133.02418211176814,133.02418211176814,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,5
+Baseline,Ridge Regression,378,154,3,TH + T,855.0,236.83968485689923,618.1603151431008,618.1603151431008,Composition Only,Not applicable,Q4 - Higher strength,1
+Baseline,Ridge Regression,396,14,4,C + D + T,1190.0,687.1770846308426,502.8229153691574,502.8229153691574,Composition Only,Not applicable,Q4 - Higher strength,2
+Baseline,Ridge Regression,423,11,3,C + D + T,1120.0,644.9987946602871,475.0012053397129,475.0012053397129,Composition Only,Not applicable,Q4 - Higher strength,3
+Baseline,Ridge Regression,381,154,3,TH + T,707.0,236.83968485689923,470.1603151431008,470.1603151431008,Composition Only,Not applicable,Q4 - Higher strength,4
+Baseline,Ridge Regression,390,14,4,C + D + T,1139.0,687.1770846308426,451.8229153691574,451.8229153691574,Composition Only,Not applicable,Q4 - Higher strength,5
+Baseline,Ridge Regression,372,149,2,TH + T,698.0,862.4872722368746,-164.48727223687456,164.48727223687456,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,1
+Baseline,Ridge Regression,423,11,3,C + D + T,1120.0,957.1647370755248,162.83526292447516,162.83526292447516,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,2
+Baseline,Ridge Regression,421,3,3,C + D + T,838.0,980.6031063171249,-142.6031063171249,142.6031063171249,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,3
+Baseline,Ridge Regression,405,13,2,C + D + T,946.0,1075.359363531952,-129.3593635319521,129.3593635319521,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,4
+Baseline,Ridge Regression,396,14,4,C + D + T,1190.0,1062.1034646399658,127.89653536003425,127.89653536003425,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,5
+Baseline,Ridge Regression,372,149,2,TH + T,698.0,862.8997094018803,-164.89970940188027,164.89970940188027,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,1
+Baseline,Ridge Regression,423,11,3,C + D + T,1120.0,958.0436088699353,161.95639113006473,161.95639113006473,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,2
+Baseline,Ridge Regression,421,3,3,C + D + T,838.0,980.7351962700095,-142.7351962700095,142.7351962700095,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,3
+Baseline,Ridge Regression,405,13,2,C + D + T,946.0,1076.7559762870337,-130.75597628703372,130.75597628703372,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,4
+Baseline,Ridge Regression,396,14,4,C + D + T,1190.0,1061.6772993051154,128.3227006948846,128.3227006948846,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,5
+Baseline,Random Forest,4,9,1,None of four,225.0,985.4995892857141,-760.4995892857141,760.4995892857141,Composition Only,Not applicable,Q1 - Lower strength,1
+Baseline,Random Forest,9,10,1,None of four,239.0,983.8002976190473,-744.8002976190473,744.8002976190473,Composition Only,Not applicable,Q1 - Lower strength,2
+Baseline,Random Forest,396,14,4,C + D + T,1190.0,835.4268908730156,354.5731091269844,354.5731091269844,Composition Only,Not applicable,Q4 - Higher strength,3
+Baseline,Random Forest,423,11,3,C + D + T,1120.0,798.1801396103897,321.8198603896103,321.8198603896103,Composition Only,Not applicable,Q4 - Higher strength,4
+Baseline,Random Forest,390,14,4,C + D + T,1139.0,835.4268908730156,303.5731091269844,303.5731091269844,Composition Only,Not applicable,Q4 - Higher strength,5
+Baseline,Random Forest,371,150,2,TH + T,781.0,590.65,190.35000000000002,190.35000000000002,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,1
+Baseline,Random Forest,374,150,2,TH + T,740.0,570.05,169.95000000000005,169.95000000000005,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,2
+Baseline,Random Forest,373,152,1,TH + T,906.0,737.73,168.26999999999998,168.26999999999998,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,3
+Baseline,Random Forest,396,14,4,C + D + T,1190.0,1031.965,158.03500000000008,158.03500000000008,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,4
+Baseline,Random Forest,405,13,2,C + D + T,946.0,1087.47,-141.47000000000003,141.47000000000003,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,5
+Baseline,Random Forest,378,154,3,TH + T,855.0,602.345,252.65499999999997,252.65499999999997,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,1
+Baseline,Random Forest,373,152,1,TH + T,906.0,742.595,163.40499999999997,163.40499999999997,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,2
+Baseline,Random Forest,405,13,2,C + D + T,946.0,1092.28,-146.27999999999997,146.27999999999997,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,3
+Baseline,Random Forest,396,14,4,C + D + T,1190.0,1045.62,144.3800000000001,144.3800000000001,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,4
+Baseline,Random Forest,371,150,2,TH + T,781.0,642.39,138.61,138.61,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,5
+Baseline,XGBoost,4,9,1,None of four,225.0,1011.8589477539062,-786.8589477539062,786.8589477539062,Composition Only,Not applicable,Q1 - Lower strength,1
+Baseline,XGBoost,9,10,1,None of four,239.0,1011.1380615234375,-772.1380615234375,772.1380615234375,Composition Only,Not applicable,Q1 - Lower strength,2
+Baseline,XGBoost,369,128,1,TH + T,491.0,764.2542724609375,-273.2542724609375,273.2542724609375,Composition Only,Not applicable,Q2 - Lower-middle strength,3
+Baseline,XGBoost,363,128,1,TH + T,543.0,764.2542724609375,-221.2542724609375,221.2542724609375,Composition Only,Not applicable,Q3 - Upper-middle strength,4
+Baseline,XGBoost,373,152,1,TH + T,906.0,688.7254638671875,217.2745361328125,217.2745361328125,Composition Only,Not applicable,Q4 - Higher strength,5
+Baseline,XGBoost,4,9,1,None of four,225.0,933.2430419921875,-708.2430419921875,708.2430419921875,Composition and Heat Treatment,Not applicable,Q1 - Lower strength,1
+Baseline,XGBoost,9,10,1,None of four,239.0,936.41796875,-697.41796875,697.41796875,Composition and Heat Treatment,Not applicable,Q1 - Lower strength,2
+Baseline,XGBoost,369,128,1,TH + T,491.0,722.0684204101562,-231.06842041015625,231.06842041015625,Composition and Heat Treatment,Not applicable,Q2 - Lower-middle strength,3
+Baseline,XGBoost,363,128,1,TH + T,543.0,734.6368408203125,-191.6368408203125,191.6368408203125,Composition and Heat Treatment,Not applicable,Q3 - Upper-middle strength,4
+Baseline,XGBoost,373,152,1,TH + T,906.0,715.1322631835938,190.86773681640625,190.86773681640625,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,5
+Baseline,XGBoost,4,9,1,None of four,225.0,984.695068359375,-759.695068359375,759.695068359375,Physics-Guided Augmented,Not applicable,Q1 - Lower strength,1
+Baseline,XGBoost,9,10,1,None of four,239.0,975.7208862304688,-736.7208862304688,736.7208862304688,Physics-Guided Augmented,Not applicable,Q1 - Lower strength,2
+Baseline,XGBoost,378,154,3,TH + T,855.0,586.6348876953125,268.3651123046875,268.3651123046875,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,3
+Baseline,XGBoost,369,128,1,TH + T,491.0,714.918701171875,-223.918701171875,223.918701171875,Physics-Guided Augmented,Not applicable,Q2 - Lower-middle strength,4
+Baseline,XGBoost,373,152,1,TH + T,906.0,702.2958984375,203.7041015625,203.7041015625,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,5
+Baseline,SVR,423,11,3,C + D + T,1120.0,693.9984502166535,426.0015497833465,426.0015497833465,Composition Only,Not applicable,Q4 - Higher strength,1
+Baseline,SVR,414,11,3,C + D + T,1086.0,693.9984502166535,392.0015497833465,392.0015497833465,Composition Only,Not applicable,Q4 - Higher strength,2
+Baseline,SVR,420,11,3,C + D + T,1068.0,693.9984502166535,374.0015497833465,374.0015497833465,Composition Only,Not applicable,Q4 - Higher strength,3
+Baseline,SVR,417,11,3,C + D + T,1057.0,693.9984502166535,363.0015497833465,363.0015497833465,Composition Only,Not applicable,Q4 - Higher strength,4
+Baseline,SVR,407,4,1,C + D + T,960.0,610.1409983896772,349.8590016103228,349.8590016103228,Composition Only,Not applicable,Q4 - Higher strength,5
+Baseline,SVR,423,11,3,C + D + T,1120.0,900.6026848522686,219.39731514773143,219.39731514773143,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,1
+Baseline,SVR,396,14,4,C + D + T,1190.0,985.739766103061,204.26023389693898,204.26023389693898,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,2
+Baseline,SVR,414,11,3,C + D + T,1086.0,903.4121029121184,182.58789708788163,182.58789708788163,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,3
+Baseline,SVR,390,14,4,C + D + T,1139.0,959.8224215455436,179.17757845445635,179.17757845445635,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,4
+Baseline,SVR,373,152,1,TH + T,906.0,744.7488248288985,161.25117517110152,161.25117517110152,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,5
+Baseline,SVR,423,11,3,C + D + T,1120.0,901.6925868847736,218.30741311522638,218.30741311522638,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,1
+Baseline,SVR,396,14,4,C + D + T,1190.0,989.6659269677217,200.3340730322783,200.3340730322783,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,2
+Baseline,SVR,390,14,4,C + D + T,1139.0,963.7385746243751,175.26142537562487,175.26142537562487,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,3
+Baseline,SVR,414,11,3,C + D + T,1086.0,914.8994812815852,171.10051871841483,171.10051871841483,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,4
+Baseline,SVR,378,154,3,TH + T,855.0,686.0972128663901,168.90278713360988,168.90278713360988,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,5
+Baseline,GPR,396,14,4,C + D + T,1190.0,678.0842188493352,511.91578115066477,511.91578115066477,Composition Only,Not applicable,Q4 - Higher strength,1
+Baseline,GPR,423,11,3,C + D + T,1120.0,631.7617775796584,488.2382224203416,488.2382224203416,Composition Only,Not applicable,Q4 - Higher strength,2
+Baseline,GPR,390,14,4,C + D + T,1139.0,678.0842188493352,460.91578115066477,460.91578115066477,Composition Only,Not applicable,Q4 - Higher strength,3
+Baseline,GPR,414,11,3,C + D + T,1086.0,631.7617775796584,454.2382224203416,454.2382224203416,Composition Only,Not applicable,Q4 - Higher strength,4
+Baseline,GPR,393,14,4,C + D + T,1124.0,678.0842188493352,445.91578115066477,445.91578115066477,Composition Only,Not applicable,Q4 - Higher strength,5
+Baseline,GPR,396,14,4,C + D + T,1190.0,646.2699571873009,543.7300428126991,543.7300428126991,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,1
+Baseline,GPR,423,11,3,C + D + T,1120.0,607.9906084418567,512.0093915581433,512.0093915581433,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,2
+Baseline,GPR,390,14,4,C + D + T,1139.0,678.5087254073067,460.49127459269334,460.49127459269334,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,3
+Baseline,GPR,420,11,3,C + D + T,1068.0,607.8324691881854,460.1675308118146,460.1675308118146,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,4
+Baseline,GPR,414,11,3,C + D + T,1086.0,635.4184247905931,450.5815752094069,450.5815752094069,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,5
+Baseline,GPR,396,14,4,C + D + T,1190.0,639.4144093314405,550.5855906685595,550.5855906685595,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,1
+Baseline,GPR,423,11,3,C + D + T,1120.0,602.6762303500878,517.3237696499122,517.3237696499122,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,2
+Baseline,GPR,390,14,4,C + D + T,1139.0,662.0016015735675,476.99839842643246,476.99839842643246,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,3
+Baseline,GPR,420,11,3,C + D + T,1068.0,603.0810791304285,464.9189208695715,464.9189208695715,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,4
+Baseline,GPR,393,14,4,C + D + T,1124.0,665.2981942745168,458.70180572548315,458.70180572548315,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,5
+Optimized,Linear Regression,378,154,3,TH + T,855.0,235.31026043457962,619.6897395654204,619.6897395654204,Composition Only,Not applicable,Q4 - Higher strength,1
+Optimized,Linear Regression,396,14,4,C + D + T,1190.0,686.9860253075207,503.01397469247934,503.01397469247934,Composition Only,Not applicable,Q4 - Higher strength,2
+Optimized,Linear Regression,423,11,3,C + D + T,1120.0,645.7357925021979,474.2642074978021,474.2642074978021,Composition Only,Not applicable,Q4 - Higher strength,3
+Optimized,Linear Regression,381,154,3,TH + T,707.0,235.31026043457962,471.6897395654204,471.6897395654204,Composition Only,Not applicable,Q4 - Higher strength,4
+Optimized,Linear Regression,390,14,4,C + D + T,1139.0,686.9860253075207,452.01397469247934,452.01397469247934,Composition Only,Not applicable,Q4 - Higher strength,5
+Optimized,Linear Regression,372,149,2,TH + T,698.0,863.9637642905612,-165.96376429056124,165.96376429056124,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,1
+Optimized,Linear Regression,423,11,3,C + D + T,1120.0,961.463974262001,158.536025737999,158.536025737999,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,2
+Optimized,Linear Regression,421,3,3,C + D + T,838.0,987.070821382021,-149.070821382021,149.070821382021,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,3
+Optimized,Linear Regression,414,11,3,C + D + T,1086.0,949.6537103256393,136.34628967436072,136.34628967436072,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,4
+Optimized,Linear Regression,396,14,4,C + D + T,1190.0,1057.2840361798048,132.71596382019516,132.71596382019516,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,5
+Optimized,Linear Regression,372,149,2,TH + T,698.0,863.6637965006167,-165.66379650061674,165.66379650061674,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,1
+Optimized,Linear Regression,423,11,3,C + D + T,1120.0,965.7910049515488,154.20899504845124,154.20899504845124,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,2
+Optimized,Linear Regression,421,3,3,C + D + T,838.0,983.1932662208613,-145.19326622086135,145.19326622086135,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,3
+Optimized,Linear Regression,414,11,3,C + D + T,1086.0,950.2728406229688,135.72715937703117,135.72715937703117,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,4
+Optimized,Linear Regression,396,14,4,C + D + T,1190.0,1056.9758178882319,133.02418211176814,133.02418211176814,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,5
+Optimized,Ridge Regression,378,154,3,TH + T,855.0,332.37283546433855,522.6271645356614,522.6271645356614,Composition Only,Not applicable,Q4 - Higher strength,1
+Optimized,Ridge Regression,396,14,4,C + D + T,1190.0,677.635432312069,512.364567687931,512.364567687931,Composition Only,Not applicable,Q4 - Higher strength,2
+Optimized,Ridge Regression,423,11,3,C + D + T,1120.0,612.2771355566857,507.7228644433143,507.7228644433143,Composition Only,Not applicable,Q4 - Higher strength,3
+Optimized,Ridge Regression,414,11,3,C + D + T,1086.0,612.2771355566857,473.7228644433143,473.7228644433143,Composition Only,Not applicable,Q4 - Higher strength,4
+Optimized,Ridge Regression,390,14,4,C + D + T,1139.0,677.635432312069,461.36456768793096,461.36456768793096,Composition Only,Not applicable,Q4 - Higher strength,5
+Optimized,Ridge Regression,372,149,2,TH + T,698.0,864.5834751611746,-166.58347516117465,166.58347516117465,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,1
+Optimized,Ridge Regression,423,11,3,C + D + T,1120.0,954.7793565430231,165.22064345697686,165.22064345697686,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,2
+Optimized,Ridge Regression,421,3,3,C + D + T,838.0,979.5620643984851,-141.56206439848506,141.56206439848506,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,3
+Optimized,Ridge Regression,405,13,2,C + D + T,946.0,1075.6345268011314,-129.63452680113141,129.63452680113141,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,4
+Optimized,Ridge Regression,396,14,4,C + D + T,1190.0,1062.1034646399658,127.89653536003425,127.89653536003425,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,5
+Optimized,Ridge Regression,372,149,2,TH + T,698.0,864.6308755135769,-166.63087551357694,166.63087551357694,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,1
+Optimized,Ridge Regression,423,11,3,C + D + T,1120.0,954.8183956835309,165.18160431646913,165.18160431646913,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,2
+Optimized,Ridge Regression,421,3,3,C + D + T,838.0,979.5740303156444,-141.57403031564445,141.57403031564445,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,3
+Optimized,Ridge Regression,405,13,2,C + D + T,946.0,1075.942879220523,-129.94287922052308,129.94287922052308,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,4
+Optimized,Ridge Regression,396,14,4,C + D + T,1190.0,1061.6772993051154,128.3227006948846,128.3227006948846,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,5
+Optimized,Random Forest,4,9,1,None of four,225.0,985.4995892857141,-760.4995892857141,760.4995892857141,Composition Only,Not applicable,Q1 - Lower strength,1
+Optimized,Random Forest,9,10,1,None of four,239.0,983.8002976190473,-744.8002976190473,744.8002976190473,Composition Only,Not applicable,Q1 - Lower strength,2
+Optimized,Random Forest,423,11,3,C + D + T,1120.0,818.5963214285719,301.40367857142815,301.40367857142815,Composition Only,Not applicable,Q4 - Higher strength,3
+Optimized,Random Forest,396,14,4,C + D + T,1190.0,904.4331086760466,285.5668913239534,285.5668913239534,Composition Only,Not applicable,Q4 - Higher strength,4
+Optimized,Random Forest,414,11,3,C + D + T,1086.0,818.5963214285719,267.40367857142815,267.40367857142815,Composition Only,Not applicable,Q4 - Higher strength,5
+Optimized,Random Forest,371,150,2,TH + T,781.0,598.2675,182.73249999999996,182.73249999999996,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,1
+Optimized,Random Forest,374,150,2,TH + T,740.0,576.205,163.79499999999996,163.79499999999996,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,2
+Optimized,Random Forest,373,152,1,TH + T,906.0,743.32,162.67999999999995,162.67999999999995,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,3
+Optimized,Random Forest,396,14,4,C + D + T,1190.0,1036.3975,153.60249999999996,153.60249999999996,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,4
+Optimized,Random Forest,405,13,2,C + D + T,946.0,1087.0975,-141.09750000000008,141.09750000000008,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,5
+Optimized,Random Forest,378,154,3,TH + T,855.0,653.17,201.83000000000004,201.83000000000004,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,1
+Optimized,Random Forest,373,152,1,TH + T,906.0,739.64,166.36,166.36,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,2
+Optimized,Random Forest,396,14,4,C + D + T,1190.0,1033.0926547619047,156.90734523809533,156.90734523809533,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,3
+Optimized,Random Forest,406,2,1,C + D + T,1089.0,932.86,156.14,156.14,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,4
+Optimized,Random Forest,405,13,2,C + D + T,946.0,1086.24,-140.24,140.24,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,5
+Optimized,XGBoost,4,9,1,None of four,225.0,984.5606079101562,-759.5606079101562,759.5606079101562,Composition Only,Not applicable,Q1 - Lower strength,1
+Optimized,XGBoost,9,10,1,None of four,239.0,997.84521484375,-758.84521484375,758.84521484375,Composition Only,Not applicable,Q1 - Lower strength,2
+Optimized,XGBoost,369,128,1,TH + T,491.0,724.3640747070312,-233.36407470703125,233.36407470703125,Composition Only,Not applicable,Q2 - Lower-middle strength,3
+Optimized,XGBoost,363,128,1,TH + T,543.0,724.3640747070312,-181.36407470703125,181.36407470703125,Composition Only,Not applicable,Q3 - Upper-middle strength,4
+Optimized,XGBoost,423,11,3,C + D + T,1120.0,941.28564453125,178.71435546875,178.71435546875,Composition Only,Not applicable,Q4 - Higher strength,5
+Optimized,XGBoost,4,9,1,None of four,225.0,752.6255493164062,-527.6255493164062,527.6255493164062,Composition and Heat Treatment,Not applicable,Q1 - Lower strength,1
+Optimized,XGBoost,9,10,1,None of four,239.0,758.0003662109375,-519.0003662109375,519.0003662109375,Composition and Heat Treatment,Not applicable,Q1 - Lower strength,2
+Optimized,XGBoost,373,152,1,TH + T,906.0,732.9436645507812,173.05633544921875,173.05633544921875,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,3
+Optimized,XGBoost,414,11,3,C + D + T,1086.0,925.9251098632812,160.07489013671875,160.07489013671875,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,4
+Optimized,XGBoost,406,2,1,C + D + T,1089.0,930.6260986328125,158.3739013671875,158.3739013671875,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,5
+Optimized,XGBoost,4,9,1,None of four,225.0,764.021484375,-539.021484375,539.021484375,Physics-Guided Augmented,Not applicable,Q1 - Lower strength,1
+Optimized,XGBoost,9,10,1,None of four,239.0,757.7655029296875,-518.7655029296875,518.7655029296875,Physics-Guided Augmented,Not applicable,Q1 - Lower strength,2
+Optimized,XGBoost,378,154,3,TH + T,855.0,632.3785400390625,222.6214599609375,222.6214599609375,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,3
+Optimized,XGBoost,414,11,3,C + D + T,1086.0,905.1739501953125,180.8260498046875,180.8260498046875,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,4
+Optimized,XGBoost,423,11,3,C + D + T,1120.0,941.18310546875,178.81689453125,178.81689453125,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,5
+Optimized,SVR,423,11,3,C + D + T,1120.0,636.6061248617734,483.3938751382266,483.3938751382266,Composition Only,Not applicable,Q4 - Higher strength,1
+Optimized,SVR,414,11,3,C + D + T,1086.0,636.6061248617734,449.3938751382266,449.3938751382266,Composition Only,Not applicable,Q4 - Higher strength,2
+Optimized,SVR,420,11,3,C + D + T,1068.0,636.6061248617734,431.3938751382266,431.3938751382266,Composition Only,Not applicable,Q4 - Higher strength,3
+Optimized,SVR,417,11,3,C + D + T,1057.0,636.6061248617734,420.3938751382266,420.3938751382266,Composition Only,Not applicable,Q4 - Higher strength,4
+Optimized,SVR,407,4,1,C + D + T,960.0,574.5668182446644,385.43318175533557,385.43318175533557,Composition Only,Not applicable,Q4 - Higher strength,5
+Optimized,SVR,423,11,3,C + D + T,1120.0,949.0018700971576,170.99812990284238,170.99812990284238,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,1
+Optimized,SVR,414,11,3,C + D + T,1086.0,924.3111021903826,161.6888978096174,161.6888978096174,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,2
+Optimized,SVR,373,152,1,TH + T,906.0,750.8123416235417,155.18765837645833,155.18765837645833,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,3
+Optimized,SVR,405,13,2,C + D + T,946.0,1089.6641311578114,-143.66413115781143,143.66413115781143,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,4
+Optimized,SVR,407,4,1,C + D + T,960.0,816.4991485031464,143.50085149685356,143.50085149685356,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,5
+Optimized,SVR,423,11,3,C + D + T,1120.0,946.853283419826,173.14671658017403,173.14671658017403,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,1
+Optimized,SVR,414,11,3,C + D + T,1086.0,925.3909844106947,160.60901558930527,160.60901558930527,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,2
+Optimized,SVR,373,152,1,TH + T,906.0,748.9459003906578,157.0540996093422,157.0540996093422,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,3
+Optimized,SVR,396,14,4,C + D + T,1190.0,1035.7924570691148,154.2075429308852,154.2075429308852,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,4
+Optimized,SVR,405,13,2,C + D + T,946.0,1099.5584359319118,-153.55843593191184,153.55843593191184,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,5
+Optimized,GPR,423,11,3,C + D + T,1120.0,635.3833205522864,484.61667944771364,484.61667944771364,Composition Only,Not applicable,Q4 - Higher strength,1
+Optimized,GPR,414,11,3,C + D + T,1086.0,635.3833205522864,450.61667944771364,450.61667944771364,Composition Only,Not applicable,Q4 - Higher strength,2
+Optimized,GPR,420,11,3,C + D + T,1068.0,635.3833205522864,432.61667944771364,432.61667944771364,Composition Only,Not applicable,Q4 - Higher strength,3
+Optimized,GPR,417,11,3,C + D + T,1057.0,635.3833205522864,421.61667944771364,421.61667944771364,Composition Only,Not applicable,Q4 - Higher strength,4
+Optimized,GPR,396,14,4,C + D + T,1190.0,850.8441535869545,339.15584641304554,339.15584641304554,Composition Only,Not applicable,Q4 - Higher strength,5
+Optimized,GPR,423,11,3,C + D + T,1120.0,952.0499851059694,167.95001489403057,167.95001489403057,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,1
+Optimized,GPR,414,11,3,C + D + T,1086.0,922.1005068184757,163.89949318152435,163.89949318152435,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,2
+Optimized,GPR,407,4,1,C + D + T,960.0,814.777360475707,145.22263952429296,145.22263952429296,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,3
+Optimized,GPR,405,13,2,C + D + T,946.0,1089.364046428213,-143.364046428213,143.364046428213,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,4
+Optimized,GPR,385,139,2,TH + T,700.0,834.9711932220316,-134.97119322203162,134.97119322203162,Composition and Heat Treatment,Not applicable,Q4 - Higher strength,5
+Optimized,GPR,423,11,3,C + D + T,1120.0,953.4321780073835,166.56782199261647,166.56782199261647,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,1
+Optimized,GPR,414,11,3,C + D + T,1086.0,927.0441766717627,158.95582332823733,158.95582332823733,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,2
+Optimized,GPR,405,13,2,C + D + T,946.0,1099.703996976872,-153.70399697687208,153.70399697687208,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,3
+Optimized,GPR,407,4,1,C + D + T,960.0,821.4816299041261,138.51837009587393,138.51837009587393,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,4
+Optimized,GPR,373,152,1,TH + T,906.0,769.3077135420631,136.69228645793692,136.69228645793692,Physics-Guided Augmented,Not applicable,Q4 - Higher strength,5
+Nested,Linear Regression,372,149,2,TH + T,698.0,863.9637642905612,-165.96376429056124,165.96376429056124,A00,A00,Q4 - Higher strength,1
+Nested,Linear Regression,423,11,3,C + D + T,1120.0,961.463974262001,158.536025737999,158.536025737999,A00,A00,Q4 - Higher strength,2
+Nested,Linear Regression,421,3,3,C + D + T,838.0,987.070821382021,-149.070821382021,149.070821382021,A00,A00,Q4 - Higher strength,3
+Nested,Linear Regression,414,11,3,C + D + T,1086.0,949.6537103256393,136.34628967436072,136.34628967436072,A00,A00,Q4 - Higher strength,4
+Nested,Linear Regression,396,14,4,C + D + T,1190.0,1057.2840361798048,132.71596382019516,132.71596382019516,A00,A00,Q4 - Higher strength,5
+Nested,Linear Regression,372,149,2,TH + T,698.0,863.9637642905612,-165.96376429056124,165.96376429056124,A01,A01,Q4 - Higher strength,1
+Nested,Linear Regression,423,11,3,C + D + T,1120.0,961.4639742619996,158.53602573800038,158.53602573800038,A01,A01,Q4 - Higher strength,2
+Nested,Linear Regression,421,3,3,C + D + T,838.0,987.0708213820197,-149.07082138201974,149.07082138201974,A01,A01,Q4 - Higher strength,3
+Nested,Linear Regression,414,11,3,C + D + T,1086.0,949.6537103256387,136.3462896743613,136.3462896743613,A01,A01,Q4 - Higher strength,4
+Nested,Linear Regression,396,14,4,C + D + T,1190.0,1057.2840361798035,132.71596382019652,132.71596382019652,A01,A01,Q4 - Higher strength,5
+Nested,Linear Regression,372,149,2,TH + T,698.0,863.6637965006148,-165.6637965006148,165.6637965006148,A02,A02,Q4 - Higher strength,1
+Nested,Linear Regression,423,11,3,C + D + T,1120.0,965.791004951556,154.20899504844397,154.20899504844397,A02,A02,Q4 - Higher strength,2
+Nested,Linear Regression,421,3,3,C + D + T,838.0,983.1932662208658,-145.19326622086578,145.19326622086578,A02,A02,Q4 - Higher strength,3
+Nested,Linear Regression,414,11,3,C + D + T,1086.0,950.2728406229837,135.72715937701628,135.72715937701628,A02,A02,Q4 - Higher strength,4
+Nested,Linear Regression,396,14,4,C + D + T,1190.0,1056.975817888234,133.0241821117661,133.0241821117661,A02,A02,Q4 - Higher strength,5
+Nested,Linear Regression,372,149,2,TH + T,698.0,863.9637642905606,-165.96376429056056,165.96376429056056,A03,A03,Q4 - Higher strength,1
+Nested,Linear Regression,423,11,3,C + D + T,1120.0,961.463974262,158.53602573800003,158.53602573800003,A03,A03,Q4 - Higher strength,2
+Nested,Linear Regression,421,3,3,C + D + T,838.0,987.0708213820196,-149.07082138201963,149.07082138201963,A03,A03,Q4 - Higher strength,3
+Nested,Linear Regression,414,11,3,C + D + T,1086.0,949.6537103256387,136.3462896743613,136.3462896743613,A03,A03,Q4 - Higher strength,4
+Nested,Linear Regression,396,14,4,C + D + T,1190.0,1057.2840361798035,132.71596382019652,132.71596382019652,A03,A03,Q4 - Higher strength,5
+Nested,Linear Regression,372,149,2,TH + T,698.0,863.9637642905624,-165.96376429056238,165.96376429056238,A04,A04,Q4 - Higher strength,1
+Nested,Linear Regression,423,11,3,C + D + T,1120.0,961.4639742620009,158.53602573799913,158.53602573799913,A04,A04,Q4 - Higher strength,2
+Nested,Linear Regression,421,3,3,C + D + T,838.0,987.070821382021,-149.070821382021,149.070821382021,A04,A04,Q4 - Higher strength,3
+Nested,Linear Regression,414,11,3,C + D + T,1086.0,949.653710325639,136.34628967436095,136.34628967436095,A04,A04,Q4 - Higher strength,4
+Nested,Linear Regression,396,14,4,C + D + T,1190.0,1057.2840361798035,132.71596382019652,132.71596382019652,A04,A04,Q4 - Higher strength,5
+Nested,Linear Regression,372,149,2,TH + T,698.0,863.6637965006215,-165.66379650062152,165.66379650062152,A05,A05,Q4 - Higher strength,1
+Nested,Linear Regression,423,11,3,C + D + T,1120.0,965.7910049515579,154.20899504844215,154.20899504844215,A05,A05,Q4 - Higher strength,2
+Nested,Linear Regression,421,3,3,C + D + T,838.0,983.1932662208658,-145.19326622086578,145.19326622086578,A05,A05,Q4 - Higher strength,3
+Nested,Linear Regression,414,11,3,C + D + T,1086.0,950.2728406229801,135.72715937701992,135.72715937701992,A05,A05,Q4 - Higher strength,4
+Nested,Linear Regression,396,14,4,C + D + T,1190.0,1056.9758178882303,133.02418211176973,133.02418211176973,A05,A05,Q4 - Higher strength,5
+Nested,Linear Regression,372,149,2,TH + T,698.0,863.9637642905611,-165.96376429056113,165.96376429056113,A06,A06,Q4 - Higher strength,1
+Nested,Linear Regression,423,11,3,C + D + T,1120.0,961.4639742619997,158.53602573800026,158.53602573800026,A06,A06,Q4 - Higher strength,2
+Nested,Linear Regression,421,3,3,C + D + T,838.0,987.0708213820201,-149.07082138202009,149.07082138202009,A06,A06,Q4 - Higher strength,3
+Nested,Linear Regression,414,11,3,C + D + T,1086.0,949.6537103256387,136.3462896743613,136.3462896743613,A06,A06,Q4 - Higher strength,4
+Nested,Linear Regression,396,14,4,C + D + T,1190.0,1057.2840361798076,132.71596382019243,132.71596382019243,A06,A06,Q4 - Higher strength,5
+Nested,Linear Regression,372,149,2,TH + T,698.0,863.9637642905616,-165.96376429056158,165.96376429056158,A07,A07,Q4 - Higher strength,1
+Nested,Linear Regression,423,11,3,C + D + T,1120.0,961.4639742620006,158.53602573799935,158.53602573799935,A07,A07,Q4 - Higher strength,2
+Nested,Linear Regression,421,3,3,C + D + T,838.0,987.070821382021,-149.070821382021,149.070821382021,A07,A07,Q4 - Higher strength,3
+Nested,Linear Regression,414,11,3,C + D + T,1086.0,949.6537103256394,136.3462896743606,136.3462896743606,A07,A07,Q4 - Higher strength,4
+Nested,Linear Regression,396,14,4,C + D + T,1190.0,1057.2840361798058,132.71596382019425,132.71596382019425,A07,A07,Q4 - Higher strength,5
+Nested,Linear Regression,372,149,2,TH + T,698.0,863.6637965006087,-165.66379650060867,165.66379650060867,A08,A08,Q4 - Higher strength,1
+Nested,Linear Regression,423,11,3,C + D + T,1120.0,965.7910049515488,154.20899504845124,154.20899504845124,A08,A08,Q4 - Higher strength,2
+Nested,Linear Regression,421,3,3,C + D + T,838.0,983.1932662208563,-145.19326622085634,145.19326622085634,A08,A08,Q4 - Higher strength,3
+Nested,Linear Regression,414,11,3,C + D + T,1086.0,950.2728406229692,135.72715937703083,135.72715937703083,A08,A08,Q4 - Higher strength,4
+Nested,Linear Regression,396,14,4,C + D + T,1190.0,1056.975817888222,133.02418211177792,133.02418211177792,A08,A08,Q4 - Higher strength,5
+Nested,Linear Regression,372,149,2,TH + T,698.0,863.6637965006314,-165.6637965006314,165.6637965006314,A09,A09,Q4 - Higher strength,1
+Nested,Linear Regression,423,11,3,C + D + T,1120.0,965.7910049515579,154.20899504844215,154.20899504844215,A09,A09,Q4 - Higher strength,2
+Nested,Linear Regression,421,3,3,C + D + T,838.0,983.1932662208677,-145.1932662208677,145.1932662208677,A09,A09,Q4 - Higher strength,3
+Nested,Linear Regression,414,11,3,C + D + T,1086.0,950.2728406229764,135.72715937702355,135.72715937702355,A09,A09,Q4 - Higher strength,4
+Nested,Linear Regression,396,14,4,C + D + T,1190.0,1056.9758178882266,133.02418211177337,133.02418211177337,A09,A09,Q4 - Higher strength,5
+Nested,Linear Regression,372,149,2,TH + T,698.0,863.9637642905611,-165.96376429056113,165.96376429056113,A10,A10,Q4 - Higher strength,1
+Nested,Linear Regression,423,11,3,C + D + T,1120.0,961.4639742620002,158.5360257379998,158.5360257379998,A10,A10,Q4 - Higher strength,2
+Nested,Linear Regression,421,3,3,C + D + T,838.0,987.0708213820201,-149.07082138202009,149.07082138202009,A10,A10,Q4 - Higher strength,3
+Nested,Linear Regression,414,11,3,C + D + T,1086.0,949.6537103256389,136.34628967436106,136.34628967436106,A10,A10,Q4 - Higher strength,4
+Nested,Linear Regression,396,14,4,C + D + T,1190.0,1057.2840361798067,132.71596382019334,132.71596382019334,A10,A10,Q4 - Higher strength,5
+Nested,Linear Regression,372,149,2,TH + T,698.0,863.6637965006165,-165.6637965006165,165.6637965006165,A11,A11,Q4 - Higher strength,1
+Nested,Linear Regression,423,11,3,C + D + T,1120.0,965.7910049515569,154.20899504844306,154.20899504844306,A11,A11,Q4 - Higher strength,2
+Nested,Linear Regression,421,3,3,C + D + T,838.0,983.1932662208658,-145.19326622086578,145.19326622086578,A11,A11,Q4 - Higher strength,3
+Nested,Linear Regression,414,11,3,C + D + T,1086.0,950.2728406229819,135.7271593770181,135.7271593770181,A11,A11,Q4 - Higher strength,4
+Nested,Linear Regression,396,14,4,C + D + T,1190.0,1056.9758178881975,133.02418211180247,133.02418211180247,A11,A11,Q4 - Higher strength,5
+Nested,Linear Regression,372,149,2,TH + T,698.0,863.663796500603,-165.66379650060298,165.66379650060298,A12,A12,Q4 - Higher strength,1
+Nested,Linear Regression,423,11,3,C + D + T,1120.0,965.7910049515497,154.20899504845033,154.20899504845033,A12,A12,Q4 - Higher strength,2
+Nested,Linear Regression,421,3,3,C + D + T,838.0,983.1932662208585,-145.1932662208585,145.1932662208585,A12,A12,Q4 - Higher strength,3
+Nested,Linear Regression,414,11,3,C + D + T,1086.0,950.2728406229728,135.7271593770272,135.7271593770272,A12,A12,Q4 - Higher strength,4
+Nested,Linear Regression,396,14,4,C + D + T,1190.0,1056.975817888223,133.024182111777,133.024182111777,A12,A12,Q4 - Higher strength,5
+Nested,Linear Regression,372,149,2,TH + T,698.0,863.9637642905608,-165.9637642905608,165.9637642905608,A13,A13,Q4 - Higher strength,1
+Nested,Linear Regression,423,11,3,C + D + T,1120.0,961.4639742620021,158.53602573799787,158.53602573799787,A13,A13,Q4 - Higher strength,2
+Nested,Linear Regression,421,3,3,C + D + T,838.0,987.0708213820221,-149.07082138202213,149.07082138202213,A13,A13,Q4 - Higher strength,3
+Nested,Linear Regression,414,11,3,C + D + T,1086.0,949.6537103256405,136.34628967435947,136.34628967435947,A13,A13,Q4 - Higher strength,4
+Nested,Linear Regression,396,14,4,C + D + T,1190.0,1057.2840361798067,132.71596382019334,132.71596382019334,A13,A13,Q4 - Higher strength,5
+Nested,Linear Regression,372,149,2,TH + T,698.0,863.663796500603,-165.66379650060298,165.66379650060298,A14,A14,Q4 - Higher strength,1
+Nested,Linear Regression,423,11,3,C + D + T,1120.0,965.7910049515528,154.20899504844715,154.20899504844715,A14,A14,Q4 - Higher strength,2
+Nested,Linear Regression,421,3,3,C + D + T,838.0,983.1932662208585,-145.1932662208585,145.1932662208585,A14,A14,Q4 - Higher strength,3
+Nested,Linear Regression,414,11,3,C + D + T,1086.0,950.2728406229819,135.7271593770181,135.7271593770181,A14,A14,Q4 - Higher strength,4
+Nested,Linear Regression,396,14,4,C + D + T,1190.0,1056.9758178882303,133.02418211176973,133.02418211176973,A14,A14,Q4 - Higher strength,5
+Nested,Linear Regression,372,149,2,TH + T,698.0,863.6637965006167,-165.66379650061674,165.66379650061674,A15,A15,Q4 - Higher strength,1
+Nested,Linear Regression,423,11,3,C + D + T,1120.0,965.7910049515488,154.20899504845124,154.20899504845124,A15,A15,Q4 - Higher strength,2
+Nested,Linear Regression,421,3,3,C + D + T,838.0,983.1932662208613,-145.19326622086135,145.19326622086135,A15,A15,Q4 - Higher strength,3
+Nested,Linear Regression,414,11,3,C + D + T,1086.0,950.2728406229688,135.72715937703117,135.72715937703117,A15,A15,Q4 - Higher strength,4
+Nested,Linear Regression,396,14,4,C + D + T,1190.0,1056.9758178882319,133.02418211176814,133.02418211176814,A15,A15,Q4 - Higher strength,5
+Nested,Ridge Regression,372,149,2,TH + T,698.0,864.5834751611746,-166.58347516117465,166.58347516117465,A00,A00,Q4 - Higher strength,1
+Nested,Ridge Regression,423,11,3,C + D + T,1120.0,954.7793565430231,165.22064345697686,165.22064345697686,A00,A00,Q4 - Higher strength,2
+Nested,Ridge Regression,421,3,3,C + D + T,838.0,979.5620643984851,-141.56206439848506,141.56206439848506,A00,A00,Q4 - Higher strength,3
+Nested,Ridge Regression,405,13,2,C + D + T,946.0,1075.6345268011314,-129.63452680113141,129.63452680113141,A00,A00,Q4 - Higher strength,4
+Nested,Ridge Regression,396,14,4,C + D + T,1190.0,1062.1034646399658,127.89653536003425,127.89653536003425,A00,A00,Q4 - Higher strength,5
+Nested,Ridge Regression,372,149,2,TH + T,698.0,864.6058796116868,-166.60587961168676,166.60587961168676,A01,A01,Q4 - Higher strength,1
+Nested,Ridge Regression,423,11,3,C + D + T,1120.0,954.8283145162821,165.17168548371785,165.17168548371785,A01,A01,Q4 - Higher strength,2
+Nested,Ridge Regression,421,3,3,C + D + T,838.0,979.5455000209893,-141.54550002098927,141.54550002098927,A01,A01,Q4 - Higher strength,3
+Nested,Ridge Regression,405,13,2,C + D + T,946.0,1075.7378101533977,-129.73781015339773,129.73781015339773,A01,A01,Q4 - Higher strength,4
+Nested,Ridge Regression,396,14,4,C + D + T,1190.0,1062.105939902338,127.89406009766208,127.89406009766208,A01,A01,Q4 - Higher strength,5
+Nested,Ridge Regression,372,149,2,TH + T,698.0,864.6020490919686,-166.60204909196864,166.60204909196864,A02,A02,Q4 - Higher strength,1
+Nested,Ridge Regression,423,11,3,C + D + T,1120.0,954.7430026954758,165.25699730452425,165.25699730452425,A02,A02,Q4 - Higher strength,2
+Nested,Ridge Regression,421,3,3,C + D + T,838.0,979.5852980843606,-141.5852980843606,141.5852980843606,A02,A02,Q4 - Higher strength,3
+Nested,Ridge Regression,405,13,2,C + D + T,946.0,1075.8181219123153,-129.8181219123153,129.8181219123153,A02,A02,Q4 - Higher strength,4
+Nested,Ridge Regression,396,14,4,C + D + T,1190.0,1061.7452449647196,128.25475503528037,128.25475503528037,A02,A02,Q4 - Higher strength,5
+Nested,Ridge Regression,372,149,2,TH + T,698.0,864.6083782740839,-166.60837827408386,166.60837827408386,A03,A03,Q4 - Higher strength,1
+Nested,Ridge Regression,423,11,3,C + D + T,1120.0,954.8198917917509,165.18010820824907,165.18010820824907,A03,A03,Q4 - Higher strength,2
+Nested,Ridge Regression,421,3,3,C + D + T,838.0,979.5419370861455,-141.54193708614548,141.54193708614548,A03,A03,Q4 - Higher strength,3
+Nested,Ridge Regression,405,13,2,C + D + T,946.0,1075.7271662899452,-129.72716628994522,129.72716628994522,A03,A03,Q4 - Higher strength,4
+Nested,Ridge Regression,396,14,4,C + D + T,1190.0,1062.1339686640508,127.86603133594917,127.86603133594917,A03,A03,Q4 - Higher strength,5
+Nested,Ridge Regression,372,149,2,TH + T,698.0,864.5816370888277,-166.58163708882773,166.58163708882773,A04,A04,Q4 - Higher strength,1
+Nested,Ridge Regression,423,11,3,C + D + T,1120.0,954.8262321863258,165.1737678136742,165.1737678136742,A04,A04,Q4 - Higher strength,2
+Nested,Ridge Regression,421,3,3,C + D + T,838.0,979.5895681843829,-141.58956818438287,141.58956818438287,A04,A04,Q4 - Higher strength,3
+Nested,Ridge Regression,405,13,2,C + D + T,946.0,1075.6387854092557,-129.63878540925566,129.63878540925566,A04,A04,Q4 - Higher strength,4
+Nested,Ridge Regression,396,14,4,C + D + T,1190.0,1061.9639282923383,128.03607170766168,128.03607170766168,A04,A04,Q4 - Higher strength,5
+Nested,Ridge Regression,372,149,2,TH + T,698.0,864.6244618574873,-166.6244618574873,166.6244618574873,A05,A05,Q4 - Higher strength,1
+Nested,Ridge Regression,423,11,3,C + D + T,1120.0,954.7919983356068,165.20800166439324,165.20800166439324,A05,A05,Q4 - Higher strength,2
+Nested,Ridge Regression,421,3,3,C + D + T,838.0,979.5687248504661,-141.56872485046608,141.56872485046608,A05,A05,Q4 - Higher strength,3
+Nested,Ridge Regression,405,13,2,C + D + T,946.0,1075.9214576964773,-129.92145769647732,129.92145769647732,A05,A05,Q4 - Higher strength,4
+Nested,Ridge Regression,396,14,4,C + D + T,1190.0,1061.746537279142,128.2534627208579,128.2534627208579,A05,A05,Q4 - Higher strength,5
+Nested,Ridge Regression,372,149,2,TH + T,698.0,864.6144776547338,-166.61447765473383,166.61447765473383,A06,A06,Q4 - Higher strength,1
+Nested,Ridge Regression,423,11,3,C + D + T,1120.0,954.8377482026763,165.16225179732373,165.16225179732373,A06,A06,Q4 - Higher strength,2
+Nested,Ridge Regression,421,3,3,C + D + T,838.0,979.53801081803,-141.53801081803,141.53801081803,A06,A06,Q4 - Higher strength,3
+Nested,Ridge Regression,405,13,2,C + D + T,946.0,1075.7633009691147,-129.76330096911465,129.76330096911465,A06,A06,Q4 - Higher strength,4
+Nested,Ridge Regression,396,14,4,C + D + T,1190.0,1062.1246979824368,127.87530201756317,127.87530201756317,A06,A06,Q4 - Higher strength,5
+Nested,Ridge Regression,372,149,2,TH + T,698.0,864.6034976590088,-166.60349765900878,166.60349765900878,A07,A07,Q4 - Higher strength,1
+Nested,Ridge Regression,423,11,3,C + D + T,1120.0,954.8524617970303,165.1475382029697,165.1475382029697,A07,A07,Q4 - Higher strength,2
+Nested,Ridge Regression,421,3,3,C + D + T,838.0,979.5626543620092,-141.5626543620092,141.5626543620092,A07,A07,Q4 - Higher strength,3
+Nested,Ridge Regression,405,13,2,C + D + T,946.0,1075.7339713492765,-129.73397134927654,129.73397134927654,A07,A07,Q4 - Higher strength,4
+Nested,Ridge Regression,396,14,4,C + D + T,1190.0,1061.6460797221785,128.35392027782154,128.35392027782154,A07,A07,Q4 - Higher strength,5
+Nested,Ridge Regression,372,149,2,TH + T,698.0,864.6269651057052,-166.62696510570515,166.62696510570515,A08,A08,Q4 - Higher strength,1
+Nested,Ridge Regression,423,11,3,C + D + T,1120.0,954.7835702873447,165.21642971265533,165.21642971265533,A08,A08,Q4 - Higher strength,2
+Nested,Ridge Regression,421,3,3,C + D + T,838.0,979.5651569072577,-141.5651569072577,141.5651569072577,A08,A08,Q4 - Higher strength,3
+Nested,Ridge Regression,405,13,2,C + D + T,946.0,1075.9108323369665,-129.91083233696645,129.91083233696645,A08,A08,Q4 - Higher strength,4
+Nested,Ridge Regression,396,14,4,C + D + T,1190.0,1061.7749281792599,128.22507182074014,128.22507182074014,A08,A08,Q4 - Higher strength,5
+Nested,Ridge Regression,372,149,2,TH + T,698.0,864.6002134970519,-166.60021349705187,166.60021349705187,A09,A09,Q4 - Higher strength,1
+Nested,Ridge Regression,423,11,3,C + D + T,1120.0,954.7900847408382,165.2099152591618,165.2099152591618,A09,A09,Q4 - Higher strength,2
+Nested,Ridge Regression,421,3,3,C + D + T,838.0,979.6129414034708,-141.6129414034708,141.6129414034708,A09,A09,Q4 - Higher strength,3
+Nested,Ridge Regression,405,13,2,C + D + T,946.0,1075.8224957228867,-129.82249572288674,129.82249572288674,A09,A09,Q4 - Higher strength,4
+Nested,Ridge Regression,396,14,4,C + D + T,1190.0,1061.6015069041514,128.3984930958486,128.3984930958486,A09,A09,Q4 - Higher strength,5
+Nested,Ridge Regression,372,149,2,TH + T,698.0,864.6057717057511,-166.60577170575107,166.60577170575107,A10,A10,Q4 - Higher strength,1
+Nested,Ridge Regression,423,11,3,C + D + T,1120.0,954.8427102322721,165.1572897677279,165.1572897677279,A10,A10,Q4 - Higher strength,2
+Nested,Ridge Regression,421,3,3,C + D + T,838.0,979.5581512374328,-141.55815123743275,141.55815123743275,A10,A10,Q4 - Higher strength,3
+Nested,Ridge Regression,405,13,2,C + D + T,946.0,1075.7236029126675,-129.7236029126675,129.7236029126675,A10,A10,Q4 - Higher strength,4
+Nested,Ridge Regression,396,14,4,C + D + T,1190.0,1061.6488774727254,128.35112252727458,128.35112252727458,A10,A10,Q4 - Higher strength,5
+Nested,Ridge Regression,372,149,2,TH + T,698.0,864.6330657369531,-166.63306573695309,166.63306573695309,A11,A11,Q4 - Higher strength,1
+Nested,Ridge Regression,423,11,3,C + D + T,1120.0,954.8014389623263,165.1985610376737,165.1985610376737,A11,A11,Q4 - Higher strength,2
+Nested,Ridge Regression,421,3,3,C + D + T,838.0,979.5612292689184,-141.5612292689184,141.5612292689184,A11,A11,Q4 - Higher strength,3
+Nested,Ridge Regression,405,13,2,C + D + T,946.0,1075.946976231633,-129.94697623163302,129.94697623163302,A11,A11,Q4 - Higher strength,4
+Nested,Ridge Regression,396,14,4,C + D + T,1190.0,1061.7651270339811,128.23487296601888,128.23487296601888,A11,A11,Q4 - Higher strength,5
+Nested,Ridge Regression,372,149,2,TH + T,698.0,864.6220677664353,-166.6220677664353,166.6220677664353,A12,A12,Q4 - Higher strength,1
+Nested,Ridge Regression,423,11,3,C + D + T,1120.0,954.8163233367777,165.1836766632223,165.1836766632223,A12,A12,Q4 - Higher strength,2
+Nested,Ridge Regression,421,3,3,C + D + T,838.0,979.5860161586936,-141.5860161586936,141.5860161586936,A12,A12,Q4 - Higher strength,3
+Nested,Ridge Regression,405,13,2,C + D + T,946.0,1075.9176441425097,-129.91764414250974,129.91764414250974,A12,A12,Q4 - Higher strength,4
+Nested,Ridge Regression,396,14,4,C + D + T,1190.0,1061.644929690593,128.35507030940698,128.35507030940698,A12,A12,Q4 - Higher strength,5
+Nested,Ridge Regression,372,149,2,TH + T,698.0,864.6123055610425,-166.6123055610425,166.6123055610425,A13,A13,Q4 - Higher strength,1
+Nested,Ridge Regression,423,11,3,C + D + T,1120.0,954.8545354909973,165.14546450900275,165.14546450900275,A13,A13,Q4 - Higher strength,2
+Nested,Ridge Regression,421,3,3,C + D + T,838.0,979.5506765083148,-141.55067650831484,141.55067650831484,A13,A13,Q4 - Higher strength,3
+Nested,Ridge Regression,405,13,2,C + D + T,946.0,1075.7592071215513,-129.7592071215513,129.7592071215513,A13,A13,Q4 - Higher strength,4
+Nested,Ridge Regression,396,14,4,C + D + T,1190.0,1061.6493171764837,128.3506828235163,128.3506828235163,A13,A13,Q4 - Higher strength,5
+Nested,Ridge Regression,372,149,2,TH + T,698.0,864.6243444877856,-166.6243444877856,166.6243444877856,A14,A14,Q4 - Higher strength,1
+Nested,Ridge Regression,423,11,3,C + D + T,1120.0,954.8065668291747,165.1934331708253,165.1934331708253,A14,A14,Q4 - Higher strength,2
+Nested,Ridge Regression,421,3,3,C + D + T,838.0,979.5815072981082,-141.58150729810825,141.58150729810825,A14,A14,Q4 - Higher strength,3
+Nested,Ridge Regression,405,13,2,C + D + T,946.0,1075.9072945397843,-129.9072945397843,129.9072945397843,A14,A14,Q4 - Higher strength,4
+Nested,Ridge Regression,396,14,4,C + D + T,1190.0,1061.6719971961197,128.32800280388028,128.32800280388028,A14,A14,Q4 - Higher strength,5
+Nested,Ridge Regression,372,149,2,TH + T,698.0,864.6308755135769,-166.63087551357694,166.63087551357694,A15,A15,Q4 - Higher strength,1
+Nested,Ridge Regression,423,11,3,C + D + T,1120.0,954.8183956835309,165.18160431646913,165.18160431646913,A15,A15,Q4 - Higher strength,2
+Nested,Ridge Regression,421,3,3,C + D + T,838.0,979.5740303156444,-141.57403031564445,141.57403031564445,A15,A15,Q4 - Higher strength,3
+Nested,Ridge Regression,405,13,2,C + D + T,946.0,1075.942879220523,-129.94287922052308,129.94287922052308,A15,A15,Q4 - Higher strength,4
+Nested,Ridge Regression,396,14,4,C + D + T,1190.0,1061.6772993051154,128.3227006948846,128.3227006948846,A15,A15,Q4 - Higher strength,5
+Nested,Random Forest,371,150,2,TH + T,781.0,598.2675,182.73249999999996,182.73249999999996,A00,A00,Q4 - Higher strength,1
+Nested,Random Forest,374,150,2,TH + T,740.0,576.205,163.79499999999996,163.79499999999996,A00,A00,Q4 - Higher strength,2
+Nested,Random Forest,373,152,1,TH + T,906.0,743.32,162.67999999999995,162.67999999999995,A00,A00,Q4 - Higher strength,3
+Nested,Random Forest,396,14,4,C + D + T,1190.0,1036.3975,153.60249999999996,153.60249999999996,A00,A00,Q4 - Higher strength,4
+Nested,Random Forest,405,13,2,C + D + T,946.0,1087.0975,-141.09750000000008,141.09750000000008,A00,A00,Q4 - Higher strength,5
+Nested,Random Forest,371,150,2,TH + T,781.0,611.7975,169.2025,169.2025,A01,A01,Q4 - Higher strength,1
+Nested,Random Forest,373,152,1,TH + T,906.0,740.9425,165.0575,165.0575,A01,A01,Q4 - Higher strength,2
+Nested,Random Forest,374,150,2,TH + T,740.0,587.5475,152.4525,152.4525,A01,A01,Q4 - Higher strength,3
+Nested,Random Forest,396,14,4,C + D + T,1190.0,1040.9937019300137,149.00629806998631,149.00629806998631,A01,A01,Q4 - Higher strength,4
+Nested,Random Forest,405,13,2,C + D + T,946.0,1094.4175,-148.41750000000002,148.41750000000002,A01,A01,Q4 - Higher strength,5
+Nested,Random Forest,371,150,2,TH + T,781.0,602.295,178.70500000000004,178.70500000000004,A02,A02,Q4 - Higher strength,1
+Nested,Random Forest,373,152,1,TH + T,906.0,742.77,163.23000000000002,163.23000000000002,A02,A02,Q4 - Higher strength,2
+Nested,Random Forest,374,150,2,TH + T,740.0,578.8575,161.14250000000004,161.14250000000004,A02,A02,Q4 - Higher strength,3
+Nested,Random Forest,396,14,4,C + D + T,1190.0,1036.2715626803742,153.72843731962575,153.72843731962575,A02,A02,Q4 - Higher strength,4
+Nested,Random Forest,405,13,2,C + D + T,946.0,1088.72,-142.72000000000003,142.72000000000003,A02,A02,Q4 - Higher strength,5
+Nested,Random Forest,371,150,2,TH + T,781.0,601.935,179.06500000000005,179.06500000000005,A03,A03,Q4 - Higher strength,1
+Nested,Random Forest,373,152,1,TH + T,906.0,744.4675,161.53250000000003,161.53250000000003,A03,A03,Q4 - Higher strength,2
+Nested,Random Forest,374,150,2,TH + T,740.0,582.785,157.21500000000003,157.21500000000003,A03,A03,Q4 - Higher strength,3
+Nested,Random Forest,396,14,4,C + D + T,1190.0,1037.6843670634912,152.3156329365088,152.3156329365088,A03,A03,Q4 - Higher strength,4
+Nested,Random Forest,405,13,2,C + D + T,946.0,1090.03,-144.02999999999997,144.02999999999997,A03,A03,Q4 - Higher strength,5
+Nested,Random Forest,378,154,3,TH + T,855.0,606.6345498920623,248.3654501079377,248.3654501079377,A04,A04,Q4 - Higher strength,1
+Nested,Random Forest,396,14,4,C + D + T,1190.0,1019.86,170.14,170.14,A04,A04,Q4 - Higher strength,2
+Nested,Random Forest,373,152,1,TH + T,906.0,737.34,168.65999999999997,168.65999999999997,A04,A04,Q4 - Higher strength,3
+Nested,Random Forest,371,150,2,TH + T,781.0,629.0325,151.96749999999997,151.96749999999997,A04,A04,Q4 - Higher strength,4
+Nested,Random Forest,390,14,4,C + D + T,1139.0,994.26,144.74,144.74,A04,A04,Q4 - Higher strength,5
+Nested,Random Forest,371,150,2,TH + T,781.0,613.105,167.89499999999998,167.89499999999998,A05,A05,Q4 - Higher strength,1
+Nested,Random Forest,396,14,4,C + D + T,1190.0,1027.97,162.02999999999997,162.02999999999997,A05,A05,Q4 - Higher strength,2
+Nested,Random Forest,373,152,1,TH + T,906.0,748.17,157.83000000000004,157.83000000000004,A05,A05,Q4 - Higher strength,3
+Nested,Random Forest,374,150,2,TH + T,740.0,588.375,151.625,151.625,A05,A05,Q4 - Higher strength,4
+Nested,Random Forest,405,13,2,C + D + T,946.0,1095.545,-149.54500000000007,149.54500000000007,A05,A05,Q4 - Higher strength,5
+Nested,Random Forest,373,152,1,TH + T,906.0,743.35,162.64999999999998,162.64999999999998,A06,A06,Q4 - Higher strength,1
+Nested,Random Forest,406,2,1,C + D + T,1089.0,940.4,148.60000000000002,148.60000000000002,A06,A06,Q4 - Higher strength,2
+Nested,Random Forest,396,14,4,C + D + T,1190.0,1042.1175,147.88249999999994,147.88249999999994,A06,A06,Q4 - Higher strength,3
+Nested,Random Forest,405,13,2,C + D + T,946.0,1092.38,-146.3800000000001,146.3800000000001,A06,A06,Q4 - Higher strength,4
+Nested,Random Forest,390,14,4,C + D + T,1139.0,1009.9475,129.0525,129.0525,A06,A06,Q4 - Higher strength,5
+Nested,Random Forest,378,154,3,TH + T,855.0,616.71,238.28999999999996,238.28999999999996,A07,A07,Q4 - Higher strength,1
+Nested,Random Forest,373,152,1,TH + T,906.0,745.11,160.89,160.89,A07,A07,Q4 - Higher strength,2
+Nested,Random Forest,396,14,4,C + D + T,1190.0,1035.2605751262622,154.7394248737378,154.7394248737378,A07,A07,Q4 - Higher strength,3
+Nested,Random Forest,405,13,2,C + D + T,946.0,1091.27,-145.26999999999998,145.26999999999998,A07,A07,Q4 - Higher strength,4
+Nested,Random Forest,371,150,2,TH + T,781.0,639.565,141.43499999999995,141.43499999999995,A07,A07,Q4 - Higher strength,5
+Nested,Random Forest,373,152,1,TH + T,906.0,726.5925317460316,179.40746825396843,179.40746825396843,A08,A08,Q4 - Higher strength,1
+Nested,Random Forest,396,14,4,C + D + T,1190.0,1033.8482450396818,156.15175496031816,156.15175496031816,A08,A08,Q4 - Higher strength,2
+Nested,Random Forest,405,13,2,C + D + T,946.0,1077.88,-131.8800000000001,131.8800000000001,A08,A08,Q4 - Higher strength,3
+Nested,Random Forest,406,2,1,C + D + T,1089.0,959.5348888888889,129.46511111111113,129.46511111111113,A08,A08,Q4 - Higher strength,4
+Nested,Random Forest,371,150,2,TH + T,781.0,655.38,125.62,125.62,A08,A08,Q4 - Higher strength,5
+Nested,Random Forest,378,154,3,TH + T,855.0,615.0,240.0,240.0,A09,A09,Q4 - Higher strength,1
+Nested,Random Forest,373,152,1,TH + T,906.0,741.5337976190475,164.4662023809525,164.4662023809525,A09,A09,Q4 - Higher strength,2
+Nested,Random Forest,396,14,4,C + D + T,1190.0,1033.9475,156.0525,156.0525,A09,A09,Q4 - Higher strength,3
+Nested,Random Forest,371,150,2,TH + T,781.0,635.0,146.0,146.0,A09,A09,Q4 - Higher strength,4
+Nested,Random Forest,374,150,2,TH + T,740.0,597.765,142.235,142.235,A09,A09,Q4 - Higher strength,5
+Nested,Random Forest,378,154,3,TH + T,855.0,612.2125,242.78750000000002,242.78750000000002,A10,A10,Q4 - Higher strength,1
+Nested,Random Forest,373,152,1,TH + T,906.0,746.43,159.57000000000005,159.57000000000005,A10,A10,Q4 - Higher strength,2
+Nested,Random Forest,396,14,4,C + D + T,1190.0,1033.681698412698,156.3183015873019,156.3183015873019,A10,A10,Q4 - Higher strength,3
+Nested,Random Forest,406,2,1,C + D + T,1089.0,954.18,134.82000000000005,134.82000000000005,A10,A10,Q4 - Higher strength,4
+Nested,Random Forest,405,13,2,C + D + T,946.0,1080.2,-134.20000000000005,134.20000000000005,A10,A10,Q4 - Higher strength,5
+Nested,Random Forest,373,152,1,TH + T,906.0,729.1022619047618,176.8977380952382,176.8977380952382,A11,A11,Q4 - Higher strength,1
+Nested,Random Forest,371,150,2,TH + T,781.0,614.955,166.04499999999996,166.04499999999996,A11,A11,Q4 - Higher strength,2
+Nested,Random Forest,374,150,2,TH + T,740.0,587.5675,152.4325,152.4325,A11,A11,Q4 - Higher strength,3
+Nested,Random Forest,396,14,4,C + D + T,1190.0,1037.7755119047617,152.22448809523826,152.22448809523826,A11,A11,Q4 - Higher strength,4
+Nested,Random Forest,406,2,1,C + D + T,1089.0,936.8847103174601,152.11528968253992,152.11528968253992,A11,A11,Q4 - Higher strength,5
+Nested,Random Forest,378,154,3,TH + T,855.0,630.38,224.62,224.62,A12,A12,Q4 - Higher strength,1
+Nested,Random Forest,396,14,4,C + D + T,1190.0,1026.4764920634918,163.52350793650817,163.52350793650817,A12,A12,Q4 - Higher strength,2
+Nested,Random Forest,373,152,1,TH + T,906.0,744.06,161.94000000000005,161.94000000000005,A12,A12,Q4 - Higher strength,3
+Nested,Random Forest,405,13,2,C + D + T,946.0,1091.76,-145.76,145.76,A12,A12,Q4 - Higher strength,4
+Nested,Random Forest,371,150,2,TH + T,781.0,644.6,136.39999999999998,136.39999999999998,A12,A12,Q4 - Higher strength,5
+Nested,Random Forest,378,154,3,TH + T,855.0,628.4025492456327,226.5974507543673,226.5974507543673,A13,A13,Q4 - Higher strength,1
+Nested,Random Forest,373,152,1,TH + T,906.0,744.4629725378788,161.53702746212116,161.53702746212116,A13,A13,Q4 - Higher strength,2
+Nested,Random Forest,396,14,4,C + D + T,1190.0,1038.125,151.875,151.875,A13,A13,Q4 - Higher strength,3
+Nested,Random Forest,406,2,1,C + D + T,1089.0,943.6270833333333,145.3729166666667,145.3729166666667,A13,A13,Q4 - Higher strength,4
+Nested,Random Forest,405,13,2,C + D + T,946.0,1084.73,-138.73000000000002,138.73000000000002,A13,A13,Q4 - Higher strength,5
+Nested,Random Forest,378,154,3,TH + T,855.0,652.4,202.60000000000002,202.60000000000002,A14,A14,Q4 - Higher strength,1
+Nested,Random Forest,396,14,4,C + D + T,1190.0,1019.9578670634917,170.04213293650832,170.04213293650832,A14,A14,Q4 - Higher strength,2
+Nested,Random Forest,373,152,1,TH + T,906.0,742.7275,163.27250000000004,163.27250000000004,A14,A14,Q4 - Higher strength,3
+Nested,Random Forest,406,2,1,C + D + T,1089.0,941.8225,147.1775,147.1775,A14,A14,Q4 - Higher strength,4
+Nested,Random Forest,371,150,2,TH + T,781.0,639.2725,141.72749999999996,141.72749999999996,A14,A14,Q4 - Higher strength,5
+Nested,Random Forest,378,154,3,TH + T,855.0,653.17,201.83000000000004,201.83000000000004,A15,A15,Q4 - Higher strength,1
+Nested,Random Forest,373,152,1,TH + T,906.0,739.64,166.36,166.36,A15,A15,Q4 - Higher strength,2
+Nested,Random Forest,396,14,4,C + D + T,1190.0,1033.0926547619047,156.90734523809533,156.90734523809533,A15,A15,Q4 - Higher strength,3
+Nested,Random Forest,406,2,1,C + D + T,1089.0,932.86,156.14,156.14,A15,A15,Q4 - Higher strength,4
+Nested,Random Forest,405,13,2,C + D + T,946.0,1086.24,-140.24,140.24,A15,A15,Q4 - Higher strength,5
+Nested,XGBoost,4,9,1,None of four,225.0,752.6255493164062,-527.6255493164062,527.6255493164062,A00,A00,Q1 - Lower strength,1
+Nested,XGBoost,9,10,1,None of four,239.0,758.0003662109375,-519.0003662109375,519.0003662109375,A00,A00,Q1 - Lower strength,2
+Nested,XGBoost,373,152,1,TH + T,906.0,732.9436645507812,173.05633544921875,173.05633544921875,A00,A00,Q4 - Higher strength,3
+Nested,XGBoost,414,11,3,C + D + T,1086.0,925.9251098632812,160.07489013671875,160.07489013671875,A00,A00,Q4 - Higher strength,4
+Nested,XGBoost,406,2,1,C + D + T,1089.0,930.6260986328125,158.3739013671875,158.3739013671875,A00,A00,Q4 - Higher strength,5
+Nested,XGBoost,4,9,1,None of four,225.0,890.6842041015625,-665.6842041015625,665.6842041015625,A01,A01,Q1 - Lower strength,1
+Nested,XGBoost,9,10,1,None of four,239.0,880.136962890625,-641.136962890625,641.136962890625,A01,A01,Q1 - Lower strength,2
+Nested,XGBoost,423,11,3,C + D + T,1120.0,936.3978881835938,183.60211181640625,183.60211181640625,A01,A01,Q4 - Higher strength,3
+Nested,XGBoost,414,11,3,C + D + T,1086.0,915.2506713867188,170.74932861328125,170.74932861328125,A01,A01,Q4 - Higher strength,4
+Nested,XGBoost,373,152,1,TH + T,906.0,739.4619750976562,166.53802490234375,166.53802490234375,A01,A01,Q4 - Higher strength,5
+Nested,XGBoost,4,9,1,None of four,225.0,776.971435546875,-551.971435546875,551.971435546875,A02,A02,Q1 - Lower strength,1
+Nested,XGBoost,9,10,1,None of four,239.0,783.4869384765625,-544.4869384765625,544.4869384765625,A02,A02,Q1 - Lower strength,2
+Nested,XGBoost,396,14,4,C + D + T,1190.0,999.0291748046875,190.9708251953125,190.9708251953125,A02,A02,Q4 - Higher strength,3
+Nested,XGBoost,414,11,3,C + D + T,1086.0,908.2026977539062,177.79730224609375,177.79730224609375,A02,A02,Q4 - Higher strength,4
+Nested,XGBoost,373,152,1,TH + T,906.0,730.3200073242188,175.67999267578125,175.67999267578125,A02,A02,Q4 - Higher strength,5
+Nested,XGBoost,4,9,1,None of four,225.0,805.4923095703125,-580.4923095703125,580.4923095703125,A03,A03,Q1 - Lower strength,1
+Nested,XGBoost,9,10,1,None of four,239.0,795.7962036132812,-556.7962036132812,556.7962036132812,A03,A03,Q1 - Lower strength,2
+Nested,XGBoost,373,152,1,TH + T,906.0,722.1133422851562,183.88665771484375,183.88665771484375,A03,A03,Q4 - Higher strength,3
+Nested,XGBoost,414,11,3,C + D + T,1086.0,908.460205078125,177.539794921875,177.539794921875,A03,A03,Q4 - Higher strength,4
+Nested,XGBoost,423,11,3,C + D + T,1120.0,958.6149291992188,161.38507080078125,161.38507080078125,A03,A03,Q4 - Higher strength,5
+Nested,XGBoost,4,9,1,None of four,225.0,794.66162109375,-569.66162109375,569.66162109375,A04,A04,Q1 - Lower strength,1
+Nested,XGBoost,9,10,1,None of four,239.0,785.5291137695312,-546.5291137695312,546.5291137695312,A04,A04,Q1 - Lower strength,2
+Nested,XGBoost,378,154,3,TH + T,855.0,598.504638671875,256.495361328125,256.495361328125,A04,A04,Q4 - Higher strength,3
+Nested,XGBoost,423,11,3,C + D + T,1120.0,937.728515625,182.271484375,182.271484375,A04,A04,Q4 - Higher strength,4
+Nested,XGBoost,414,11,3,C + D + T,1086.0,915.8837280273438,170.11627197265625,170.11627197265625,A04,A04,Q4 - Higher strength,5
+Nested,XGBoost,4,9,1,None of four,225.0,824.7446899414062,-599.7446899414062,599.7446899414062,A05,A05,Q1 - Lower strength,1
+Nested,XGBoost,9,10,1,None of four,239.0,830.7754516601562,-591.7754516601562,591.7754516601562,A05,A05,Q1 - Lower strength,2
+Nested,XGBoost,423,11,3,C + D + T,1120.0,943.7886352539062,176.21136474609375,176.21136474609375,A05,A05,Q4 - Higher strength,3
+Nested,XGBoost,373,152,1,TH + T,906.0,737.650390625,168.349609375,168.349609375,A05,A05,Q4 - Higher strength,4
+Nested,XGBoost,414,11,3,C + D + T,1086.0,920.6907348632812,165.30926513671875,165.30926513671875,A05,A05,Q4 - Higher strength,5
+Nested,XGBoost,4,9,1,None of four,225.0,759.3505859375,-534.3505859375,534.3505859375,A06,A06,Q1 - Lower strength,1
+Nested,XGBoost,9,10,1,None of four,239.0,758.5501708984375,-519.5501708984375,519.5501708984375,A06,A06,Q1 - Lower strength,2
+Nested,XGBoost,373,152,1,TH + T,906.0,734.8135375976562,171.18646240234375,171.18646240234375,A06,A06,Q4 - Higher strength,3
+Nested,XGBoost,414,11,3,C + D + T,1086.0,915.1451416015625,170.8548583984375,170.8548583984375,A06,A06,Q4 - Higher strength,4
+Nested,XGBoost,423,11,3,C + D + T,1120.0,952.4876098632812,167.51239013671875,167.51239013671875,A06,A06,Q4 - Higher strength,5
+Nested,XGBoost,4,9,1,None of four,225.0,839.1535034179688,-614.1535034179688,614.1535034179688,A07,A07,Q1 - Lower strength,1
+Nested,XGBoost,9,10,1,None of four,239.0,836.7583618164062,-597.7583618164062,597.7583618164062,A07,A07,Q1 - Lower strength,2
+Nested,XGBoost,378,154,3,TH + T,855.0,616.7228393554688,238.27716064453125,238.27716064453125,A07,A07,Q4 - Higher strength,3
+Nested,XGBoost,423,11,3,C + D + T,1120.0,939.121826171875,180.878173828125,180.878173828125,A07,A07,Q4 - Higher strength,4
+Nested,XGBoost,414,11,3,C + D + T,1086.0,916.4505615234375,169.5494384765625,169.5494384765625,A07,A07,Q4 - Higher strength,5
+Nested,XGBoost,4,9,1,None of four,225.0,825.2584228515625,-600.2584228515625,600.2584228515625,A08,A08,Q1 - Lower strength,1
+Nested,XGBoost,9,10,1,None of four,239.0,831.1331787109375,-592.1331787109375,592.1331787109375,A08,A08,Q1 - Lower strength,2
+Nested,XGBoost,414,11,3,C + D + T,1086.0,913.41357421875,172.58642578125,172.58642578125,A08,A08,Q4 - Higher strength,3
+Nested,XGBoost,373,152,1,TH + T,906.0,733.6145629882812,172.38543701171875,172.38543701171875,A08,A08,Q4 - Higher strength,4
+Nested,XGBoost,423,11,3,C + D + T,1120.0,948.8449096679688,171.15509033203125,171.15509033203125,A08,A08,Q4 - Higher strength,5
+Nested,XGBoost,4,9,1,None of four,225.0,777.6790161132812,-552.6790161132812,552.6790161132812,A09,A09,Q1 - Lower strength,1
+Nested,XGBoost,9,10,1,None of four,239.0,768.7280883789062,-529.7280883789062,529.7280883789062,A09,A09,Q1 - Lower strength,2
+Nested,XGBoost,378,154,3,TH + T,855.0,620.3118286132812,234.68817138671875,234.68817138671875,A09,A09,Q4 - Higher strength,3
+Nested,XGBoost,423,11,3,C + D + T,1120.0,941.0536499023438,178.94635009765625,178.94635009765625,A09,A09,Q4 - Higher strength,4
+Nested,XGBoost,414,11,3,C + D + T,1086.0,909.7266235351562,176.27337646484375,176.27337646484375,A09,A09,Q4 - Higher strength,5
+Nested,XGBoost,4,9,1,None of four,225.0,788.2440795898438,-563.2440795898438,563.2440795898438,A10,A10,Q1 - Lower strength,1
+Nested,XGBoost,9,10,1,None of four,239.0,780.7938232421875,-541.7938232421875,541.7938232421875,A10,A10,Q1 - Lower strength,2
+Nested,XGBoost,378,154,3,TH + T,855.0,655.2461547851562,199.75384521484375,199.75384521484375,A10,A10,Q4 - Higher strength,3
+Nested,XGBoost,373,152,1,TH + T,906.0,732.3267822265625,173.6732177734375,173.6732177734375,A10,A10,Q4 - Higher strength,4
+Nested,XGBoost,414,11,3,C + D + T,1086.0,914.5892944335938,171.41070556640625,171.41070556640625,A10,A10,Q4 - Higher strength,5
+Nested,XGBoost,4,9,1,None of four,225.0,774.53759765625,-549.53759765625,549.53759765625,A11,A11,Q1 - Lower strength,1
+Nested,XGBoost,9,10,1,None of four,239.0,771.3099975585938,-532.3099975585938,532.3099975585938,A11,A11,Q1 - Lower strength,2
+Nested,XGBoost,373,152,1,TH + T,906.0,731.5546875,174.4453125,174.4453125,A11,A11,Q4 - Higher strength,3
+Nested,XGBoost,414,11,3,C + D + T,1086.0,912.9087524414062,173.09124755859375,173.09124755859375,A11,A11,Q4 - Higher strength,4
+Nested,XGBoost,423,11,3,C + D + T,1120.0,962.1162719726562,157.88372802734375,157.88372802734375,A11,A11,Q4 - Higher strength,5
+Nested,XGBoost,4,9,1,None of four,225.0,786.8311767578125,-561.8311767578125,561.8311767578125,A12,A12,Q1 - Lower strength,1
+Nested,XGBoost,9,10,1,None of four,239.0,781.4154052734375,-542.4154052734375,542.4154052734375,A12,A12,Q1 - Lower strength,2
+Nested,XGBoost,378,154,3,TH + T,855.0,618.1015014648438,236.89849853515625,236.89849853515625,A12,A12,Q4 - Higher strength,3
+Nested,XGBoost,414,11,3,C + D + T,1086.0,902.72705078125,183.27294921875,183.27294921875,A12,A12,Q4 - Higher strength,4
+Nested,XGBoost,423,11,3,C + D + T,1120.0,952.159912109375,167.840087890625,167.840087890625,A12,A12,Q4 - Higher strength,5
+Nested,XGBoost,4,9,1,None of four,225.0,829.00732421875,-604.00732421875,604.00732421875,A13,A13,Q1 - Lower strength,1
+Nested,XGBoost,9,10,1,None of four,239.0,830.0051879882812,-591.0051879882812,591.0051879882812,A13,A13,Q1 - Lower strength,2
+Nested,XGBoost,378,154,3,TH + T,855.0,657.5252075195312,197.47479248046875,197.47479248046875,A13,A13,Q4 - Higher strength,3
+Nested,XGBoost,414,11,3,C + D + T,1086.0,915.9102783203125,170.0897216796875,170.0897216796875,A13,A13,Q4 - Higher strength,4
+Nested,XGBoost,406,2,1,C + D + T,1089.0,929.5670776367188,159.43292236328125,159.43292236328125,A13,A13,Q4 - Higher strength,5
+Nested,XGBoost,4,9,1,None of four,225.0,790.2061767578125,-565.2061767578125,565.2061767578125,A14,A14,Q1 - Lower strength,1
+Nested,XGBoost,9,10,1,None of four,239.0,779.8870849609375,-540.8870849609375,540.8870849609375,A14,A14,Q1 - Lower strength,2
+Nested,XGBoost,378,154,3,TH + T,855.0,629.7911987304688,225.20880126953125,225.20880126953125,A14,A14,Q4 - Higher strength,3
+Nested,XGBoost,373,152,1,TH + T,906.0,735.136474609375,170.863525390625,170.863525390625,A14,A14,Q4 - Higher strength,4
+Nested,XGBoost,414,11,3,C + D + T,1086.0,916.360595703125,169.639404296875,169.639404296875,A14,A14,Q4 - Higher strength,5
+Nested,XGBoost,4,9,1,None of four,225.0,764.021484375,-539.021484375,539.021484375,A15,A15,Q1 - Lower strength,1
+Nested,XGBoost,9,10,1,None of four,239.0,757.7655029296875,-518.7655029296875,518.7655029296875,A15,A15,Q1 - Lower strength,2
+Nested,XGBoost,378,154,3,TH + T,855.0,632.3785400390625,222.6214599609375,222.6214599609375,A15,A15,Q4 - Higher strength,3
+Nested,XGBoost,414,11,3,C + D + T,1086.0,905.1739501953125,180.8260498046875,180.8260498046875,A15,A15,Q4 - Higher strength,4
+Nested,XGBoost,423,11,3,C + D + T,1120.0,941.18310546875,178.81689453125,178.81689453125,A15,A15,Q4 - Higher strength,5
+Nested,SVR,423,11,3,C + D + T,1120.0,949.0018700971576,170.99812990284238,170.99812990284238,A00,A00,Q4 - Higher strength,1
+Nested,SVR,414,11,3,C + D + T,1086.0,924.3111021903826,161.6888978096174,161.6888978096174,A00,A00,Q4 - Higher strength,2
+Nested,SVR,373,152,1,TH + T,906.0,750.8123416235417,155.18765837645833,155.18765837645833,A00,A00,Q4 - Higher strength,3
+Nested,SVR,405,13,2,C + D + T,946.0,1089.6641311578114,-143.66413115781143,143.66413115781143,A00,A00,Q4 - Higher strength,4
+Nested,SVR,407,4,1,C + D + T,960.0,816.4991485031464,143.50085149685356,143.50085149685356,A00,A00,Q4 - Higher strength,5
+Nested,SVR,423,11,3,C + D + T,1120.0,947.7113756134642,172.28862438653584,172.28862438653584,A01,A01,Q4 - Higher strength,1
+Nested,SVR,414,11,3,C + D + T,1086.0,923.4432920002173,162.5567079997827,162.5567079997827,A01,A01,Q4 - Higher strength,2
+Nested,SVR,373,152,1,TH + T,906.0,751.7567257611721,154.2432742388279,154.2432742388279,A01,A01,Q4 - Higher strength,3
+Nested,SVR,405,13,2,C + D + T,946.0,1093.0443711404268,-147.04437114042685,147.04437114042685,A01,A01,Q4 - Higher strength,4
+Nested,SVR,385,139,2,TH + T,700.0,839.552159549755,-139.55215954975495,139.55215954975495,A01,A01,Q4 - Higher strength,5
+Nested,SVR,423,11,3,C + D + T,1120.0,947.8935144771331,172.10648552286693,172.10648552286693,A02,A02,Q4 - Higher strength,1
+Nested,SVR,414,11,3,C + D + T,1086.0,923.6607568824033,162.33924311759665,162.33924311759665,A02,A02,Q4 - Higher strength,2
+Nested,SVR,373,152,1,TH + T,906.0,751.2800916181164,154.71990838188356,154.71990838188356,A02,A02,Q4 - Higher strength,3
+Nested,SVR,407,4,1,C + D + T,960.0,814.783731859897,145.216268140103,145.216268140103,A02,A02,Q4 - Higher strength,4
+Nested,SVR,405,13,2,C + D + T,946.0,1090.660928410666,-144.66092841066597,144.66092841066597,A02,A02,Q4 - Higher strength,5
+Nested,SVR,423,11,3,C + D + T,1120.0,949.4788567143498,170.52114328565017,170.52114328565017,A03,A03,Q4 - Higher strength,1
+Nested,SVR,414,11,3,C + D + T,1086.0,925.5028220509922,160.49717794900778,160.49717794900778,A03,A03,Q4 - Higher strength,2
+Nested,SVR,373,152,1,TH + T,906.0,751.7465102919572,154.25348970804282,154.25348970804282,A03,A03,Q4 - Higher strength,3
+Nested,SVR,405,13,2,C + D + T,946.0,1093.3571890646194,-147.35718906461943,147.35718906461943,A03,A03,Q4 - Higher strength,4
+Nested,SVR,385,139,2,TH + T,700.0,838.038146432978,-138.038146432978,138.038146432978,A03,A03,Q4 - Higher strength,5
+Nested,SVR,423,11,3,C + D + T,1120.0,950.4984450845907,169.50155491540932,169.50155491540932,A04,A04,Q4 - Higher strength,1
+Nested,SVR,414,11,3,C + D + T,1086.0,926.5135155091376,159.48648449086238,159.48648449086238,A04,A04,Q4 - Higher strength,2
+Nested,SVR,373,152,1,TH + T,906.0,749.7402660971899,156.25973390281013,156.25973390281013,A04,A04,Q4 - Higher strength,3
+Nested,SVR,407,4,1,C + D + T,960.0,812.8701402247198,147.12985977528024,147.12985977528024,A04,A04,Q4 - Higher strength,4
+Nested,SVR,405,13,2,C + D + T,946.0,1088.0222700857794,-142.02227008577938,142.02227008577938,A04,A04,Q4 - Higher strength,5
+Nested,SVR,423,11,3,C + D + T,1120.0,946.3837222851644,173.61627771483563,173.61627771483563,A05,A05,Q4 - Higher strength,1
+Nested,SVR,414,11,3,C + D + T,1086.0,922.8293543092303,163.17064569076967,163.17064569076967,A05,A05,Q4 - Higher strength,2
+Nested,SVR,373,152,1,TH + T,906.0,751.4408394792612,154.55916052073883,154.55916052073883,A05,A05,Q4 - Higher strength,3
+Nested,SVR,396,14,4,C + D + T,1190.0,1037.3994871650664,152.60051283493362,152.60051283493362,A05,A05,Q4 - Higher strength,4
+Nested,SVR,405,13,2,C + D + T,946.0,1096.7544007598449,-150.75440075984488,150.75440075984488,A05,A05,Q4 - Higher strength,5
+Nested,SVR,423,11,3,C + D + T,1120.0,947.6343151461365,172.3656848538635,172.3656848538635,A06,A06,Q4 - Higher strength,1
+Nested,SVR,414,11,3,C + D + T,1086.0,924.7566306810852,161.2433693189148,161.2433693189148,A06,A06,Q4 - Higher strength,2
+Nested,SVR,405,13,2,C + D + T,946.0,1103.1726455314183,-157.1726455314183,157.1726455314183,A06,A06,Q4 - Higher strength,3
+Nested,SVR,373,152,1,TH + T,906.0,750.83688071591,155.16311928409004,155.16311928409004,A06,A06,Q4 - Higher strength,4
+Nested,SVR,407,4,1,C + D + T,960.0,825.889837380195,134.110162619805,134.110162619805,A06,A06,Q4 - Higher strength,5
+Nested,SVR,423,11,3,C + D + T,1120.0,949.0594701229218,170.94052987707823,170.94052987707823,A07,A07,Q4 - Higher strength,1
+Nested,SVR,414,11,3,C + D + T,1086.0,926.1168178465364,159.88318215346362,159.88318215346362,A07,A07,Q4 - Higher strength,2
+Nested,SVR,373,152,1,TH + T,906.0,750.2346231661172,155.76537683388278,155.76537683388278,A07,A07,Q4 - Higher strength,3
+Nested,SVR,405,13,2,C + D + T,946.0,1095.9361475755532,-149.93614757555315,149.93614757555315,A07,A07,Q4 - Higher strength,4
+Nested,SVR,407,4,1,C + D + T,960.0,818.3786019693887,141.62139803061132,141.62139803061132,A07,A07,Q4 - Higher strength,5
+Nested,SVR,423,11,3,C + D + T,1120.0,947.7369780467734,172.2630219532266,172.2630219532266,A08,A08,Q4 - Higher strength,1
+Nested,SVR,414,11,3,C + D + T,1086.0,924.2224176251565,161.77758237484352,161.77758237484352,A08,A08,Q4 - Higher strength,2
+Nested,SVR,373,152,1,TH + T,906.0,750.6610557177485,155.33894428225153,155.33894428225153,A08,A08,Q4 - Higher strength,3
+Nested,SVR,396,14,4,C + D + T,1190.0,1037.1066739363891,152.89332606361086,152.89332606361086,A08,A08,Q4 - Higher strength,4
+Nested,SVR,405,13,2,C + D + T,946.0,1097.0264904647897,-151.02649046478973,151.02649046478973,A08,A08,Q4 - Higher strength,5
+Nested,SVR,423,11,3,C + D + T,1120.0,948.985672381265,171.01432761873502,171.01432761873502,A09,A09,Q4 - Higher strength,1
+Nested,SVR,414,11,3,C + D + T,1086.0,925.6903807997974,160.30961920020263,160.30961920020263,A09,A09,Q4 - Higher strength,2
+Nested,SVR,373,152,1,TH + T,906.0,750.7167548728656,155.28324512713436,155.28324512713436,A09,A09,Q4 - Higher strength,3
+Nested,SVR,407,4,1,C + D + T,960.0,811.191054017303,148.80894598269697,148.80894598269697,A09,A09,Q4 - Higher strength,4
+Nested,SVR,405,13,2,C + D + T,946.0,1088.8330204974714,-142.83302049747135,142.83302049747135,A09,A09,Q4 - Higher strength,5
+Nested,SVR,423,11,3,C + D + T,1120.0,950.8225269668064,169.17747303319356,169.17747303319356,A10,A10,Q4 - Higher strength,1
+Nested,SVR,414,11,3,C + D + T,1086.0,927.5275375282605,158.4724624717395,158.4724624717395,A10,A10,Q4 - Higher strength,2
+Nested,SVR,373,152,1,TH + T,906.0,750.3364238583832,155.66357614161677,155.66357614161677,A10,A10,Q4 - Higher strength,3
+Nested,SVR,405,13,2,C + D + T,946.0,1095.7506026555725,-149.7506026555725,149.7506026555725,A10,A10,Q4 - Higher strength,4
+Nested,SVR,407,4,1,C + D + T,960.0,817.4043393274574,142.59566067254264,142.59566067254264,A10,A10,Q4 - Higher strength,5
+Nested,SVR,423,11,3,C + D + T,1120.0,946.253711260139,173.74628873986103,173.74628873986103,A11,A11,Q4 - Higher strength,1
+Nested,SVR,414,11,3,C + D + T,1086.0,923.9279404021984,162.07205959780163,162.07205959780163,A11,A11,Q4 - Higher strength,2
+Nested,SVR,405,13,2,C + D + T,946.0,1104.5811789927875,-158.5811789927875,158.5811789927875,A11,A11,Q4 - Higher strength,3
+Nested,SVR,373,152,1,TH + T,906.0,750.6489719634607,155.35102803653933,155.35102803653933,A11,A11,Q4 - Higher strength,4
+Nested,SVR,396,14,4,C + D + T,1190.0,1036.793442420163,153.20655757983695,153.20655757983695,A11,A11,Q4 - Higher strength,5
+Nested,SVR,423,11,3,C + D + T,1120.0,946.7148711788841,173.2851288211159,173.2851288211159,A12,A12,Q4 - Higher strength,1
+Nested,SVR,414,11,3,C + D + T,1086.0,924.2139727290883,161.78602727091175,161.78602727091175,A12,A12,Q4 - Higher strength,2
+Nested,SVR,373,152,1,TH + T,906.0,750.4076514842426,155.5923485157574,155.5923485157574,A12,A12,Q4 - Higher strength,3
+Nested,SVR,396,14,4,C + D + T,1190.0,1035.741426985144,154.25857301485598,154.25857301485598,A12,A12,Q4 - Higher strength,4
+Nested,SVR,405,13,2,C + D + T,946.0,1092.872909127248,-146.87290912724802,146.87290912724802,A12,A12,Q4 - Higher strength,5
+Nested,SVR,423,11,3,C + D + T,1120.0,948.9178977585522,171.08210224144784,171.08210224144784,A13,A13,Q4 - Higher strength,1
+Nested,SVR,414,11,3,C + D + T,1086.0,926.7222813320968,159.27771866790317,159.27771866790317,A13,A13,Q4 - Higher strength,2
+Nested,SVR,373,152,1,TH + T,906.0,748.7371995610862,157.2628004389138,157.2628004389138,A13,A13,Q4 - Higher strength,3
+Nested,SVR,405,13,2,C + D + T,946.0,1098.8206886465346,-152.82068864653456,152.82068864653456,A13,A13,Q4 - Higher strength,4
+Nested,SVR,385,139,2,TH + T,700.0,839.7708818464291,-139.77088184642912,139.77088184642912,A13,A13,Q4 - Higher strength,5
+Nested,SVR,423,11,3,C + D + T,1120.0,948.3014479790326,171.69855202096744,171.69855202096744,A14,A14,Q4 - Higher strength,1
+Nested,SVR,414,11,3,C + D + T,1086.0,925.9412239152246,160.05877608477545,160.05877608477545,A14,A14,Q4 - Higher strength,2
+Nested,SVR,373,152,1,TH + T,906.0,750.0407040608561,155.95929593914389,155.95929593914389,A14,A14,Q4 - Higher strength,3
+Nested,SVR,396,14,4,C + D + T,1190.0,1035.7459446499208,154.25405535007917,154.25405535007917,A14,A14,Q4 - Higher strength,4
+Nested,SVR,405,13,2,C + D + T,946.0,1097.373482897106,-151.373482897106,151.373482897106,A14,A14,Q4 - Higher strength,5
+Nested,SVR,423,11,3,C + D + T,1120.0,946.853283419826,173.14671658017403,173.14671658017403,A15,A15,Q4 - Higher strength,1
+Nested,SVR,414,11,3,C + D + T,1086.0,925.3909844106947,160.60901558930527,160.60901558930527,A15,A15,Q4 - Higher strength,2
+Nested,SVR,373,152,1,TH + T,906.0,748.9459003906578,157.0540996093422,157.0540996093422,A15,A15,Q4 - Higher strength,3
+Nested,SVR,396,14,4,C + D + T,1190.0,1035.7924570691148,154.2075429308852,154.2075429308852,A15,A15,Q4 - Higher strength,4
+Nested,SVR,405,13,2,C + D + T,946.0,1099.5584359319118,-153.55843593191184,153.55843593191184,A15,A15,Q4 - Higher strength,5
+Nested,GPR,423,11,3,C + D + T,1120.0,952.0499851059694,167.95001489403057,167.95001489403057,A00,A00,Q4 - Higher strength,1
+Nested,GPR,414,11,3,C + D + T,1086.0,922.1005068184757,163.89949318152435,163.89949318152435,A00,A00,Q4 - Higher strength,2
+Nested,GPR,407,4,1,C + D + T,960.0,814.777360475707,145.22263952429296,145.22263952429296,A00,A00,Q4 - Higher strength,3
+Nested,GPR,405,13,2,C + D + T,946.0,1089.364046428213,-143.364046428213,143.364046428213,A00,A00,Q4 - Higher strength,4
+Nested,GPR,385,139,2,TH + T,700.0,834.9711932220316,-134.97119322203162,134.97119322203162,A00,A00,Q4 - Higher strength,5
+Nested,GPR,423,11,3,C + D + T,1120.0,950.5503014179735,169.44969858202649,169.44969858202649,A01,A01,Q4 - Higher strength,1
+Nested,GPR,414,11,3,C + D + T,1086.0,921.8208447116655,164.17915528833453,164.17915528833453,A01,A01,Q4 - Higher strength,2
+Nested,GPR,405,13,2,C + D + T,946.0,1095.6241296924932,-149.62412969249317,149.62412969249317,A01,A01,Q4 - Higher strength,3
+Nested,GPR,407,4,1,C + D + T,960.0,820.9269728076331,139.0730271923669,139.0730271923669,A01,A01,Q4 - Higher strength,4
+Nested,GPR,373,152,1,TH + T,906.0,772.3110962296685,133.68890377033154,133.68890377033154,A01,A01,Q4 - Higher strength,5
+Nested,GPR,423,11,3,C + D + T,1120.0,951.6590091326902,168.34099086730976,168.34099086730976,A02,A02,Q4 - Higher strength,1
+Nested,GPR,414,11,3,C + D + T,1086.0,921.1013961185237,164.89860388147633,164.89860388147633,A02,A02,Q4 - Higher strength,2
+Nested,GPR,407,4,1,C + D + T,960.0,814.6948503831022,145.30514961689778,145.30514961689778,A02,A02,Q4 - Higher strength,3
+Nested,GPR,405,13,2,C + D + T,946.0,1088.5646741238018,-142.56467412380175,142.56467412380175,A02,A02,Q4 - Higher strength,4
+Nested,GPR,385,139,2,TH + T,700.0,835.118844794996,-135.118844794996,135.118844794996,A02,A02,Q4 - Higher strength,5
+Nested,GPR,423,11,3,C + D + T,1120.0,955.231867030411,164.76813296958903,164.76813296958903,A03,A03,Q4 - Higher strength,1
+Nested,GPR,414,11,3,C + D + T,1086.0,930.3451216732687,155.65487832673125,155.65487832673125,A03,A03,Q4 - Higher strength,2
+Nested,GPR,405,13,2,C + D + T,946.0,1095.4896797090685,-149.48967970906847,149.48967970906847,A03,A03,Q4 - Higher strength,3
+Nested,GPR,407,4,1,C + D + T,960.0,820.0471956614263,139.95280433857374,139.95280433857374,A03,A03,Q4 - Higher strength,4
+Nested,GPR,373,152,1,TH + T,906.0,772.0929384697755,133.9070615302245,133.9070615302245,A03,A03,Q4 - Higher strength,5
+Nested,GPR,423,11,3,C + D + T,1120.0,956.6039977883404,163.3960022116596,163.3960022116596,A04,A04,Q4 - Higher strength,1
+Nested,GPR,414,11,3,C + D + T,1086.0,931.0339406010187,154.96605939898132,154.96605939898132,A04,A04,Q4 - Higher strength,2
+Nested,GPR,407,4,1,C + D + T,960.0,811.1153315820201,148.88466841797992,148.88466841797992,A04,A04,Q4 - Higher strength,3
+Nested,GPR,405,13,2,C + D + T,946.0,1089.1328765894104,-143.13287658941044,143.13287658941044,A04,A04,Q4 - Higher strength,4
+Nested,GPR,385,139,2,TH + T,700.0,834.8956073209685,-134.89560732096845,134.89560732096845,A04,A04,Q4 - Higher strength,5
+Nested,GPR,423,11,3,C + D + T,1120.0,950.2939140228339,169.70608597716614,169.70608597716614,A05,A05,Q4 - Higher strength,1
+Nested,GPR,414,11,3,C + D + T,1086.0,921.0000145875968,164.99998541240325,164.99998541240325,A05,A05,Q4 - Higher strength,2
+Nested,GPR,405,13,2,C + D + T,946.0,1095.2159902074181,-149.21599020741814,149.21599020741814,A05,A05,Q4 - Higher strength,3
+Nested,GPR,407,4,1,C + D + T,960.0,820.8121984929062,139.1878015070938,139.1878015070938,A05,A05,Q4 - Higher strength,4
+Nested,GPR,373,152,1,TH + T,906.0,772.4161568259249,133.58384317407513,133.58384317407513,A05,A05,Q4 - Higher strength,5
+Nested,GPR,423,11,3,C + D + T,1120.0,952.8290195227428,167.17098047725722,167.17098047725722,A06,A06,Q4 - Higher strength,1
+Nested,GPR,414,11,3,C + D + T,1086.0,928.4255792340011,157.57442076599887,157.57442076599887,A06,A06,Q4 - Higher strength,2
+Nested,GPR,405,13,2,C + D + T,946.0,1100.0899624767599,-154.08996247675987,154.08996247675987,A06,A06,Q4 - Higher strength,3
+Nested,GPR,373,152,1,TH + T,906.0,770.2052507603108,135.79474923968917,135.79474923968917,A06,A06,Q4 - Higher strength,4
+Nested,GPR,407,4,1,C + D + T,960.0,825.0808482816371,134.91915171836285,134.91915171836285,A06,A06,Q4 - Higher strength,5
+Nested,GPR,423,11,3,C + D + T,1120.0,953.9617053861552,166.03829461384476,166.03829461384476,A07,A07,Q4 - Higher strength,1
+Nested,GPR,414,11,3,C + D + T,1086.0,928.8910090008542,157.10899099914582,157.10899099914582,A07,A07,Q4 - Higher strength,2
+Nested,GPR,405,13,2,C + D + T,946.0,1095.4948615072842,-149.4948615072842,149.4948615072842,A07,A07,Q4 - Higher strength,3
+Nested,GPR,407,4,1,C + D + T,960.0,817.3341938765793,142.66580612342068,142.66580612342068,A07,A07,Q4 - Higher strength,4
+Nested,GPR,373,152,1,TH + T,906.0,771.5246703154403,134.4753296845597,134.4753296845597,A07,A07,Q4 - Higher strength,5
+Nested,GPR,423,11,3,C + D + T,1120.0,952.2355899059257,167.76441009407426,167.76441009407426,A08,A08,Q4 - Higher strength,1
+Nested,GPR,414,11,3,C + D + T,1086.0,922.6793074984994,163.32069250150062,163.32069250150062,A08,A08,Q4 - Higher strength,2
+Nested,GPR,405,13,2,C + D + T,946.0,1094.9735645096848,-148.97356450968482,148.97356450968482,A08,A08,Q4 - Higher strength,3
+Nested,GPR,407,4,1,C + D + T,960.0,819.9667234302663,140.03327656973374,140.03327656973374,A08,A08,Q4 - Higher strength,4
+Nested,GPR,373,152,1,TH + T,906.0,772.2060689454407,133.79393105455927,133.79393105455927,A08,A08,Q4 - Higher strength,5
+Nested,GPR,423,11,3,C + D + T,1120.0,956.3726506696622,163.62734933033778,163.62734933033778,A09,A09,Q4 - Higher strength,1
+Nested,GPR,414,11,3,C + D + T,1086.0,929.4825715396829,156.5174284603171,156.5174284603171,A09,A09,Q4 - Higher strength,2
+Nested,GPR,407,4,1,C + D + T,960.0,810.9430250422627,149.05697495773734,149.05697495773734,A09,A09,Q4 - Higher strength,3
+Nested,GPR,405,13,2,C + D + T,946.0,1088.1394639870678,-142.13946398706776,142.13946398706776,A09,A09,Q4 - Higher strength,4
+Nested,GPR,385,139,2,TH + T,700.0,835.2249917133491,-135.22499171334914,135.22499171334914,A09,A09,Q4 - Higher strength,5
+Nested,GPR,423,11,3,C + D + T,1120.0,955.872487720883,164.127512279117,164.127512279117,A10,A10,Q4 - Higher strength,1
+Nested,GPR,414,11,3,C + D + T,1086.0,930.1046737748361,155.8953262251639,155.8953262251639,A10,A10,Q4 - Higher strength,2
+Nested,GPR,405,13,2,C + D + T,946.0,1095.5282074198726,-149.52820741987261,149.52820741987261,A10,A10,Q4 - Higher strength,3
+Nested,GPR,407,4,1,C + D + T,960.0,816.596385252757,143.40361474724295,143.40361474724295,A10,A10,Q4 - Higher strength,4
+Nested,GPR,373,152,1,TH + T,906.0,771.2851459736883,134.71485402631174,134.71485402631174,A10,A10,Q4 - Higher strength,5
+Nested,GPR,423,11,3,C + D + T,1120.0,950.637325859105,169.36267414089502,169.36267414089502,A11,A11,Q4 - Higher strength,1
+Nested,GPR,414,11,3,C + D + T,1086.0,922.2633709537972,163.73662904620278,163.73662904620278,A11,A11,Q4 - Higher strength,2
+Nested,GPR,405,13,2,C + D + T,946.0,1099.6741301763182,-153.67413017631816,153.67413017631816,A11,A11,Q4 - Higher strength,3
+Nested,GPR,373,152,1,TH + T,906.0,770.3389413826087,135.6610586173913,135.6610586173913,A11,A11,Q4 - Higher strength,4
+Nested,GPR,407,4,1,C + D + T,960.0,824.9302260923168,135.06977390768316,135.06977390768316,A11,A11,Q4 - Higher strength,5
+Nested,GPR,423,11,3,C + D + T,1120.0,953.9780850823913,166.02191491760868,166.02191491760868,A12,A12,Q4 - Higher strength,1
+Nested,GPR,414,11,3,C + D + T,1086.0,927.6795411507046,158.3204588492954,158.3204588492954,A12,A12,Q4 - Higher strength,2
+Nested,GPR,405,13,2,C + D + T,946.0,1094.906957041689,-148.9069570416891,148.9069570416891,A12,A12,Q4 - Higher strength,3
+Nested,GPR,407,4,1,C + D + T,960.0,817.1602014653483,142.83979853465166,142.83979853465166,A12,A12,Q4 - Higher strength,4
+Nested,GPR,373,152,1,TH + T,906.0,771.5668330825587,134.43316691744133,134.43316691744133,A12,A12,Q4 - Higher strength,5
+Nested,GPR,423,11,3,C + D + T,1120.0,953.3472406562529,166.6527593437471,166.6527593437471,A13,A13,Q4 - Higher strength,1
+Nested,GPR,414,11,3,C + D + T,1086.0,928.1189246359284,157.88107536407165,157.88107536407165,A13,A13,Q4 - Higher strength,2
+Nested,GPR,405,13,2,C + D + T,946.0,1100.257733331577,-154.2577333315769,154.2577333315769,A13,A13,Q4 - Higher strength,3
+Nested,GPR,407,4,1,C + D + T,960.0,821.6695909264513,138.3304090735487,138.3304090735487,A13,A13,Q4 - Higher strength,4
+Nested,GPR,373,152,1,TH + T,906.0,769.2238654109406,136.77613458905944,136.77613458905944,A13,A13,Q4 - Higher strength,5
+Nested,GPR,423,11,3,C + D + T,1120.0,955.8852257976446,164.11477420235542,164.11477420235542,A14,A14,Q4 - Higher strength,1
+Nested,GPR,414,11,3,C + D + T,1086.0,928.8595552964081,157.14044470359192,157.14044470359192,A14,A14,Q4 - Higher strength,2
+Nested,GPR,405,13,2,C + D + T,946.0,1094.8473081704606,-148.84730817046056,148.84730817046056,A14,A14,Q4 - Higher strength,3
+Nested,GPR,407,4,1,C + D + T,960.0,816.4559754815596,143.54402451844044,143.54402451844044,A14,A14,Q4 - Higher strength,4
+Nested,GPR,373,152,1,TH + T,906.0,771.3393840200094,134.66061597999055,134.66061597999055,A14,A14,Q4 - Higher strength,5
+Nested,GPR,423,11,3,C + D + T,1120.0,953.4321780073835,166.56782199261647,166.56782199261647,A15,A15,Q4 - Higher strength,1
+Nested,GPR,414,11,3,C + D + T,1086.0,927.0441766717627,158.95582332823733,158.95582332823733,A15,A15,Q4 - Higher strength,2
+Nested,GPR,405,13,2,C + D + T,946.0,1099.703996976872,-153.70399697687208,153.70399697687208,A15,A15,Q4 - Higher strength,3
+Nested,GPR,407,4,1,C + D + T,960.0,821.4816299041261,138.51837009587393,138.51837009587393,A15,A15,Q4 - Higher strength,4
+Nested,GPR,373,152,1,TH + T,906.0,769.3077135420631,136.69228645793692,136.69228645793692,A15,A15,Q4 - Higher strength,5
+Controlled,Linear Regression,372,149,2,TH + T,698.0,863.9637642905612,-165.96376429056124,165.96376429056124,A00,A00,Q4 - Higher strength,1
+Controlled,Linear Regression,423,11,3,C + D + T,1120.0,961.463974262001,158.536025737999,158.536025737999,A00,A00,Q4 - Higher strength,2
+Controlled,Linear Regression,421,3,3,C + D + T,838.0,987.070821382021,-149.070821382021,149.070821382021,A00,A00,Q4 - Higher strength,3
+Controlled,Linear Regression,414,11,3,C + D + T,1086.0,949.6537103256393,136.34628967436072,136.34628967436072,A00,A00,Q4 - Higher strength,4
+Controlled,Linear Regression,396,14,4,C + D + T,1190.0,1057.2840361798048,132.71596382019516,132.71596382019516,A00,A00,Q4 - Higher strength,5
+Controlled,Linear Regression,372,149,2,TH + T,698.0,863.9637642905612,-165.96376429056124,165.96376429056124,A01,A01,Q4 - Higher strength,1
+Controlled,Linear Regression,423,11,3,C + D + T,1120.0,961.4639742619996,158.53602573800038,158.53602573800038,A01,A01,Q4 - Higher strength,2
+Controlled,Linear Regression,421,3,3,C + D + T,838.0,987.0708213820197,-149.07082138201974,149.07082138201974,A01,A01,Q4 - Higher strength,3
+Controlled,Linear Regression,414,11,3,C + D + T,1086.0,949.6537103256387,136.3462896743613,136.3462896743613,A01,A01,Q4 - Higher strength,4
+Controlled,Linear Regression,396,14,4,C + D + T,1190.0,1057.2840361798035,132.71596382019652,132.71596382019652,A01,A01,Q4 - Higher strength,5
+Controlled,Linear Regression,372,149,2,TH + T,698.0,863.6637965006148,-165.6637965006148,165.6637965006148,A02,A02,Q4 - Higher strength,1
+Controlled,Linear Regression,423,11,3,C + D + T,1120.0,965.791004951556,154.20899504844397,154.20899504844397,A02,A02,Q4 - Higher strength,2
+Controlled,Linear Regression,421,3,3,C + D + T,838.0,983.1932662208658,-145.19326622086578,145.19326622086578,A02,A02,Q4 - Higher strength,3
+Controlled,Linear Regression,414,11,3,C + D + T,1086.0,950.2728406229837,135.72715937701628,135.72715937701628,A02,A02,Q4 - Higher strength,4
+Controlled,Linear Regression,396,14,4,C + D + T,1190.0,1056.975817888234,133.0241821117661,133.0241821117661,A02,A02,Q4 - Higher strength,5
+Controlled,Linear Regression,372,149,2,TH + T,698.0,863.9637642905606,-165.96376429056056,165.96376429056056,A03,A03,Q4 - Higher strength,1
+Controlled,Linear Regression,423,11,3,C + D + T,1120.0,961.463974262,158.53602573800003,158.53602573800003,A03,A03,Q4 - Higher strength,2
+Controlled,Linear Regression,421,3,3,C + D + T,838.0,987.0708213820196,-149.07082138201963,149.07082138201963,A03,A03,Q4 - Higher strength,3
+Controlled,Linear Regression,414,11,3,C + D + T,1086.0,949.6537103256387,136.3462896743613,136.3462896743613,A03,A03,Q4 - Higher strength,4
+Controlled,Linear Regression,396,14,4,C + D + T,1190.0,1057.2840361798035,132.71596382019652,132.71596382019652,A03,A03,Q4 - Higher strength,5
+Controlled,Linear Regression,372,149,2,TH + T,698.0,863.9637642905624,-165.96376429056238,165.96376429056238,A04,A04,Q4 - Higher strength,1
+Controlled,Linear Regression,423,11,3,C + D + T,1120.0,961.4639742620009,158.53602573799913,158.53602573799913,A04,A04,Q4 - Higher strength,2
+Controlled,Linear Regression,421,3,3,C + D + T,838.0,987.070821382021,-149.070821382021,149.070821382021,A04,A04,Q4 - Higher strength,3
+Controlled,Linear Regression,414,11,3,C + D + T,1086.0,949.653710325639,136.34628967436095,136.34628967436095,A04,A04,Q4 - Higher strength,4
+Controlled,Linear Regression,396,14,4,C + D + T,1190.0,1057.2840361798035,132.71596382019652,132.71596382019652,A04,A04,Q4 - Higher strength,5
+Controlled,Linear Regression,372,149,2,TH + T,698.0,863.6637965006215,-165.66379650062152,165.66379650062152,A05,A05,Q4 - Higher strength,1
+Controlled,Linear Regression,423,11,3,C + D + T,1120.0,965.7910049515579,154.20899504844215,154.20899504844215,A05,A05,Q4 - Higher strength,2
+Controlled,Linear Regression,421,3,3,C + D + T,838.0,983.1932662208658,-145.19326622086578,145.19326622086578,A05,A05,Q4 - Higher strength,3
+Controlled,Linear Regression,414,11,3,C + D + T,1086.0,950.2728406229801,135.72715937701992,135.72715937701992,A05,A05,Q4 - Higher strength,4
+Controlled,Linear Regression,396,14,4,C + D + T,1190.0,1056.9758178882303,133.02418211176973,133.02418211176973,A05,A05,Q4 - Higher strength,5
+Controlled,Linear Regression,372,149,2,TH + T,698.0,863.9637642905611,-165.96376429056113,165.96376429056113,A06,A06,Q4 - Higher strength,1
+Controlled,Linear Regression,423,11,3,C + D + T,1120.0,961.4639742619997,158.53602573800026,158.53602573800026,A06,A06,Q4 - Higher strength,2
+Controlled,Linear Regression,421,3,3,C + D + T,838.0,987.0708213820201,-149.07082138202009,149.07082138202009,A06,A06,Q4 - Higher strength,3
+Controlled,Linear Regression,414,11,3,C + D + T,1086.0,949.6537103256387,136.3462896743613,136.3462896743613,A06,A06,Q4 - Higher strength,4
+Controlled,Linear Regression,396,14,4,C + D + T,1190.0,1057.2840361798076,132.71596382019243,132.71596382019243,A06,A06,Q4 - Higher strength,5
+Controlled,Linear Regression,372,149,2,TH + T,698.0,863.9637642905616,-165.96376429056158,165.96376429056158,A07,A07,Q4 - Higher strength,1
+Controlled,Linear Regression,423,11,3,C + D + T,1120.0,961.4639742620006,158.53602573799935,158.53602573799935,A07,A07,Q4 - Higher strength,2
+Controlled,Linear Regression,421,3,3,C + D + T,838.0,987.070821382021,-149.070821382021,149.070821382021,A07,A07,Q4 - Higher strength,3
+Controlled,Linear Regression,414,11,3,C + D + T,1086.0,949.6537103256394,136.3462896743606,136.3462896743606,A07,A07,Q4 - Higher strength,4
+Controlled,Linear Regression,396,14,4,C + D + T,1190.0,1057.2840361798058,132.71596382019425,132.71596382019425,A07,A07,Q4 - Higher strength,5
+Controlled,Linear Regression,372,149,2,TH + T,698.0,863.6637965006087,-165.66379650060867,165.66379650060867,A08,A08,Q4 - Higher strength,1
+Controlled,Linear Regression,423,11,3,C + D + T,1120.0,965.7910049515488,154.20899504845124,154.20899504845124,A08,A08,Q4 - Higher strength,2
+Controlled,Linear Regression,421,3,3,C + D + T,838.0,983.1932662208563,-145.19326622085634,145.19326622085634,A08,A08,Q4 - Higher strength,3
+Controlled,Linear Regression,414,11,3,C + D + T,1086.0,950.2728406229692,135.72715937703083,135.72715937703083,A08,A08,Q4 - Higher strength,4
+Controlled,Linear Regression,396,14,4,C + D + T,1190.0,1056.975817888222,133.02418211177792,133.02418211177792,A08,A08,Q4 - Higher strength,5
+Controlled,Linear Regression,372,149,2,TH + T,698.0,863.6637965006314,-165.6637965006314,165.6637965006314,A09,A09,Q4 - Higher strength,1
+Controlled,Linear Regression,423,11,3,C + D + T,1120.0,965.7910049515579,154.20899504844215,154.20899504844215,A09,A09,Q4 - Higher strength,2
+Controlled,Linear Regression,421,3,3,C + D + T,838.0,983.1932662208677,-145.1932662208677,145.1932662208677,A09,A09,Q4 - Higher strength,3
+Controlled,Linear Regression,414,11,3,C + D + T,1086.0,950.2728406229764,135.72715937702355,135.72715937702355,A09,A09,Q4 - Higher strength,4
+Controlled,Linear Regression,396,14,4,C + D + T,1190.0,1056.9758178882266,133.02418211177337,133.02418211177337,A09,A09,Q4 - Higher strength,5
+Controlled,Linear Regression,372,149,2,TH + T,698.0,863.9637642905611,-165.96376429056113,165.96376429056113,A10,A10,Q4 - Higher strength,1
+Controlled,Linear Regression,423,11,3,C + D + T,1120.0,961.4639742620002,158.5360257379998,158.5360257379998,A10,A10,Q4 - Higher strength,2
+Controlled,Linear Regression,421,3,3,C + D + T,838.0,987.0708213820201,-149.07082138202009,149.07082138202009,A10,A10,Q4 - Higher strength,3
+Controlled,Linear Regression,414,11,3,C + D + T,1086.0,949.6537103256389,136.34628967436106,136.34628967436106,A10,A10,Q4 - Higher strength,4
+Controlled,Linear Regression,396,14,4,C + D + T,1190.0,1057.2840361798067,132.71596382019334,132.71596382019334,A10,A10,Q4 - Higher strength,5
+Controlled,Linear Regression,372,149,2,TH + T,698.0,863.6637965006165,-165.6637965006165,165.6637965006165,A11,A11,Q4 - Higher strength,1
+Controlled,Linear Regression,423,11,3,C + D + T,1120.0,965.7910049515569,154.20899504844306,154.20899504844306,A11,A11,Q4 - Higher strength,2
+Controlled,Linear Regression,421,3,3,C + D + T,838.0,983.1932662208658,-145.19326622086578,145.19326622086578,A11,A11,Q4 - Higher strength,3
+Controlled,Linear Regression,414,11,3,C + D + T,1086.0,950.2728406229819,135.7271593770181,135.7271593770181,A11,A11,Q4 - Higher strength,4
+Controlled,Linear Regression,396,14,4,C + D + T,1190.0,1056.9758178881975,133.02418211180247,133.02418211180247,A11,A11,Q4 - Higher strength,5
+Controlled,Linear Regression,372,149,2,TH + T,698.0,863.663796500603,-165.66379650060298,165.66379650060298,A12,A12,Q4 - Higher strength,1
+Controlled,Linear Regression,423,11,3,C + D + T,1120.0,965.7910049515497,154.20899504845033,154.20899504845033,A12,A12,Q4 - Higher strength,2
+Controlled,Linear Regression,421,3,3,C + D + T,838.0,983.1932662208585,-145.1932662208585,145.1932662208585,A12,A12,Q4 - Higher strength,3
+Controlled,Linear Regression,414,11,3,C + D + T,1086.0,950.2728406229728,135.7271593770272,135.7271593770272,A12,A12,Q4 - Higher strength,4
+Controlled,Linear Regression,396,14,4,C + D + T,1190.0,1056.975817888223,133.024182111777,133.024182111777,A12,A12,Q4 - Higher strength,5
+Controlled,Linear Regression,372,149,2,TH + T,698.0,863.9637642905608,-165.9637642905608,165.9637642905608,A13,A13,Q4 - Higher strength,1
+Controlled,Linear Regression,423,11,3,C + D + T,1120.0,961.4639742620021,158.53602573799787,158.53602573799787,A13,A13,Q4 - Higher strength,2
+Controlled,Linear Regression,421,3,3,C + D + T,838.0,987.0708213820221,-149.07082138202213,149.07082138202213,A13,A13,Q4 - Higher strength,3
+Controlled,Linear Regression,414,11,3,C + D + T,1086.0,949.6537103256405,136.34628967435947,136.34628967435947,A13,A13,Q4 - Higher strength,4
+Controlled,Linear Regression,396,14,4,C + D + T,1190.0,1057.2840361798067,132.71596382019334,132.71596382019334,A13,A13,Q4 - Higher strength,5
+Controlled,Linear Regression,372,149,2,TH + T,698.0,863.663796500603,-165.66379650060298,165.66379650060298,A14,A14,Q4 - Higher strength,1
+Controlled,Linear Regression,423,11,3,C + D + T,1120.0,965.7910049515528,154.20899504844715,154.20899504844715,A14,A14,Q4 - Higher strength,2
+Controlled,Linear Regression,421,3,3,C + D + T,838.0,983.1932662208585,-145.1932662208585,145.1932662208585,A14,A14,Q4 - Higher strength,3
+Controlled,Linear Regression,414,11,3,C + D + T,1086.0,950.2728406229819,135.7271593770181,135.7271593770181,A14,A14,Q4 - Higher strength,4
+Controlled,Linear Regression,396,14,4,C + D + T,1190.0,1056.9758178882303,133.02418211176973,133.02418211176973,A14,A14,Q4 - Higher strength,5
+Controlled,Linear Regression,372,149,2,TH + T,698.0,863.6637965006167,-165.66379650061674,165.66379650061674,A15,A15,Q4 - Higher strength,1
+Controlled,Linear Regression,423,11,3,C + D + T,1120.0,965.7910049515488,154.20899504845124,154.20899504845124,A15,A15,Q4 - Higher strength,2
+Controlled,Linear Regression,421,3,3,C + D + T,838.0,983.1932662208613,-145.19326622086135,145.19326622086135,A15,A15,Q4 - Higher strength,3
+Controlled,Linear Regression,414,11,3,C + D + T,1086.0,950.2728406229688,135.72715937703117,135.72715937703117,A15,A15,Q4 - Higher strength,4
+Controlled,Linear Regression,396,14,4,C + D + T,1190.0,1056.9758178882319,133.02418211176814,133.02418211176814,A15,A15,Q4 - Higher strength,5
+Controlled,Ridge Regression,372,149,2,TH + T,698.0,864.5834751611746,-166.58347516117465,166.58347516117465,A00,A00,Q4 - Higher strength,1
+Controlled,Ridge Regression,423,11,3,C + D + T,1120.0,954.7793565430231,165.22064345697686,165.22064345697686,A00,A00,Q4 - Higher strength,2
+Controlled,Ridge Regression,421,3,3,C + D + T,838.0,979.5620643984851,-141.56206439848506,141.56206439848506,A00,A00,Q4 - Higher strength,3
+Controlled,Ridge Regression,405,13,2,C + D + T,946.0,1075.6345268011314,-129.63452680113141,129.63452680113141,A00,A00,Q4 - Higher strength,4
+Controlled,Ridge Regression,396,14,4,C + D + T,1190.0,1062.1034646399658,127.89653536003425,127.89653536003425,A00,A00,Q4 - Higher strength,5
+Controlled,Ridge Regression,372,149,2,TH + T,698.0,864.6058796116868,-166.60587961168676,166.60587961168676,A01,A01,Q4 - Higher strength,1
+Controlled,Ridge Regression,423,11,3,C + D + T,1120.0,954.8283145162821,165.17168548371785,165.17168548371785,A01,A01,Q4 - Higher strength,2
+Controlled,Ridge Regression,421,3,3,C + D + T,838.0,979.5455000209893,-141.54550002098927,141.54550002098927,A01,A01,Q4 - Higher strength,3
+Controlled,Ridge Regression,405,13,2,C + D + T,946.0,1075.7378101533977,-129.73781015339773,129.73781015339773,A01,A01,Q4 - Higher strength,4
+Controlled,Ridge Regression,396,14,4,C + D + T,1190.0,1062.105939902338,127.89406009766208,127.89406009766208,A01,A01,Q4 - Higher strength,5
+Controlled,Ridge Regression,372,149,2,TH + T,698.0,864.6020490919686,-166.60204909196864,166.60204909196864,A02,A02,Q4 - Higher strength,1
+Controlled,Ridge Regression,423,11,3,C + D + T,1120.0,954.7430026954758,165.25699730452425,165.25699730452425,A02,A02,Q4 - Higher strength,2
+Controlled,Ridge Regression,421,3,3,C + D + T,838.0,979.5852980843606,-141.5852980843606,141.5852980843606,A02,A02,Q4 - Higher strength,3
+Controlled,Ridge Regression,405,13,2,C + D + T,946.0,1075.8181219123153,-129.8181219123153,129.8181219123153,A02,A02,Q4 - Higher strength,4
+Controlled,Ridge Regression,396,14,4,C + D + T,1190.0,1061.7452449647196,128.25475503528037,128.25475503528037,A02,A02,Q4 - Higher strength,5
+Controlled,Ridge Regression,372,149,2,TH + T,698.0,864.6083782740839,-166.60837827408386,166.60837827408386,A03,A03,Q4 - Higher strength,1
+Controlled,Ridge Regression,423,11,3,C + D + T,1120.0,954.8198917917509,165.18010820824907,165.18010820824907,A03,A03,Q4 - Higher strength,2
+Controlled,Ridge Regression,421,3,3,C + D + T,838.0,979.5419370861455,-141.54193708614548,141.54193708614548,A03,A03,Q4 - Higher strength,3
+Controlled,Ridge Regression,405,13,2,C + D + T,946.0,1075.7271662899452,-129.72716628994522,129.72716628994522,A03,A03,Q4 - Higher strength,4
+Controlled,Ridge Regression,396,14,4,C + D + T,1190.0,1062.1339686640508,127.86603133594917,127.86603133594917,A03,A03,Q4 - Higher strength,5
+Controlled,Ridge Regression,372,149,2,TH + T,698.0,864.5816370888277,-166.58163708882773,166.58163708882773,A04,A04,Q4 - Higher strength,1
+Controlled,Ridge Regression,423,11,3,C + D + T,1120.0,954.8262321863258,165.1737678136742,165.1737678136742,A04,A04,Q4 - Higher strength,2
+Controlled,Ridge Regression,421,3,3,C + D + T,838.0,979.5895681843829,-141.58956818438287,141.58956818438287,A04,A04,Q4 - Higher strength,3
+Controlled,Ridge Regression,405,13,2,C + D + T,946.0,1075.6387854092557,-129.63878540925566,129.63878540925566,A04,A04,Q4 - Higher strength,4
+Controlled,Ridge Regression,396,14,4,C + D + T,1190.0,1061.9639282923383,128.03607170766168,128.03607170766168,A04,A04,Q4 - Higher strength,5
+Controlled,Ridge Regression,372,149,2,TH + T,698.0,864.6244618574873,-166.6244618574873,166.6244618574873,A05,A05,Q4 - Higher strength,1
+Controlled,Ridge Regression,423,11,3,C + D + T,1120.0,954.7919983356068,165.20800166439324,165.20800166439324,A05,A05,Q4 - Higher strength,2
+Controlled,Ridge Regression,421,3,3,C + D + T,838.0,979.5687248504661,-141.56872485046608,141.56872485046608,A05,A05,Q4 - Higher strength,3
+Controlled,Ridge Regression,405,13,2,C + D + T,946.0,1075.9214576964773,-129.92145769647732,129.92145769647732,A05,A05,Q4 - Higher strength,4
+Controlled,Ridge Regression,396,14,4,C + D + T,1190.0,1061.746537279142,128.2534627208579,128.2534627208579,A05,A05,Q4 - Higher strength,5
+Controlled,Ridge Regression,372,149,2,TH + T,698.0,864.6144776547338,-166.61447765473383,166.61447765473383,A06,A06,Q4 - Higher strength,1
+Controlled,Ridge Regression,423,11,3,C + D + T,1120.0,954.8377482026763,165.16225179732373,165.16225179732373,A06,A06,Q4 - Higher strength,2
+Controlled,Ridge Regression,421,3,3,C + D + T,838.0,979.53801081803,-141.53801081803,141.53801081803,A06,A06,Q4 - Higher strength,3
+Controlled,Ridge Regression,405,13,2,C + D + T,946.0,1075.7633009691147,-129.76330096911465,129.76330096911465,A06,A06,Q4 - Higher strength,4
+Controlled,Ridge Regression,396,14,4,C + D + T,1190.0,1062.1246979824368,127.87530201756317,127.87530201756317,A06,A06,Q4 - Higher strength,5
+Controlled,Ridge Regression,372,149,2,TH + T,698.0,864.6034976590088,-166.60349765900878,166.60349765900878,A07,A07,Q4 - Higher strength,1
+Controlled,Ridge Regression,423,11,3,C + D + T,1120.0,954.8524617970303,165.1475382029697,165.1475382029697,A07,A07,Q4 - Higher strength,2
+Controlled,Ridge Regression,421,3,3,C + D + T,838.0,979.5626543620092,-141.5626543620092,141.5626543620092,A07,A07,Q4 - Higher strength,3
+Controlled,Ridge Regression,405,13,2,C + D + T,946.0,1075.7339713492765,-129.73397134927654,129.73397134927654,A07,A07,Q4 - Higher strength,4
+Controlled,Ridge Regression,396,14,4,C + D + T,1190.0,1062.0078303622936,127.99216963770641,127.99216963770641,A07,A07,Q4 - Higher strength,5
+Controlled,Ridge Regression,372,149,2,TH + T,698.0,864.6269651057052,-166.62696510570515,166.62696510570515,A08,A08,Q4 - Higher strength,1
+Controlled,Ridge Regression,423,11,3,C + D + T,1120.0,954.7835702873447,165.21642971265533,165.21642971265533,A08,A08,Q4 - Higher strength,2
+Controlled,Ridge Regression,421,3,3,C + D + T,838.0,979.5651569072577,-141.5651569072577,141.5651569072577,A08,A08,Q4 - Higher strength,3
+Controlled,Ridge Regression,405,13,2,C + D + T,946.0,1075.9108323369665,-129.91083233696645,129.91083233696645,A08,A08,Q4 - Higher strength,4
+Controlled,Ridge Regression,396,14,4,C + D + T,1190.0,1061.7749281792599,128.22507182074014,128.22507182074014,A08,A08,Q4 - Higher strength,5
+Controlled,Ridge Regression,372,149,2,TH + T,698.0,864.6002134970519,-166.60021349705187,166.60021349705187,A09,A09,Q4 - Higher strength,1
+Controlled,Ridge Regression,423,11,3,C + D + T,1120.0,954.7900847408382,165.2099152591618,165.2099152591618,A09,A09,Q4 - Higher strength,2
+Controlled,Ridge Regression,421,3,3,C + D + T,838.0,979.6129414034708,-141.6129414034708,141.6129414034708,A09,A09,Q4 - Higher strength,3
+Controlled,Ridge Regression,405,13,2,C + D + T,946.0,1075.8224957228867,-129.82249572288674,129.82249572288674,A09,A09,Q4 - Higher strength,4
+Controlled,Ridge Regression,396,14,4,C + D + T,1190.0,1061.6015069041514,128.3984930958486,128.3984930958486,A09,A09,Q4 - Higher strength,5
+Controlled,Ridge Regression,372,149,2,TH + T,698.0,864.6057717057511,-166.60577170575107,166.60577170575107,A10,A10,Q4 - Higher strength,1
+Controlled,Ridge Regression,423,11,3,C + D + T,1120.0,954.8427102322721,165.1572897677279,165.1572897677279,A10,A10,Q4 - Higher strength,2
+Controlled,Ridge Regression,421,3,3,C + D + T,838.0,979.5581512374328,-141.55815123743275,141.55815123743275,A10,A10,Q4 - Higher strength,3
+Controlled,Ridge Regression,405,13,2,C + D + T,946.0,1075.7236029126675,-129.7236029126675,129.7236029126675,A10,A10,Q4 - Higher strength,4
+Controlled,Ridge Regression,396,14,4,C + D + T,1190.0,1062.0346440416347,127.96535595836531,127.96535595836531,A10,A10,Q4 - Higher strength,5
+Controlled,Ridge Regression,372,149,2,TH + T,698.0,864.6330657369531,-166.63306573695309,166.63306573695309,A11,A11,Q4 - Higher strength,1
+Controlled,Ridge Regression,423,11,3,C + D + T,1120.0,954.8014389623263,165.1985610376737,165.1985610376737,A11,A11,Q4 - Higher strength,2
+Controlled,Ridge Regression,421,3,3,C + D + T,838.0,979.5612292689184,-141.5612292689184,141.5612292689184,A11,A11,Q4 - Higher strength,3
+Controlled,Ridge Regression,405,13,2,C + D + T,946.0,1075.946976231633,-129.94697623163302,129.94697623163302,A11,A11,Q4 - Higher strength,4
+Controlled,Ridge Regression,396,14,4,C + D + T,1190.0,1061.7651270339811,128.23487296601888,128.23487296601888,A11,A11,Q4 - Higher strength,5
+Controlled,Ridge Regression,372,149,2,TH + T,698.0,864.6220677664353,-166.6220677664353,166.6220677664353,A12,A12,Q4 - Higher strength,1
+Controlled,Ridge Regression,423,11,3,C + D + T,1120.0,954.8163233367777,165.1836766632223,165.1836766632223,A12,A12,Q4 - Higher strength,2
+Controlled,Ridge Regression,421,3,3,C + D + T,838.0,979.5860161586936,-141.5860161586936,141.5860161586936,A12,A12,Q4 - Higher strength,3
+Controlled,Ridge Regression,405,13,2,C + D + T,946.0,1075.9176441425097,-129.91764414250974,129.91764414250974,A12,A12,Q4 - Higher strength,4
+Controlled,Ridge Regression,396,14,4,C + D + T,1190.0,1061.644929690593,128.35507030940698,128.35507030940698,A12,A12,Q4 - Higher strength,5
+Controlled,Ridge Regression,372,149,2,TH + T,698.0,864.6123055610425,-166.6123055610425,166.6123055610425,A13,A13,Q4 - Higher strength,1
+Controlled,Ridge Regression,423,11,3,C + D + T,1120.0,954.8545354909973,165.14546450900275,165.14546450900275,A13,A13,Q4 - Higher strength,2
+Controlled,Ridge Regression,421,3,3,C + D + T,838.0,979.5506765083148,-141.55067650831484,141.55067650831484,A13,A13,Q4 - Higher strength,3
+Controlled,Ridge Regression,405,13,2,C + D + T,946.0,1075.7592071215513,-129.7592071215513,129.7592071215513,A13,A13,Q4 - Higher strength,4
+Controlled,Ridge Regression,396,14,4,C + D + T,1190.0,1062.0402249579192,127.95977504208076,127.95977504208076,A13,A13,Q4 - Higher strength,5
+Controlled,Ridge Regression,372,149,2,TH + T,698.0,864.6243444877856,-166.6243444877856,166.6243444877856,A14,A14,Q4 - Higher strength,1
+Controlled,Ridge Regression,423,11,3,C + D + T,1120.0,954.8065668291747,165.1934331708253,165.1934331708253,A14,A14,Q4 - Higher strength,2
+Controlled,Ridge Regression,421,3,3,C + D + T,838.0,979.5815072981082,-141.58150729810825,141.58150729810825,A14,A14,Q4 - Higher strength,3
+Controlled,Ridge Regression,405,13,2,C + D + T,946.0,1075.9072945397843,-129.9072945397843,129.9072945397843,A14,A14,Q4 - Higher strength,4
+Controlled,Ridge Regression,396,14,4,C + D + T,1190.0,1061.6719971961197,128.32800280388028,128.32800280388028,A14,A14,Q4 - Higher strength,5
+Controlled,Ridge Regression,372,149,2,TH + T,698.0,864.6308755135769,-166.63087551357694,166.63087551357694,A15,A15,Q4 - Higher strength,1
+Controlled,Ridge Regression,423,11,3,C + D + T,1120.0,954.8183956835309,165.18160431646913,165.18160431646913,A15,A15,Q4 - Higher strength,2
+Controlled,Ridge Regression,421,3,3,C + D + T,838.0,979.5740303156444,-141.57403031564445,141.57403031564445,A15,A15,Q4 - Higher strength,3
+Controlled,Ridge Regression,405,13,2,C + D + T,946.0,1075.942879220523,-129.94287922052308,129.94287922052308,A15,A15,Q4 - Higher strength,4
+Controlled,Ridge Regression,396,14,4,C + D + T,1190.0,1061.6772993051154,128.3227006948846,128.3227006948846,A15,A15,Q4 - Higher strength,5
+Controlled,Random Forest,371,150,2,TH + T,781.0,598.2675,182.73249999999996,182.73249999999996,A00,A00,Q4 - Higher strength,1
+Controlled,Random Forest,374,150,2,TH + T,740.0,576.205,163.79499999999996,163.79499999999996,A00,A00,Q4 - Higher strength,2
+Controlled,Random Forest,373,152,1,TH + T,906.0,743.32,162.67999999999995,162.67999999999995,A00,A00,Q4 - Higher strength,3
+Controlled,Random Forest,396,14,4,C + D + T,1190.0,1036.3975,153.60249999999996,153.60249999999996,A00,A00,Q4 - Higher strength,4
+Controlled,Random Forest,405,13,2,C + D + T,946.0,1087.0975,-141.09750000000008,141.09750000000008,A00,A00,Q4 - Higher strength,5
+Controlled,Random Forest,371,150,2,TH + T,781.0,611.7975,169.2025,169.2025,A01,A01,Q4 - Higher strength,1
+Controlled,Random Forest,373,152,1,TH + T,906.0,737.56,168.44000000000005,168.44000000000005,A01,A01,Q4 - Higher strength,2
+Controlled,Random Forest,374,150,2,TH + T,740.0,587.5475,152.4525,152.4525,A01,A01,Q4 - Higher strength,3
+Controlled,Random Forest,405,13,2,C + D + T,946.0,1094.4175,-148.41750000000002,148.41750000000002,A01,A01,Q4 - Higher strength,4
+Controlled,Random Forest,406,2,1,C + D + T,1089.0,941.53,147.47000000000003,147.47000000000003,A01,A01,Q4 - Higher strength,5
+Controlled,Random Forest,371,150,2,TH + T,781.0,602.295,178.70500000000004,178.70500000000004,A02,A02,Q4 - Higher strength,1
+Controlled,Random Forest,373,152,1,TH + T,906.0,742.77,163.23000000000002,163.23000000000002,A02,A02,Q4 - Higher strength,2
+Controlled,Random Forest,374,150,2,TH + T,740.0,578.8575,161.14250000000004,161.14250000000004,A02,A02,Q4 - Higher strength,3
+Controlled,Random Forest,396,14,4,C + D + T,1190.0,1038.37,151.6300000000001,151.6300000000001,A02,A02,Q4 - Higher strength,4
+Controlled,Random Forest,405,13,2,C + D + T,946.0,1088.72,-142.72000000000003,142.72000000000003,A02,A02,Q4 - Higher strength,5
+Controlled,Random Forest,371,150,2,TH + T,781.0,607.175,173.82500000000005,173.82500000000005,A03,A03,Q4 - Higher strength,1
+Controlled,Random Forest,373,152,1,TH + T,906.0,744.53,161.47000000000003,161.47000000000003,A03,A03,Q4 - Higher strength,2
+Controlled,Random Forest,406,2,1,C + D + T,1089.0,933.9,155.10000000000002,155.10000000000002,A03,A03,Q4 - Higher strength,3
+Controlled,Random Forest,396,14,4,C + D + T,1190.0,1036.36,153.6400000000001,153.6400000000001,A03,A03,Q4 - Higher strength,4
+Controlled,Random Forest,374,150,2,TH + T,740.0,586.37,153.63,153.63,A03,A03,Q4 - Higher strength,5
+Controlled,Random Forest,378,154,3,TH + T,855.0,580.0775,274.9225,274.9225,A04,A04,Q4 - Higher strength,1
+Controlled,Random Forest,373,152,1,TH + T,906.0,737.34,168.65999999999997,168.65999999999997,A04,A04,Q4 - Higher strength,2
+Controlled,Random Forest,396,14,4,C + D + T,1190.0,1035.975,154.0250000000001,154.0250000000001,A04,A04,Q4 - Higher strength,3
+Controlled,Random Forest,371,150,2,TH + T,781.0,629.0325,151.96749999999997,151.96749999999997,A04,A04,Q4 - Higher strength,4
+Controlled,Random Forest,405,13,2,C + D + T,946.0,1087.7775,-141.77749999999992,141.77749999999992,A04,A04,Q4 - Higher strength,5
+Controlled,Random Forest,371,150,2,TH + T,781.0,614.2125,166.78750000000002,166.78750000000002,A05,A05,Q4 - Higher strength,1
+Controlled,Random Forest,373,152,1,TH + T,906.0,741.77,164.23000000000002,164.23000000000002,A05,A05,Q4 - Higher strength,2
+Controlled,Random Forest,374,150,2,TH + T,740.0,588.6075,151.39250000000004,151.39250000000004,A05,A05,Q4 - Higher strength,3
+Controlled,Random Forest,405,13,2,C + D + T,946.0,1093.3875,-147.38750000000005,147.38750000000005,A05,A05,Q4 - Higher strength,4
+Controlled,Random Forest,396,14,4,C + D + T,1190.0,1042.745,147.2550000000001,147.2550000000001,A05,A05,Q4 - Higher strength,5
+Controlled,Random Forest,371,150,2,TH + T,781.0,613.055,167.94500000000005,167.94500000000005,A06,A06,Q4 - Higher strength,1
+Controlled,Random Forest,373,152,1,TH + T,906.0,743.35,162.64999999999998,162.64999999999998,A06,A06,Q4 - Higher strength,2
+Controlled,Random Forest,374,150,2,TH + T,740.0,588.05,151.95000000000005,151.95000000000005,A06,A06,Q4 - Higher strength,3
+Controlled,Random Forest,406,2,1,C + D + T,1089.0,940.4,148.60000000000002,148.60000000000002,A06,A06,Q4 - Higher strength,4
+Controlled,Random Forest,396,14,4,C + D + T,1190.0,1042.1175,147.88249999999994,147.88249999999994,A06,A06,Q4 - Higher strength,5
+Controlled,Random Forest,378,154,3,TH + T,855.0,586.36,268.64,268.64,A07,A07,Q4 - Higher strength,1
+Controlled,Random Forest,373,152,1,TH + T,906.0,745.11,160.89,160.89,A07,A07,Q4 - Higher strength,2
+Controlled,Random Forest,396,14,4,C + D + T,1190.0,1039.7225,150.27749999999992,150.27749999999992,A07,A07,Q4 - Higher strength,3
+Controlled,Random Forest,405,13,2,C + D + T,946.0,1089.8175,-143.8175000000001,143.8175000000001,A07,A07,Q4 - Higher strength,4
+Controlled,Random Forest,371,150,2,TH + T,781.0,642.5525,138.4475,138.4475,A07,A07,Q4 - Higher strength,5
+Controlled,Random Forest,371,150,2,TH + T,781.0,607.2475,173.75250000000005,173.75250000000005,A08,A08,Q4 - Higher strength,1
+Controlled,Random Forest,373,152,1,TH + T,906.0,744.97,161.02999999999997,161.02999999999997,A08,A08,Q4 - Higher strength,2
+Controlled,Random Forest,374,150,2,TH + T,740.0,581.3125,158.6875,158.6875,A08,A08,Q4 - Higher strength,3
+Controlled,Random Forest,396,14,4,C + D + T,1190.0,1037.2175,152.78250000000003,152.78250000000003,A08,A08,Q4 - Higher strength,4
+Controlled,Random Forest,405,13,2,C + D + T,946.0,1087.26,-141.26,141.26,A08,A08,Q4 - Higher strength,5
+Controlled,Random Forest,378,154,3,TH + T,855.0,576.49,278.51,278.51,A09,A09,Q4 - Higher strength,1
+Controlled,Random Forest,373,152,1,TH + T,906.0,743.36,162.64,162.64,A09,A09,Q4 - Higher strength,2
+Controlled,Random Forest,396,14,4,C + D + T,1190.0,1037.29,152.71000000000004,152.71000000000004,A09,A09,Q4 - Higher strength,3
+Controlled,Random Forest,371,150,2,TH + T,781.0,637.0975,143.90250000000003,143.90250000000003,A09,A09,Q4 - Higher strength,4
+Controlled,Random Forest,405,13,2,C + D + T,946.0,1087.755,-141.7550000000001,141.7550000000001,A09,A09,Q4 - Higher strength,5
+Controlled,Random Forest,378,154,3,TH + T,855.0,582.1825,272.8175,272.8175,A10,A10,Q4 - Higher strength,1
+Controlled,Random Forest,373,152,1,TH + T,906.0,746.43,159.57000000000005,159.57000000000005,A10,A10,Q4 - Higher strength,2
+Controlled,Random Forest,396,14,4,C + D + T,1190.0,1038.565,151.43499999999995,151.43499999999995,A10,A10,Q4 - Higher strength,3
+Controlled,Random Forest,371,150,2,TH + T,781.0,634.2325,146.76750000000004,146.76750000000004,A10,A10,Q4 - Higher strength,4
+Controlled,Random Forest,405,13,2,C + D + T,946.0,1086.84,-140.83999999999992,140.83999999999992,A10,A10,Q4 - Higher strength,5
+Controlled,Random Forest,371,150,2,TH + T,781.0,614.955,166.04499999999996,166.04499999999996,A11,A11,Q4 - Higher strength,1
+Controlled,Random Forest,373,152,1,TH + T,906.0,749.64,156.36,156.36,A11,A11,Q4 - Higher strength,2
+Controlled,Random Forest,374,150,2,TH + T,740.0,587.5675,152.4325,152.4325,A11,A11,Q4 - Higher strength,3
+Controlled,Random Forest,396,14,4,C + D + T,1190.0,1038.59,151.41000000000008,151.41000000000008,A11,A11,Q4 - Higher strength,4
+Controlled,Random Forest,406,2,1,C + D + T,1089.0,940.42,148.58000000000004,148.58000000000004,A11,A11,Q4 - Higher strength,5
+Controlled,Random Forest,378,154,3,TH + T,855.0,586.9625,268.0375,268.0375,A12,A12,Q4 - Higher strength,1
+Controlled,Random Forest,373,152,1,TH + T,906.0,747.19,158.80999999999995,158.80999999999995,A12,A12,Q4 - Higher strength,2
+Controlled,Random Forest,405,13,2,C + D + T,946.0,1091.76,-145.76,145.76,A12,A12,Q4 - Higher strength,3
+Controlled,Random Forest,396,14,4,C + D + T,1190.0,1044.755,145.2449999999999,145.2449999999999,A12,A12,Q4 - Higher strength,4
+Controlled,Random Forest,406,2,1,C + D + T,1089.0,947.34,141.65999999999997,141.65999999999997,A12,A12,Q4 - Higher strength,5
+Controlled,Random Forest,378,154,3,TH + T,855.0,587.84,267.15999999999997,267.15999999999997,A13,A13,Q4 - Higher strength,1
+Controlled,Random Forest,406,2,1,C + D + T,1089.0,924.64,164.36,164.36,A13,A13,Q4 - Higher strength,2
+Controlled,Random Forest,373,152,1,TH + T,906.0,748.9,157.10000000000002,157.10000000000002,A13,A13,Q4 - Higher strength,3
+Controlled,Random Forest,396,14,4,C + D + T,1190.0,1039.675,150.32500000000005,150.32500000000005,A13,A13,Q4 - Higher strength,4
+Controlled,Random Forest,405,13,2,C + D + T,946.0,1093.685,-147.68499999999995,147.68499999999995,A13,A13,Q4 - Higher strength,5
+Controlled,Random Forest,378,154,3,TH + T,855.0,585.79,269.21000000000004,269.21000000000004,A14,A14,Q4 - Higher strength,1
+Controlled,Random Forest,373,152,1,TH + T,906.0,743.95,162.04999999999995,162.04999999999995,A14,A14,Q4 - Higher strength,2
+Controlled,Random Forest,406,2,1,C + D + T,1089.0,931.86,157.14,157.14,A14,A14,Q4 - Higher strength,3
+Controlled,Random Forest,396,14,4,C + D + T,1190.0,1036.585,153.41499999999996,153.41499999999996,A14,A14,Q4 - Higher strength,4
+Controlled,Random Forest,371,150,2,TH + T,781.0,639.2725,141.72749999999996,141.72749999999996,A14,A14,Q4 - Higher strength,5
+Controlled,Random Forest,378,154,3,TH + T,855.0,590.455,264.54499999999996,264.54499999999996,A15,A15,Q4 - Higher strength,1
+Controlled,Random Forest,373,152,1,TH + T,906.0,749.37,156.63,156.63,A15,A15,Q4 - Higher strength,2
+Controlled,Random Forest,406,2,1,C + D + T,1089.0,934.64,154.36,154.36,A15,A15,Q4 - Higher strength,3
+Controlled,Random Forest,405,13,2,C + D + T,946.0,1092.305,-146.30500000000006,146.30500000000006,A15,A15,Q4 - Higher strength,4
+Controlled,Random Forest,396,14,4,C + D + T,1190.0,1045.2475,144.75250000000005,144.75250000000005,A15,A15,Q4 - Higher strength,5
+Controlled,XGBoost,4,9,1,None of four,225.0,752.6255493164062,-527.6255493164062,527.6255493164062,A00,A00,Q1 - Lower strength,1
+Controlled,XGBoost,9,10,1,None of four,239.0,758.0003662109375,-519.0003662109375,519.0003662109375,A00,A00,Q1 - Lower strength,2
+Controlled,XGBoost,373,152,1,TH + T,906.0,732.9436645507812,173.05633544921875,173.05633544921875,A00,A00,Q4 - Higher strength,3
+Controlled,XGBoost,414,11,3,C + D + T,1086.0,925.9251098632812,160.07489013671875,160.07489013671875,A00,A00,Q4 - Higher strength,4
+Controlled,XGBoost,406,2,1,C + D + T,1089.0,930.6260986328125,158.3739013671875,158.3739013671875,A00,A00,Q4 - Higher strength,5
+Controlled,XGBoost,4,9,1,None of four,225.0,791.8466186523438,-566.8466186523438,566.8466186523438,A01,A01,Q1 - Lower strength,1
+Controlled,XGBoost,9,10,1,None of four,239.0,795.9207153320312,-556.9207153320312,556.9207153320312,A01,A01,Q1 - Lower strength,2
+Controlled,XGBoost,373,152,1,TH + T,906.0,738.0479736328125,167.9520263671875,167.9520263671875,A01,A01,Q4 - Higher strength,3
+Controlled,XGBoost,423,11,3,C + D + T,1120.0,957.2916259765625,162.7083740234375,162.7083740234375,A01,A01,Q4 - Higher strength,4
+Controlled,XGBoost,406,2,1,C + D + T,1089.0,932.1519165039062,156.84808349609375,156.84808349609375,A01,A01,Q4 - Higher strength,5
+Controlled,XGBoost,4,9,1,None of four,225.0,776.971435546875,-551.971435546875,551.971435546875,A02,A02,Q1 - Lower strength,1
+Controlled,XGBoost,9,10,1,None of four,239.0,783.4869384765625,-544.4869384765625,544.4869384765625,A02,A02,Q1 - Lower strength,2
+Controlled,XGBoost,373,152,1,TH + T,906.0,730.3200073242188,175.67999267578125,175.67999267578125,A02,A02,Q4 - Higher strength,3
+Controlled,XGBoost,414,11,3,C + D + T,1086.0,928.2028198242188,157.79718017578125,157.79718017578125,A02,A02,Q4 - Higher strength,4
+Controlled,XGBoost,423,11,3,C + D + T,1120.0,966.9032592773438,153.09674072265625,153.09674072265625,A02,A02,Q4 - Higher strength,5
+Controlled,XGBoost,4,9,1,None of four,225.0,778.9541015625,-553.9541015625,553.9541015625,A03,A03,Q1 - Lower strength,1
+Controlled,XGBoost,9,10,1,None of four,239.0,786.1629638671875,-547.1629638671875,547.1629638671875,A03,A03,Q1 - Lower strength,2
+Controlled,XGBoost,373,152,1,TH + T,906.0,727.0679321289062,178.93206787109375,178.93206787109375,A03,A03,Q4 - Higher strength,3
+Controlled,XGBoost,414,11,3,C + D + T,1086.0,928.66455078125,157.33544921875,157.33544921875,A03,A03,Q4 - Higher strength,4
+Controlled,XGBoost,406,2,1,C + D + T,1089.0,932.5025024414062,156.49749755859375,156.49749755859375,A03,A03,Q4 - Higher strength,5
+Controlled,XGBoost,4,9,1,None of four,225.0,781.9223022460938,-556.9223022460938,556.9223022460938,A04,A04,Q1 - Lower strength,1
+Controlled,XGBoost,9,10,1,None of four,239.0,784.4357299804688,-545.4357299804688,545.4357299804688,A04,A04,Q1 - Lower strength,2
+Controlled,XGBoost,378,154,3,TH + T,855.0,621.7857666015625,233.2142333984375,233.2142333984375,A04,A04,Q4 - Higher strength,3
+Controlled,XGBoost,373,152,1,TH + T,906.0,734.518310546875,171.481689453125,171.481689453125,A04,A04,Q4 - Higher strength,4
+Controlled,XGBoost,423,11,3,C + D + T,1120.0,955.9397583007812,164.06024169921875,164.06024169921875,A04,A04,Q4 - Higher strength,5
+Controlled,XGBoost,4,9,1,None of four,225.0,734.3450317382812,-509.34503173828125,509.34503173828125,A05,A05,Q1 - Lower strength,1
+Controlled,XGBoost,9,10,1,None of four,239.0,740.6063842773438,-501.60638427734375,501.60638427734375,A05,A05,Q1 - Lower strength,2
+Controlled,XGBoost,373,152,1,TH + T,906.0,736.5431518554688,169.45684814453125,169.45684814453125,A05,A05,Q4 - Higher strength,3
+Controlled,XGBoost,406,2,1,C + D + T,1089.0,931.9769287109375,157.0230712890625,157.0230712890625,A05,A05,Q4 - Higher strength,4
+Controlled,XGBoost,414,11,3,C + D + T,1086.0,929.7652587890625,156.2347412109375,156.2347412109375,A05,A05,Q4 - Higher strength,5
+Controlled,XGBoost,4,9,1,None of four,225.0,748.689208984375,-523.689208984375,523.689208984375,A06,A06,Q1 - Lower strength,1
+Controlled,XGBoost,9,10,1,None of four,239.0,757.7470092773438,-518.7470092773438,518.7470092773438,A06,A06,Q1 - Lower strength,2
+Controlled,XGBoost,373,152,1,TH + T,906.0,727.9523315429688,178.04766845703125,178.04766845703125,A06,A06,Q4 - Higher strength,3
+Controlled,XGBoost,426,5,5,C + D + T,1006.0,840.1015625,165.8984375,165.8984375,A06,A06,Q4 - Higher strength,4
+Controlled,XGBoost,406,2,1,C + D + T,1089.0,932.0372314453125,156.9627685546875,156.9627685546875,A06,A06,Q4 - Higher strength,5
+Controlled,XGBoost,4,9,1,None of four,225.0,735.85302734375,-510.85302734375,510.85302734375,A07,A07,Q1 - Lower strength,1
+Controlled,XGBoost,9,10,1,None of four,239.0,736.82958984375,-497.82958984375,497.82958984375,A07,A07,Q1 - Lower strength,2
+Controlled,XGBoost,378,154,3,TH + T,855.0,599.094970703125,255.905029296875,255.905029296875,A07,A07,Q4 - Higher strength,3
+Controlled,XGBoost,373,152,1,TH + T,906.0,747.7876586914062,158.21234130859375,158.21234130859375,A07,A07,Q4 - Higher strength,4
+Controlled,XGBoost,423,11,3,C + D + T,1120.0,964.40673828125,155.59326171875,155.59326171875,A07,A07,Q4 - Higher strength,5
+Controlled,XGBoost,4,9,1,None of four,225.0,728.456787109375,-503.456787109375,503.456787109375,A08,A08,Q1 - Lower strength,1
+Controlled,XGBoost,9,10,1,None of four,239.0,731.9989013671875,-492.9989013671875,492.9989013671875,A08,A08,Q1 - Lower strength,2
+Controlled,XGBoost,373,152,1,TH + T,906.0,725.9122924804688,180.08770751953125,180.08770751953125,A08,A08,Q4 - Higher strength,3
+Controlled,XGBoost,414,11,3,C + D + T,1086.0,920.8418579101562,165.15814208984375,165.15814208984375,A08,A08,Q4 - Higher strength,4
+Controlled,XGBoost,406,2,1,C + D + T,1089.0,924.2120361328125,164.7879638671875,164.7879638671875,A08,A08,Q4 - Higher strength,5
+Controlled,XGBoost,4,9,1,None of four,225.0,726.726806640625,-501.726806640625,501.726806640625,A09,A09,Q1 - Lower strength,1
+Controlled,XGBoost,9,10,1,None of four,239.0,730.296875,-491.296875,491.296875,A09,A09,Q1 - Lower strength,2
+Controlled,XGBoost,378,154,3,TH + T,855.0,612.2064819335938,242.79351806640625,242.79351806640625,A09,A09,Q4 - Higher strength,3
+Controlled,XGBoost,373,152,1,TH + T,906.0,740.7434692382812,165.25653076171875,165.25653076171875,A09,A09,Q4 - Higher strength,4
+Controlled,XGBoost,423,11,3,C + D + T,1120.0,959.2579956054688,160.74200439453125,160.74200439453125,A09,A09,Q4 - Higher strength,5
+Controlled,XGBoost,4,9,1,None of four,225.0,725.628173828125,-500.628173828125,500.628173828125,A10,A10,Q1 - Lower strength,1
+Controlled,XGBoost,9,10,1,None of four,239.0,727.040771484375,-488.040771484375,488.040771484375,A10,A10,Q1 - Lower strength,2
+Controlled,XGBoost,378,154,3,TH + T,855.0,596.3006591796875,258.6993408203125,258.6993408203125,A10,A10,Q4 - Higher strength,3
+Controlled,XGBoost,373,152,1,TH + T,906.0,715.677734375,190.322265625,190.322265625,A10,A10,Q4 - Higher strength,4
+Controlled,XGBoost,426,5,5,C + D + T,1006.0,841.4998168945312,164.50018310546875,164.50018310546875,A10,A10,Q4 - Higher strength,5
+Controlled,XGBoost,4,9,1,None of four,225.0,748.1936645507812,-523.1936645507812,523.1936645507812,A11,A11,Q1 - Lower strength,1
+Controlled,XGBoost,9,10,1,None of four,239.0,756.2472534179688,-517.2472534179688,517.2472534179688,A11,A11,Q1 - Lower strength,2
+Controlled,XGBoost,373,152,1,TH + T,906.0,728.921142578125,177.078857421875,177.078857421875,A11,A11,Q4 - Higher strength,3
+Controlled,XGBoost,414,11,3,C + D + T,1086.0,927.6467895507812,158.35321044921875,158.35321044921875,A11,A11,Q4 - Higher strength,4
+Controlled,XGBoost,423,11,3,C + D + T,1120.0,962.3294677734375,157.6705322265625,157.6705322265625,A11,A11,Q4 - Higher strength,5
+Controlled,XGBoost,4,9,1,None of four,225.0,739.160888671875,-514.160888671875,514.160888671875,A12,A12,Q1 - Lower strength,1
+Controlled,XGBoost,9,10,1,None of four,239.0,741.2986450195312,-502.29864501953125,502.29864501953125,A12,A12,Q1 - Lower strength,2
+Controlled,XGBoost,378,154,3,TH + T,855.0,610.5255737304688,244.47442626953125,244.47442626953125,A12,A12,Q4 - Higher strength,3
+Controlled,XGBoost,373,152,1,TH + T,906.0,744.176513671875,161.823486328125,161.823486328125,A12,A12,Q4 - Higher strength,4
+Controlled,XGBoost,414,11,3,C + D + T,1086.0,926.2024536132812,159.79754638671875,159.79754638671875,A12,A12,Q4 - Higher strength,5
+Controlled,XGBoost,4,9,1,None of four,225.0,756.4195556640625,-531.4195556640625,531.4195556640625,A13,A13,Q1 - Lower strength,1
+Controlled,XGBoost,9,10,1,None of four,239.0,759.573974609375,-520.573974609375,520.573974609375,A13,A13,Q1 - Lower strength,2
+Controlled,XGBoost,378,154,3,TH + T,855.0,625.1073608398438,229.89263916015625,229.89263916015625,A13,A13,Q4 - Higher strength,3
+Controlled,XGBoost,373,152,1,TH + T,906.0,738.7739868164062,167.22601318359375,167.22601318359375,A13,A13,Q4 - Higher strength,4
+Controlled,XGBoost,426,5,5,C + D + T,1006.0,845.9429931640625,160.0570068359375,160.0570068359375,A13,A13,Q4 - Higher strength,5
+Controlled,XGBoost,4,9,1,None of four,225.0,726.2238159179688,-501.22381591796875,501.22381591796875,A14,A14,Q1 - Lower strength,1
+Controlled,XGBoost,9,10,1,None of four,239.0,727.9556884765625,-488.9556884765625,488.9556884765625,A14,A14,Q1 - Lower strength,2
+Controlled,XGBoost,378,154,3,TH + T,855.0,625.6224365234375,229.3775634765625,229.3775634765625,A14,A14,Q4 - Higher strength,3
+Controlled,XGBoost,373,152,1,TH + T,906.0,735.5439453125,170.4560546875,170.4560546875,A14,A14,Q4 - Higher strength,4
+Controlled,XGBoost,423,11,3,C + D + T,1120.0,956.8817749023438,163.11822509765625,163.11822509765625,A14,A14,Q4 - Higher strength,5
+Controlled,XGBoost,4,9,1,None of four,225.0,706.2965698242188,-481.29656982421875,481.29656982421875,A15,A15,Q1 - Lower strength,1
+Controlled,XGBoost,9,10,1,None of four,239.0,706.7247924804688,-467.72479248046875,467.72479248046875,A15,A15,Q1 - Lower strength,2
+Controlled,XGBoost,378,154,3,TH + T,855.0,639.537109375,215.462890625,215.462890625,A15,A15,Q4 - Higher strength,3
+Controlled,XGBoost,373,152,1,TH + T,906.0,737.7655029296875,168.2344970703125,168.2344970703125,A15,A15,Q4 - Higher strength,4
+Controlled,XGBoost,423,11,3,C + D + T,1120.0,954.9517211914062,165.04827880859375,165.04827880859375,A15,A15,Q4 - Higher strength,5
+Controlled,SVR,423,11,3,C + D + T,1120.0,949.0018700971576,170.99812990284238,170.99812990284238,A00,A00,Q4 - Higher strength,1
+Controlled,SVR,414,11,3,C + D + T,1086.0,924.3111021903826,161.6888978096174,161.6888978096174,A00,A00,Q4 - Higher strength,2
+Controlled,SVR,373,152,1,TH + T,906.0,750.8123416235417,155.18765837645833,155.18765837645833,A00,A00,Q4 - Higher strength,3
+Controlled,SVR,405,13,2,C + D + T,946.0,1089.6641311578114,-143.66413115781143,143.66413115781143,A00,A00,Q4 - Higher strength,4
+Controlled,SVR,407,4,1,C + D + T,960.0,816.4991485031464,143.50085149685356,143.50085149685356,A00,A00,Q4 - Higher strength,5
+Controlled,SVR,423,11,3,C + D + T,1120.0,947.7113756134642,172.28862438653584,172.28862438653584,A01,A01,Q4 - Higher strength,1
+Controlled,SVR,414,11,3,C + D + T,1086.0,923.4432920002173,162.5567079997827,162.5567079997827,A01,A01,Q4 - Higher strength,2
+Controlled,SVR,373,152,1,TH + T,906.0,751.7567257611721,154.2432742388279,154.2432742388279,A01,A01,Q4 - Higher strength,3
+Controlled,SVR,405,13,2,C + D + T,946.0,1095.5247400005105,-149.52474000051052,149.52474000051052,A01,A01,Q4 - Higher strength,4
+Controlled,SVR,407,4,1,C + D + T,960.0,823.0244004412527,136.97559955874726,136.97559955874726,A01,A01,Q4 - Higher strength,5
+Controlled,SVR,423,11,3,C + D + T,1120.0,947.8935144771331,172.10648552286693,172.10648552286693,A02,A02,Q4 - Higher strength,1
+Controlled,SVR,414,11,3,C + D + T,1086.0,923.6607568824033,162.33924311759665,162.33924311759665,A02,A02,Q4 - Higher strength,2
+Controlled,SVR,373,152,1,TH + T,906.0,751.2800916181164,154.71990838188356,154.71990838188356,A02,A02,Q4 - Higher strength,3
+Controlled,SVR,407,4,1,C + D + T,960.0,814.783731859897,145.216268140103,145.216268140103,A02,A02,Q4 - Higher strength,4
+Controlled,SVR,405,13,2,C + D + T,946.0,1090.660928410666,-144.66092841066597,144.66092841066597,A02,A02,Q4 - Higher strength,5
+Controlled,SVR,423,11,3,C + D + T,1120.0,949.4788567143498,170.52114328565017,170.52114328565017,A03,A03,Q4 - Higher strength,1
+Controlled,SVR,414,11,3,C + D + T,1086.0,925.5028220509922,160.49717794900778,160.49717794900778,A03,A03,Q4 - Higher strength,2
+Controlled,SVR,373,152,1,TH + T,906.0,751.7465102919572,154.25348970804282,154.25348970804282,A03,A03,Q4 - Higher strength,3
+Controlled,SVR,405,13,2,C + D + T,946.0,1095.3244324730267,-149.32443247302672,149.32443247302672,A03,A03,Q4 - Higher strength,4
+Controlled,SVR,407,4,1,C + D + T,960.0,822.8403167948015,137.15968320519846,137.15968320519846,A03,A03,Q4 - Higher strength,5
+Controlled,SVR,423,11,3,C + D + T,1120.0,950.4984450845907,169.50155491540932,169.50155491540932,A04,A04,Q4 - Higher strength,1
+Controlled,SVR,414,11,3,C + D + T,1086.0,926.5135155091376,159.48648449086238,159.48648449086238,A04,A04,Q4 - Higher strength,2
+Controlled,SVR,373,152,1,TH + T,906.0,749.7402660971899,156.25973390281013,156.25973390281013,A04,A04,Q4 - Higher strength,3
+Controlled,SVR,407,4,1,C + D + T,960.0,812.8701402247198,147.12985977528024,147.12985977528024,A04,A04,Q4 - Higher strength,4
+Controlled,SVR,405,13,2,C + D + T,946.0,1088.0222700857794,-142.02227008577938,142.02227008577938,A04,A04,Q4 - Higher strength,5
+Controlled,SVR,423,11,3,C + D + T,1120.0,946.3837222851644,173.61627771483563,173.61627771483563,A05,A05,Q4 - Higher strength,1
+Controlled,SVR,414,11,3,C + D + T,1086.0,922.8293543092303,163.17064569076967,163.17064569076967,A05,A05,Q4 - Higher strength,2
+Controlled,SVR,373,152,1,TH + T,906.0,751.4408394792612,154.55916052073883,154.55916052073883,A05,A05,Q4 - Higher strength,3
+Controlled,SVR,405,13,2,C + D + T,946.0,1096.7544007598449,-150.75440075984488,150.75440075984488,A05,A05,Q4 - Higher strength,4
+Controlled,SVR,407,4,1,C + D + T,960.0,820.8827155742333,139.11728442576668,139.11728442576668,A05,A05,Q4 - Higher strength,5
+Controlled,SVR,423,11,3,C + D + T,1120.0,947.6343151461365,172.3656848538635,172.3656848538635,A06,A06,Q4 - Higher strength,1
+Controlled,SVR,414,11,3,C + D + T,1086.0,924.7566306810852,161.2433693189148,161.2433693189148,A06,A06,Q4 - Higher strength,2
+Controlled,SVR,405,13,2,C + D + T,946.0,1103.1726455314183,-157.1726455314183,157.1726455314183,A06,A06,Q4 - Higher strength,3
+Controlled,SVR,373,152,1,TH + T,906.0,750.83688071591,155.16311928409004,155.16311928409004,A06,A06,Q4 - Higher strength,4
+Controlled,SVR,407,4,1,C + D + T,960.0,825.889837380195,134.110162619805,134.110162619805,A06,A06,Q4 - Higher strength,5
+Controlled,SVR,423,11,3,C + D + T,1120.0,949.0594701229218,170.94052987707823,170.94052987707823,A07,A07,Q4 - Higher strength,1
+Controlled,SVR,414,11,3,C + D + T,1086.0,926.1168178465364,159.88318215346362,159.88318215346362,A07,A07,Q4 - Higher strength,2
+Controlled,SVR,373,152,1,TH + T,906.0,750.2346231661172,155.76537683388278,155.76537683388278,A07,A07,Q4 - Higher strength,3
+Controlled,SVR,405,13,2,C + D + T,946.0,1095.9361475755532,-149.93614757555315,149.93614757555315,A07,A07,Q4 - Higher strength,4
+Controlled,SVR,407,4,1,C + D + T,960.0,818.3786019693887,141.62139803061132,141.62139803061132,A07,A07,Q4 - Higher strength,5
+Controlled,SVR,423,11,3,C + D + T,1120.0,947.7369780467734,172.2630219532266,172.2630219532266,A08,A08,Q4 - Higher strength,1
+Controlled,SVR,414,11,3,C + D + T,1086.0,924.2224176251565,161.77758237484352,161.77758237484352,A08,A08,Q4 - Higher strength,2
+Controlled,SVR,373,152,1,TH + T,906.0,750.6610557177485,155.33894428225153,155.33894428225153,A08,A08,Q4 - Higher strength,3
+Controlled,SVR,405,13,2,C + D + T,946.0,1097.0264904647897,-151.02649046478973,151.02649046478973,A08,A08,Q4 - Higher strength,4
+Controlled,SVR,407,4,1,C + D + T,960.0,820.5193480827108,139.48065191728915,139.48065191728915,A08,A08,Q4 - Higher strength,5
+Controlled,SVR,423,11,3,C + D + T,1120.0,948.985672381265,171.01432761873502,171.01432761873502,A09,A09,Q4 - Higher strength,1
+Controlled,SVR,414,11,3,C + D + T,1086.0,925.6903807997974,160.30961920020263,160.30961920020263,A09,A09,Q4 - Higher strength,2
+Controlled,SVR,373,152,1,TH + T,906.0,750.7167548728656,155.28324512713436,155.28324512713436,A09,A09,Q4 - Higher strength,3
+Controlled,SVR,407,4,1,C + D + T,960.0,811.191054017303,148.80894598269697,148.80894598269697,A09,A09,Q4 - Higher strength,4
+Controlled,SVR,405,13,2,C + D + T,946.0,1088.8330204974714,-142.83302049747135,142.83302049747135,A09,A09,Q4 - Higher strength,5
+Controlled,SVR,423,11,3,C + D + T,1120.0,950.8225269668064,169.17747303319356,169.17747303319356,A10,A10,Q4 - Higher strength,1
+Controlled,SVR,414,11,3,C + D + T,1086.0,927.5275375282605,158.4724624717395,158.4724624717395,A10,A10,Q4 - Higher strength,2
+Controlled,SVR,373,152,1,TH + T,906.0,750.3364238583832,155.66357614161677,155.66357614161677,A10,A10,Q4 - Higher strength,3
+Controlled,SVR,405,13,2,C + D + T,946.0,1095.7506026555725,-149.7506026555725,149.7506026555725,A10,A10,Q4 - Higher strength,4
+Controlled,SVR,407,4,1,C + D + T,960.0,817.4043393274574,142.59566067254264,142.59566067254264,A10,A10,Q4 - Higher strength,5
+Controlled,SVR,423,11,3,C + D + T,1120.0,946.253711260139,173.74628873986103,173.74628873986103,A11,A11,Q4 - Higher strength,1
+Controlled,SVR,414,11,3,C + D + T,1086.0,923.9279404021984,162.07205959780163,162.07205959780163,A11,A11,Q4 - Higher strength,2
+Controlled,SVR,405,13,2,C + D + T,946.0,1104.5811789927875,-158.5811789927875,158.5811789927875,A11,A11,Q4 - Higher strength,3
+Controlled,SVR,373,152,1,TH + T,906.0,750.6489719634607,155.35102803653933,155.35102803653933,A11,A11,Q4 - Higher strength,4
+Controlled,SVR,407,4,1,C + D + T,960.0,824.5544873314702,135.44551266852977,135.44551266852977,A11,A11,Q4 - Higher strength,5
+Controlled,SVR,423,11,3,C + D + T,1120.0,946.7148711788841,173.2851288211159,173.2851288211159,A12,A12,Q4 - Higher strength,1
+Controlled,SVR,414,11,3,C + D + T,1086.0,924.2139727290883,161.78602727091175,161.78602727091175,A12,A12,Q4 - Higher strength,2
+Controlled,SVR,373,152,1,TH + T,906.0,750.4076514842426,155.5923485157574,155.5923485157574,A12,A12,Q4 - Higher strength,3
+Controlled,SVR,405,13,2,C + D + T,946.0,1097.1470945912768,-151.14709459127675,151.14709459127675,A12,A12,Q4 - Higher strength,4
+Controlled,SVR,407,4,1,C + D + T,960.0,816.4530936711544,143.54690632884558,143.54690632884558,A12,A12,Q4 - Higher strength,5
+Controlled,SVR,423,11,3,C + D + T,1120.0,948.9178977585522,171.08210224144784,171.08210224144784,A13,A13,Q4 - Higher strength,1
+Controlled,SVR,414,11,3,C + D + T,1086.0,926.7222813320968,159.27771866790317,159.27771866790317,A13,A13,Q4 - Higher strength,2
+Controlled,SVR,405,13,2,C + D + T,946.0,1103.3635310157874,-157.36353101578743,157.36353101578743,A13,A13,Q4 - Higher strength,3
+Controlled,SVR,373,152,1,TH + T,906.0,748.7371995610862,157.2628004389138,157.2628004389138,A13,A13,Q4 - Higher strength,4
+Controlled,SVR,407,4,1,C + D + T,960.0,821.1574609569587,138.84253904304126,138.84253904304126,A13,A13,Q4 - Higher strength,5
+Controlled,SVR,423,11,3,C + D + T,1120.0,948.3014479790326,171.69855202096744,171.69855202096744,A14,A14,Q4 - Higher strength,1
+Controlled,SVR,414,11,3,C + D + T,1086.0,925.9412239152246,160.05877608477545,160.05877608477545,A14,A14,Q4 - Higher strength,2
+Controlled,SVR,373,152,1,TH + T,906.0,750.0407040608561,155.95929593914389,155.95929593914389,A14,A14,Q4 - Higher strength,3
+Controlled,SVR,405,13,2,C + D + T,946.0,1097.373482897106,-151.373482897106,151.373482897106,A14,A14,Q4 - Higher strength,4
+Controlled,SVR,407,4,1,C + D + T,960.0,814.8540996267059,145.14590037329413,145.14590037329413,A14,A14,Q4 - Higher strength,5
+Controlled,SVR,423,11,3,C + D + T,1120.0,946.853283419826,173.14671658017403,173.14671658017403,A15,A15,Q4 - Higher strength,1
+Controlled,SVR,414,11,3,C + D + T,1086.0,925.3909844106947,160.60901558930527,160.60901558930527,A15,A15,Q4 - Higher strength,2
+Controlled,SVR,405,13,2,C + D + T,946.0,1105.123065098738,-159.12306509873792,159.12306509873792,A15,A15,Q4 - Higher strength,3
+Controlled,SVR,373,152,1,TH + T,906.0,748.9459003906578,157.0540996093422,157.0540996093422,A15,A15,Q4 - Higher strength,4
+Controlled,SVR,407,4,1,C + D + T,960.0,818.1686189212855,141.83138107871446,141.83138107871446,A15,A15,Q4 - Higher strength,5
+Controlled,GPR,423,11,3,C + D + T,1120.0,952.0499851059694,167.95001489403057,167.95001489403057,A00,A00,Q4 - Higher strength,1
+Controlled,GPR,414,11,3,C + D + T,1086.0,922.1005068184757,163.89949318152435,163.89949318152435,A00,A00,Q4 - Higher strength,2
+Controlled,GPR,407,4,1,C + D + T,960.0,814.777360475707,145.22263952429296,145.22263952429296,A00,A00,Q4 - Higher strength,3
+Controlled,GPR,405,13,2,C + D + T,946.0,1089.364046428213,-143.364046428213,143.364046428213,A00,A00,Q4 - Higher strength,4
+Controlled,GPR,385,139,2,TH + T,700.0,834.9711932220316,-134.97119322203162,134.97119322203162,A00,A00,Q4 - Higher strength,5
+Controlled,GPR,423,11,3,C + D + T,1120.0,950.5503014179735,169.44969858202649,169.44969858202649,A01,A01,Q4 - Higher strength,1
+Controlled,GPR,414,11,3,C + D + T,1086.0,921.8208447116655,164.17915528833453,164.17915528833453,A01,A01,Q4 - Higher strength,2
+Controlled,GPR,405,13,2,C + D + T,946.0,1095.6241296924932,-149.62412969249317,149.62412969249317,A01,A01,Q4 - Higher strength,3
+Controlled,GPR,407,4,1,C + D + T,960.0,820.9269728076331,139.0730271923669,139.0730271923669,A01,A01,Q4 - Higher strength,4
+Controlled,GPR,373,152,1,TH + T,906.0,772.3110962296685,133.68890377033154,133.68890377033154,A01,A01,Q4 - Higher strength,5
+Controlled,GPR,423,11,3,C + D + T,1120.0,951.6590091326902,168.34099086730976,168.34099086730976,A02,A02,Q4 - Higher strength,1
+Controlled,GPR,414,11,3,C + D + T,1086.0,921.1013961185237,164.89860388147633,164.89860388147633,A02,A02,Q4 - Higher strength,2
+Controlled,GPR,407,4,1,C + D + T,960.0,814.6948503831022,145.30514961689778,145.30514961689778,A02,A02,Q4 - Higher strength,3
+Controlled,GPR,405,13,2,C + D + T,946.0,1088.5646741238018,-142.56467412380175,142.56467412380175,A02,A02,Q4 - Higher strength,4
+Controlled,GPR,385,139,2,TH + T,700.0,835.118844794996,-135.118844794996,135.118844794996,A02,A02,Q4 - Higher strength,5
+Controlled,GPR,423,11,3,C + D + T,1120.0,952.4888612018053,167.51113879819468,167.51113879819468,A03,A03,Q4 - Higher strength,1
+Controlled,GPR,414,11,3,C + D + T,1086.0,923.5051057921687,162.4948942078313,162.4948942078313,A03,A03,Q4 - Higher strength,2
+Controlled,GPR,405,13,2,C + D + T,946.0,1095.4896797090685,-149.48967970906847,149.48967970906847,A03,A03,Q4 - Higher strength,3
+Controlled,GPR,407,4,1,C + D + T,960.0,820.0471956614263,139.95280433857374,139.95280433857374,A03,A03,Q4 - Higher strength,4
+Controlled,GPR,373,152,1,TH + T,906.0,772.0929384697755,133.9070615302245,133.9070615302245,A03,A03,Q4 - Higher strength,5
+Controlled,GPR,423,11,3,C + D + T,1120.0,953.1134033728367,166.88659662716327,166.88659662716327,A04,A04,Q4 - Higher strength,1
+Controlled,GPR,414,11,3,C + D + T,1086.0,922.7973632445003,163.20263675549973,163.20263675549973,A04,A04,Q4 - Higher strength,2
+Controlled,GPR,407,4,1,C + D + T,960.0,811.1153315820201,148.88466841797992,148.88466841797992,A04,A04,Q4 - Higher strength,3
+Controlled,GPR,405,13,2,C + D + T,946.0,1089.1328765894104,-143.13287658941044,143.13287658941044,A04,A04,Q4 - Higher strength,4
+Controlled,GPR,385,139,2,TH + T,700.0,834.8956073209685,-134.89560732096845,134.89560732096845,A04,A04,Q4 - Higher strength,5
+Controlled,GPR,423,11,3,C + D + T,1120.0,950.2939140228339,169.70608597716614,169.70608597716614,A05,A05,Q4 - Higher strength,1
+Controlled,GPR,414,11,3,C + D + T,1086.0,921.0000145875968,164.99998541240325,164.99998541240325,A05,A05,Q4 - Higher strength,2
+Controlled,GPR,405,13,2,C + D + T,946.0,1095.2159902074181,-149.21599020741814,149.21599020741814,A05,A05,Q4 - Higher strength,3
+Controlled,GPR,407,4,1,C + D + T,960.0,820.8121984929062,139.1878015070938,139.1878015070938,A05,A05,Q4 - Higher strength,4
+Controlled,GPR,373,152,1,TH + T,906.0,772.4161568259249,133.58384317407513,133.58384317407513,A05,A05,Q4 - Higher strength,5
+Controlled,GPR,423,11,3,C + D + T,1120.0,950.8523919875659,169.14760801243415,169.14760801243415,A06,A06,Q4 - Higher strength,1
+Controlled,GPR,414,11,3,C + D + T,1086.0,923.0127006365965,162.9872993634035,162.9872993634035,A06,A06,Q4 - Higher strength,2
+Controlled,GPR,405,13,2,C + D + T,946.0,1100.0899624767599,-154.08996247675987,154.08996247675987,A06,A06,Q4 - Higher strength,3
+Controlled,GPR,373,152,1,TH + T,906.0,770.2052507603108,135.79474923968917,135.79474923968917,A06,A06,Q4 - Higher strength,4
+Controlled,GPR,407,4,1,C + D + T,960.0,825.0808482816371,134.91915171836285,134.91915171836285,A06,A06,Q4 - Higher strength,5
+Controlled,GPR,423,11,3,C + D + T,1120.0,951.2557263386944,168.74427366130556,168.74427366130556,A07,A07,Q4 - Higher strength,1
+Controlled,GPR,414,11,3,C + D + T,1086.0,922.1490807475125,163.85091925248753,163.85091925248753,A07,A07,Q4 - Higher strength,2
+Controlled,GPR,405,13,2,C + D + T,946.0,1095.4948615072842,-149.4948615072842,149.4948615072842,A07,A07,Q4 - Higher strength,3
+Controlled,GPR,407,4,1,C + D + T,960.0,817.3341938765793,142.66580612342068,142.66580612342068,A07,A07,Q4 - Higher strength,4
+Controlled,GPR,373,152,1,TH + T,906.0,771.5246703154403,134.4753296845597,134.4753296845597,A07,A07,Q4 - Higher strength,5
+Controlled,GPR,423,11,3,C + D + T,1120.0,952.2355899059257,167.76441009407426,167.76441009407426,A08,A08,Q4 - Higher strength,1
+Controlled,GPR,414,11,3,C + D + T,1086.0,922.6793074984994,163.32069250150062,163.32069250150062,A08,A08,Q4 - Higher strength,2
+Controlled,GPR,405,13,2,C + D + T,946.0,1094.9735645096848,-148.97356450968482,148.97356450968482,A08,A08,Q4 - Higher strength,3
+Controlled,GPR,407,4,1,C + D + T,960.0,819.9667234302663,140.03327656973374,140.03327656973374,A08,A08,Q4 - Higher strength,4
+Controlled,GPR,373,152,1,TH + T,906.0,772.2060689454407,133.79393105455927,133.79393105455927,A08,A08,Q4 - Higher strength,5
+Controlled,GPR,423,11,3,C + D + T,1120.0,952.8010586561778,167.19894134382218,167.19894134382218,A09,A09,Q4 - Higher strength,1
+Controlled,GPR,414,11,3,C + D + T,1086.0,921.8840946898474,164.11590531015258,164.11590531015258,A09,A09,Q4 - Higher strength,2
+Controlled,GPR,407,4,1,C + D + T,960.0,810.9430250422627,149.05697495773734,149.05697495773734,A09,A09,Q4 - Higher strength,3
+Controlled,GPR,405,13,2,C + D + T,946.0,1088.1394639870678,-142.13946398706776,142.13946398706776,A09,A09,Q4 - Higher strength,4
+Controlled,GPR,385,139,2,TH + T,700.0,835.2249917133491,-135.22499171334914,135.22499171334914,A09,A09,Q4 - Higher strength,5
+Controlled,GPR,423,11,3,C + D + T,1120.0,953.0510323476161,166.94896765238389,166.94896765238389,A10,A10,Q4 - Higher strength,1
+Controlled,GPR,414,11,3,C + D + T,1086.0,923.6910771405976,162.3089228594024,162.3089228594024,A10,A10,Q4 - Higher strength,2
+Controlled,GPR,405,13,2,C + D + T,946.0,1095.5282074198726,-149.52820741987261,149.52820741987261,A10,A10,Q4 - Higher strength,3
+Controlled,GPR,407,4,1,C + D + T,960.0,816.596385252757,143.40361474724295,143.40361474724295,A10,A10,Q4 - Higher strength,4
+Controlled,GPR,373,152,1,TH + T,906.0,771.2851459736883,134.71485402631174,134.71485402631174,A10,A10,Q4 - Higher strength,5
+Controlled,GPR,423,11,3,C + D + T,1120.0,950.637325859105,169.36267414089502,169.36267414089502,A11,A11,Q4 - Higher strength,1
+Controlled,GPR,414,11,3,C + D + T,1086.0,922.2633709537972,163.73662904620278,163.73662904620278,A11,A11,Q4 - Higher strength,2
+Controlled,GPR,405,13,2,C + D + T,946.0,1099.6741301763182,-153.67413017631816,153.67413017631816,A11,A11,Q4 - Higher strength,3
+Controlled,GPR,373,152,1,TH + T,906.0,770.3389413826087,135.6610586173913,135.6610586173913,A11,A11,Q4 - Higher strength,4
+Controlled,GPR,407,4,1,C + D + T,960.0,824.9302260923168,135.06977390768316,135.06977390768316,A11,A11,Q4 - Higher strength,5
+Controlled,GPR,423,11,3,C + D + T,1120.0,951.0625930501905,168.93740694980954,168.93740694980954,A12,A12,Q4 - Higher strength,1
+Controlled,GPR,414,11,3,C + D + T,1086.0,921.399478999985,164.60052100001496,164.60052100001496,A12,A12,Q4 - Higher strength,2
+Controlled,GPR,405,13,2,C + D + T,946.0,1094.906957041689,-148.9069570416891,148.9069570416891,A12,A12,Q4 - Higher strength,3
+Controlled,GPR,407,4,1,C + D + T,960.0,817.1602014653483,142.83979853465166,142.83979853465166,A12,A12,Q4 - Higher strength,4
+Controlled,GPR,373,152,1,TH + T,906.0,771.5668330825587,134.43316691744133,134.43316691744133,A12,A12,Q4 - Higher strength,5
+Controlled,GPR,423,11,3,C + D + T,1120.0,951.2572393142611,168.74276068573886,168.74276068573886,A13,A13,Q4 - Higher strength,1
+Controlled,GPR,414,11,3,C + D + T,1086.0,923.0379485247602,162.96205147523983,162.96205147523983,A13,A13,Q4 - Higher strength,2
+Controlled,GPR,405,13,2,C + D + T,946.0,1100.257733331577,-154.2577333315769,154.2577333315769,A13,A13,Q4 - Higher strength,3
+Controlled,GPR,407,4,1,C + D + T,960.0,821.6695909264513,138.3304090735487,138.3304090735487,A13,A13,Q4 - Higher strength,4
+Controlled,GPR,373,152,1,TH + T,906.0,769.2238654109406,136.77613458905944,136.77613458905944,A13,A13,Q4 - Higher strength,5
+Controlled,GPR,423,11,3,C + D + T,1120.0,952.8528229808533,167.14717701914674,167.14717701914674,A14,A14,Q4 - Higher strength,1
+Controlled,GPR,414,11,3,C + D + T,1086.0,922.9272114027534,163.07278859724659,163.07278859724659,A14,A14,Q4 - Higher strength,2
+Controlled,GPR,405,13,2,C + D + T,946.0,1094.8473081704606,-148.84730817046056,148.84730817046056,A14,A14,Q4 - Higher strength,3
+Controlled,GPR,407,4,1,C + D + T,960.0,816.4559754815596,143.54402451844044,143.54402451844044,A14,A14,Q4 - Higher strength,4
+Controlled,GPR,373,152,1,TH + T,906.0,771.3393840200094,134.66061597999055,134.66061597999055,A14,A14,Q4 - Higher strength,5
+Controlled,GPR,423,11,3,C + D + T,1120.0,951.0951134909067,168.90488650909333,168.90488650909333,A15,A15,Q4 - Higher strength,1
+Controlled,GPR,414,11,3,C + D + T,1086.0,922.3474930644388,163.65250693556118,163.65250693556118,A15,A15,Q4 - Higher strength,2
+Controlled,GPR,405,13,2,C + D + T,946.0,1099.703996976872,-153.70399697687208,153.70399697687208,A15,A15,Q4 - Higher strength,3
+Controlled,GPR,407,4,1,C + D + T,960.0,821.4816299041261,138.51837009587393,138.51837009587393,A15,A15,Q4 - Higher strength,4
+Controlled,GPR,373,152,1,TH + T,906.0,769.3077135420631,136.69228645793692,136.69228645793692,A15,A15,Q4 - Higher strength,5
+Adaptive,Linear Regression,372,149,2,TH + T,698.0,863.6637965006148,-165.6637965006148,165.6637965006148,Fold-adaptive,A02,Q4 - Higher strength,1
+Adaptive,Linear Regression,423,11,3,C + D + T,1120.0,961.463974262,158.53602573800003,158.53602573800003,Fold-adaptive,A03,Q4 - Higher strength,2
+Adaptive,Linear Regression,421,3,3,C + D + T,838.0,987.0708213820196,-149.07082138201963,149.07082138201963,Fold-adaptive,A03,Q4 - Higher strength,3
+Adaptive,Linear Regression,414,11,3,C + D + T,1086.0,949.6537103256387,136.3462896743613,136.3462896743613,Fold-adaptive,A03,Q4 - Higher strength,4
+Adaptive,Linear Regression,396,14,4,C + D + T,1190.0,1056.975817888234,133.0241821117661,133.0241821117661,Fold-adaptive,A02,Q4 - Higher strength,5
+Adaptive,Ridge Regression,372,149,2,TH + T,698.0,864.5834751611746,-166.58347516117465,166.58347516117465,Fold-adaptive,A00,Q4 - Higher strength,1
+Adaptive,Ridge Regression,423,11,3,C + D + T,1120.0,954.7793565430231,165.22064345697686,165.22064345697686,Fold-adaptive,A00,Q4 - Higher strength,2
+Adaptive,Ridge Regression,421,3,3,C + D + T,838.0,979.5620643984851,-141.56206439848506,141.56206439848506,Fold-adaptive,A00,Q4 - Higher strength,3
+Adaptive,Ridge Regression,405,13,2,C + D + T,946.0,1075.6345268011314,-129.63452680113141,129.63452680113141,Fold-adaptive,A00,Q4 - Higher strength,4
+Adaptive,Ridge Regression,396,14,4,C + D + T,1190.0,1061.7452449647196,128.25475503528037,128.25475503528037,Fold-adaptive,A02,Q4 - Higher strength,5
+Adaptive,Random Forest,373,152,1,TH + T,906.0,745.11,160.89,160.89,Fold-adaptive,A07,Q4 - Higher strength,1
+Adaptive,Random Forest,396,14,4,C + D + T,1190.0,1033.8482450396818,156.15175496031816,156.15175496031816,Fold-adaptive,A08,Q4 - Higher strength,2
+Adaptive,Random Forest,405,13,2,C + D + T,946.0,1080.2,-134.20000000000005,134.20000000000005,Fold-adaptive,A10,Q4 - Higher strength,3
+Adaptive,Random Forest,406,2,1,C + D + T,1089.0,956.17,132.83000000000004,132.83000000000004,Fold-adaptive,A07,Q4 - Higher strength,4
+Adaptive,Random Forest,414,11,3,C + D + T,1086.0,953.74,132.26,132.26,Fold-adaptive,A03,Q4 - Higher strength,5
+Adaptive,XGBoost,4,9,1,None of four,225.0,764.021484375,-539.021484375,539.021484375,Fold-adaptive,A15,Q1 - Lower strength,1
+Adaptive,XGBoost,9,10,1,None of four,239.0,757.7655029296875,-518.7655029296875,518.7655029296875,Fold-adaptive,A15,Q1 - Lower strength,2
+Adaptive,XGBoost,378,154,3,TH + T,855.0,620.3118286132812,234.68817138671875,234.68817138671875,Fold-adaptive,A09,Q4 - Higher strength,3
+Adaptive,XGBoost,423,11,3,C + D + T,1120.0,941.0536499023438,178.94635009765625,178.94635009765625,Fold-adaptive,A09,Q4 - Higher strength,4
+Adaptive,XGBoost,414,11,3,C + D + T,1086.0,909.7266235351562,176.27337646484375,176.27337646484375,Fold-adaptive,A09,Q4 - Higher strength,5
+Adaptive,SVR,423,11,3,C + D + T,1120.0,947.8935144771331,172.10648552286693,172.10648552286693,Fold-adaptive,A02,Q4 - Higher strength,1
+Adaptive,SVR,414,11,3,C + D + T,1086.0,923.6607568824033,162.33924311759665,162.33924311759665,Fold-adaptive,A02,Q4 - Higher strength,2
+Adaptive,SVR,405,13,2,C + D + T,946.0,1104.5811789927875,-158.5811789927875,158.5811789927875,Fold-adaptive,A11,Q4 - Higher strength,3
+Adaptive,SVR,373,152,1,TH + T,906.0,751.7465102919572,154.25348970804282,154.25348970804282,Fold-adaptive,A03,Q4 - Higher strength,4
+Adaptive,SVR,396,14,4,C + D + T,1190.0,1036.793442420163,153.20655757983695,153.20655757983695,Fold-adaptive,A11,Q4 - Higher strength,5
+Adaptive,GPR,423,11,3,C + D + T,1120.0,951.6590091326902,168.34099086730976,168.34099086730976,Fold-adaptive,A02,Q4 - Higher strength,1
+Adaptive,GPR,414,11,3,C + D + T,1086.0,921.1013961185237,164.89860388147633,164.89860388147633,Fold-adaptive,A02,Q4 - Higher strength,2
+Adaptive,GPR,405,13,2,C + D + T,946.0,1099.6741301763182,-153.67413017631816,153.67413017631816,Fold-adaptive,A11,Q4 - Higher strength,3
+Adaptive,GPR,373,152,1,TH + T,906.0,770.3389413826087,135.6610586173913,135.6610586173913,Fold-adaptive,A11,Q4 - Higher strength,4
+Adaptive,GPR,407,4,1,C + D + T,960.0,824.9302260923168,135.06977390768316,135.06977390768316,Fold-adaptive,A11,Q4 - Higher strength,5

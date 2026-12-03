@@ -1,0 +1,16 @@
+Fold,Treatment Regime,Validation Observations,Validation Groups,Cross-Group Donors Available,Eligible Observations,Unsupported Observations
+1,C + D + T,8,2,True,8,0
+1,None of four,2,2,True,2,0
+1,TH + T,62,21,True,62,0
+2,C + D + T,8,2,True,8,0
+2,None of four,2,2,True,2,0
+2,TH + T,57,21,True,57,0
+3,C + D + T,8,2,True,8,0
+3,None of four,2,2,True,2,0
+3,TH + T,60,21,True,60,0
+4,C + D + T,8,2,True,8,0
+4,None of four,1,1,False,0,1
+4,TH + T,66,22,True,66,0
+5,C + D + T,4,1,False,0,4
+5,None of four,2,2,True,2,0
+5,TH + T,60,21,True,60,0

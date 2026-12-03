@@ -1,0 +1,13 @@
+File Name,Description,Width (px),Height (px),DPI,File Size (Bytes),SHA256,Status
+final_01_algorithm_comparison.png,Development OOF MAE across all eligible algorithms.,3000,1800,300,158303,00b21cf09bc35589e735d8cf4b4591af6b1294cf6e4fb452c6464128877e5539,PASS
+final_02_feature_complexity.png,Descriptive MAE distributions by feature count.,2700,1800,300,121602,39b1d5e5f76ea67f7bb2a712f1c63842ccddd18fa48ed6d26eb97e4172487090,PASS
+final_03_model_selection.png,Two-stage MAE screening and final reliability ranking.,3600,1650,300,239956,8fc0f5509d1438f1a6043e7fcf04a0d597be83a125032dd82389168c882704a9,PASS
+final_04_svr_hyperparameter_search.png,Performance of all 36 frozen SVR hyperparameter candidates.,3900,1650,300,255327,0009cd513dae694027301b040c10ce8d6d0c43ce6a26c716680b8e78ee993454,PASS
+final_05_evaluation_stage_comparison.png,"Comparison of development, training and final holdout errors.",3000,1800,300,129802,c1ca76ffda92eac1b92b0c62c2dd7fa186afbe7ff877e5f5bb9a12cda87a0575,PASS
+final_06_holdout_parity.png,Parity plots for complete and retained original holdouts.,3600,1800,300,304440,cae9b09e99d85ff75f6c039aec52719732b31d2240609e7bfaf1864f94207711,PASS
+final_07_holdout_residuals.png,Residual scatter and distribution for all 87 holdout rows.,3600,1500,300,222604,efaacd74a95e6ef9dc32ce593dc0769e775a32c6f8872b737d6fda469b8c984e,PASS
+final_08_regime_generalization.png,Development and holdout errors by treatment regime.,3600,1650,300,198694,6dd34c6071b2c28541a86d0645d13f4b49fcd6c6ba2ee8e250c15f019e090484,PASS
+final_09_applicability_domain.png,Holdout coverage and prediction error by domain category.,3600,1650,300,183873,cd85561943bc11dd4fddf6176506bc73fd48c36a8e9731f971c0672f42561ddc,PASS
+final_10_distance_error.png,Relationship between development-domain distance and holdout errors.,2700,1800,300,172886,97b7d3ded575e129dcc9806e5624b193ae9394ccd91fe9155dbaa427c3e94b7b,PASS
+final_11_composition_group_errors.png,Absolute predictive errors across all holdout composition groups.,2700,3000,300,274198,045f81fedd68863cdd3dce6b7f9e1b28ce03cdcdf9592b05df141bb52672e285,PASS
+final_12_bootstrap_uncertainty.png,Conditional composition-group bootstrap uncertainty intervals.,3600,1650,300,154835,468e27fcc84fdd892e7d17301aaee4e3c43a2315fcea991056f491aac6517c32,PASS

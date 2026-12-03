@@ -1,0 +1,193 @@
+Experiment,Model,Subset ID,Unique Row IDs,Composition Groups,Folds,Holdout Row Overlap,Negative Predictions,Status
+Nested,Linear Regression,A00,350,124,5,0,0,PASS
+Nested,Linear Regression,A01,350,124,5,0,0,PASS
+Nested,Linear Regression,A02,350,124,5,0,0,PASS
+Nested,Linear Regression,A03,350,124,5,0,0,PASS
+Nested,Linear Regression,A04,350,124,5,0,0,PASS
+Nested,Linear Regression,A05,350,124,5,0,0,PASS
+Nested,Linear Regression,A06,350,124,5,0,0,PASS
+Nested,Linear Regression,A07,350,124,5,0,0,PASS
+Nested,Linear Regression,A08,350,124,5,0,0,PASS
+Nested,Linear Regression,A09,350,124,5,0,0,PASS
+Nested,Linear Regression,A10,350,124,5,0,0,PASS
+Nested,Linear Regression,A11,350,124,5,0,0,PASS
+Nested,Linear Regression,A12,350,124,5,0,0,PASS
+Nested,Linear Regression,A13,350,124,5,0,0,PASS
+Nested,Linear Regression,A14,350,124,5,0,0,PASS
+Nested,Linear Regression,A15,350,124,5,0,0,PASS
+Nested,Ridge Regression,A00,350,124,5,0,0,PASS
+Nested,Ridge Regression,A01,350,124,5,0,0,PASS
+Nested,Ridge Regression,A02,350,124,5,0,0,PASS
+Nested,Ridge Regression,A03,350,124,5,0,0,PASS
+Nested,Ridge Regression,A04,350,124,5,0,0,PASS
+Nested,Ridge Regression,A05,350,124,5,0,0,PASS
+Nested,Ridge Regression,A06,350,124,5,0,0,PASS
+Nested,Ridge Regression,A07,350,124,5,0,0,PASS
+Nested,Ridge Regression,A08,350,124,5,0,0,PASS
+Nested,Ridge Regression,A09,350,124,5,0,0,PASS
+Nested,Ridge Regression,A10,350,124,5,0,0,PASS
+Nested,Ridge Regression,A11,350,124,5,0,0,PASS
+Nested,Ridge Regression,A12,350,124,5,0,0,PASS
+Nested,Ridge Regression,A13,350,124,5,0,0,PASS
+Nested,Ridge Regression,A14,350,124,5,0,0,PASS
+Nested,Ridge Regression,A15,350,124,5,0,0,PASS
+Nested,Random Forest,A00,350,124,5,0,0,PASS
+Nested,Random Forest,A01,350,124,5,0,0,PASS
+Nested,Random Forest,A02,350,124,5,0,0,PASS
+Nested,Random Forest,A03,350,124,5,0,0,PASS
+Nested,Random Forest,A04,350,124,5,0,0,PASS
+Nested,Random Forest,A05,350,124,5,0,0,PASS
+Nested,Random Forest,A06,350,124,5,0,0,PASS
+Nested,Random Forest,A07,350,124,5,0,0,PASS
+Nested,Random Forest,A08,350,124,5,0,0,PASS
+Nested,Random Forest,A09,350,124,5,0,0,PASS
+Nested,Random Forest,A10,350,124,5,0,0,PASS
+Nested,Random Forest,A11,350,124,5,0,0,PASS
+Nested,Random Forest,A12,350,124,5,0,0,PASS
+Nested,Random Forest,A13,350,124,5,0,0,PASS
+Nested,Random Forest,A14,350,124,5,0,0,PASS
+Nested,Random Forest,A15,350,124,5,0,0,PASS
+Nested,XGBoost,A00,350,124,5,0,0,PASS
+Nested,XGBoost,A01,350,124,5,0,0,PASS
+Nested,XGBoost,A02,350,124,5,0,0,PASS
+Nested,XGBoost,A03,350,124,5,0,0,PASS
+Nested,XGBoost,A04,350,124,5,0,0,PASS
+Nested,XGBoost,A05,350,124,5,0,0,PASS
+Nested,XGBoost,A06,350,124,5,0,0,PASS
+Nested,XGBoost,A07,350,124,5,0,0,PASS
+Nested,XGBoost,A08,350,124,5,0,0,PASS
+Nested,XGBoost,A09,350,124,5,0,0,PASS
+Nested,XGBoost,A10,350,124,5,0,0,PASS
+Nested,XGBoost,A11,350,124,5,0,0,PASS
+Nested,XGBoost,A12,350,124,5,0,0,PASS
+Nested,XGBoost,A13,350,124,5,0,0,PASS
+Nested,XGBoost,A14,350,124,5,0,0,PASS
+Nested,XGBoost,A15,350,124,5,0,0,PASS
+Nested,SVR,A00,350,124,5,0,0,PASS
+Nested,SVR,A01,350,124,5,0,0,PASS
+Nested,SVR,A02,350,124,5,0,0,PASS
+Nested,SVR,A03,350,124,5,0,0,PASS
+Nested,SVR,A04,350,124,5,0,0,PASS
+Nested,SVR,A05,350,124,5,0,0,PASS
+Nested,SVR,A06,350,124,5,0,0,PASS
+Nested,SVR,A07,350,124,5,0,0,PASS
+Nested,SVR,A08,350,124,5,0,0,PASS
+Nested,SVR,A09,350,124,5,0,0,PASS
+Nested,SVR,A10,350,124,5,0,0,PASS
+Nested,SVR,A11,350,124,5,0,0,PASS
+Nested,SVR,A12,350,124,5,0,0,PASS
+Nested,SVR,A13,350,124,5,0,0,PASS
+Nested,SVR,A14,350,124,5,0,0,PASS
+Nested,SVR,A15,350,124,5,0,0,PASS
+Nested,GPR,A00,350,124,5,0,0,PASS
+Nested,GPR,A01,350,124,5,0,0,PASS
+Nested,GPR,A02,350,124,5,0,0,PASS
+Nested,GPR,A03,350,124,5,0,0,PASS
+Nested,GPR,A04,350,124,5,0,0,PASS
+Nested,GPR,A05,350,124,5,0,0,PASS
+Nested,GPR,A06,350,124,5,0,0,PASS
+Nested,GPR,A07,350,124,5,0,0,PASS
+Nested,GPR,A08,350,124,5,0,0,PASS
+Nested,GPR,A09,350,124,5,0,0,PASS
+Nested,GPR,A10,350,124,5,0,0,PASS
+Nested,GPR,A11,350,124,5,0,0,PASS
+Nested,GPR,A12,350,124,5,0,0,PASS
+Nested,GPR,A13,350,124,5,0,0,PASS
+Nested,GPR,A14,350,124,5,0,0,PASS
+Nested,GPR,A15,350,124,5,0,0,PASS
+Controlled,Linear Regression,A00,350,124,5,0,0,PASS
+Controlled,Linear Regression,A01,350,124,5,0,0,PASS
+Controlled,Linear Regression,A02,350,124,5,0,0,PASS
+Controlled,Linear Regression,A03,350,124,5,0,0,PASS
+Controlled,Linear Regression,A04,350,124,5,0,0,PASS
+Controlled,Linear Regression,A05,350,124,5,0,0,PASS
+Controlled,Linear Regression,A06,350,124,5,0,0,PASS
+Controlled,Linear Regression,A07,350,124,5,0,0,PASS
+Controlled,Linear Regression,A08,350,124,5,0,0,PASS
+Controlled,Linear Regression,A09,350,124,5,0,0,PASS
+Controlled,Linear Regression,A10,350,124,5,0,0,PASS
+Controlled,Linear Regression,A11,350,124,5,0,0,PASS
+Controlled,Linear Regression,A12,350,124,5,0,0,PASS
+Controlled,Linear Regression,A13,350,124,5,0,0,PASS
+Controlled,Linear Regression,A14,350,124,5,0,0,PASS
+Controlled,Linear Regression,A15,350,124,5,0,0,PASS
+Controlled,Ridge Regression,A00,350,124,5,0,0,PASS
+Controlled,Ridge Regression,A01,350,124,5,0,0,PASS
+Controlled,Ridge Regression,A02,350,124,5,0,0,PASS
+Controlled,Ridge Regression,A03,350,124,5,0,0,PASS
+Controlled,Ridge Regression,A04,350,124,5,0,0,PASS
+Controlled,Ridge Regression,A05,350,124,5,0,0,PASS
+Controlled,Ridge Regression,A06,350,124,5,0,0,PASS
+Controlled,Ridge Regression,A07,350,124,5,0,0,PASS
+Controlled,Ridge Regression,A08,350,124,5,0,0,PASS
+Controlled,Ridge Regression,A09,350,124,5,0,0,PASS
+Controlled,Ridge Regression,A10,350,124,5,0,0,PASS
+Controlled,Ridge Regression,A11,350,124,5,0,0,PASS
+Controlled,Ridge Regression,A12,350,124,5,0,0,PASS
+Controlled,Ridge Regression,A13,350,124,5,0,0,PASS
+Controlled,Ridge Regression,A14,350,124,5,0,0,PASS
+Controlled,Ridge Regression,A15,350,124,5,0,0,PASS
+Controlled,Random Forest,A00,350,124,5,0,0,PASS
+Controlled,Random Forest,A01,350,124,5,0,0,PASS
+Controlled,Random Forest,A02,350,124,5,0,0,PASS
+Controlled,Random Forest,A03,350,124,5,0,0,PASS
+Controlled,Random Forest,A04,350,124,5,0,0,PASS
+Controlled,Random Forest,A05,350,124,5,0,0,PASS
+Controlled,Random Forest,A06,350,124,5,0,0,PASS
+Controlled,Random Forest,A07,350,124,5,0,0,PASS
+Controlled,Random Forest,A08,350,124,5,0,0,PASS
+Controlled,Random Forest,A09,350,124,5,0,0,PASS
+Controlled,Random Forest,A10,350,124,5,0,0,PASS
+Controlled,Random Forest,A11,350,124,5,0,0,PASS
+Controlled,Random Forest,A12,350,124,5,0,0,PASS
+Controlled,Random Forest,A13,350,124,5,0,0,PASS
+Controlled,Random Forest,A14,350,124,5,0,0,PASS
+Controlled,Random Forest,A15,350,124,5,0,0,PASS
+Controlled,XGBoost,A00,350,124,5,0,0,PASS
+Controlled,XGBoost,A01,350,124,5,0,0,PASS
+Controlled,XGBoost,A02,350,124,5,0,0,PASS
+Controlled,XGBoost,A03,350,124,5,0,0,PASS
+Controlled,XGBoost,A04,350,124,5,0,0,PASS
+Controlled,XGBoost,A05,350,124,5,0,0,PASS
+Controlled,XGBoost,A06,350,124,5,0,0,PASS
+Controlled,XGBoost,A07,350,124,5,0,0,PASS
+Controlled,XGBoost,A08,350,124,5,0,0,PASS
+Controlled,XGBoost,A09,350,124,5,0,0,PASS
+Controlled,XGBoost,A10,350,124,5,0,0,PASS
+Controlled,XGBoost,A11,350,124,5,0,0,PASS
+Controlled,XGBoost,A12,350,124,5,0,0,PASS
+Controlled,XGBoost,A13,350,124,5,0,0,PASS
+Controlled,XGBoost,A14,350,124,5,0,0,PASS
+Controlled,XGBoost,A15,350,124,5,0,0,PASS
+Controlled,SVR,A00,350,124,5,0,0,PASS
+Controlled,SVR,A01,350,124,5,0,0,PASS
+Controlled,SVR,A02,350,124,5,0,0,PASS
+Controlled,SVR,A03,350,124,5,0,0,PASS
+Controlled,SVR,A04,350,124,5,0,0,PASS
+Controlled,SVR,A05,350,124,5,0,0,PASS
+Controlled,SVR,A06,350,124,5,0,0,PASS
+Controlled,SVR,A07,350,124,5,0,0,PASS
+Controlled,SVR,A08,350,124,5,0,0,PASS
+Controlled,SVR,A09,350,124,5,0,0,PASS
+Controlled,SVR,A10,350,124,5,0,0,PASS
+Controlled,SVR,A11,350,124,5,0,0,PASS
+Controlled,SVR,A12,350,124,5,0,0,PASS
+Controlled,SVR,A13,350,124,5,0,0,PASS
+Controlled,SVR,A14,350,124,5,0,0,PASS
+Controlled,SVR,A15,350,124,5,0,0,PASS
+Controlled,GPR,A00,350,124,5,0,0,PASS
+Controlled,GPR,A01,350,124,5,0,0,PASS
+Controlled,GPR,A02,350,124,5,0,0,PASS
+Controlled,GPR,A03,350,124,5,0,0,PASS
+Controlled,GPR,A04,350,124,5,0,0,PASS
+Controlled,GPR,A05,350,124,5,0,0,PASS
+Controlled,GPR,A06,350,124,5,0,0,PASS
+Controlled,GPR,A07,350,124,5,0,0,PASS
+Controlled,GPR,A08,350,124,5,0,0,PASS
+Controlled,GPR,A09,350,124,5,0,0,PASS
+Controlled,GPR,A10,350,124,5,0,0,PASS
+Controlled,GPR,A11,350,124,5,0,0,PASS
+Controlled,GPR,A12,350,124,5,0,0,PASS
+Controlled,GPR,A13,350,124,5,0,0,PASS
+Controlled,GPR,A14,350,124,5,0,0,PASS
+Controlled,GPR,A15,350,124,5,0,0,PASS

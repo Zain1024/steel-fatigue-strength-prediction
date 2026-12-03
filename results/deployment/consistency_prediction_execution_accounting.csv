@@ -1,0 +1,5 @@
+Verification Method,Actual Model Calls,Actual Evaluation Rows,Independent Reconstruction Rows
+Individual deployment inference,350,350,0
+Fresh pipeline batch,1,350,0
+Shuffled pipeline batch,1,350,0
+Independent RBF reconstruction,0,0,350

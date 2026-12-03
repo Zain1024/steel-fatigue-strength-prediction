@@ -1,0 +1,25 @@
+Source,Model,Configuration,Observations,Unique_Observations,Validation_Folds
+Adaptive,GPR,Fold-adaptive,350,350,5
+Adaptive,Linear Regression,Fold-adaptive,350,350,5
+Adaptive,Random Forest,Fold-adaptive,350,350,5
+Adaptive,Ridge Regression,Fold-adaptive,350,350,5
+Adaptive,SVR,Fold-adaptive,350,350,5
+Adaptive,XGBoost,Fold-adaptive,350,350,5
+Optimized,GPR,Composition Only,350,350,5
+Optimized,GPR,Composition and Heat Treatment,350,350,5
+Optimized,GPR,Physics-Guided Augmented,350,350,5
+Optimized,Linear Regression,Composition Only,350,350,5
+Optimized,Linear Regression,Composition and Heat Treatment,350,350,5
+Optimized,Linear Regression,Physics-Guided Augmented,350,350,5
+Optimized,Random Forest,Composition Only,350,350,5
+Optimized,Random Forest,Composition and Heat Treatment,350,350,5
+Optimized,Random Forest,Physics-Guided Augmented,350,350,5
+Optimized,Ridge Regression,Composition Only,350,350,5
+Optimized,Ridge Regression,Composition and Heat Treatment,350,350,5
+Optimized,Ridge Regression,Physics-Guided Augmented,350,350,5
+Optimized,SVR,Composition Only,350,350,5
+Optimized,SVR,Composition and Heat Treatment,350,350,5
+Optimized,SVR,Physics-Guided Augmented,350,350,5
+Optimized,XGBoost,Composition Only,350,350,5
+Optimized,XGBoost,Composition and Heat Treatment,350,350,5
+Optimized,XGBoost,Physics-Guided Augmented,350,350,5

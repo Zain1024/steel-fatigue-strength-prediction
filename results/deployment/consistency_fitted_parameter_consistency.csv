@@ -1,0 +1,9 @@
+Parameter,Original Shape,Reloaded Shape,Numerical Values Identical,Verification
+Input scaler mean,"(21,)","(21,)",True,PASS
+Input scaler scale,"(21,)","(21,)",True,PASS
+Target scaler mean,"(1,)","(1,)",True,PASS
+Target scaler scale,"(1,)","(1,)",True,PASS
+Support-vector indices,"(278,)","(278,)",True,PASS
+Support vectors,"(278, 21)","(278, 21)",True,PASS
+Dual coefficients,"(1, 278)","(1, 278)",True,PASS
+Intercept,"(1,)","(1,)",True,PASS

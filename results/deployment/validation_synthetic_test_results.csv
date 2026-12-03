@@ -1,0 +1,27 @@
+Test ID,Test Case,Expected Valid,Observed Valid,Expected Issue Codes,Observed Issue Codes,Error Count,Warning Count,Verification
+1,Valid dominant-regime example,True,True,,,0,0,PASS
+2,Valid carburizing-regime example,True,True,LIMITED_REGIME_SUPPORT,LIMITED_REGIME_SUPPORT,0,1,PASS
+3,Valid inactive-duration-regime example,True,True,LIMITED_REGIME_SUPPORT,LIMITED_REGIME_SUPPORT,0,1,PASS
+4,Reversed feature order,True,True,,,0,0,PASS
+5,Invalid input container,False,False,INVALID_INPUT_CONTAINER,INVALID_INPUT_CONTAINER,1,0,PASS
+6,Missing required composition feature,False,False,MISSING_FEATURE,MISSING_FEATURE,1,0,PASS
+7,Unexpected input feature,False,False,UNKNOWN_FEATURE,UNKNOWN_FEATURE,1,0,PASS
+8,Numeric string,False,False,INVALID_NUMERIC_TYPE,INVALID_NUMERIC_TYPE,1,0,PASS
+9,Boolean input,False,False,INVALID_NUMERIC_TYPE,INVALID_NUMERIC_TYPE,1,0,PASS
+10,NumPy boolean input,False,False,INVALID_NUMERIC_TYPE,INVALID_NUMERIC_TYPE,1,0,PASS
+11,Null input,False,False,INVALID_NUMERIC_TYPE,INVALID_NUMERIC_TYPE,1,0,PASS
+12,NaN input,False,False,NONFINITE_VALUE,NONFINITE_VALUE,1,0,PASS
+13,Positive infinity,False,False,NONFINITE_VALUE,NONFINITE_VALUE,1,0,PASS
+14,Negative infinity,False,False,NONFINITE_VALUE,NONFINITE_VALUE,1,0,PASS
+15,Excessive numeric magnitude,False,False,NUMERIC_MAGNITUDE_EXCEEDED,NUMERIC_MAGNITUDE_EXCEEDED,1,0,PASS
+16,Negative recorded composition,False,False,NEGATIVE_COMPOSITION,NEGATIVE_COMPOSITION,1,0,PASS
+17,Individual composition greater than 100,False,False,COMPOSITION_ABOVE_100,COMPOSITION_ABOVE_100,1,0,PASS
+18,Recorded total composition greater than 100,False,False,COMPOSITION_TOTAL_ABOVE_100,COMPOSITION_TOTAL_ABOVE_100,1,0,PASS
+19,Negative treatment duration,False,False,NEGATIVE_DURATION,NEGATIVE_DURATION,1,0,PASS
+20,Negative cooling-rate magnitude,False,False,NEGATIVE_COOLING_RATE,NEGATIVE_COOLING_RATE,1,0,PASS
+21,Temperature below absolute zero,False,False,TEMPERATURE_BELOW_ABSOLUTE_ZERO,TEMPERATURE_BELOW_ABSOLUTE_ZERO,1,0,PASS
+22,Valid zero composition,True,True,,,0,0,PASS
+23,Inactive treatment recording mismatch,True,True,INACTIVE_RECORDING_MISMATCH|LIMITED_REGIME_SUPPORT,INACTIVE_RECORDING_MISMATCH|LIMITED_REGIME_SUPPORT,0,2,PASS
+24,Active treatment recording mismatch,True,True,ACTIVE_RECORDING_MISMATCH,ACTIVE_RECORDING_MISMATCH,0,1,PASS
+25,Unrepresented treatment combination,True,True,INACTIVE_RECORDING_MISMATCH|UNREPRESENTED_REGIME,INACTIVE_RECORDING_MISMATCH|UNREPRESENTED_REGIME,0,2,PASS
+26,Outside observed normalizing range,True,True,,,0,0,PASS

@@ -1,0 +1,4 @@
+Feature Configuration,Features,Unique Pairs,Strong Pairs,VIF Below 5,VIF 5 to Below 10,Finite VIF At Least 10,Infinite VIF
+Composition Only,9,36,0,9,0,0,0
+Composition and Heat Treatment,21,210,21,6,2,9,4
+Physics-Guided Augmented,25,300,28,1,1,7,16

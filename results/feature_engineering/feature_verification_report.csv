@@ -1,0 +1,27 @@
+Check,Status,Details
+Independent equation: Carbon_Equivalent_CET,PASS,350/350 values matched
+Independent equation: Hollomon_Jaffe_Parameter,PASS,350/350 values matched
+Independent equation: Martensite_Start_Temperature,PASS,350/350 values matched
+Independent equation: Total_Recorded_Alloying_Content,PASS,350/350 values matched
+Finite derived values,PASS,All 1400 values are finite
+Nonnegative composition and duration,PASS,All training rows
+CET consistency,PASS,CET >= recorded carbon content
+Recorded composition sum,PASS,0 <= TRAC <= 100 and TRAC >= CET
+Andrews equation upper bound,PASS,Nonnegative inputs imply Ms <= 539 degC
+Inactive tempering encoding,PASS,9 rows encoded as zero
+Active tempering HJP,PASS,341 rows have positive HJP
+Deterministic calculation,PASS,Repeated calculation matches exactly
+Required inputs only,PASS,No fatigue target or metadata needed
+Row independence and ordering,PASS,Subset in reverse order matches full calculation
+Known-answer example,PASS,All four hand-calculated values matched
+Known inactive example,PASS,Zero duration gives zero encoding
+Function input preservation,PASS,Example unchanged
+Missing input rejection,PASS,ValueError raised as expected
+Duplicate column rejection,PASS,ValueError raised as expected
+Nonfinite input rejection,PASS,ValueError raised as expected
+Negative composition rejection,PASS,ValueError raised as expected
+Negative duration rejection,PASS,ValueError raised as expected
+Invalid absolute temperature rejection,PASS,ValueError raised as expected
+Original and augmented training integrity,PASS,"Original inputs, target, groups, folds and derived values preserved"
+Holdout separation,PASS,87 holdout observations excluded
+Upstream integrity,PASS,45 fingerprints verified

@@ -1,0 +1,181 @@
+Model,Feature Configuration,Target Fraction (%),Repetition,OOF Predictions,Composition Groups,Outer Folds,Status
+Linear Regression,Composition Only,25,1,350,124,5,PASS
+Linear Regression,Composition and Heat Treatment,25,1,350,124,5,PASS
+Linear Regression,Physics-Guided Augmented,25,1,350,124,5,PASS
+Ridge Regression,Composition Only,25,1,350,124,5,PASS
+Ridge Regression,Composition and Heat Treatment,25,1,350,124,5,PASS
+Ridge Regression,Physics-Guided Augmented,25,1,350,124,5,PASS
+Random Forest,Composition Only,25,1,350,124,5,PASS
+Random Forest,Composition and Heat Treatment,25,1,350,124,5,PASS
+Random Forest,Physics-Guided Augmented,25,1,350,124,5,PASS
+XGBoost,Composition Only,25,1,350,124,5,PASS
+XGBoost,Composition and Heat Treatment,25,1,350,124,5,PASS
+XGBoost,Physics-Guided Augmented,25,1,350,124,5,PASS
+SVR,Composition Only,25,1,350,124,5,PASS
+SVR,Composition and Heat Treatment,25,1,350,124,5,PASS
+SVR,Physics-Guided Augmented,25,1,350,124,5,PASS
+GPR,Composition Only,25,1,350,124,5,PASS
+GPR,Composition and Heat Treatment,25,1,350,124,5,PASS
+GPR,Physics-Guided Augmented,25,1,350,124,5,PASS
+Linear Regression,Composition Only,50,1,350,124,5,PASS
+Linear Regression,Composition and Heat Treatment,50,1,350,124,5,PASS
+Linear Regression,Physics-Guided Augmented,50,1,350,124,5,PASS
+Ridge Regression,Composition Only,50,1,350,124,5,PASS
+Ridge Regression,Composition and Heat Treatment,50,1,350,124,5,PASS
+Ridge Regression,Physics-Guided Augmented,50,1,350,124,5,PASS
+Random Forest,Composition Only,50,1,350,124,5,PASS
+Random Forest,Composition and Heat Treatment,50,1,350,124,5,PASS
+Random Forest,Physics-Guided Augmented,50,1,350,124,5,PASS
+XGBoost,Composition Only,50,1,350,124,5,PASS
+XGBoost,Composition and Heat Treatment,50,1,350,124,5,PASS
+XGBoost,Physics-Guided Augmented,50,1,350,124,5,PASS
+SVR,Composition Only,50,1,350,124,5,PASS
+SVR,Composition and Heat Treatment,50,1,350,124,5,PASS
+SVR,Physics-Guided Augmented,50,1,350,124,5,PASS
+GPR,Composition Only,50,1,350,124,5,PASS
+GPR,Composition and Heat Treatment,50,1,350,124,5,PASS
+GPR,Physics-Guided Augmented,50,1,350,124,5,PASS
+Linear Regression,Composition Only,75,1,350,124,5,PASS
+Linear Regression,Composition and Heat Treatment,75,1,350,124,5,PASS
+Linear Regression,Physics-Guided Augmented,75,1,350,124,5,PASS
+Ridge Regression,Composition Only,75,1,350,124,5,PASS
+Ridge Regression,Composition and Heat Treatment,75,1,350,124,5,PASS
+Ridge Regression,Physics-Guided Augmented,75,1,350,124,5,PASS
+Random Forest,Composition Only,75,1,350,124,5,PASS
+Random Forest,Composition and Heat Treatment,75,1,350,124,5,PASS
+Random Forest,Physics-Guided Augmented,75,1,350,124,5,PASS
+XGBoost,Composition Only,75,1,350,124,5,PASS
+XGBoost,Composition and Heat Treatment,75,1,350,124,5,PASS
+XGBoost,Physics-Guided Augmented,75,1,350,124,5,PASS
+SVR,Composition Only,75,1,350,124,5,PASS
+SVR,Composition and Heat Treatment,75,1,350,124,5,PASS
+SVR,Physics-Guided Augmented,75,1,350,124,5,PASS
+GPR,Composition Only,75,1,350,124,5,PASS
+GPR,Composition and Heat Treatment,75,1,350,124,5,PASS
+GPR,Physics-Guided Augmented,75,1,350,124,5,PASS
+Linear Regression,Composition Only,25,2,350,124,5,PASS
+Linear Regression,Composition and Heat Treatment,25,2,350,124,5,PASS
+Linear Regression,Physics-Guided Augmented,25,2,350,124,5,PASS
+Ridge Regression,Composition Only,25,2,350,124,5,PASS
+Ridge Regression,Composition and Heat Treatment,25,2,350,124,5,PASS
+Ridge Regression,Physics-Guided Augmented,25,2,350,124,5,PASS
+Random Forest,Composition Only,25,2,350,124,5,PASS
+Random Forest,Composition and Heat Treatment,25,2,350,124,5,PASS
+Random Forest,Physics-Guided Augmented,25,2,350,124,5,PASS
+XGBoost,Composition Only,25,2,350,124,5,PASS
+XGBoost,Composition and Heat Treatment,25,2,350,124,5,PASS
+XGBoost,Physics-Guided Augmented,25,2,350,124,5,PASS
+SVR,Composition Only,25,2,350,124,5,PASS
+SVR,Composition and Heat Treatment,25,2,350,124,5,PASS
+SVR,Physics-Guided Augmented,25,2,350,124,5,PASS
+GPR,Composition Only,25,2,350,124,5,PASS
+GPR,Composition and Heat Treatment,25,2,350,124,5,PASS
+GPR,Physics-Guided Augmented,25,2,350,124,5,PASS
+Linear Regression,Composition Only,50,2,350,124,5,PASS
+Linear Regression,Composition and Heat Treatment,50,2,350,124,5,PASS
+Linear Regression,Physics-Guided Augmented,50,2,350,124,5,PASS
+Ridge Regression,Composition Only,50,2,350,124,5,PASS
+Ridge Regression,Composition and Heat Treatment,50,2,350,124,5,PASS
+Ridge Regression,Physics-Guided Augmented,50,2,350,124,5,PASS
+Random Forest,Composition Only,50,2,350,124,5,PASS
+Random Forest,Composition and Heat Treatment,50,2,350,124,5,PASS
+Random Forest,Physics-Guided Augmented,50,2,350,124,5,PASS
+XGBoost,Composition Only,50,2,350,124,5,PASS
+XGBoost,Composition and Heat Treatment,50,2,350,124,5,PASS
+XGBoost,Physics-Guided Augmented,50,2,350,124,5,PASS
+SVR,Composition Only,50,2,350,124,5,PASS
+SVR,Composition and Heat Treatment,50,2,350,124,5,PASS
+SVR,Physics-Guided Augmented,50,2,350,124,5,PASS
+GPR,Composition Only,50,2,350,124,5,PASS
+GPR,Composition and Heat Treatment,50,2,350,124,5,PASS
+GPR,Physics-Guided Augmented,50,2,350,124,5,PASS
+Linear Regression,Composition Only,75,2,350,124,5,PASS
+Linear Regression,Composition and Heat Treatment,75,2,350,124,5,PASS
+Linear Regression,Physics-Guided Augmented,75,2,350,124,5,PASS
+Ridge Regression,Composition Only,75,2,350,124,5,PASS
+Ridge Regression,Composition and Heat Treatment,75,2,350,124,5,PASS
+Ridge Regression,Physics-Guided Augmented,75,2,350,124,5,PASS
+Random Forest,Composition Only,75,2,350,124,5,PASS
+Random Forest,Composition and Heat Treatment,75,2,350,124,5,PASS
+Random Forest,Physics-Guided Augmented,75,2,350,124,5,PASS
+XGBoost,Composition Only,75,2,350,124,5,PASS
+XGBoost,Composition and Heat Treatment,75,2,350,124,5,PASS
+XGBoost,Physics-Guided Augmented,75,2,350,124,5,PASS
+SVR,Composition Only,75,2,350,124,5,PASS
+SVR,Composition and Heat Treatment,75,2,350,124,5,PASS
+SVR,Physics-Guided Augmented,75,2,350,124,5,PASS
+GPR,Composition Only,75,2,350,124,5,PASS
+GPR,Composition and Heat Treatment,75,2,350,124,5,PASS
+GPR,Physics-Guided Augmented,75,2,350,124,5,PASS
+Linear Regression,Composition Only,25,3,350,124,5,PASS
+Linear Regression,Composition and Heat Treatment,25,3,350,124,5,PASS
+Linear Regression,Physics-Guided Augmented,25,3,350,124,5,PASS
+Ridge Regression,Composition Only,25,3,350,124,5,PASS
+Ridge Regression,Composition and Heat Treatment,25,3,350,124,5,PASS
+Ridge Regression,Physics-Guided Augmented,25,3,350,124,5,PASS
+Random Forest,Composition Only,25,3,350,124,5,PASS
+Random Forest,Composition and Heat Treatment,25,3,350,124,5,PASS
+Random Forest,Physics-Guided Augmented,25,3,350,124,5,PASS
+XGBoost,Composition Only,25,3,350,124,5,PASS
+XGBoost,Composition and Heat Treatment,25,3,350,124,5,PASS
+XGBoost,Physics-Guided Augmented,25,3,350,124,5,PASS
+SVR,Composition Only,25,3,350,124,5,PASS
+SVR,Composition and Heat Treatment,25,3,350,124,5,PASS
+SVR,Physics-Guided Augmented,25,3,350,124,5,PASS
+GPR,Composition Only,25,3,350,124,5,PASS
+GPR,Composition and Heat Treatment,25,3,350,124,5,PASS
+GPR,Physics-Guided Augmented,25,3,350,124,5,PASS
+Linear Regression,Composition Only,50,3,350,124,5,PASS
+Linear Regression,Composition and Heat Treatment,50,3,350,124,5,PASS
+Linear Regression,Physics-Guided Augmented,50,3,350,124,5,PASS
+Ridge Regression,Composition Only,50,3,350,124,5,PASS
+Ridge Regression,Composition and Heat Treatment,50,3,350,124,5,PASS
+Ridge Regression,Physics-Guided Augmented,50,3,350,124,5,PASS
+Random Forest,Composition Only,50,3,350,124,5,PASS
+Random Forest,Composition and Heat Treatment,50,3,350,124,5,PASS
+Random Forest,Physics-Guided Augmented,50,3,350,124,5,PASS
+XGBoost,Composition Only,50,3,350,124,5,PASS
+XGBoost,Composition and Heat Treatment,50,3,350,124,5,PASS
+XGBoost,Physics-Guided Augmented,50,3,350,124,5,PASS
+SVR,Composition Only,50,3,350,124,5,PASS
+SVR,Composition and Heat Treatment,50,3,350,124,5,PASS
+SVR,Physics-Guided Augmented,50,3,350,124,5,PASS
+GPR,Composition Only,50,3,350,124,5,PASS
+GPR,Composition and Heat Treatment,50,3,350,124,5,PASS
+GPR,Physics-Guided Augmented,50,3,350,124,5,PASS
+Linear Regression,Composition Only,75,3,350,124,5,PASS
+Linear Regression,Composition and Heat Treatment,75,3,350,124,5,PASS
+Linear Regression,Physics-Guided Augmented,75,3,350,124,5,PASS
+Ridge Regression,Composition Only,75,3,350,124,5,PASS
+Ridge Regression,Composition and Heat Treatment,75,3,350,124,5,PASS
+Ridge Regression,Physics-Guided Augmented,75,3,350,124,5,PASS
+Random Forest,Composition Only,75,3,350,124,5,PASS
+Random Forest,Composition and Heat Treatment,75,3,350,124,5,PASS
+Random Forest,Physics-Guided Augmented,75,3,350,124,5,PASS
+XGBoost,Composition Only,75,3,350,124,5,PASS
+XGBoost,Composition and Heat Treatment,75,3,350,124,5,PASS
+XGBoost,Physics-Guided Augmented,75,3,350,124,5,PASS
+SVR,Composition Only,75,3,350,124,5,PASS
+SVR,Composition and Heat Treatment,75,3,350,124,5,PASS
+SVR,Physics-Guided Augmented,75,3,350,124,5,PASS
+GPR,Composition Only,75,3,350,124,5,PASS
+GPR,Composition and Heat Treatment,75,3,350,124,5,PASS
+GPR,Physics-Guided Augmented,75,3,350,124,5,PASS
+Linear Regression,Composition Only,100,0,350,124,5,PASS
+Linear Regression,Composition and Heat Treatment,100,0,350,124,5,PASS
+Linear Regression,Physics-Guided Augmented,100,0,350,124,5,PASS
+Ridge Regression,Composition Only,100,0,350,124,5,PASS
+Ridge Regression,Composition and Heat Treatment,100,0,350,124,5,PASS
+Ridge Regression,Physics-Guided Augmented,100,0,350,124,5,PASS
+Random Forest,Composition Only,100,0,350,124,5,PASS
+Random Forest,Composition and Heat Treatment,100,0,350,124,5,PASS
+Random Forest,Physics-Guided Augmented,100,0,350,124,5,PASS
+XGBoost,Composition Only,100,0,350,124,5,PASS
+XGBoost,Composition and Heat Treatment,100,0,350,124,5,PASS
+XGBoost,Physics-Guided Augmented,100,0,350,124,5,PASS
+SVR,Composition Only,100,0,350,124,5,PASS
+SVR,Composition and Heat Treatment,100,0,350,124,5,PASS
+SVR,Physics-Guided Augmented,100,0,350,124,5,PASS
+GPR,Composition Only,100,0,350,124,5,PASS
+GPR,Composition and Heat Treatment,100,0,350,124,5,PASS
+GPR,Physics-Guided Augmented,100,0,350,124,5,PASS

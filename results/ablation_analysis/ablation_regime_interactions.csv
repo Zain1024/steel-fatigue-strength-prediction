@@ -1,0 +1,865 @@
+Experiment,Model,Treatment Regime,Descriptor A,Descriptor B,Context Subset ID,Interaction MAE Improvement
+Nested,Linear Regression,TH + T,CET,HJP,A00,-3.410605131648481e-13
+Nested,Linear Regression,C + D + T,CET,HJP,A00,2.5153212845907547e-12
+Nested,Linear Regression,None of four,CET,HJP,A00,-6.316724920907291e-12
+Nested,Linear Regression,TH + T,CET,HJP,A03,-4.973799150320701e-14
+Nested,Linear Regression,C + D + T,CET,HJP,A03,1.4210854715202004e-12
+Nested,Linear Regression,None of four,CET,HJP,A03,2.9274360713316128e-12
+Nested,Linear Regression,TH + T,CET,HJP,A04,1.0764722446765518e-12
+Nested,Linear Regression,C + D + T,CET,HJP,A04,7.531752999057062e-13
+Nested,Linear Regression,None of four,CET,HJP,A04,5.652367462971597e-12
+Nested,Linear Regression,TH + T,CET,HJP,A10,-1.5987211554602254e-13
+Nested,Linear Regression,C + D + T,CET,HJP,A10,-5.8832938520936295e-12
+Nested,Linear Regression,None of four,CET,HJP,A10,5.055511564933113e-12
+Nested,Linear Regression,TH + T,CET,Ms,A00,-2.4868995751603507e-14
+Nested,Linear Regression,C + D + T,CET,Ms,A00,1.5631940186722204e-13
+Nested,Linear Regression,None of four,CET,Ms,A00,7.123190925995004e-13
+Nested,Linear Regression,TH + T,CET,Ms,A02,2.6290081223123707e-13
+Nested,Linear Regression,C + D + T,CET,Ms,A02,-8.952838470577262e-13
+Nested,Linear Regression,None of four,CET,Ms,A02,9.952927371159603e-12
+Nested,Linear Regression,TH + T,CET,Ms,A04,-2.4868995751603507e-14
+Nested,Linear Regression,C + D + T,CET,Ms,A04,5.115907697472721e-13
+Nested,Linear Regression,None of four,CET,Ms,A04,-2.1671553440683056e-13
+Nested,Linear Regression,TH + T,CET,Ms,A09,-1.2647660696529783e-12
+Nested,Linear Regression,C + D + T,CET,Ms,A09,-6.139089236967266e-12
+Nested,Linear Regression,None of four,CET,Ms,A09,-8.135714324453147e-13
+Nested,Linear Regression,TH + T,CET,TRAC,A00,-3.197442310920451e-14
+Nested,Linear Regression,C + D + T,CET,TRAC,A00,9.947598300641403e-14
+Nested,Linear Regression,None of four,CET,TRAC,A00,9.947598300641403e-14
+Nested,Linear Regression,TH + T,CET,TRAC,A02,1.3820056210533949e-12
+Nested,Linear Regression,C + D + T,CET,TRAC,A02,-1.6484591469634324e-12
+Nested,Linear Regression,None of four,CET,TRAC,A02,1.2068568366885302e-11
+Nested,Linear Regression,TH + T,CET,TRAC,A03,-3.197442310920451e-14
+Nested,Linear Regression,C + D + T,CET,TRAC,A03,4.547473508864641e-13
+Nested,Linear Regression,None of four,CET,TRAC,A03,-8.260059303211165e-13
+Nested,Linear Regression,TH + T,CET,TRAC,A08,-1.4210854715202004e-13
+Nested,Linear Regression,C + D + T,CET,TRAC,A08,-6.863842827442568e-12
+Nested,Linear Regression,None of four,CET,TRAC,A08,1.3002932064409833e-12
+Nested,Linear Regression,TH + T,HJP,Ms,A00,-1.5631940186722204e-13
+Nested,Linear Regression,C + D + T,HJP,Ms,A00,1.9895196601282805e-13
+Nested,Linear Regression,None of four,HJP,Ms,A00,-3.346656285430072e-12
+Nested,Linear Regression,TH + T,HJP,Ms,A01,1.2434497875801753e-13
+Nested,Linear Regression,C + D + T,HJP,Ms,A01,-8.526512829121202e-13
+Nested,Linear Regression,None of four,HJP,Ms,A01,5.893951993130031e-12
+Nested,Linear Regression,TH + T,HJP,Ms,A04,5.186961971048731e-13
+Nested,Linear Regression,C + D + T,HJP,Ms,A04,2.5011104298755527e-12
+Nested,Linear Regression,None of four,HJP,Ms,A04,-4.057199021190172e-12
+Nested,Linear Regression,TH + T,HJP,Ms,A07,-7.212008767965017e-13
+Nested,Linear Regression,C + D + T,HJP,Ms,A07,-4.149569576838985e-12
+Nested,Linear Regression,None of four,HJP,Ms,A07,-4.654054919228656e-12
+Nested,Linear Regression,TH + T,HJP,TRAC,A00,-3.197442310920451e-13
+Nested,Linear Regression,C + D + T,HJP,TRAC,A00,2.3447910280083306e-12
+Nested,Linear Regression,None of four,HJP,TRAC,A00,-2.8350655156827997e-12
+Nested,Linear Regression,TH + T,HJP,TRAC,A01,1.0942358130705543e-12
+Nested,Linear Regression,C + D + T,HJP,TRAC,A01,5.826450433232822e-13
+Nested,Linear Regression,None of four,HJP,TRAC,A01,9.132250511356688e-12
+Nested,Linear Regression,TH + T,HJP,TRAC,A03,3.481659405224491e-13
+Nested,Linear Regression,C + D + T,HJP,TRAC,A03,4.632738637155853e-12
+Nested,Linear Regression,None of four,HJP,TRAC,A03,-3.5438318946034997e-12
+Nested,Linear Regression,TH + T,HJP,TRAC,A06,2.4513724383723456e-13
+Nested,Linear Regression,C + D + T,HJP,TRAC,A06,-2.7000623958883807e-12
+Nested,Linear Regression,None of four,HJP,TRAC,A06,-1.4122036873231991e-12
+Nested,Linear Regression,TH + T,Ms,TRAC,A00,-1.0658141036401503e-14
+Nested,Linear Regression,C + D + T,Ms,TRAC,A00,1.4210854715202004e-14
+Nested,Linear Regression,None of four,Ms,TRAC,A00,5.258016244624741e-13
+Nested,Linear Regression,TH + T,Ms,TRAC,A01,-1.4210854715202004e-14
+Nested,Linear Regression,C + D + T,Ms,TRAC,A01,3.694822225952521e-13
+Nested,Linear Regression,None of four,Ms,TRAC,A01,-4.0323300254385686e-13
+Nested,Linear Regression,TH + T,Ms,TRAC,A02,6.608047442568932e-13
+Nested,Linear Regression,C + D + T,Ms,TRAC,A02,2.3163693185779266e-12
+Nested,Linear Regression,None of four,Ms,TRAC,A02,-1.8474111129762605e-13
+Nested,Linear Regression,TH + T,Ms,TRAC,A05,-8.668621376273222e-13
+Nested,Linear Regression,C + D + T,Ms,TRAC,A05,-2.8990143619012088e-12
+Nested,Linear Regression,None of four,Ms,TRAC,A05,-1.0949463558063144e-11
+Nested,Ridge Regression,TH + T,CET,HJP,A00,-0.0004536491055446845
+Nested,Ridge Regression,C + D + T,CET,HJP,A00,-0.0008715303706026134
+Nested,Ridge Regression,None of four,CET,HJP,A00,-0.0004680159132934847
+Nested,Ridge Regression,TH + T,CET,HJP,A03,-0.0001518208665558518
+Nested,Ridge Regression,C + D + T,CET,HJP,A03,-0.00040068059647069276
+Nested,Ridge Regression,None of four,CET,HJP,A03,-0.00018961436321163205
+Nested,Ridge Regression,TH + T,CET,HJP,A04,-0.09136175284189818
+Nested,Ridge Regression,C + D + T,CET,HJP,A04,-0.38273552352188744
+Nested,Ridge Regression,None of four,CET,HJP,A04,-0.4054231350340398
+Nested,Ridge Regression,TH + T,CET,HJP,A10,-0.004508517576770288
+Nested,Ridge Regression,C + D + T,CET,HJP,A10,-0.0025199295096030028
+Nested,Ridge Regression,None of four,CET,HJP,A10,-0.012597697118692963
+Nested,Ridge Regression,TH + T,CET,Ms,A00,-0.01265256112629487
+Nested,Ridge Regression,C + D + T,CET,Ms,A00,0.02819318079356492
+Nested,Ridge Regression,None of four,CET,Ms,A00,0.04961437478731234
+Nested,Ridge Regression,TH + T,CET,Ms,A02,-0.01235073288730959
+Nested,Ridge Regression,C + D + T,CET,Ms,A02,0.028664030567711052
+Nested,Ridge Regression,None of four,CET,Ms,A02,0.04989277633739242
+Nested,Ridge Regression,TH + T,CET,Ms,A04,-0.09449035220074009
+Nested,Ridge Regression,C + D + T,CET,Ms,A04,-0.386419396987705
+Nested,Ridge Regression,None of four,CET,Ms,A04,-0.35360958844163015
+Nested,Ridge Regression,TH + T,CET,Ms,A09,-0.007637116935619304
+Nested,Ridge Regression,C + D + T,CET,Ms,A09,-0.006203802975420558
+Nested,Ridge Regression,None of four,CET,Ms,A09,0.0392158494737167
+Nested,Ridge Regression,TH + T,CET,TRAC,A00,0.08542916826804259
+Nested,Ridge Regression,C + D + T,CET,TRAC,A00,0.43384932402149445
+Nested,Ridge Regression,None of four,CET,TRAC,A00,0.4187792022949335
+Nested,Ridge Regression,TH + T,CET,TRAC,A02,-0.005478935468310908
+Nested,Ridge Regression,C + D + T,CET,TRAC,A02,0.0519853308701812
+Nested,Ridge Regression,None of four,CET,TRAC,A02,0.013824083174187152
+Nested,Ridge Regression,TH + T,CET,TRAC,A03,0.0035913771936009198
+Nested,Ridge Regression,C + D + T,CET,TRAC,A03,0.0192367462401819
+Nested,Ridge Regression,None of four,CET,TRAC,A03,0.01555523906598566
+Nested,Ridge Regression,TH + T,CET,TRAC,A08,-0.0007653195166099636
+Nested,Ridge Regression,C + D + T,CET,TRAC,A08,0.017117497327063802
+Nested,Ridge Regression,None of four,CET,TRAC,A08,0.0031471563105078815
+Nested,Ridge Regression,TH + T,HJP,Ms,A00,-4.5762412170802236e-07
+Nested,Ridge Regression,C + D + T,HJP,Ms,A00,-0.0005733614885201632
+Nested,Ridge Regression,None of four,HJP,Ms,A00,-0.00036879336901662896
+Nested,Ridge Regression,TH + T,HJP,Ms,A01,0.0003013706148671247
+Nested,Ridge Regression,C + D + T,HJP,Ms,A01,-0.00010251171440245344
+Nested,Ridge Regression,None of four,HJP,Ms,A01,-9.039181893299997e-05
+Nested,Ridge Regression,TH + T,HJP,Ms,A04,-0.09030943355761067
+Nested,Ridge Regression,C + D + T,HJP,Ms,A04,-0.3704231451844606
+Nested,Ridge Regression,None of four,HJP,Ms,A04,-0.40009058719998514
+Nested,Ridge Regression,TH + T,HJP,Ms,A07,-0.00345619829249344
+Nested,Ridge Regression,C + D + T,HJP,Ms,A07,0.00979244882785224
+Nested,Ridge Regression,None of four,HJP,Ms,A07,-0.007265149284636507
+Nested,Ridge Regression,TH + T,HJP,TRAC,A00,-0.0008048821830719532
+Nested,Ridge Regression,C + D + T,HJP,TRAC,A00,-0.0036739951044779673
+Nested,Ridge Regression,None of four,HJP,TRAC,A00,-0.0006850952901089613
+Nested,Ridge Regression,TH + T,HJP,TRAC,A01,-0.0917129859194219
+Nested,Ridge Regression,C + D + T,HJP,TRAC,A01,-0.3855379882557344
+Nested,Ridge Regression,None of four,HJP,TRAC,A01,-0.4056402144108553
+Nested,Ridge Regression,TH + T,HJP,TRAC,A03,-0.09111385811657158
+Nested,Ridge Regression,C + D + T,HJP,TRAC,A03,-0.3735237788003758
+Nested,Ridge Regression,None of four,HJP,TRAC,A03,-0.40040688912107925
+Nested,Ridge Regression,TH + T,HJP,TRAC,A06,-0.09547055482677891
+Nested,Ridge Regression,C + D + T,HJP,TRAC,A06,-0.3756430277135223
+Nested,Ridge Regression,None of four,HJP,TRAC,A06,-0.4128149718765588
+Nested,Ridge Regression,TH + T,Ms,TRAC,A00,0.08472856570901399
+Nested,Ridge Regression,C + D + T,Ms,TRAC,A00,0.4202321986196864
+Nested,Ridge Regression,None of four,Ms,TRAC,A00,0.4135432103059742
+Nested,Ridge Regression,TH + T,Ms,TRAC,A01,0.0028907746345758767
+Nested,Ridge Regression,C + D + T,Ms,TRAC,A01,0.005619620838416495
+Nested,Ridge Regression,None of four,Ms,TRAC,A01,0.01031924707703169
+Nested,Ridge Regression,TH + T,Ms,TRAC,A02,-0.005580410224478527
+Nested,Ridge Regression,C + D + T,Ms,TRAC,A02,0.05038241492377438
+Nested,Ridge Regression,None of four,Ms,TRAC,A02,0.013821416475005677
+Nested,Ridge Regression,TH + T,Ms,TRAC,A05,-0.0008667942727775824
+Nested,Ridge Regression,C + D + T,Ms,TRAC,A05,0.015514581380628556
+Nested,Ridge Regression,None of four,Ms,TRAC,A05,0.003144489611328183
+Nested,Random Forest,TH + T,CET,HJP,A00,0.08963721727598539
+Nested,Random Forest,C + D + T,CET,HJP,A00,2.561481073132242
+Nested,Random Forest,None of four,CET,HJP,A00,4.871604166666682
+Nested,Random Forest,TH + T,CET,HJP,A03,-1.6251566546889968
+Nested,Random Forest,C + D + T,CET,HJP,A03,-5.995941057399406
+Nested,Random Forest,None of four,CET,HJP,A03,-10.189056367243843
+Nested,Random Forest,TH + T,CET,HJP,A04,0.20726579969971226
+Nested,Random Forest,C + D + T,CET,HJP,A04,-7.631472084435487
+Nested,Random Forest,None of four,CET,HJP,A04,-8.418199074074096
+Nested,Random Forest,TH + T,CET,HJP,A10,0.6040560615421207
+Nested,Random Forest,C + D + T,CET,HJP,A10,2.727920028659497
+Nested,Random Forest,None of four,CET,HJP,A10,7.460268077601402
+Nested,Random Forest,TH + T,CET,Ms,A00,-0.14696174684832997
+Nested,Random Forest,C + D + T,CET,Ms,A00,5.334576804754079
+Nested,Random Forest,None of four,CET,Ms,A00,0.6864135101010191
+Nested,Random Forest,TH + T,CET,Ms,A02,-1.8617556188133086
+Nested,Random Forest,C + D + T,CET,Ms,A02,-3.222845325777598
+Nested,Random Forest,None of four,CET,Ms,A02,-14.37424702380951
+Nested,Random Forest,TH + T,CET,Ms,A04,-0.9959540891825007
+Nested,Random Forest,C + D + T,CET,Ms,A04,-5.146941190175312
+Nested,Random Forest,None of four,CET,Ms,A04,-10.867098765432111
+Nested,Random Forest,TH + T,CET,Ms,A09,-0.5991638273400923
+Nested,Random Forest,C + D + T,CET,Ms,A09,5.212450922919686
+Nested,Random Forest,None of four,CET,Ms,A09,5.0113683862433795
+Nested,Random Forest,TH + T,CET,TRAC,A00,0.034407463637752045
+Nested,Random Forest,C + D + T,CET,TRAC,A00,6.80691037107178
+Nested,Random Forest,None of four,CET,TRAC,A00,4.9742158289241765
+Nested,Random Forest,TH + T,CET,TRAC,A02,0.1520360460614789
+Nested,Random Forest,C + D + T,CET,TRAC,A02,-3.386042786495949
+Nested,Random Forest,None of four,CET,TRAC,A02,-8.315587411816601
+Nested,Random Forest,TH + T,CET,TRAC,A03,-0.8145848786964294
+Nested,Random Forest,C + D + T,CET,TRAC,A03,-3.674607623857611
+Nested,Random Forest,None of four,CET,TRAC,A03,-6.57929644660895
+Nested,Random Forest,TH + T,CET,TRAC,A08,1.4146278375346917
+Nested,Random Forest,C + D + T,CET,TRAC,A08,5.049253462201321
+Nested,Random Forest,None of four,CET,TRAC,A08,11.070027998236288
+Nested,Random Forest,TH + T,HJP,Ms,A00,0.6997612061236964
+Nested,Random Forest,C + D + T,HJP,Ms,A00,9.086044427409135
+Nested,Random Forest,None of four,HJP,Ms,A00,4.118113466009319
+Nested,Random Forest,TH + T,HJP,Ms,A01,-1.0150326658412858
+Nested,Random Forest,C + D + T,HJP,Ms,A01,0.5286222968774581
+Nested,Random Forest,None of four,HJP,Ms,A01,-10.942547067901213
+Nested,Random Forest,TH + T,HJP,Ms,A04,-0.4808917607828107
+Nested,Random Forest,C + D + T,HJP,Ms,A04,-6.695981867283848
+Nested,Random Forest,None of four,HJP,Ms,A04,-9.355948192239868
+Nested,Random Forest,TH + T,HJP,Ms,A07,-0.08410149894039876
+Nested,Random Forest,C + D + T,HJP,Ms,A07,3.6634102458111215
+Nested,Random Forest,None of four,HJP,Ms,A07,6.522518959435633
+Nested,Random Forest,TH + T,HJP,TRAC,A00,0.09825976461549502
+Nested,Random Forest,C + D + T,HJP,TRAC,A00,5.996874959916653
+Nested,Random Forest,None of four,HJP,TRAC,A00,6.559350970017668
+Nested,Random Forest,TH + T,HJP,TRAC,A01,0.215888347039229
+Nested,Random Forest,C + D + T,HJP,TRAC,A01,-4.196078197651062
+Nested,Random Forest,None of four,HJP,TRAC,A01,-6.730452270723102
+Nested,Random Forest,TH + T,HJP,TRAC,A03,-1.082393202291012
+Nested,Random Forest,C + D + T,HJP,TRAC,A03,-9.785151334776288
+Nested,Random Forest,None of four,HJP,TRAC,A03,-6.914710688231512
+Nested,Random Forest,TH + T,HJP,TRAC,A06,1.146819513940109
+Nested,Random Forest,C + D + T,HJP,TRAC,A06,-1.0612902487173983
+Nested,Random Forest,None of four,HJP,TRAC,A06,10.734613756613737
+Nested,Random Forest,TH + T,Ms,TRAC,A00,0.6912206509755947
+Nested,Random Forest,C + D + T,Ms,TRAC,A00,5.656588834776414
+Nested,Random Forest,None of four,Ms,TRAC,A00,5.216825216450236
+Nested,Random Forest,TH + T,Ms,TRAC,A01,-0.15777169135857605
+Nested,Random Forest,C + D + T,Ms,TRAC,A01,-4.824929160152976
+Nested,Random Forest,None of four,Ms,TRAC,A01,-6.336687059082887
+Nested,Random Forest,TH + T,Ms,TRAC,A02,-0.48943231593090886
+Nested,Random Forest,C + D + T,Ms,TRAC,A02,-10.12543745991654
+Nested,Random Forest,None of four,Ms,TRAC,A02,-8.257236441798948
+Nested,Random Forest,TH + T,Ms,TRAC,A05,0.7731594755423039
+Nested,Random Forest,C + D + T,Ms,TRAC,A05,-1.6901412112192844
+Nested,Random Forest,None of four,Ms,TRAC,A05,11.128378968253944
+Nested,XGBoost,TH + T,CET,HJP,A00,0.8141555535988694
+Nested,XGBoost,C + D + T,CET,HJP,A00,5.661668565538193
+Nested,XGBoost,None of four,CET,HJP,A00,25.252151489257784
+Nested,XGBoost,TH + T,CET,HJP,A03,0.3246792152279774
+Nested,XGBoost,C + D + T,CET,HJP,A03,-4.332594129774307
+Nested,XGBoost,None of four,CET,HJP,A03,-14.753494262695284
+Nested,XGBoost,TH + T,CET,HJP,A04,-0.8570201436027176
+Nested,XGBoost,C + D + T,CET,HJP,A04,3.6305779351128393
+Nested,XGBoost,None of four,CET,HJP,A04,2.031982421875
+Nested,XGBoost,TH + T,CET,HJP,A10,-0.5657400662781775
+Nested,XGBoost,C + D + T,CET,HJP,A10,-7.657209608289932
+Nested,XGBoost,None of four,CET,HJP,A10,15.201273600260407
+Nested,XGBoost,TH + T,CET,Ms,A00,0.30595853211449864
+Nested,XGBoost,C + D + T,CET,Ms,A00,8.621385362413172
+Nested,XGBoost,None of four,CET,Ms,A00,48.56743876139319
+Nested,XGBoost,TH + T,CET,Ms,A02,-0.1835178062563969
+Nested,XGBoost,C + D + T,CET,Ms,A02,-1.372877332899293
+Nested,XGBoost,None of four,CET,Ms,A02,8.561793009440123
+Nested,XGBoost,TH + T,CET,Ms,A04,-0.4907905953829399
+Nested,XGBoost,C + D + T,CET,Ms,A04,4.76966010199655
+Nested,XGBoost,None of four,CET,Ms,A04,-5.3658209906683965
+Nested,XGBoost,TH + T,CET,Ms,A09,-0.19951051805840336
+Nested,XGBoost,C + D + T,CET,Ms,A09,-6.518127441406243
+Nested,XGBoost,None of four,CET,Ms,A09,7.803470187717011
+Nested,XGBoost,TH + T,CET,TRAC,A00,2.196873399077866
+Nested,XGBoost,C + D + T,CET,TRAC,A00,-2.2799123128255445
+Nested,XGBoost,None of four,CET,TRAC,A00,23.008324517144104
+Nested,XGBoost,TH + T,CET,TRAC,A02,0.5256977018762825
+Nested,XGBoost,C + D + T,CET,TRAC,A02,-4.311002943250884
+Nested,XGBoost,None of four,CET,TRAC,A02,-0.2118445502387658
+Nested,XGBoost,TH + T,CET,TRAC,A03,1.4001242715804345
+Nested,XGBoost,C + D + T,CET,TRAC,A03,-6.1316375732421875
+Nested,XGBoost,None of four,CET,TRAC,A03,-30.924935234917513
+Nested,XGBoost,TH + T,CET,TRAC,A08,0.5097049900742796
+Nested,XGBoost,C + D + T,CET,TRAC,A08,-9.456253051757812
+Nested,XGBoost,None of four,CET,TRAC,A08,-0.9701673719618213
+Nested,XGBoost,TH + T,HJP,Ms,A00,0.3130337074154639
+Nested,XGBoost,C + D + T,HJP,Ms,A00,-1.7775031195746749
+Nested,XGBoost,None of four,HJP,Ms,A00,0.6597391764323106
+Nested,XGBoost,TH + T,HJP,Ms,A01,-0.17644263095542811
+Nested,XGBoost,C + D + T,HJP,Ms,A01,-11.771765814887146
+Nested,XGBoost,None of four,HJP,Ms,A01,-39.34590657552084
+Nested,XGBoost,TH + T,HJP,Ms,A04,-0.34224843509861813
+Nested,XGBoost,C + D + T,HJP,Ms,A04,2.526448567708343
+Nested,XGBoost,None of four,HJP,Ms,A04,-15.944659762912295
+Nested,XGBoost,TH + T,HJP,Ms,A07,-0.050968357774078044
+Nested,XGBoost,C + D + T,HJP,Ms,A07,-8.761338975694443
+Nested,XGBoost,None of four,HJP,Ms,A07,-2.7753685845268876
+Nested,XGBoost,TH + T,HJP,TRAC,A00,-0.009397512967471044
+Nested,XGBoost,C + D + T,HJP,TRAC,A00,-0.2995978461371678
+Nested,XGBoost,None of four,HJP,TRAC,A00,22.52130805121527
+Nested,XGBoost,TH + T,HJP,TRAC,A01,-1.680573210169051
+Nested,XGBoost,C + D + T,HJP,TRAC,A01,-2.3306884765625
+Nested,XGBoost,None of four,HJP,TRAC,A01,-0.6988610161675126
+Nested,XGBoost,TH + T,HJP,TRAC,A03,-0.6646796554815531
+Nested,XGBoost,C + D + T,HJP,TRAC,A03,4.004353841145843
+Nested,XGBoost,None of four,HJP,TRAC,A03,5.9169091118706945
+Nested,XGBoost,TH + T,HJP,TRAC,A06,-1.5550989369877044
+Nested,XGBoost,C + D + T,HJP,TRAC,A06,0.6797383626302036
+Nested,XGBoost,None of four,HJP,TRAC,A06,35.871676974826386
+Nested,XGBoost,TH + T,Ms,TRAC,A00,0.06900684794441503
+Nested,XGBoost,C + D + T,Ms,TRAC,A00,-6.338292439778655
+Nested,XGBoost,None of four,Ms,TRAC,A00,18.704979790581547
+Nested,XGBoost,TH + T,Ms,TRAC,A01,-0.72774227955302
+Nested,XGBoost,C + D + T,Ms,TRAC,A01,-10.190017700195298
+Nested,XGBoost,None of four,Ms,TRAC,A01,-35.22827996148001
+Nested,XGBoost,TH + T,Ms,TRAC,A02,-0.5862752945696741
+Nested,XGBoost,C + D + T,Ms,TRAC,A02,-2.034340752495652
+Nested,XGBoost,None of four,Ms,TRAC,A02,2.100580851236998
+Nested,XGBoost,TH + T,Ms,TRAC,A05,-0.6022680063716734
+Nested,XGBoost,C + D + T,Ms,TRAC,A05,-7.179590861002595
+Nested,XGBoost,None of four,Ms,TRAC,A05,1.3422580295139142
+Nested,SVR,TH + T,CET,HJP,A00,-0.7630666945087903
+Nested,SVR,C + D + T,CET,HJP,A00,-8.56110243569411
+Nested,SVR,None of four,CET,HJP,A00,-3.2770970832518636
+Nested,SVR,TH + T,CET,HJP,A03,0.20359171321636182
+Nested,SVR,C + D + T,CET,HJP,A03,1.6202989707614393
+Nested,SVR,None of four,CET,HJP,A03,5.154706795819166
+Nested,SVR,TH + T,CET,HJP,A04,-0.574057516719634
+Nested,SVR,C + D + T,CET,HJP,A04,-7.746769037862478
+Nested,SVR,None of four,CET,HJP,A04,2.346775795669604
+Nested,SVR,TH + T,CET,HJP,A10,0.19780792336277742
+Nested,SVR,C + D + T,CET,HJP,A10,1.2840984128458075
+Nested,SVR,None of four,CET,HJP,A10,1.7774495591637578
+Nested,SVR,TH + T,CET,Ms,A00,-0.2965345768226655
+Nested,SVR,C + D + T,CET,Ms,A00,-1.5875065842305958
+Nested,SVR,None of four,CET,Ms,A00,-7.3293306292793226
+Nested,SVR,TH + T,CET,Ms,A02,0.6701238309024866
+Nested,SVR,C + D + T,CET,Ms,A02,8.59389482222494
+Nested,SVR,None of four,CET,Ms,A02,1.1024732497917142
+Nested,SVR,TH + T,CET,Ms,A04,-0.060710656375142946
+Nested,SVR,C + D + T,CET,Ms,A04,-0.3722394036203127
+Nested,SVR,None of four,CET,Ms,A04,1.7460858847228504
+Nested,SVR,TH + T,CET,Ms,A09,0.711154783707272
+Nested,SVR,C + D + T,CET,Ms,A09,8.658628047087944
+Nested,SVR,None of four,CET,Ms,A09,1.1767596482170077
+Nested,SVR,TH + T,CET,TRAC,A00,-0.12967533935208309
+Nested,SVR,C + D + T,CET,TRAC,A00,-0.5188103050959114
+Nested,SVR,None of four,CET,TRAC,A00,-2.98392119242747
+Nested,SVR,TH + T,CET,TRAC,A02,0.05933383843706608
+Nested,SVR,C + D + T,CET,TRAC,A02,0.2955230927357064
+Nested,SVR,None of four,CET,TRAC,A02,2.6399516864939923
+Nested,SVR,TH + T,CET,TRAC,A03,0.10614858109543945
+Nested,SVR,C + D + T,CET,TRAC,A03,0.6964568755143432
+Nested,SVR,None of four,CET,TRAC,A03,6.091495321574703
+Nested,SVR,TH + T,CET,TRAC,A08,0.10036479124186215
+Nested,SVR,C + D + T,CET,TRAC,A08,0.3602563175987399
+Nested,SVR,None of four,CET,TRAC,A08,2.714238084919293
+Nested,SVR,TH + T,HJP,Ms,A00,-0.7947631546487344
+Nested,SVR,C + D + T,HJP,Ms,A00,-8.81250959853925
+Nested,SVR,None of four,HJP,Ms,A00,-3.5243696117314514
+Nested,SVR,TH + T,HJP,Ms,A01,0.17189525307641773
+Nested,SVR,C + D + T,HJP,Ms,A01,1.3688918079162704
+Nested,SVR,None of four,HJP,Ms,A01,4.907434267339582
+Nested,SVR,TH + T,HJP,Ms,A04,-0.7700464624540295
+Nested,SVR,C + D + T,HJP,Ms,A04,-8.05581479312987
+Nested,SVR,None of four,HJP,Ms,A04,-0.2739113343514106
+Nested,SVR,TH + T,HJP,Ms,A07,0.0018189776283925596
+Nested,SVR,C + D + T,HJP,Ms,A07,0.9750526575784022
+Nested,SVR,None of four,HJP,Ms,A07,-0.8432375708572533
+Nested,SVR,TH + T,HJP,TRAC,A00,-0.015973625496005894
+Nested,SVR,C + D + T,HJP,TRAC,A00,-0.13506428954192984
+Nested,SVR,None of four,HJP,TRAC,A00,0.5071720038906893
+Nested,SVR,TH + T,HJP,TRAC,A01,0.17303555229313972
+Nested,SVR,C + D + T,HJP,TRAC,A01,0.6792691082897164
+Nested,SVR,None of four,HJP,TRAC,A01,6.131044882812153
+Nested,SVR,TH + T,HJP,TRAC,A03,0.008743066698702506
+Nested,SVR,C + D + T,HJP,TRAC,A03,0.6216305158674658
+Nested,SVR,None of four,HJP,TRAC,A03,3.757630281270737
+Nested,SVR,TH + T,HJP,TRAC,A06,0.00295927684512165
+Nested,SVR,C + D + T,HJP,TRAC,A06,0.285429957951834
+Nested,SVR,None of four,HJP,TRAC,A06,0.38037304461531996
+Nested,SVR,TH + T,Ms,TRAC,A00,-0.12709958151528866
+Nested,SVR,C + D + T,Ms,TRAC,A00,-0.5530963833986817
+Nested,SVR,None of four,Ms,TRAC,A00,-3.2085779134877903
+Nested,SVR,TH + T,Ms,TRAC,A01,0.10872433893223743
+Nested,SVR,C + D + T,Ms,TRAC,A01,0.6621707972115871
+Nested,SVR,None of four,Ms,TRAC,A01,5.86683860051439
+Nested,SVR,TH + T,Ms,TRAC,A02,-0.10238288932058026
+Nested,SVR,C + D + T,Ms,TRAC,A02,0.2035984220107281
+Nested,SVR,None of four,Ms,TRAC,A02,0.0418803638922558
+Nested,SVR,TH + T,Ms,TRAC,A05,-0.06135193651578419
+Nested,SVR,C + D + T,Ms,TRAC,A05,0.2683316468737047
+Nested,SVR,None of four,Ms,TRAC,A05,0.1161667623175493
+Nested,GPR,TH + T,CET,HJP,A00,0.05956265295065677
+Nested,GPR,C + D + T,CET,HJP,A00,0.0377868274131572
+Nested,GPR,None of four,CET,HJP,A00,0.026849571138836126
+Nested,GPR,TH + T,CET,HJP,A03,0.02004863586143557
+Nested,GPR,C + D + T,CET,HJP,A03,0.12136203941724943
+Nested,GPR,None of four,CET,HJP,A03,-0.042561425375984285
+Nested,GPR,TH + T,CET,HJP,A04,0.2335034988452307
+Nested,GPR,C + D + T,CET,HJP,A04,0.4607240917065809
+Nested,GPR,None of four,CET,HJP,A04,1.0698208044734674
+Nested,GPR,TH + T,CET,HJP,A10,0.012979448096210433
+Nested,GPR,C + D + T,CET,HJP,A10,0.036757327603112344
+Nested,GPR,None of four,CET,HJP,A10,-0.0641184020651302
+Nested,GPR,TH + T,CET,Ms,A00,0.13404758159220975
+Nested,GPR,C + D + T,CET,Ms,A00,0.2841484553283493
+Nested,GPR,None of four,CET,Ms,A00,2.3743719549807363
+Nested,GPR,TH + T,CET,Ms,A02,0.09453356450298855
+Nested,GPR,C + D + T,CET,Ms,A02,0.36772366733245576
+Nested,GPR,None of four,CET,Ms,A02,2.304960958465916
+Nested,GPR,TH + T,CET,Ms,A04,0.12050868491692768
+Nested,GPR,C + D + T,CET,Ms,A04,0.7982753657032049
+Nested,GPR,None of four,CET,Ms,A04,2.1731672290491133
+Nested,GPR,TH + T,CET,Ms,A09,-0.10001536583209258
+Nested,GPR,C + D + T,CET,Ms,A09,0.37430860159973633
+Nested,GPR,None of four,CET,Ms,A09,1.0392280225105193
+Nested,GPR,TH + T,CET,TRAC,A00,0.020529448043486553
+Nested,GPR,C + D + T,CET,TRAC,A00,-0.5186670368094752
+Nested,GPR,None of four,CET,TRAC,A00,0.31380403716584304
+Nested,GPR,TH + T,CET,TRAC,A02,0.19447029393806048
+Nested,GPR,C + D + T,CET,TRAC,A02,-0.09572977251605153
+Nested,GPR,None of four,CET,TRAC,A02,1.3567752705004708
+Nested,GPR,TH + T,CET,TRAC,A03,0.006990551368204478
+Nested,GPR,C + D + T,CET,TRAC,A03,-0.00454012643460544
+Nested,GPR,None of four,CET,TRAC,A03,0.11259931123422362
+Nested,GPR,TH + T,CET,TRAC,A08,-7.86363970242121e-05
+Nested,GPR,C + D + T,CET,TRAC,A08,-0.08914483824875674
+Nested,GPR,None of four,CET,TRAC,A08,0.09104233454507238
+Nested,GPR,TH + T,HJP,Ms,A00,0.12233212487475598
+Nested,GPR,C + D + T,HJP,Ms,A00,-0.9357837861545448
+Nested,GPR,None of four,HJP,Ms,A00,-0.39083609095896144
+Nested,GPR,TH + T,HJP,Ms,A01,0.08281810778553478
+Nested,GPR,C + D + T,HJP,Ms,A01,-0.8522085741504384
+Nested,GPR,None of four,HJP,Ms,A01,-0.46024708747378007
+Nested,GPR,TH + T,HJP,Ms,A04,0.23525660687958805
+Nested,GPR,C + D + T,HJP,Ms,A04,0.4840690137788499
+Nested,GPR,None of four,HJP,Ms,A04,1.0546951224792203
+Nested,GPR,TH + T,HJP,Ms,A07,0.01473255613057134
+Nested,GPR,C + D + T,HJP,Ms,A07,0.06010224967536715
+Nested,GPR,None of four,HJP,Ms,A07,-0.0792440840593791
+Nested,GPR,TH + T,HJP,TRAC,A00,-0.13357153263082466
+Nested,GPR,C + D + T,HJP,TRAC,A00,-0.47855094467738013
+Nested,GPR,None of four,HJP,TRAC,A00,-1.0919157432507305
+Nested,GPR,TH + T,HJP,TRAC,A01,0.04036931326374571
+Nested,GPR,C + D + T,HJP,TRAC,A01,-0.05561368038399905
+Nested,GPR,None of four,HJP,TRAC,A01,-0.04894450991610633
+Nested,GPR,TH + T,HJP,TRAC,A03,-0.02064705062598904
+Nested,GPR,C + D + T,HJP,TRAC,A03,0.9413018552559862
+Nested,GPR,None of four,HJP,TRAC,A03,0.3536154701874459
+Nested,GPR,TH + T,HJP,TRAC,A06,-0.02771623839121773
+Nested,GPR,C + D + T,HJP,TRAC,A06,0.8566971434418349
+Nested,GPR,None of four,HJP,TRAC,A06,0.33205849349829997
+Nested,GPR,TH + T,Ms,TRAC,A00,0.08952744987448114
+Nested,GPR,C + D + T,Ms,TRAC,A00,-1.452393623989579
+Nested,GPR,None of four,Ms,TRAC,A00,-0.04299349028846855
+Nested,GPR,TH + T,Ms,TRAC,A01,0.07598855319919551
+Nested,GPR,C + D + T,Ms,TRAC,A01,-0.9382667136147376
+Nested,GPR,None of four,Ms,TRAC,A01,-0.24419821622008797
+Nested,GPR,TH + T,Ms,TRAC,A02,0.20245193187931676
+Nested,GPR,C + D + T,Ms,TRAC,A02,-0.032540824056226825
+Nested,GPR,None of four,Ms,TRAC,A02,1.4025377231497078
+Nested,GPR,TH + T,Ms,TRAC,A05,0.007903001544232069
+Nested,GPR,C + D + T,Ms,TRAC,A05,-0.02595588978890362
+Nested,GPR,None of four,Ms,TRAC,A05,0.136804787194313
+Controlled,Linear Regression,TH + T,CET,HJP,A00,-3.410605131648481e-13
+Controlled,Linear Regression,C + D + T,CET,HJP,A00,2.5153212845907547e-12
+Controlled,Linear Regression,None of four,CET,HJP,A00,-6.316724920907291e-12
+Controlled,Linear Regression,TH + T,CET,HJP,A03,-4.973799150320701e-14
+Controlled,Linear Regression,C + D + T,CET,HJP,A03,1.4210854715202004e-12
+Controlled,Linear Regression,None of four,CET,HJP,A03,2.9274360713316128e-12
+Controlled,Linear Regression,TH + T,CET,HJP,A04,1.0764722446765518e-12
+Controlled,Linear Regression,C + D + T,CET,HJP,A04,7.531752999057062e-13
+Controlled,Linear Regression,None of four,CET,HJP,A04,5.652367462971597e-12
+Controlled,Linear Regression,TH + T,CET,HJP,A10,-1.5987211554602254e-13
+Controlled,Linear Regression,C + D + T,CET,HJP,A10,-5.8832938520936295e-12
+Controlled,Linear Regression,None of four,CET,HJP,A10,5.055511564933113e-12
+Controlled,Linear Regression,TH + T,CET,Ms,A00,-2.4868995751603507e-14
+Controlled,Linear Regression,C + D + T,CET,Ms,A00,1.5631940186722204e-13
+Controlled,Linear Regression,None of four,CET,Ms,A00,7.123190925995004e-13
+Controlled,Linear Regression,TH + T,CET,Ms,A02,2.6290081223123707e-13
+Controlled,Linear Regression,C + D + T,CET,Ms,A02,-8.952838470577262e-13
+Controlled,Linear Regression,None of four,CET,Ms,A02,9.952927371159603e-12
+Controlled,Linear Regression,TH + T,CET,Ms,A04,-2.4868995751603507e-14
+Controlled,Linear Regression,C + D + T,CET,Ms,A04,5.115907697472721e-13
+Controlled,Linear Regression,None of four,CET,Ms,A04,-2.1671553440683056e-13
+Controlled,Linear Regression,TH + T,CET,Ms,A09,-1.2647660696529783e-12
+Controlled,Linear Regression,C + D + T,CET,Ms,A09,-6.139089236967266e-12
+Controlled,Linear Regression,None of four,CET,Ms,A09,-8.135714324453147e-13
+Controlled,Linear Regression,TH + T,CET,TRAC,A00,-3.197442310920451e-14
+Controlled,Linear Regression,C + D + T,CET,TRAC,A00,9.947598300641403e-14
+Controlled,Linear Regression,None of four,CET,TRAC,A00,9.947598300641403e-14
+Controlled,Linear Regression,TH + T,CET,TRAC,A02,1.3820056210533949e-12
+Controlled,Linear Regression,C + D + T,CET,TRAC,A02,-1.6484591469634324e-12
+Controlled,Linear Regression,None of four,CET,TRAC,A02,1.2068568366885302e-11
+Controlled,Linear Regression,TH + T,CET,TRAC,A03,-3.197442310920451e-14
+Controlled,Linear Regression,C + D + T,CET,TRAC,A03,4.547473508864641e-13
+Controlled,Linear Regression,None of four,CET,TRAC,A03,-8.260059303211165e-13
+Controlled,Linear Regression,TH + T,CET,TRAC,A08,-1.4210854715202004e-13
+Controlled,Linear Regression,C + D + T,CET,TRAC,A08,-6.863842827442568e-12
+Controlled,Linear Regression,None of four,CET,TRAC,A08,1.3002932064409833e-12
+Controlled,Linear Regression,TH + T,HJP,Ms,A00,-1.5631940186722204e-13
+Controlled,Linear Regression,C + D + T,HJP,Ms,A00,1.9895196601282805e-13
+Controlled,Linear Regression,None of four,HJP,Ms,A00,-3.346656285430072e-12
+Controlled,Linear Regression,TH + T,HJP,Ms,A01,1.2434497875801753e-13
+Controlled,Linear Regression,C + D + T,HJP,Ms,A01,-8.526512829121202e-13
+Controlled,Linear Regression,None of four,HJP,Ms,A01,5.893951993130031e-12
+Controlled,Linear Regression,TH + T,HJP,Ms,A04,5.186961971048731e-13
+Controlled,Linear Regression,C + D + T,HJP,Ms,A04,2.5011104298755527e-12
+Controlled,Linear Regression,None of four,HJP,Ms,A04,-4.057199021190172e-12
+Controlled,Linear Regression,TH + T,HJP,Ms,A07,-7.212008767965017e-13
+Controlled,Linear Regression,C + D + T,HJP,Ms,A07,-4.149569576838985e-12
+Controlled,Linear Regression,None of four,HJP,Ms,A07,-4.654054919228656e-12
+Controlled,Linear Regression,TH + T,HJP,TRAC,A00,-3.197442310920451e-13
+Controlled,Linear Regression,C + D + T,HJP,TRAC,A00,2.3447910280083306e-12
+Controlled,Linear Regression,None of four,HJP,TRAC,A00,-2.8350655156827997e-12
+Controlled,Linear Regression,TH + T,HJP,TRAC,A01,1.0942358130705543e-12
+Controlled,Linear Regression,C + D + T,HJP,TRAC,A01,5.826450433232822e-13
+Controlled,Linear Regression,None of four,HJP,TRAC,A01,9.132250511356688e-12
+Controlled,Linear Regression,TH + T,HJP,TRAC,A03,3.481659405224491e-13
+Controlled,Linear Regression,C + D + T,HJP,TRAC,A03,4.632738637155853e-12
+Controlled,Linear Regression,None of four,HJP,TRAC,A03,-3.5438318946034997e-12
+Controlled,Linear Regression,TH + T,HJP,TRAC,A06,2.4513724383723456e-13
+Controlled,Linear Regression,C + D + T,HJP,TRAC,A06,-2.7000623958883807e-12
+Controlled,Linear Regression,None of four,HJP,TRAC,A06,-1.4122036873231991e-12
+Controlled,Linear Regression,TH + T,Ms,TRAC,A00,-1.0658141036401503e-14
+Controlled,Linear Regression,C + D + T,Ms,TRAC,A00,1.4210854715202004e-14
+Controlled,Linear Regression,None of four,Ms,TRAC,A00,5.258016244624741e-13
+Controlled,Linear Regression,TH + T,Ms,TRAC,A01,-1.4210854715202004e-14
+Controlled,Linear Regression,C + D + T,Ms,TRAC,A01,3.694822225952521e-13
+Controlled,Linear Regression,None of four,Ms,TRAC,A01,-4.0323300254385686e-13
+Controlled,Linear Regression,TH + T,Ms,TRAC,A02,6.608047442568932e-13
+Controlled,Linear Regression,C + D + T,Ms,TRAC,A02,2.3163693185779266e-12
+Controlled,Linear Regression,None of four,Ms,TRAC,A02,-1.8474111129762605e-13
+Controlled,Linear Regression,TH + T,Ms,TRAC,A05,-8.668621376273222e-13
+Controlled,Linear Regression,C + D + T,Ms,TRAC,A05,-2.8990143619012088e-12
+Controlled,Linear Regression,None of four,Ms,TRAC,A05,-1.0949463558063144e-11
+Controlled,Ridge Regression,TH + T,CET,HJP,A00,-0.0004536491055446845
+Controlled,Ridge Regression,C + D + T,CET,HJP,A00,-0.0008715303706026134
+Controlled,Ridge Regression,None of four,CET,HJP,A00,-0.0004680159132934847
+Controlled,Ridge Regression,TH + T,CET,HJP,A03,-0.0001518208665558518
+Controlled,Ridge Regression,C + D + T,CET,HJP,A03,-0.00040068059647069276
+Controlled,Ridge Regression,None of four,CET,HJP,A03,-0.00018961436321163205
+Controlled,Ridge Regression,TH + T,CET,HJP,A04,9.999398102422674e-06
+Controlled,Ridge Regression,C + D + T,CET,HJP,A04,-0.00028640507341037846
+Controlled,Ridge Regression,None of four,CET,HJP,A04,-0.00023742885470134922
+Controlled,Ridge Regression,TH + T,CET,HJP,A10,-0.0001679993068748331
+Controlled,Ridge Regression,C + D + T,CET,HJP,A10,-0.0001899788984189854
+Controlled,Ridge Regression,None of four,CET,HJP,A10,-0.00011671950310088164
+Controlled,Ridge Regression,TH + T,CET,Ms,A00,-0.01265256112629487
+Controlled,Ridge Regression,C + D + T,CET,Ms,A00,0.02819318079356492
+Controlled,Ridge Regression,None of four,CET,Ms,A00,0.04961437478731234
+Controlled,Ridge Regression,TH + T,CET,Ms,A02,-0.01235073288730959
+Controlled,Ridge Regression,C + D + T,CET,Ms,A02,0.028664030567711052
+Controlled,Ridge Regression,None of four,CET,Ms,A02,0.04989277633739242
+Controlled,Ridge Regression,TH + T,CET,Ms,A04,-0.007459118230634942
+Controlled,Ridge Regression,C + D + T,CET,Ms,A04,-0.006300229150426162
+Controlled,Ridge Regression,None of four,CET,Ms,A04,0.03909514012211446
+Controlled,Ridge Regression,TH + T,CET,Ms,A09,-0.007637116935619304
+Controlled,Ridge Regression,C + D + T,CET,Ms,A09,-0.006203802975420558
+Controlled,Ridge Regression,None of four,CET,Ms,A09,0.0392158494737167
+Controlled,Ridge Regression,TH + T,CET,TRAC,A00,-0.005942583971954463
+Controlled,Ridge Regression,C + D + T,CET,TRAC,A00,0.0514002055730316
+Controlled,Ridge Regression,None of four,CET,TRAC,A00,0.013593496115595016
+Controlled,Ridge Regression,TH + T,CET,TRAC,A02,-0.005478935468310908
+Controlled,Ridge Regression,C + D + T,CET,TRAC,A02,0.0519853308701812
+Controlled,Ridge Regression,None of four,CET,TRAC,A02,0.013824083174187152
+Controlled,Ridge Regression,TH + T,CET,TRAC,A03,-0.000749141076294535
+Controlled,Ridge Regression,C + D + T,CET,TRAC,A03,0.016906795629012095
+Controlled,Ridge Regression,None of four,CET,TRAC,A03,0.0030742614503989074
+Controlled,Ridge Regression,TH + T,CET,TRAC,A08,-0.0007653195166099636
+Controlled,Ridge Regression,C + D + T,CET,TRAC,A08,0.017117497327063802
+Controlled,Ridge Regression,None of four,CET,TRAC,A08,0.0031471563105078815
+Controlled,Ridge Regression,TH + T,HJP,Ms,A00,-4.5762412170802236e-07
+Controlled,Ridge Regression,C + D + T,HJP,Ms,A00,-0.0005733614885201632
+Controlled,Ridge Regression,None of four,HJP,Ms,A00,-0.00036879336901662896
+Controlled,Ridge Regression,TH + T,HJP,Ms,A01,0.0003013706148671247
+Controlled,Ridge Regression,C + D + T,HJP,Ms,A01,-0.00010251171440245344
+Controlled,Ridge Regression,None of four,HJP,Ms,A01,-9.039181893299997e-05
+Controlled,Ridge Regression,TH + T,HJP,Ms,A04,0.0004864397695705236
+Controlled,Ridge Regression,C + D + T,HJP,Ms,A04,-8.810033084216684e-05
+Controlled,Ridge Regression,None of four,HJP,Ms,A04,-0.0001467157106969097
+Controlled,Ridge Regression,TH + T,HJP,Ms,A07,0.0003084410645897151
+Controlled,Ridge Regression,C + D + T,HJP,Ms,A07,8.325844177647923e-06
+Controlled,Ridge Regression,None of four,HJP,Ms,A07,-2.6006359094665754e-05
+Controlled,Ridge Regression,TH + T,HJP,TRAC,A00,-0.0008048821830719532
+Controlled,Ridge Regression,C + D + T,HJP,TRAC,A00,-0.0036739951044779673
+Controlled,Ridge Regression,None of four,HJP,TRAC,A00,-0.0006850952901089613
+Controlled,Ridge Regression,TH + T,HJP,TRAC,A01,-0.00034123367942129335
+Controlled,Ridge Regression,C + D + T,HJP,TRAC,A01,-0.0030888698072857323
+Controlled,Ridge Regression,None of four,HJP,TRAC,A01,-0.00045450823151682584
+Controlled,Ridge Regression,TH + T,HJP,TRAC,A03,-0.00031798478938327435
+Controlled,Ridge Regression,C + D + T,HJP,TRAC,A03,-0.00318873394678576
+Controlled,Ridge Regression,None of four,HJP,TRAC,A03,-0.0004630176317910184
+Controlled,Ridge Regression,TH + T,HJP,TRAC,A06,-0.00033416322970580836
+Controlled,Ridge Regression,C + D + T,HJP,TRAC,A06,-0.0029780322487340527
+Controlled,Ridge Regression,None of four,HJP,TRAC,A06,-0.00039012277168204434
+Controlled,Ridge Regression,TH + T,Ms,TRAC,A00,-0.006067307618170759
+Controlled,Ridge Regression,C + D + T,Ms,TRAC,A00,0.04989715376608217
+Controlled,Ridge Regression,None of four,Ms,TRAC,A00,0.013599338816685957
+Controlled,Ridge Regression,TH + T,Ms,TRAC,A01,-0.0008738647225001728
+Controlled,Ridge Regression,C + D + T,Ms,TRAC,A01,0.015403743822105298
+Controlled,Ridge Regression,None of four,Ms,TRAC,A01,0.003080104151491625
+Controlled,Ridge Regression,TH + T,Ms,TRAC,A02,-0.005580410224478527
+Controlled,Ridge Regression,C + D + T,Ms,TRAC,A02,0.05038241492377438
+Controlled,Ridge Regression,None of four,Ms,TRAC,A02,0.013821416475005677
+Controlled,Ridge Regression,TH + T,Ms,TRAC,A05,-0.0008667942727775824
+Controlled,Ridge Regression,C + D + T,Ms,TRAC,A05,0.015514581380628556
+Controlled,Ridge Regression,None of four,Ms,TRAC,A05,0.003144489611328183
+Controlled,Random Forest,TH + T,CET,HJP,A00,-0.3313072943706672
+Controlled,Random Forest,C + D + T,CET,HJP,A00,9.868700424382737
+Controlled,Random Forest,None of four,CET,HJP,A00,7.548676477072313
+Controlled,Random Forest,TH + T,CET,HJP,A03,0.007990059385111437
+Controlled,Random Forest,C + D + T,CET,HJP,A03,-4.132454971340408
+Controlled,Random Forest,None of four,CET,HJP,A03,-14.803984016754839
+Controlled,Random Forest,TH + T,CET,HJP,A04,0.03865631608601916
+Controlled,Random Forest,C + D + T,CET,HJP,A04,0.5766224146224062
+Controlled,Random Forest,None of four,CET,HJP,A04,-16.115772376543205
+Controlled,Random Forest,TH + T,CET,HJP,A10,-0.01937644402965688
+Controlled,Random Forest,C + D + T,CET,HJP,A10,6.7419444118766165
+Controlled,Random Forest,None of four,CET,HJP,A10,14.730229056437384
+Controlled,Random Forest,TH + T,CET,Ms,A00,-1.1837300774686987
+Controlled,Random Forest,C + D + T,CET,Ms,A00,10.831054894179957
+Controlled,Random Forest,None of four,CET,Ms,A00,6.811152667548502
+Controlled,Random Forest,TH + T,CET,Ms,A02,-0.844432723712913
+Controlled,Random Forest,C + D + T,CET,Ms,A02,-3.1701005015432315
+Controlled,Random Forest,None of four,CET,Ms,A02,-15.541507826278647
+Controlled,Random Forest,TH + T,CET,Ms,A04,-0.4676330897998966
+Controlled,Random Forest,C + D + T,CET,Ms,A04,-0.18192429503365304
+Controlled,Random Forest,None of four,CET,Ms,A04,-16.09840972222222
+Controlled,Random Forest,TH + T,CET,Ms,A09,-0.5256658499155726
+Controlled,Random Forest,C + D + T,CET,Ms,A09,5.983397702220557
+Controlled,Random Forest,None of four,CET,Ms,A09,14.747591710758375
+Controlled,Random Forest,TH + T,CET,TRAC,A00,-0.33931969223394987
+Controlled,Random Forest,C + D + T,CET,TRAC,A00,2.1101950456951357
+Controlled,Random Forest,None of four,CET,TRAC,A00,8.51821439594356
+Controlled,Random Forest,TH + T,CET,TRAC,A02,0.030643918222732935
+Controlled,Random Forest,C + D + T,CET,TRAC,A02,-7.18188296406521
+Controlled,Random Forest,None of four,CET,TRAC,A02,-15.146234457671959
+Controlled,Random Forest,TH + T,CET,TRAC,A03,0.3767772954348487
+Controlled,Random Forest,C + D + T,CET,TRAC,A03,-8.902784143518474
+Controlled,Random Forest,None of four,CET,TRAC,A03,-14.391347993827168
+Controlled,Random Forest,TH + T,CET,TRAC,A08,0.34941079202007685
+Controlled,Random Forest,C + D + T,CET,TRAC,A08,1.971615239698565
+Controlled,Random Forest,None of four,CET,TRAC,A08,15.142865079365077
+Controlled,Random Forest,TH + T,HJP,Ms,A00,-0.16932037585435822
+Controlled,Random Forest,C + D + T,HJP,Ms,A00,7.973890133978671
+Controlled,Random Forest,None of four,HJP,Ms,A00,8.225292879188729
+Controlled,Random Forest,TH + T,HJP,Ms,A01,0.16997697790142396
+Controlled,Random Forest,C + D + T,HJP,Ms,A01,-6.027265261744503
+Controlled,Random Forest,None of four,HJP,Ms,A01,-14.127367614638423
+Controlled,Random Forest,TH + T,HJP,Ms,A04,0.0886776457098506
+Controlled,Random Forest,C + D + T,HJP,Ms,A04,-3.7453527061287133
+Controlled,Random Forest,None of four,HJP,Ms,A04,-15.894941909171088
+Controlled,Random Forest,TH + T,HJP,Ms,A07,0.030644885594178106
+Controlled,Random Forest,C + D + T,HJP,Ms,A07,2.419969291125497
+Controlled,Random Forest,None of four,HJP,Ms,A07,14.951059523809516
+Controlled,Random Forest,TH + T,HJP,TRAC,A00,-0.14153939573509078
+Controlled,Random Forest,C + D + T,HJP,TRAC,A00,2.900373075998104
+Controlled,Random Forest,None of four,HJP,TRAC,A00,9.223972773368619
+Controlled,Random Forest,TH + T,HJP,TRAC,A01,0.22842421472159913
+Controlled,Random Forest,C + D + T,HJP,TRAC,A01,-6.391704933762242
+Controlled,Random Forest,None of four,HJP,TRAC,A01,-14.440476080246896
+Controlled,Random Forest,TH + T,HJP,TRAC,A03,0.11645862582912514
+Controlled,Random Forest,C + D + T,HJP,TRAC,A03,-8.818869764109294
+Controlled,Random Forest,None of four,HJP,TRAC,A03,-14.896262014991194
+Controlled,Random Forest,TH + T,HJP,TRAC,A06,0.08909212241435327
+Controlled,Random Forest,C + D + T,HJP,TRAC,A06,2.0555296191077588
+Controlled,Random Forest,None of four,HJP,TRAC,A06,14.637951058201043
+Controlled,Random Forest,TH + T,Ms,TRAC,A00,-0.522997473612083
+Controlled,Random Forest,C + D + T,Ms,TRAC,A00,4.673429673721316
+Controlled,Random Forest,None of four,Ms,TRAC,A00,9.00004442239861
+Controlled,Random Forest,TH + T,Ms,TRAC,A01,0.193099514056712
+Controlled,Random Forest,C + D + T,Ms,TRAC,A01,-6.33954951549228
+Controlled,Random Forest,None of four,Ms,TRAC,A01,-13.909517967372118
+Controlled,Random Forest,TH + T,Ms,TRAC,A02,-0.2649994520478707
+Controlled,Random Forest,C + D + T,Ms,TRAC,A02,-7.045813166386068
+Controlled,Random Forest,None of four,Ms,TRAC,A02,-15.120190365961207
+Controlled,Random Forest,TH + T,Ms,TRAC,A05,0.053767421749476796
+Controlled,Random Forest,C + D + T,Ms,TRAC,A05,2.1076850373777205
+Controlled,Random Forest,None of four,Ms,TRAC,A05,15.168909171075814
+Controlled,XGBoost,TH + T,CET,HJP,A00,-0.13764818535475953
+Controlled,XGBoost,C + D + T,CET,HJP,A00,-3.966569688585068
+Controlled,XGBoost,None of four,CET,HJP,A00,15.978880140516509
+Controlled,XGBoost,TH + T,CET,HJP,A03,0.2549418465035913
+Controlled,XGBoost,C + D + T,CET,HJP,A03,3.5589090983072964
+Controlled,XGBoost,None of four,CET,HJP,A03,-11.870178222656222
+Controlled,XGBoost,TH + T,CET,HJP,A04,0.7003155817751079
+Controlled,XGBoost,C + D + T,CET,HJP,A04,0.06305440266925189
+Controlled,XGBoost,None of four,CET,HJP,A04,-13.270526462131073
+Controlled,XGBoost,TH + T,CET,HJP,A10,-0.533875712410353
+Controlled,XGBoost,C + D + T,CET,HJP,A10,0.9835323757595518
+Controlled,XGBoost,None of four,CET,HJP,A10,9.496315850151916
+Controlled,XGBoost,TH + T,CET,Ms,A00,-0.4009719598488779
+Controlled,XGBoost,C + D + T,CET,Ms,A00,-2.649737887912309
+Controlled,XGBoost,None of four,CET,Ms,A00,15.175248887803832
+Controlled,XGBoost,TH + T,CET,Ms,A02,-0.00838192799052706
+Controlled,XGBoost,C + D + T,CET,Ms,A02,4.875740898980041
+Controlled,XGBoost,None of four,CET,Ms,A02,-12.673809475368898
+Controlled,XGBoost,TH + T,CET,Ms,A04,0.807657210553284
+Controlled,XGBoost,C + D + T,CET,Ms,A04,3.7589382595486143
+Controlled,XGBoost,None of four,CET,Ms,A04,-15.56872389051648
+Controlled,XGBoost,TH + T,CET,Ms,A09,-0.4265340836321734
+Controlled,XGBoost,C + D + T,CET,Ms,A09,4.679416232638886
+Controlled,XGBoost,None of four,CET,Ms,A09,7.198118421766537
+Controlled,XGBoost,TH + T,CET,TRAC,A00,-0.6357650006403723
+Controlled,XGBoost,C + D + T,CET,TRAC,A00,-1.638288709852418
+Controlled,XGBoost,None of four,CET,TRAC,A00,20.783186170789946
+Controlled,XGBoost,TH + T,CET,TRAC,A02,0.2021987664895022
+Controlled,XGBoost,C + D + T,CET,TRAC,A02,2.391335381401916
+Controlled,XGBoost,None of four,CET,TRAC,A02,-8.466220431857636
+Controlled,XGBoost,TH + T,CET,TRAC,A03,0.5728641697617824
+Controlled,XGBoost,C + D + T,CET,TRAC,A03,4.770387437608505
+Controlled,XGBoost,None of four,CET,TRAC,A03,-9.960786607530423
+Controlled,XGBoost,TH + T,CET,TRAC,A08,-0.21595338915215123
+Controlled,XGBoost,C + D + T,CET,TRAC,A08,2.1950107150607607
+Controlled,XGBoost,None of four,CET,TRAC,A08,11.405707465277771
+Controlled,XGBoost,TH + T,HJP,Ms,A00,0.23467877497438394
+Controlled,XGBoost,C + D + T,HJP,Ms,A00,-6.452758789062514
+Controlled,XGBoost,None of four,HJP,Ms,A00,16.28325568305118
+Controlled,XGBoost,TH + T,HJP,Ms,A01,0.6272688068327348
+Controlled,XGBoost,C + D + T,HJP,Ms,A01,1.0727199978298643
+Controlled,XGBoost,None of four,HJP,Ms,A01,-11.565802680121493
+Controlled,XGBoost,TH + T,HJP,Ms,A04,1.148881355660862
+Controlled,XGBoost,C + D + T,HJP,Ms,A04,4.75445387098523
+Controlled,XGBoost,None of four,HJP,Ms,A04,-13.492897881401916
+Controlled,XGBoost,TH + T,HJP,Ms,A07,-0.08530993852458835
+Controlled,XGBoost,C + D + T,HJP,Ms,A07,5.674931844075516
+Controlled,XGBoost,None of four,HJP,Ms,A07,9.273944430881102
+Controlled,XGBoost,TH + T,HJP,TRAC,A00,-0.08071128970286878
+Controlled,XGBoost,C + D + T,HJP,TRAC,A00,-6.202324761284714
+Controlled,XGBoost,None of four,HJP,TRAC,A00,19.744052463107636
+Controlled,XGBoost,TH + T,HJP,TRAC,A01,0.7572524774269986
+Controlled,XGBoost,C + D + T,HJP,TRAC,A01,-2.1727006700303946
+Controlled,XGBoost,None of four,HJP,TRAC,A01,-9.505354139539918
+Controlled,XGBoost,TH + T,HJP,TRAC,A03,0.8334912909836092
+Controlled,XGBoost,C + D + T,HJP,TRAC,A03,5.004887898763016
+Controlled,XGBoost,None of four,HJP,TRAC,A03,-10.03210110134549
+Controlled,XGBoost,TH + T,HJP,TRAC,A06,0.04467373206967551
+Controlled,XGBoost,C + D + T,HJP,TRAC,A06,2.4295111762152715
+Controlled,XGBoost,None of four,HJP,TRAC,A06,11.334392971462677
+Controlled,XGBoost,TH + T,Ms,TRAC,A00,-0.8501908099065076
+Controlled,XGBoost,C + D + T,Ms,TRAC,A00,-5.77480231391057
+Controlled,XGBoost,None of four,Ms,TRAC,A00,17.443923950195284
+Controlled,XGBoost,TH + T,Ms,TRAC,A01,0.35843836049564715
+Controlled,XGBoost,C + D + T,Ms,TRAC,A01,0.6338738335503251
+Controlled,XGBoost,None of four,Ms,TRAC,A01,-13.300048828124972
+Controlled,XGBoost,TH + T,Ms,TRAC,A02,0.06401177077997033
+Controlled,XGBoost,C + D + T,Ms,TRAC,A02,5.4324103461371465
+Controlled,XGBoost,None of four,Ms,TRAC,A02,-12.332229614257812
+Controlled,XGBoost,TH + T,Ms,TRAC,A05,-0.35414038486167954
+Controlled,XGBoost,C + D + T,Ms,TRAC,A05,5.236085679795991
+Controlled,XGBoost,None of four,Ms,TRAC,A05,7.539698282877566
+Controlled,SVR,TH + T,CET,HJP,A00,0.14472427526433052
+Controlled,SVR,C + D + T,CET,HJP,A00,-0.03484140106337463
+Controlled,SVR,None of four,CET,HJP,A00,0.6248429408675893
+Controlled,SVR,TH + T,CET,HJP,A03,-0.09062192760860555
+Controlled,SVR,C + D + T,CET,HJP,A03,0.4334371677985729
+Controlled,SVR,None of four,CET,HJP,A03,0.1888915676556806
+Controlled,SVR,TH + T,CET,HJP,A04,0.1024582545703474
+Controlled,SVR,C + D + T,CET,HJP,A04,-0.0395476055178392
+Controlled,SVR,None of four,CET,HJP,A04,0.22986113473944947
+Controlled,SVR,TH + T,CET,HJP,A10,-0.1603054841066225
+Controlled,SVR,C + D + T,CET,HJP,A10,0.10225027947279841
+Controlled,SVR,None of four,CET,HJP,A10,0.224870714283405
+Controlled,SVR,TH + T,CET,Ms,A00,0.014005427493628986
+Controlled,SVR,C + D + T,CET,Ms,A00,-0.5770257992371057
+Controlled,SVR,None of four,CET,Ms,A00,0.7535930693445145
+Controlled,SVR,TH + T,CET,Ms,A02,-0.22134077537931063
+Controlled,SVR,C + D + T,CET,Ms,A02,-0.10874723037517242
+Controlled,SVR,None of four,CET,Ms,A02,0.3176416961326005
+Controlled,SVR,TH + T,CET,Ms,A04,0.0851591669371139
+Controlled,SVR,C + D + T,CET,Ms,A04,0.20357656786801215
+Controlled,SVR,None of four,CET,Ms,A04,0.7920318314772992
+Controlled,SVR,TH + T,CET,Ms,A09,-0.17760457173985245
+Controlled,SVR,C + D + T,CET,Ms,A09,0.34537445285864976
+Controlled,SVR,None of four,CET,Ms,A09,0.7870414110212582
+Controlled,SVR,TH + T,CET,TRAC,A00,-0.12682536065219807
+Controlled,SVR,C + D + T,CET,TRAC,A00,-0.5504347180228706
+Controlled,SVR,None of four,CET,TRAC,A00,0.11423383155965894
+Controlled,SVR,TH + T,CET,TRAC,A02,-0.16909138134618473
+Controlled,SVR,C + D + T,CET,TRAC,A02,-0.5551409224773352
+Controlled,SVR,None of four,CET,TRAC,A02,-0.28074797456848444
+Controlled,SVR,TH + T,CET,TRAC,A03,-0.05567162120870606
+Controlled,SVR,C + D + T,CET,TRAC,A03,0.23016764908223308
+Controlled,SVR,None of four,CET,TRAC,A03,0.15267259369244712
+Controlled,SVR,TH + T,CET,TRAC,A08,-0.12535517770672655
+Controlled,SVR,C + D + T,CET,TRAC,A08,-0.10101923924352718
+Controlled,SVR,None of four,CET,TRAC,A08,0.1886517403201733
+Controlled,SVR,TH + T,HJP,Ms,A00,0.12342889909973209
+Controlled,SVR,C + D + T,HJP,Ms,A00,-0.26807550100470223
+Controlled,SVR,None of four,HJP,Ms,A00,0.42164741113285054
+Controlled,SVR,TH + T,HJP,Ms,A01,-0.11191730377319686
+Controlled,SVR,C + D + T,HJP,Ms,A01,0.2002030678572453
+Controlled,SVR,None of four,HJP,Ms,A01,-0.014303962079058152
+Controlled,SVR,TH + T,HJP,Ms,A04,0.12978985869637327
+Controlled,SVR,C + D + T,HJP,Ms,A04,-0.2757162414563794
+Controlled,SVR,None of four,HJP,Ms,A04,0.3671217384707557
+Controlled,SVR,TH + T,HJP,Ms,A07,-0.13297387998058952
+Controlled,SVR,C + D + T,HJP,Ms,A07,-0.1339183564657418
+Controlled,SVR,None of four,HJP,Ms,A07,0.36213131801471476
+Controlled,SVR,TH + T,HJP,TRAC,A00,-0.015973625496005894
+Controlled,SVR,C + D + T,HJP,TRAC,A00,-0.13506428954192984
+Controlled,SVR,None of four,HJP,TRAC,A00,0.5071720038906893
+Controlled,SVR,TH + T,HJP,TRAC,A01,-0.05823964618999611
+Controlled,SVR,C + D + T,HJP,TRAC,A01,-0.1397704939963944
+Controlled,SVR,None of four,HJP,TRAC,A01,0.11219019776254768
+Controlled,SVR,TH + T,HJP,TRAC,A03,-0.00961266589937182
+Controlled,SVR,C + D + T,HJP,TRAC,A03,-0.142705029993607
+Controlled,SVR,None of four,HJP,TRAC,A03,0.45264633122859976
+Controlled,SVR,TH + T,HJP,TRAC,A06,-0.07929622239738876
+Controlled,SVR,C + D + T,HJP,TRAC,A06,-0.4738919183193815
+Controlled,SVR,None of four,HJP,TRAC,A06,0.48862547785632415
+Controlled,SVR,TH + T,Ms,TRAC,A00,-0.10211348186315661
+Controlled,SVR,C + D + T,Ms,TRAC,A00,-0.5881191663640806
+Controlled,SVR,None of four,Ms,TRAC,A00,-0.05350174910646288
+Controlled,SVR,TH + T,Ms,TRAC,A01,-0.030959742419668146
+Controlled,SVR,C + D + T,Ms,TRAC,A01,0.19248320074099468
+Controlled,SVR,None of four,Ms,TRAC,A01,-0.015062986973674697
+Controlled,SVR,TH + T,Ms,TRAC,A02,-0.09575252226651543
+Controlled,SVR,C + D + T,Ms,TRAC,A02,-0.5957599068157862
+Controlled,SVR,None of four,Ms,TRAC,A02,-0.10802742176855418
+Controlled,SVR,TH + T,Ms,TRAC,A05,-0.0520163186270608
+Controlled,SVR,C + D + T,Ms,TRAC,A05,-0.1416382235819782
+Controlled,SVR,None of four,Ms,TRAC,A05,0.36137229312010355
+Controlled,GPR,TH + T,CET,HJP,A00,0.023085747534381085
+Controlled,GPR,C + D + T,CET,HJP,A00,-0.05367399978656806
+Controlled,GPR,None of four,CET,HJP,A00,-0.18447671421569822
+Controlled,GPR,TH + T,CET,HJP,A03,0.042572110113400896
+Controlled,GPR,C + D + T,CET,HJP,A03,0.02192154027250126
+Controlled,GPR,None of four,CET,HJP,A03,-0.04570747905797745
+Controlled,GPR,TH + T,CET,HJP,A04,0.03109303714292011
+Controlled,GPR,C + D + T,CET,HJP,A04,0.03668343578564759
+Controlled,GPR,None of four,CET,HJP,A04,-0.20237629662323542
+Controlled,GPR,TH + T,CET,HJP,A10,0.03140847168391403
+Controlled,GPR,C + D + T,CET,HJP,A10,0.03173795184952155
+Controlled,GPR,None of four,CET,HJP,A10,-0.05650651134282647
+Controlled,GPR,TH + T,CET,Ms,A00,0.040977024326913636
+Controlled,GPR,C + D + T,CET,Ms,A00,0.16717032336129023
+Controlled,GPR,None of four,CET,Ms,A00,1.0743223597293081
+Controlled,GPR,TH + T,CET,Ms,A02,0.06046338690593345
+Controlled,GPR,C + D + T,CET,Ms,A02,0.24276586342033113
+Controlled,GPR,None of four,CET,Ms,A02,1.213091594887029
+Controlled,GPR,TH + T,CET,Ms,A04,0.06120777875342043
+Controlled,GPR,C + D + T,CET,Ms,A04,0.4077160586350601
+Controlled,GPR,None of four,CET,Ms,A04,0.9382695929327056
+Controlled,GPR,TH + T,CET,Ms,A09,0.06152321329440724
+Controlled,GPR,C + D + T,CET,Ms,A09,0.4027705746989483
+Controlled,GPR,None of four,CET,Ms,A09,1.08413937821312
+Controlled,GPR,TH + T,CET,TRAC,A00,-0.029359731513711296
+Controlled,GPR,C + D + T,CET,TRAC,A00,-0.296548643623737
+Controlled,GPR,None of four,CET,TRAC,A00,0.26454526578713455
+Controlled,GPR,TH + T,CET,TRAC,A02,-0.021352441905168718
+Controlled,GPR,C + D + T,CET,TRAC,A02,-0.20619120805153557
+Controlled,GPR,None of four,CET,TRAC,A02,0.24664568337959913
+Controlled,GPR,TH + T,CET,TRAC,A03,-0.009128977087200951
+Controlled,GPR,C + D + T,CET,TRAC,A03,-0.056002908349924496
+Controlled,GPR,None of four,CET,TRAC,A03,0.12849249899053738
+Controlled,GPR,TH + T,CET,TRAC,A08,-0.020292615516687817
+Controlled,GPR,C + D + T,CET,TRAC,A08,-0.046186496772904206
+Controlled,GPR,None of four,CET,TRAC,A08,0.11769346670569014
+Controlled,GPR,TH + T,HJP,Ms,A00,0.025883521162064937
+Controlled,GPR,C + D + T,HJP,Ms,A00,-0.038658992020430105
+Controlled,GPR,None of four,HJP,Ms,A00,-0.16909626563979963
+Controlled,GPR,TH + T,HJP,Ms,A01,0.04536988374108475
+Controlled,GPR,C + D + T,HJP,Ms,A01,0.036936548038610795
+Controlled,GPR,None of four,HJP,Ms,A01,-0.03032703048208063
+Controlled,GPR,TH + T,HJP,Ms,A04,0.02988448298187052
+Controlled,GPR,C + D + T,HJP,Ms,A04,0.04709264531190627
+Controlled,GPR,None of four,HJP,Ms,A04,-0.215029975377119
+Controlled,GPR,TH + T,HJP,Ms,A07,0.03019991752285378
+Controlled,GPR,C + D + T,HJP,Ms,A07,0.04214716137578023
+Controlled,GPR,None of four,HJP,Ms,A07,-0.06916019009670649
+Controlled,GPR,TH + T,HJP,TRAC,A00,-0.009662809194693978
+Controlled,GPR,C + D + T,HJP,TRAC,A00,0.002738431269932562
+Controlled,GPR,None of four,HJP,TRAC,A00,0.07793078668647979
+Controlled,GPR,TH + T,HJP,TRAC,A01,-0.001655519586154952
+Controlled,GPR,C + D + T,HJP,TRAC,A01,0.09309586684216242
+Controlled,GPR,None of four,HJP,TRAC,A01,0.06003120427894082
+Controlled,GPR,TH + T,HJP,TRAC,A03,-0.005661847374895501
+Controlled,GPR,C + D + T,HJP,TRAC,A03,0.08849006860228315
+Controlled,GPR,None of four,HJP,TRAC,A03,0.03199707694916043
+Controlled,GPR,TH + T,HJP,TRAC,A06,-0.016825485804375262
+Controlled,GPR,C + D + T,HJP,TRAC,A06,0.09830648017931765
+Controlled,GPR,None of four,HJP,TRAC,A06,0.02119804466431674
+Controlled,GPR,TH + T,Ms,TRAC,A00,-0.011126881644553777
+Controlled,GPR,C + D + T,Ms,TRAC,A00,-0.19420392621167082
+Controlled,GPR,None of four,Ms,TRAC,A00,0.343948642997022
+Controlled,GPR,TH + T,Ms,TRAC,A01,0.009103872781949462
+Controlled,GPR,C + D + T,Ms,TRAC,A01,0.04634180906214169
+Controlled,GPR,None of four,Ms,TRAC,A01,0.2078958762004195
+Controlled,GPR,TH + T,Ms,TRAC,A02,-0.0071259198247517475
+Controlled,GPR,C + D + T,Ms,TRAC,A02,-0.10845228887932024
+Controlled,GPR,None of four,Ms,TRAC,A02,0.29801493325970085
+Controlled,GPR,TH + T,Ms,TRAC,A05,-0.0060660934362744
+Controlled,GPR,C + D + T,Ms,TRAC,A05,0.051552422399311126
+Controlled,GPR,None of four,Ms,TRAC,A05,0.16906271658579186

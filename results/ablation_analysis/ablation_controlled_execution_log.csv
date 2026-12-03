@@ -1,0 +1,481 @@
+Model,Subset ID,Fold,Reference Subset ID,Candidate ID,Action,Status,Logical Fits,New Experiment Fits,Fits Computed This Execution,Checkpoint File,Checkpoint SHA256
+Linear Regression,A00,1,A00,0,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+Linear Regression,A00,2,A00,0,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+Linear Regression,A00,3,A00,0,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+Linear Regression,A00,4,A00,0,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+Linear Regression,A00,5,A00,0,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+Linear Regression,A01,1,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A01,2,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A01,3,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A01,4,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A01,5,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A02,1,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A02,2,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A02,3,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A02,4,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A02,5,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A03,1,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A03,2,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A03,3,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A03,4,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A03,5,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A04,1,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A04,2,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A04,3,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A04,4,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A04,5,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A05,1,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A05,2,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A05,3,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A05,4,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A05,5,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A06,1,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A06,2,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A06,3,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A06,4,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A06,5,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A07,1,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A07,2,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A07,3,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A07,4,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A07,5,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A08,1,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A08,2,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A08,3,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A08,4,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A08,5,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A09,1,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A09,2,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A09,3,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A09,4,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A09,5,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A10,1,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A10,2,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A10,3,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A10,4,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A10,5,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A11,1,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A11,2,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A11,3,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A11,4,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A11,5,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A12,1,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A12,2,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A12,3,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A12,4,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A12,5,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A13,1,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A13,2,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A13,3,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A13,4,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A13,5,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A14,1,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A14,2,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A14,3,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A14,4,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A14,5,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A15,1,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A15,2,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A15,3,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A15,4,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Linear Regression,A15,5,A00,0,Reuse independently evaluated LR,Reuse independently evaluated LR,1,0,0,,
+Ridge Regression,A00,1,A00,4,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+Ridge Regression,A00,2,A00,4,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+Ridge Regression,A00,3,A00,4,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+Ridge Regression,A00,4,A00,0,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+Ridge Regression,A00,5,A00,0,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+Ridge Regression,A01,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A01_F1.json,888b2ddea0a61eb99fbdd7cb04eb3c9cf27244a85440b27bd25c3fcd4f380f78
+Ridge Regression,A01,2,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A01_F2.json,067285dfca76ad16c771d3f86e109a121d3991605c9ef4f6aaf2faa45d005dc9
+Ridge Regression,A01,3,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A01_F3.json,0011b47b03af0898ea9f2b584c4fedba1c226266eec2356d177a3039a51894bd
+Ridge Regression,A01,4,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A01_F4.json,2c1e841542b41659334c4027bcfc686c55b5ec7b59d1f0b92487905f18a65cd4
+Ridge Regression,A01,5,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A01_F5.json,ebfda2f8c78c8fc54f45c119e39342aeac14c643ed41f87d86c88705df376733
+Ridge Regression,A02,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A02_F1.json,e324919c3e4ea4fd57adf69a250856df06524b0f3d145c4fba42467b10e807b8
+Ridge Regression,A02,2,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A02_F2.json,a56a0638d06d23f0d06fddd07447d419eb5a68ede7dac391ffe3c0c1240a6bf5
+Ridge Regression,A02,3,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A02_F3.json,06b498fde6ac9ef73b76b182e926d9bafa95359cb543f10d53fd01cfe7c097fc
+Ridge Regression,A02,4,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A02_F4.json,b0580201fd1abccfe3e4361ab8230e5adf683191e460aa5d45d8b1e3703deef9
+Ridge Regression,A02,5,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A02_F5.json,65bb1919a28bcb17e9d5e0fda22c03772fc68dce6b109afd9cdf8a33dfff183f
+Ridge Regression,A03,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A03_F1.json,4d96bf467dc671656455de1b18c9d2ecb55ba364ce505bf11298bc9ee62a4f84
+Ridge Regression,A03,2,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A03_F2.json,c54b36a5f8712c2b1e964a68de3eb38628f40ffe2707591ee5d122dd55e54d61
+Ridge Regression,A03,3,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A03_F3.json,a524854dc39e0350525177e16ccd2dda56d3eaa20822abde5b1962b1cfdb2d41
+Ridge Regression,A03,4,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A03_F4.json,85b3b6510d5de3645e8af8cac6a8d4e9423f44c04a1db02c45812af684b97089
+Ridge Regression,A03,5,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A03_F5.json,5756c1870588946f60b837700e09e5889fd7b813fee2f4cf4aaa9dc2adcf8f12
+Ridge Regression,A04,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A04_F1.json,eb04fc969f797858f622602dc399756234f5187c79288f8f212f5f8f2e5c0d15
+Ridge Regression,A04,2,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A04_F2.json,950970c4d66a300e2e8ad444323f79299b1e867925a734c1d4be55305a4c2e2c
+Ridge Regression,A04,3,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A04_F3.json,2fd53501be96f1b66e8dfa2ea40974b8729cccd72b6ccd19e7f51409b04529a7
+Ridge Regression,A04,4,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A04_F4.json,0fb7618cead046dfcd1952d836940dadaa26fe04d08038c8e39c3e0e7e1e791e
+Ridge Regression,A04,5,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A04_F5.json,b9e3437bd4fd8525ae7003f649c98601d4db4b33903d49addd327ec018b4dcc5
+Ridge Regression,A05,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A05_F1.json,199a8e3a5db1e5c7226d13188986428b4c01223c34744c34d9d3798c67cb56b3
+Ridge Regression,A05,2,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A05_F2.json,769dfbb6e19b9f87db278773f5d660d2b11de9c8797483adf34e1e3752bd1d9b
+Ridge Regression,A05,3,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A05_F3.json,c7c8990682f8777a1a58e7140938a39479b6424f03f5fff146a2e8280c4978e2
+Ridge Regression,A05,4,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A05_F4.json,310aa1e1b6026bb8ffcceb96aff8e61d3910a4d96ec2e29d714f2765ff5c34c1
+Ridge Regression,A05,5,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A05_F5.json,1b1f64e056863d568daf825f4b8af9c8ccae6eccb61827fc8f43f8789827ea94
+Ridge Regression,A06,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A06_F1.json,a216439489e5439fa4ecee688ccab393075e9c17463d8fe7d4ae70758c5bd1b4
+Ridge Regression,A06,2,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A06_F2.json,4211fa95cdbe240257adb9d3d14c00e8619fb48b6f873e82bd2f5233b8352a49
+Ridge Regression,A06,3,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A06_F3.json,04c4d9292ac4585b2314868e71159c023941ba745e480972a14faf087df0c8d7
+Ridge Regression,A06,4,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A06_F4.json,0eae2dd791d646ce02319cbcf65600ffe78e2e51e759eafcb2732278bddf0788
+Ridge Regression,A06,5,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A06_F5.json,1dbd717d085e2ecf846230943d27d65915a1b22d4080724a9a0f7f207425bf73
+Ridge Regression,A07,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A07_F1.json,5a60a76bc994ca49d5f39e0b014651bf6d0944e2e56be49053570cb05cae7df9
+Ridge Regression,A07,2,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A07_F2.json,45e5e737756f7b6e4f44bfd4f6506b5f6d07df43162fced4989108610ea6d64e
+Ridge Regression,A07,3,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A07_F3.json,4ec79dc89b8f0d83ac02f6d8fff050b584d0d3d69dc8eb6d698f28fcefbda06b
+Ridge Regression,A07,4,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A07_F4.json,4330b87ee4a903a7c6d4480bb033735a877673ea462e1dad2ae8bd152c84ed78
+Ridge Regression,A07,5,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A07_F5.json,d57029335023c07f79c540a8b89f8e3455e0487959b3f0072ca529f4216ac941
+Ridge Regression,A08,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A08_F1.json,1d75cf0f2cf2265cf06c1207f03707d33c001eecfc638d45d05fb9941248a3f4
+Ridge Regression,A08,2,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A08_F2.json,c00ad1d2e5262ca8b6047c0a923890c6060b3aa739ad0eedb72eee06b01bfd13
+Ridge Regression,A08,3,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A08_F3.json,026b40b35b63e85b4b09ad52dbceaf440be3dd96c5d24cc23c1fe5a370e82fca
+Ridge Regression,A08,4,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A08_F4.json,f39732f72044066c1bf2313c2f9858e07612924d55188e222a7f2e306ba91e02
+Ridge Regression,A08,5,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A08_F5.json,976b895c89423f2e77dad5284ee77d50a9d93cde84fc33fac8ae90fb1d72b13b
+Ridge Regression,A09,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A09_F1.json,fd44ee60aa1615c8e19d7e0851fbeb7b58247cd587e2bc69de645b64b3a1f44c
+Ridge Regression,A09,2,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A09_F2.json,5daf44a1594dff455e9b797606db6271dac073eecc4777c9b8440cd9a56bc467
+Ridge Regression,A09,3,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A09_F3.json,0f1ba7b514ac701dc76f21844d2acc364b3644068d90fee47d0ade18f426cb1b
+Ridge Regression,A09,4,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A09_F4.json,8846eae8b8e6ccd85b9dced3bd719d56f49a16af2c69a5db5c7fd9cc7ed0987b
+Ridge Regression,A09,5,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A09_F5.json,9d50ef72fb5f78d8e545d4fbc5622bb6a2b178b002b3d1b398de29e2b39fa80a
+Ridge Regression,A10,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A10_F1.json,4378bce6c91e563fef3899766de9d7ae526ebb4737e2d3fab11e208e187d067e
+Ridge Regression,A10,2,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A10_F2.json,5af6d43dc28face30fee66066fe4b1167846be9954ce286e50b730e0f386229d
+Ridge Regression,A10,3,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A10_F3.json,8c5760fd8579ab756e2827a2db78e19c342e54f38e9d47ec05f2d7b6a539d2ce
+Ridge Regression,A10,4,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A10_F4.json,2362b0a6b1a265827240e6e9c77db622c2f3980c806724e15f6def5d386ab83c
+Ridge Regression,A10,5,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A10_F5.json,2c129710b33fa36191c3ad8e806129c07a1cb0682416fdd1cf104906f3fe7fe9
+Ridge Regression,A11,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A11_F1.json,1331cf908a97eb571d3c468335bea8dab47c89bc92f1a02cb815a548833231f6
+Ridge Regression,A11,2,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A11_F2.json,b4bb1fbd29469b2038e5c8cac844cd83564fc695a96214ab1edfa4a69954863b
+Ridge Regression,A11,3,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A11_F3.json,5f9f2ca3ee3fb52ae3e9eff999a9861b6005a6f3338d77ef5ee11aa525e365f6
+Ridge Regression,A11,4,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A11_F4.json,f644aba02ba8af26e46fc20bc0f6e33c059304e99f151b39c2e451b033d316b9
+Ridge Regression,A11,5,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A11_F5.json,cf110967f52dde8e0d0f64850892dd8d8aa845258dc0c6ce16a3946f3d28513e
+Ridge Regression,A12,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A12_F1.json,462115b4fc1cd23ad41771960f9d67a1c5ed4e619ab20a1091d5e5cfbbc3a811
+Ridge Regression,A12,2,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A12_F2.json,653a88b4bc64b39b219277243c043154bab437b6ba38fbe55795a638481ea3a6
+Ridge Regression,A12,3,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A12_F3.json,9d5970a4e927d7fecb8579178b35fd428f7b552ec805d0c808e37c936894c5a3
+Ridge Regression,A12,4,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A12_F4.json,a05405c656a563505e815c4bf1526808a5d9d616331b24916596cbdb040d8ee5
+Ridge Regression,A12,5,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A12_F5.json,cb5a7debfee41437632fbe1dcef0ad3bc10ad1378ed57b23b9e47600e35dfa9e
+Ridge Regression,A13,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A13_F1.json,d6b37c5debaf2a4394cbc4c40ed35b2b2c7a5d5a0b4c622999d94d5f241f7db1
+Ridge Regression,A13,2,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A13_F2.json,5f45cc6de964ce40cfab872314e638049e440fe8ed6210e55127ec6ef961dfd5
+Ridge Regression,A13,3,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A13_F3.json,ed36c2aadd9b55def45682e69e52dcc2b42d1dd81b06b2eb55563a367918ad3b
+Ridge Regression,A13,4,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A13_F4.json,c573b3ae5d4c11bb6f5424b6a817f52b5548380dc4a0da6b24d6591fdec3a952
+Ridge Regression,A13,5,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A13_F5.json,4485fbcd6966de1ccc8f1c042ecf3fad5044279b8b5bd621eac5fddb11f9a2e9
+Ridge Regression,A14,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A14_F1.json,54eadbce254d0672a6471e5b6f4c9780bba90fa924414a3d019d6115e4f6899b
+Ridge Regression,A14,2,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A14_F2.json,6b83f503234e7f3c6a41b2910735a96bcccd350cf390c9a673810566082eeb43
+Ridge Regression,A14,3,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A14_F3.json,eb35d1d0ee22c5658d8994082073de6cca27285f725b5540416e718ebb299a1f
+Ridge Regression,A14,4,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A14_F4.json,d18512b423985299f585dc809f8e75791820a8fa151a5de8f7f6a7db6e8e46df
+Ridge Regression,A14,5,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A14_F5.json,6cbb7403f9a3a958b417c5fa60a18e3bd77053e7017e21543e382a20da107d58
+Ridge Regression,A15,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A15_F1.json,ebb6d8273adf8e707c3e73f304a4aad891080433276fdaf701c32d54601614a8
+Ridge Regression,A15,2,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A15_F2.json,cf69bb938c05219824d29f3e821b6d9a235d7b4d287cab383627dda4695ed962
+Ridge Regression,A15,3,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A15_F3.json,b63821618b28afdc7260d007e75c73ec5149b6da2185f9316f23dea939916385
+Ridge Regression,A15,4,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A15_F4.json,b9ab4c352f3e32e664ef51ba3a649f51a09aa393f3531c5fb8efa5855fb65814
+Ridge Regression,A15,5,A00,0,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M01_A15_F5.json,de6fc4780a8ec1fc4f4b4542ae7f4946106ee3b0a1339ab4952518b19aa34636
+Random Forest,A00,1,A00,4,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+Random Forest,A00,2,A00,22,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+Random Forest,A00,3,A00,22,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+Random Forest,A00,4,A00,22,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+Random Forest,A00,5,A00,16,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+Random Forest,A01,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A01_F1.json,a7e15c494160f76737f90aa105a397adfad327e8c3bba8b951862c6563a4033d
+Random Forest,A01,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A01_F2.json,3698b71a0f43947674d886daa6717c9dd8d249f60193bfd5d77b18455c80d483
+Random Forest,A01,3,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A01_F3.json,75bf0a409c7e0c1439f25a678970a5005868a4556f395d57580e5b0b0cf2d4e4
+Random Forest,A01,4,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A01_F4.json,9a7c92b253a0f1de5dc0ec66286d33cd848718a538899740828d99e31f0f5b91
+Random Forest,A01,5,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A01_F5.json,ac41a2ef0db2430ebef92190ee76ac61aa068bce60845a11f896ce7c73f2269d
+Random Forest,A02,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A02_F1.json,8ed22e5060f1b12bcaaa3bc37f877b6de95ce5fd7ef001d7b486e5910ec78796
+Random Forest,A02,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A02_F2.json,227cfade5b67c16f4f00ede461fb0677b81213f9443430516a51560d81c4c734
+Random Forest,A02,3,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A02_F3.json,7a2387fe41502d776fc7fa058700ad82b544ba69609901ed5c918992fa6b3a58
+Random Forest,A02,4,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A02_F4.json,cd38ed8bed7dead9ed0919131bb5f3227e84263121b33ec11a905f1af61773ca
+Random Forest,A02,5,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A02_F5.json,c1676633724c05ccb48953e33f31cc7dca010617d90d226d2df76f5bfa3a7201
+Random Forest,A03,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A03_F1.json,8a67ddeb312a594af530c157a3a4e8ae423351be155b77eed5543a1b438beee7
+Random Forest,A03,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A03_F2.json,b1815c8355a6b64a3a08895f793047651da131ef493c43259a55955365ad5b25
+Random Forest,A03,3,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A03_F3.json,ba49378dd4f468567d4e77afd59d5bd7d41f0dd0f1df43afdc87dd430c6df88e
+Random Forest,A03,4,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A03_F4.json,f3656def6fabb4d084aa01ca063fd577549fc3878117af6637332c9c24d416e0
+Random Forest,A03,5,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A03_F5.json,6922ba60018164791b99e85415bc2d4008a5f6b0685b744bacca27a4d69e7468
+Random Forest,A04,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A04_F1.json,34dad5fe2f51e1958bcbaeb9ad3979a27daad631a8d208553465db6c5fb29e58
+Random Forest,A04,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A04_F2.json,7072acec7c960ce2915a0c0d34a88b1b92b6d87f0724d0f739959c6b1f8c32fb
+Random Forest,A04,3,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A04_F3.json,b4c115061db00efaa2a056532f66a81d8bff7a63076c6e5b4ebbbadde676a134
+Random Forest,A04,4,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A04_F4.json,8f459c389150041c2142989c4b5b21f2ea62cf9be2c5f9a97c3317aed66e3124
+Random Forest,A04,5,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A04_F5.json,556a545f2f4242dbeef2608511677f727aa0e047b43ae998b05da58562213cfc
+Random Forest,A05,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A05_F1.json,943f35cc7d95f9cd72949fbfaccb39f9d9036fc3be0c995a19b3adaff0d0c265
+Random Forest,A05,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A05_F2.json,4577031fc00604c24dc0614f60e27ba7d180d7b755162d83060dfab891557bcb
+Random Forest,A05,3,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A05_F3.json,a846034260b6eb82fd7416fb3e3e138833f3285320e65382f1c00e2fa2eda902
+Random Forest,A05,4,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A05_F4.json,ca66612c20c73e527a706bbe21c4edc3fbd8261f1c0354cf8165bfa59c90ed55
+Random Forest,A05,5,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A05_F5.json,adcbd0161bc397f9492906af44391069317f615d90670f6b3942d780e6eb8c7a
+Random Forest,A06,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A06_F1.json,614467fc63d37de459d9cb16e097cc67d7d42db21e1a791356ecacf3774bd366
+Random Forest,A06,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A06_F2.json,7ab5a0c4f55b5d4be137efaf049bbae5c1d040fe888d83574da4920e5122efba
+Random Forest,A06,3,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A06_F3.json,9d0f1a12ecbb77047d1566381846db29ce52cfcde358bbb83bdf2c63108aa4b4
+Random Forest,A06,4,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A06_F4.json,ab6b1fd46bb9f55c39387503a712873aa8f89fec0132f1d46d41f31c5832abb1
+Random Forest,A06,5,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A06_F5.json,38ce4a7fe2a636dfcaa55db1fd538dd2240f3af165f56326084f84f5c4dc2fa1
+Random Forest,A07,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A07_F1.json,868a721b080fd13f58196e33b22b1b347cb4677ee6335983bd37390f04bb28ad
+Random Forest,A07,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A07_F2.json,9098d95058c08cd4743f5cc2cca796f46f0047b8422fdc666ee9e11a3c759a60
+Random Forest,A07,3,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A07_F3.json,bbb351ac9a59ae9235e7fa92a31948fc3f514c4b64178525822e7b29d95838a6
+Random Forest,A07,4,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A07_F4.json,2e58a5af76cfae85b3952fdcc2a12fa29450312a221528fdaf0f10073aa29c86
+Random Forest,A07,5,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A07_F5.json,abe95c54dd99e2003f89593677843b59c07c887f29ba8c1c7f01f0da56897225
+Random Forest,A08,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A08_F1.json,1213f52ae29b0dd9c05534a1ba0d3f198c1c069a41d9b13e02ad67ab17fb0712
+Random Forest,A08,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A08_F2.json,cda29d04c58e86d2f56e505871f17f79a0a4f793074b81e8ff5e4f9f58d9fb6b
+Random Forest,A08,3,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A08_F3.json,35db731762d626c35e39670134bbfbf2ae9d67e6cbdc4d81a7bced37b76a2df9
+Random Forest,A08,4,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A08_F4.json,240c0e3954e4fdc178a047095ef3d2876c85ba6c0ede2624f5038d585f587bba
+Random Forest,A08,5,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A08_F5.json,168475bbbee34649a6192efd75cefbc5e3cf27dbd7054e405305d72b1a109098
+Random Forest,A09,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A09_F1.json,7a5677cb4a165baa888f14eecca87ac86ef748034d73c41805e660614298d426
+Random Forest,A09,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A09_F2.json,d0c2a5e17619372f8fc1beb50931049c35689347bd26baaf3f2f2ec0d9c24ad2
+Random Forest,A09,3,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A09_F3.json,8b976c9ffd7c8aad6597b54c6620662eb6d7ee5ac335cbdc51b110c5a6588417
+Random Forest,A09,4,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A09_F4.json,7c3fa870c0c1d2d2c97eb7b0230dd9d72993efb5cb506906f5ded498b4bb0e1f
+Random Forest,A09,5,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A09_F5.json,770a1716861ba8d48dbc7e1109f7d3fc1539ed2f3aca082397141068bceec073
+Random Forest,A10,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A10_F1.json,405b4a2adc78d00c7ae36ce8171fbea8f3537628ba27ac215c838337d6e39017
+Random Forest,A10,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A10_F2.json,77ef8a0d6dab60840ddbb6cb8625fa45080643d2eae70ec053c4221b48e570b4
+Random Forest,A10,3,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A10_F3.json,e7e9f0a102604cb34a6a5c0d23449a7e839736e29cafaa3c2a4f1125c288a9c4
+Random Forest,A10,4,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A10_F4.json,b3aaa3f0e2b44e7bbaaf2157aa6cd31dbb265ebb4ae14df60725d0fce13ff11c
+Random Forest,A10,5,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A10_F5.json,05fe0467954b5d012be911e721343c40ae789b7960de804433963100d0f6d470
+Random Forest,A11,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A11_F1.json,ef76615c7274f9dfab86b242586078bbf43ad267a18aa77f410c7884080ab08f
+Random Forest,A11,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A11_F2.json,453ba423fc5b1360c156c099ca3d13ff8539f5b460255af682ccee6f9e8d3d42
+Random Forest,A11,3,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A11_F3.json,b907d31325c0f4d1b92d8df84aa5857958c5b2ab26787b278e1c5cf0b8e75234
+Random Forest,A11,4,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A11_F4.json,979bcf7882d05e9147a69d12cf253f280fe36fc95c97c888e72ae833a3c328f2
+Random Forest,A11,5,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A11_F5.json,be43e1601db86e0749b94a67530b11a4713c19448259c6c596351de4eb1e7ed3
+Random Forest,A12,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A12_F1.json,560bc80b8cc795dc63743b5ee498649d6242ba5027f2754a16ad578c018edd7f
+Random Forest,A12,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A12_F2.json,08256dccb1f112fdc4710154f2de747b8cb9761a749ab07d1a1e2b2f1dad3bac
+Random Forest,A12,3,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A12_F3.json,7fbab92d41b163ffb0681b3dd9da80f382d6a596c1b019f6dc572e5baaebab5a
+Random Forest,A12,4,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A12_F4.json,dd1e901381cd3bcd3b09e74aa9edc06ea4b4e2a8358eb4064faef6fee4f9ad87
+Random Forest,A12,5,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A12_F5.json,88d8bfae0e72b4222936d65aafce54292fbde8a520928c3809c423e32b769b41
+Random Forest,A13,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A13_F1.json,6e4720347721bcdb0d14a34f3fc6a9a50eabf988b9978ac7970ca372f43ceb95
+Random Forest,A13,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A13_F2.json,c5db57ad11c8b867c6cef2b130d9a5bcc1aee0e0d5b0990cce3090751f47f3a6
+Random Forest,A13,3,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A13_F3.json,07ab5bd4c11a60c5817e2558b746c7b0306f85383d3da205ee6324bf76c764ce
+Random Forest,A13,4,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A13_F4.json,e5d4b31be7fb1d026fd40ce69f40f1a6c7ee1aa316a5964d2f95f08b58b24ef7
+Random Forest,A13,5,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A13_F5.json,a81a0411f93ec5c7a41e5a8c8e479ce7885960cec8cd73d79fb5224da976617e
+Random Forest,A14,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A14_F1.json,8f0f3915e0e50bf52b3088dcabc8fcb281c340c558ca6400bd9834185e18fbd9
+Random Forest,A14,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A14_F2.json,4884680118d29d7b45cea9cd4557a847e6b888233e66980de33f7ae756628fcd
+Random Forest,A14,3,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A14_F3.json,fb3459d95771a4f54cb472fe346c2d6480341fd8cc0b17d4330add98e861d08c
+Random Forest,A14,4,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A14_F4.json,83b62dac6b59e54dbb4801569d66ca40351d602b44023613a57194bf7c06ce23
+Random Forest,A14,5,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A14_F5.json,71dfa7969e7c0c41f20aca1cef9a6b5ef720e5c3f149d5756ecd75b50f0f6510
+Random Forest,A15,1,A00,4,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A15_F1.json,35052dd9e48bd2c2df231e7e92abe162968c8e08ce6417e2713742a3cf17fdb5
+Random Forest,A15,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A15_F2.json,a8a8b004c19ef663e092d360473183f732c3b5f5ade2ec0c6492a124b7059bb1
+Random Forest,A15,3,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A15_F3.json,edf9b710c26cc41e7bb5dc3e41f8cc35d51ab081bbd7e2cc9d8d191bc7d6edb1
+Random Forest,A15,4,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A15_F4.json,65e56c130e66fcd77eef424c33e9fccbf10367a9d43e9976461ee6390fef75bf
+Random Forest,A15,5,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M02_A15_F5.json,b253b4560262761c6b2467dae1f0cc5cdfc248627cd7fa15c693b3a7031a83bd
+XGBoost,A00,1,A00,15,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+XGBoost,A00,2,A00,6,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+XGBoost,A00,3,A00,16,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+XGBoost,A00,4,A00,5,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+XGBoost,A00,5,A00,11,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+XGBoost,A01,1,A00,15,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A01_F1.json,1072da414357162855607cadd5b5ee3d05b6dc24d9e650ecc1bdad28f6613ad4
+XGBoost,A01,2,A00,6,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A01_F2.json,d518f7fb6eddafb36b8e41cd58b4689bd8a0470db05bdd1604d9c7d1878a10bf
+XGBoost,A01,3,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A01_F3.json,7291dc1f6f53e5193e6c298ed0b8003b75497bd605155f9acf3fd36396543ddd
+XGBoost,A01,4,A00,5,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A01_F4.json,4182dff7c2484239e7b9b1e91a6568ebc96b84993af5f653c7fd1a86d57719d6
+XGBoost,A01,5,A00,11,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A01_F5.json,772616fe875b2dd408f04c6f3c9d15c3a9396c65e06ca6663e0da4edd101da25
+XGBoost,A02,1,A00,15,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A02_F1.json,ba7946672572f8f8fdbeb7fbfc3dd37ab019067b901a69d5769d571294c5f23b
+XGBoost,A02,2,A00,6,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A02_F2.json,5e3a173f37b44678c32743a0c305bf9655348a98fd5bcbeff8ab53fdbf92bf53
+XGBoost,A02,3,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A02_F3.json,bd8b2eb14b23cbeead506fe08643f61a7a2b5abb0850dee69615fe66265b67e1
+XGBoost,A02,4,A00,5,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A02_F4.json,5daaa26a878eb3149fc9da0e3d7c52f76214d82eca375fccd577cd5d463e3538
+XGBoost,A02,5,A00,11,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A02_F5.json,0d2010c05c027318b4ac3aad77d2360ae6c0918ccc6c20a08693ab16342299fc
+XGBoost,A03,1,A00,15,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A03_F1.json,aaa02c78f7e7d8285c1eea6715ae7d73bf62029c8167ef1c220a5969ef1ab9a3
+XGBoost,A03,2,A00,6,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A03_F2.json,4b03759e7ffd478aa0be661685cb38406b0eba0fba92ccaa96f8a7c111d8b64a
+XGBoost,A03,3,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A03_F3.json,822d8c0c143e511ee9af62a42cad111a167331f41c14b53a6c45284e23ee192d
+XGBoost,A03,4,A00,5,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A03_F4.json,76a720aaf61020cae7fb69378325f07f271b8976a7594189018273e273ab8898
+XGBoost,A03,5,A00,11,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A03_F5.json,557544adf2c80e7c49834bb94b4b90df192b9c8071a40aa463b6f74ba63b8e88
+XGBoost,A04,1,A00,15,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A04_F1.json,21796b6f2a19a6a579bdd135193c272b2505396b89c2cb22a9620b9b1ac88e24
+XGBoost,A04,2,A00,6,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A04_F2.json,996e3c08fc449e8d8503cdaf0940b842a4808ebd4c64812123d376f182b171c9
+XGBoost,A04,3,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A04_F3.json,6f54af44919ec2c1d94cbf8a16f9dc620b4e5aba424d5f65c4c798ddc43ba57c
+XGBoost,A04,4,A00,5,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A04_F4.json,0c24c5c9d339c0ba7f3e6c530c04727a96d98d75d243eee015b58635065e1ee7
+XGBoost,A04,5,A00,11,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A04_F5.json,d3e77eea665d7ace0d434b506c6c710aa853c0bfe7ecf3f165b980c7171ef81b
+XGBoost,A05,1,A00,15,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A05_F1.json,bd7e550921e6eea1188e1ebdb2950542de299989ffde71b161ccbdf71ab7baca
+XGBoost,A05,2,A00,6,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A05_F2.json,ba003b7780f9ece826a1ce9fd09c26ec1bb0fd893a6997ead0e9e3bee001ed3b
+XGBoost,A05,3,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A05_F3.json,4c9725e7ffb85ac180dfeb1a4b8165aa0176a8b874615c18bb078f522cbc8286
+XGBoost,A05,4,A00,5,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A05_F4.json,5692df43d9d3f1b2b32a008b06e7b7a7583c64b47d35290e0f2a38b41474fbbd
+XGBoost,A05,5,A00,11,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A05_F5.json,f0d5f5102d27c6c2ae1c592113b59dee0cc1b8194371cea8b4fa02adfb7a7e4f
+XGBoost,A06,1,A00,15,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A06_F1.json,77ef6d85aa038d1eb04c331ad5ba9294c1e1248bd4fb16096df76eda84c6e553
+XGBoost,A06,2,A00,6,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A06_F2.json,e4afe8e4687a66e97002e653d10233b2e6f241f5fb5ac1f320de7063c1d65b15
+XGBoost,A06,3,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A06_F3.json,4d989fcf19d239f852baa4182daaeabdded85186820a00a7d6c2b590c68d695a
+XGBoost,A06,4,A00,5,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A06_F4.json,32b3a3a94bd10b67a4b23c32df6c60efbd6cfa81dccd49f6bae6d68927ee3475
+XGBoost,A06,5,A00,11,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A06_F5.json,2cf0cbf34b7f8087a65b17a2166cefff5832b355277e8644734dbfde93510aa3
+XGBoost,A07,1,A00,15,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A07_F1.json,e9326b25f753a70c526bf41578a54a285a1da943ef3f7274e505d8d16af217a7
+XGBoost,A07,2,A00,6,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A07_F2.json,d0f3baaf980ad1874370fccff068b9c9017434df5f45f58f099dfd5de2adf253
+XGBoost,A07,3,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A07_F3.json,2da9b9dd2149a32909c9b268f8510697f73c0570627e3a8fafa7115d3b4f80b5
+XGBoost,A07,4,A00,5,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A07_F4.json,d162ef1927ed5037aad3352afbc3e8d741a787e92373a28c50a5517bc62cb617
+XGBoost,A07,5,A00,11,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A07_F5.json,3178c9ebc919003beab59469cf46fda9f480a517dfeeafd04df0bb15d1f42b0f
+XGBoost,A08,1,A00,15,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A08_F1.json,7183d293ebd16f8a947e80edd6a15412ce1add82a746476d787ad7904285ff5c
+XGBoost,A08,2,A00,6,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A08_F2.json,4fa6f5615e3f644a4a6bbfb7d927644cb190629bbb6cb27090d3359ef237402f
+XGBoost,A08,3,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A08_F3.json,e41e8f035f9307e4341afd2a13768a48ef19db37de671da395f43f65898429c3
+XGBoost,A08,4,A00,5,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A08_F4.json,e05673dfbd00edd032f542f115381bd3af0d4a94b550232b8e718fb3d7601327
+XGBoost,A08,5,A00,11,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A08_F5.json,0380b9b5274b50ddeb0a6192ade8088737b37223aed7f8b3e88ecb5fde3b5896
+XGBoost,A09,1,A00,15,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A09_F1.json,3ddaa2ae7d35c0216c281023d789c3e655b6ccaa79e173d52feb5962990d9093
+XGBoost,A09,2,A00,6,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A09_F2.json,09a27c85be86e820b25012156729026150ef87ebcad90d06552320b28a052cfa
+XGBoost,A09,3,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A09_F3.json,e4cfb8541c56b551062a702c34cc7e8d8aff6fbcaf0a6bcd5435e0fb06d5d823
+XGBoost,A09,4,A00,5,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A09_F4.json,3f97619a02a3929e51781fc7d1184ee3f691afa6cb38f94c6b5f2539a6400fc1
+XGBoost,A09,5,A00,11,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A09_F5.json,a34ce10c81b124f62e3c7132160423066038a97c17ad73b8be090b8682f065f7
+XGBoost,A10,1,A00,15,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A10_F1.json,b995126324b7a0434b66c21b60d65dde03791b27431e015e6632a0ba895c838d
+XGBoost,A10,2,A00,6,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A10_F2.json,9c23b338ee33a9d5569c4cfecd699f5baca02e9dcf7a7a2e8b725a8cb7104ce2
+XGBoost,A10,3,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A10_F3.json,54cb07c20e6d6bca68259513c11d559c3bb3104976ace8a61898b597bfc9399d
+XGBoost,A10,4,A00,5,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A10_F4.json,f950dbdd34bc682da309a7742ad86428999525187e064356e2a603289be26df4
+XGBoost,A10,5,A00,11,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A10_F5.json,5e14e792613eaede95e2be989f3c9d229a1e1341c35fd6ed55826dff61345f21
+XGBoost,A11,1,A00,15,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A11_F1.json,c09a17b5d6053afb381a248c7e932b18d4143b0466c7a82f2f6a607aae787427
+XGBoost,A11,2,A00,6,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A11_F2.json,16d760e169c99843a08704da839203065cce6b236c57163823a7cb9d0bcb5dba
+XGBoost,A11,3,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A11_F3.json,fb468a61e9120a5c388568624e87ae6c019545619cda987b76f142003f7e98d9
+XGBoost,A11,4,A00,5,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A11_F4.json,26099b3afb2a0a759dc03455173187c7c1658ae7e4c0fe6dbe28681c62da2e9a
+XGBoost,A11,5,A00,11,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A11_F5.json,1ed70293a82ab280f8f226daeedbcd6dd4ab33cec46d3caee44b899f1ae6f459
+XGBoost,A12,1,A00,15,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A12_F1.json,15ffaaa4f44c4d3dd5ff2d870fa5c049f3f64753cf1b6d97c16093db3bf8ec81
+XGBoost,A12,2,A00,6,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A12_F2.json,e1dff6d79b806a6ce4e62f89115807c8cc8161c4ad726b62f04f2f42c0b619b0
+XGBoost,A12,3,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A12_F3.json,24a60db9944d0ac99db29250d984afa65ad7ced3fb27ad61eb82fda44bafbd6a
+XGBoost,A12,4,A00,5,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A12_F4.json,f007de2f0d590d7fd07e111fca0cc0d344cb82a8fa2b73ec300ffc3c84425d84
+XGBoost,A12,5,A00,11,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A12_F5.json,79a348c1302a33ecc19a05d5abbdbf4b94c8dcee425677999c9dfbb66abb40ad
+XGBoost,A13,1,A00,15,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A13_F1.json,0022038b828eb01ed69b6db0dfe23528965251ee428f67b329b29ec6fd122783
+XGBoost,A13,2,A00,6,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A13_F2.json,eded8831fa60ca9cb695baea2be22ce8fbbe331143993d44158e9dcceb044e88
+XGBoost,A13,3,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A13_F3.json,1fcacbd2ef233327e0f00cb6a2c4211110017c06a830eb9a1d583387d51a4038
+XGBoost,A13,4,A00,5,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A13_F4.json,63de111583700e963f9ec8db29c57244abd39c2885911eb6aca6c1f73329c0f7
+XGBoost,A13,5,A00,11,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A13_F5.json,57de47542e4a06a6615222cb98867b139e6a9402883350ede1d25189fc9bee56
+XGBoost,A14,1,A00,15,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A14_F1.json,3f392e63b3cf9659b89d5cec2a3daaa673b396c7d14128c40fd87afef0154fef
+XGBoost,A14,2,A00,6,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A14_F2.json,bef3c15a319c04342df0ee1b5b60272f5dd71510f9d40a858ea5c872d3cf9b82
+XGBoost,A14,3,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A14_F3.json,e5a7b992a737e61993d6dfe994e5fb6eef46f12b035c49b78de73bc6a3751f51
+XGBoost,A14,4,A00,5,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A14_F4.json,e73f7dc75d9e4e0cd53a00abb017db119012c400e5796a80c9efcf156125b8d8
+XGBoost,A14,5,A00,11,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A14_F5.json,530a11f0fd3cb907b27379c6ff8cf0a97fe089f35dfd8dc061a83f52dedee1e8
+XGBoost,A15,1,A00,15,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A15_F1.json,1209aaa23f83841dd052ba6938e6b7ec1d58a4b396ee3e2c89c1c92fc9e2e14a
+XGBoost,A15,2,A00,6,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A15_F2.json,afab2e90061b1bf2104d2aa457883f7e6b3e95bece8d29c84e9865973cdd1a0e
+XGBoost,A15,3,A00,16,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A15_F3.json,b33a7af4b4555f0493a5a53cd858e3868ccd365266c3a1c16334e081b2900d14
+XGBoost,A15,4,A00,5,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A15_F4.json,b3c84aa31752cda333ffa11513d076e75bd57a522c3f663999296c87b01cc867
+XGBoost,A15,5,A00,11,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M03_A15_F5.json,8c14f009e396574e2a0dca42229ad9c08a8266e22e6918683a0644959efd2c75
+SVR,A00,1,A00,19,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+SVR,A00,2,A00,22,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+SVR,A00,3,A00,19,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+SVR,A00,4,A00,19,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+SVR,A00,5,A00,19,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+SVR,A01,1,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A01_F1.json,d464fd84cf09193b25bebb830765f4d91934bc63a9d9002c3280793bcd96a5f1
+SVR,A01,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A01_F2.json,f7ecf9f48c1b7d4bde690f8f135cd896b8e1cfd25fb2566d80577864b54dbaf8
+SVR,A01,3,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A01_F3.json,898dfd15f7c5366ee1c615e40437151c5c4a66fce8cb37c1316e392f9340bebd
+SVR,A01,4,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A01_F4.json,b9cce07d110a715059b65f22053493dfc14c4763d73117a4a6ca6faace056b43
+SVR,A01,5,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A01_F5.json,6f654c391784a90952a20043c6247ddaab2689d1da5388d20babbaf8c7580f81
+SVR,A02,1,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A02_F1.json,eaf1604d2e592ee4e2776c5d20f66cf6cc3ca75981753cdc8fb13627bafeb770
+SVR,A02,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A02_F2.json,2bffbf83953793eb37bd29dba2286bf8655e55882358e5039b52e4712de8768c
+SVR,A02,3,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A02_F3.json,57282aa32e6152a084d1244ebbbbb89664b59ccab8310d4bd372e5793b9f7e73
+SVR,A02,4,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A02_F4.json,6f32f49b0cf69551b3e307c2823f83f338f74c148b4eec0884d8ac8e88c2c65f
+SVR,A02,5,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A02_F5.json,34e040f02b40254734952a8933aa202995304e618614532bcb8626e9499a3924
+SVR,A03,1,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A03_F1.json,efb37f755d4e5955ff5770dd8d8d89b338fdc5ae32d14781e777f70d39c90272
+SVR,A03,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A03_F2.json,27b9606cf00651be193e76e633d0675ec122c92bb210bf8c21fff25311907541
+SVR,A03,3,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A03_F3.json,1ff893387d8d12c9ad667257fc247002511b0e31530ec355d135706b66ac0ec3
+SVR,A03,4,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A03_F4.json,ae33f42aa0c4f43db11994ef4ffaf047b69a83c5c5d2ec20e23fd0d39b0dcc64
+SVR,A03,5,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A03_F5.json,77d5e455e07a1b8965894a9020b23ffd2640a603c9bc915696495f8e51d56ea4
+SVR,A04,1,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A04_F1.json,8800531b108bab04345909bcd9073deb0b36ab69e86a3eb4593b14430ff94530
+SVR,A04,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A04_F2.json,5ceb480f2ed0215559e69599fe1f9ab1beb947988fb3457c247bc57712c50895
+SVR,A04,3,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A04_F3.json,a05643eee2fb587e91a6a9e5b7bb642691b25546800f0d285bd3f7f3be5a84b5
+SVR,A04,4,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A04_F4.json,19fd4fcef8519fe8c3a59a21a7660bfc850abdcbece939683ecb74b63f1f22f7
+SVR,A04,5,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A04_F5.json,de7c5461c52eccd3aeb726bd14bb22bbfa4d67c62e339c6f4a9d79c673546e55
+SVR,A05,1,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A05_F1.json,d18dee2d8a11a969ac10d453edcf7bc55839333899de8fe260ac23f55cdaecef
+SVR,A05,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A05_F2.json,3cc20bf76394285465023f8f6a99769d92d0ed3cd9c05f9835c40e39e3ba0539
+SVR,A05,3,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A05_F3.json,2664b6f68ea6325d9f01b9db51f1d0edd4480359929b0c321ff85ad5d23e793c
+SVR,A05,4,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A05_F4.json,9c037fa7590a69e2725cd402b8a8a44a3048dbd209e1ea284c0264b0eb68e0af
+SVR,A05,5,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A05_F5.json,723eaa545dc4bc41603185a1050c4e6735d9550bd3b5cba055a74e3de6d3d749
+SVR,A06,1,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A06_F1.json,c2a0c116783d4ea8627565999cd07087b0b6664854113a30df0c13519e7988aa
+SVR,A06,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A06_F2.json,f47ceffe5be152da5bb075f2465f703dab450d26d5bacba045341b4d3202bd93
+SVR,A06,3,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A06_F3.json,281008b1f0ac0a9b39c1a5a1658e469fe100456c3e3b158f4be10b0ddd766e1f
+SVR,A06,4,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A06_F4.json,9f1cfaf84a467e8fe22617c666eecf3086d0b954f2d889e224939816dbf39895
+SVR,A06,5,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A06_F5.json,e493d3a992a543a7906f9d738e3e78baed02b9e07bdc4accb32c1a482bb822ab
+SVR,A07,1,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A07_F1.json,588fa47f673e712dfcc9ce2201df3ea4cd2bb7c9fe39820a54992e3b2466ad7d
+SVR,A07,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A07_F2.json,73e2f2b6c1b11d4029d2826bc568da7c78916bf1be4130d72f5eebe76271c389
+SVR,A07,3,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A07_F3.json,53ffe192ac907660979c3dc77cc316e14c34a6b8d888622c3a10b6f3bfd3a608
+SVR,A07,4,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A07_F4.json,5332c1572109c33b10ade672bea05e5047f618dc3aea6c3fe2a0014c26527145
+SVR,A07,5,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A07_F5.json,135e7b75a03ce48b42b6662763b7311b6c6dc86e4f8c21fba4e7a795addd2d0f
+SVR,A08,1,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A08_F1.json,590a21aa4597ae86c79f85fe75d6897d76e1c1eb794209fd999e73a89730e12d
+SVR,A08,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A08_F2.json,0b2fda6f888ea068a62c3e52b0262c37774212ffc69b2da97d6d5e99276095c8
+SVR,A08,3,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A08_F3.json,d15ebfa4a64d77697f5f0c4134940d272346c61bea9966b19fb6d70348d88069
+SVR,A08,4,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A08_F4.json,01d4d86b4199eaefc97f7b609ecca656b30cc8cda6a78c037fe2a0cfab3b69e1
+SVR,A08,5,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A08_F5.json,4094cdc81a1ba462187025409d8cc59bed94feab988108db6e6d1814e3f661f7
+SVR,A09,1,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A09_F1.json,eb89b400d8c02ffc37b7bd6438c79ffe4a667fa2efa3e07abbc5bbed4a1f487d
+SVR,A09,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A09_F2.json,24b62c718bb7ac1cc4266a1e5696b26e644d74ee54247582db65e29640389fc8
+SVR,A09,3,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A09_F3.json,4e855279131bfdad4541d112215607896c1c51477f09ae061870d909fb968a69
+SVR,A09,4,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A09_F4.json,c64d2f6e51708338bf84a01ba03b2c5a71f6f038b15c7f25a2a0941aa911c5da
+SVR,A09,5,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A09_F5.json,bb056aba84c2dbb42f6d3575b1c714e2f06c6d36733a48d83b2e4a8db72c36e5
+SVR,A10,1,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A10_F1.json,253ab09f4a99df4ad31b3d85400b19aee3c5c261ccf212518683e79392795fe2
+SVR,A10,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A10_F2.json,dcc02b27bee8a7b354096a82a344c895bfcf4f868afbf748c440da03d5a0f704
+SVR,A10,3,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A10_F3.json,82a7feea2a419d50d6cfe1e55231c8e4a1e058a7a6923771fee5f2168af8d016
+SVR,A10,4,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A10_F4.json,a02990220e996205cbd9c08eecb7ef6a18be82327a62d52a428b2f0b31980d6b
+SVR,A10,5,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A10_F5.json,a5bdf3e9b3928ab4e9e3029112778f67a9fb7103c88aef52640f8cac651cdadd
+SVR,A11,1,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A11_F1.json,dd7dc6472817bc90b3e218c7b73e76e05c793c484eac37ff1d6c3a2cfb3239bd
+SVR,A11,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A11_F2.json,431d5e85f8cc4b1b4c6162b5e1c4cd899b1d14a5aefaf25f690bed7893be6de3
+SVR,A11,3,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A11_F3.json,49fb8452f4baccc4edc680c5cc75612e6e311cf5b97b51c8c25166a06f944c90
+SVR,A11,4,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A11_F4.json,5850cbc98440ba304d0f14b596f6e5aac5764b9e2265f2412bfb0012350bac89
+SVR,A11,5,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A11_F5.json,04bc09d8390bbf37159a7dbec4dde12f982b5b365b9ca075967c0684144e5ac3
+SVR,A12,1,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A12_F1.json,f0e8134c6011db2f3b11da319f801e96db7c7b3b4418e02898be1e285150cc79
+SVR,A12,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A12_F2.json,8defc3ce9d36a1fdeebc9936d51cbfd215b8db402bb8c573e8795f341c267345
+SVR,A12,3,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A12_F3.json,e25ffa90a2d0237e5f0bc0664eb62e777a47921fe7ca89ab1b7de8c200ca1bee
+SVR,A12,4,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A12_F4.json,a8ba522a50e3b332d525a9e0a13de18f892ef11e433e85dd07ffd400a03c124c
+SVR,A12,5,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A12_F5.json,f8c30977b8fc4f5d429dd8e0ff94ffd48b88c87bbc32e1d8dc08023dcd5b7cb5
+SVR,A13,1,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A13_F1.json,909c243cf74e3f3992c733586519a13c219a8afd5825b9573bf2c04cb388f155
+SVR,A13,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A13_F2.json,5f7d216ae1a849b3571762a5a656c9083b25da854b3c441aa6f8bbe17ef90923
+SVR,A13,3,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A13_F3.json,d0bd9fa0a259b685f1cf7c41550f27470dff0b1fb197854bc99269613c1d4b37
+SVR,A13,4,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A13_F4.json,b6195d830beff0735ee34226882cb88838362066717d927def484c6586220b03
+SVR,A13,5,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A13_F5.json,9535af9f2a0e189524b0dec112432a2ebc6eb279c33328722e7889b45f010f9f
+SVR,A14,1,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A14_F1.json,c6bbafed0ee76e41a81a88f044d8154a613547abd13e26ff1f34e3674a96a713
+SVR,A14,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A14_F2.json,2deca156cfefe906b58000da073d471fa4fd92422e927f8276141ae79f3b7d84
+SVR,A14,3,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A14_F3.json,d12f411a1c593f860a787d831abbfdeec6b4707b264c956bf7b68e2fdef2c138
+SVR,A14,4,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A14_F4.json,a01d70fdddf5e0c5c20b49085b31896ae87adbbe7c9c833bacffa7276a3570f4
+SVR,A14,5,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A14_F5.json,b882a2056a1d4a8a989a57128dc3598af3e0ac969d29f1aafb1710d5d57b99d8
+SVR,A15,1,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A15_F1.json,c34ed3741e9a4e6839f0e6d555f8670967b590f95366190922830499947c5e99
+SVR,A15,2,A00,22,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A15_F2.json,439131ba1f579bdc92742d800cf43b5549ecd0a13d60170f378ed4aa6d568390
+SVR,A15,3,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A15_F3.json,dffca5d711ae0af401e49c3bb94988be6f635e70621b36ad091b5fb56dcbf262
+SVR,A15,4,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A15_F4.json,ebc27888b3ca4b8a0cf212464fe18b18cc34747cf8ac392c39d8d3a3f91269b6
+SVR,A15,5,A00,19,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M04_A15_F5.json,245ea5c0cbd67d7982fa63c8d410a5053b7967fa55cdd94c6dbc7d54127d5b78
+GPR,A00,1,A00,25,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+GPR,A00,2,A00,31,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+GPR,A00,3,A00,30,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+GPR,A00,4,A00,24,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+GPR,A00,5,A00,25,Reuse A00 endpoint,Reuse A00 endpoint,1,0,0,,
+GPR,A01,1,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A01_F1.json,a03e18fae47a3c5232bb9ea9294258c00944db72692d208bfc49ea625fa7f77e
+GPR,A01,2,A00,31,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A01_F2.json,99ae50ebf6d56398f550d041ee178e186908820bc66f05a5430ef912bd01c6ee
+GPR,A01,3,A00,30,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A01_F3.json,fb8230e3701aacf82e553badcb8717852a9fb29bfab11e54bfea116aebdf6ce8
+GPR,A01,4,A00,24,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A01_F4.json,c6fb8866bc68a42583adc3a95088773835d5609b59f920b715f2847b04aa5bb8
+GPR,A01,5,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A01_F5.json,9fc4930d19b1532519816cf30ee16585135efeb7f8443f87a7fa5b36734e4643
+GPR,A02,1,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A02_F1.json,09267e04fa87678120c487b927f3aee72fb92d784c0b01c426f7840f7263a4d0
+GPR,A02,2,A00,31,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A02_F2.json,9a454def8fc49d1d00d27e604358a73ccf2f5e1721850b9bea42b4c80808a4ec
+GPR,A02,3,A00,30,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A02_F3.json,b2d1f3a6fb9d29cd8bdda16cc4bd1eec60c97a113e0fd13ae25b52a4714613ba
+GPR,A02,4,A00,24,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A02_F4.json,d9d9ae2b2a5e4e9c3b64fb1229ceaf5baa31c7ed69b9710f30bb1e3acc529685
+GPR,A02,5,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A02_F5.json,508716595dc8eb2645267287b983461e3ada5b2915a4b7f489d69b4ed55b9f12
+GPR,A03,1,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A03_F1.json,3c81cd5194fd4b0a8e4545a9112d41383228b53fd138a7bb61e46ab5f0756c4c
+GPR,A03,2,A00,31,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A03_F2.json,52b375c00a091b773b4e92ae73573209938a13f43bcc41bd861390ba6005aa9a
+GPR,A03,3,A00,30,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A03_F3.json,374778031913640bb59f6c167aa339bf9cc6ea88c7f786884e53aad79d47e0d7
+GPR,A03,4,A00,24,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A03_F4.json,4abf802786bcba4c2df72faeba0fceeb0de5bf7abe64b1a378bf3d193f1a4f30
+GPR,A03,5,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A03_F5.json,4e095572770e76701851828d634e63d6d6e4d6091f4d93a3d02b3fb3c9952686
+GPR,A04,1,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A04_F1.json,84804076f98630b4bb846e9aeb308e6325d002fb00160f3ab6069a4d7e0673f8
+GPR,A04,2,A00,31,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A04_F2.json,ffc3fe320ddd22d68b443f101e6e042fe44ec5ae857fc1b34cf574718c66918d
+GPR,A04,3,A00,30,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A04_F3.json,80a25d38651319c84a80dd9443b3fa1d5faea99f8791a14ea3c80638382dad54
+GPR,A04,4,A00,24,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A04_F4.json,293f4641993e8dc0bf961c082e36c9108c6a89644b3faa179d51dcb95cc9fd05
+GPR,A04,5,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A04_F5.json,e213ef4599429f6ebed0800bcea37e60c2bc1e1d93d06534606618dbdaa72791
+GPR,A05,1,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A05_F1.json,c8308ae68362d0c2a4a53a7b54ed5304bc3892173f9d0c39c1d1f8b7b36f6eb9
+GPR,A05,2,A00,31,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A05_F2.json,4c875642c0be79c8e6bb43458fc959ea462f804b5e45e35084421fbd686a4efc
+GPR,A05,3,A00,30,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A05_F3.json,0947ee4a756e373366c4909a5f14ca587f9078f57813d642e69a5d77e26a58a8
+GPR,A05,4,A00,24,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A05_F4.json,f69ab25c8721cf5c113dc3a40bb707c7d40be9e362de190a95c3550be5481a83
+GPR,A05,5,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A05_F5.json,a5bfbc411a0c08573a9da658f432b58d91f91346f55aeabcd5f93a0cdcf33c0c
+GPR,A06,1,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A06_F1.json,acc8a9b50d920df35a1a6d1067d7b91df9a29f7db179f861a923d36ec9f7b0d1
+GPR,A06,2,A00,31,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A06_F2.json,b091672271bddcf6000fb6906b8863048294299ac912b505cb5a35489ec405ba
+GPR,A06,3,A00,30,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A06_F3.json,01541d9dacca49bd260398b8f8a30305e14fb26570e1d5df736e5be16e095b8a
+GPR,A06,4,A00,24,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A06_F4.json,a93a2778f01117d07cfa34d77ac640060a4157b3ce262cc04db0e66d5c12de42
+GPR,A06,5,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A06_F5.json,cac23756b995563eb2b9685f9b18d658c3f4f7a41695b42a59f9e8aedc043c07
+GPR,A07,1,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A07_F1.json,6a88f09700e7370634e93e42f8f13dfe5484d8b6945e2c8a6a74ac1025f61877
+GPR,A07,2,A00,31,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A07_F2.json,542a31440369b63f86319c40c28e93cd4ed6bfbf2f2ceb44a42b9574ae4a305a
+GPR,A07,3,A00,30,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A07_F3.json,3461729be75017654ae396d2a8048ad1c9dfdeef5badf00235efd2a200307603
+GPR,A07,4,A00,24,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A07_F4.json,b3cfaca37d59f819a3e899af243aa1d370747ddd8e0873b7dc3e78f10150474c
+GPR,A07,5,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A07_F5.json,e41f8f9ba114f66d959d9ebef5aed529b205b90cca11fd290694298b0d0c8e76
+GPR,A08,1,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A08_F1.json,7278ad4ad5105660e83dc16800d5cc755127a9bf9bd5e071d20d1d4730b30f05
+GPR,A08,2,A00,31,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A08_F2.json,0e1170a4e23d9f5a26fe5d7e4bdd8fe4fc64ba1cca31bddd3253358fb1d8a720
+GPR,A08,3,A00,30,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A08_F3.json,4e9766a019b713414ae7bf6bcfa8415cb8d4cec2936b1a8ca0e956658a07e456
+GPR,A08,4,A00,24,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A08_F4.json,820cb19f9c24bdab0f213175cde252793ae2c080268d09ebef76c7b8a781428d
+GPR,A08,5,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A08_F5.json,66ca2d1f59272711941b200d45c021b9807696d7dd075cb57ea55a856fe479ec
+GPR,A09,1,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A09_F1.json,49917a3aab720acc49937e8d1abcbc5e6c842e1df98b6cacf4e1cc77df1715f7
+GPR,A09,2,A00,31,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A09_F2.json,11e7dd86647efa5055adaf18dd9845ef30625419d807bfd9aece275df85dad43
+GPR,A09,3,A00,30,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A09_F3.json,1b69c37bac1fe31969d38b577f79c2b490ea63f06da6a14725e7ae903fac1d18
+GPR,A09,4,A00,24,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A09_F4.json,e6ca415210f222bc12d3ffa0687d7d93eca728048f4c10d23f4113634a4c7682
+GPR,A09,5,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A09_F5.json,de6f58e841c57aeba68f75e106bd55080a918dd8611d315b646d317ea8785863
+GPR,A10,1,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A10_F1.json,90aedd203bb544b5e6ebf1a9adb27a2a749d4ce57241fb4bf63f4e43fc1dcdef
+GPR,A10,2,A00,31,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A10_F2.json,dabb82aa6e393ab6c64eb3936021003ceff54e245a19feb3b22b7ca4379ebcce
+GPR,A10,3,A00,30,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A10_F3.json,7903880c01a09e014560566c8f9199fd91c5d35c6a16a76daf3e1e87e64f1dd1
+GPR,A10,4,A00,24,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A10_F4.json,254b47633efae98c775d1ef8fde1aa4e9c0b0b1213c6c3ff18317e528b9e8621
+GPR,A10,5,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A10_F5.json,22abaa2d7583987a40e5077219c02238ab82fe946e99a16be97611d22eeb53a0
+GPR,A11,1,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A11_F1.json,572a9c988511f7b20dd4eeeac5506834ab1d716decab507efa45f48003e222fc
+GPR,A11,2,A00,31,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A11_F2.json,0acfa2932c3c07bbe1313332d38ea2f03f22d93f72144bff5f7afad153a6ac5c
+GPR,A11,3,A00,30,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A11_F3.json,3a66fefcf7ee4f43e7a36d736f55d82f2592b7ae16acb2ee61045bffe728c781
+GPR,A11,4,A00,24,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A11_F4.json,acc985e4ef31bcaa379aeaebc8044016ca5ffc3dea720d52764feebfcca0e412
+GPR,A11,5,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A11_F5.json,af6f3928a2494aca3e931121a0fb897afdbaff39c91cce0c9747875b3a764415
+GPR,A12,1,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A12_F1.json,50667fed41a3dd1ef73316eba23db64a21b648ac57657cd8d36778ce10ca1bbf
+GPR,A12,2,A00,31,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A12_F2.json,2837ceb0335b97d573877f5367f923e342f02334fab06166067085394b76d826
+GPR,A12,3,A00,30,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A12_F3.json,669621f3a3ee80bfb0189623d85b2aea23008b541903fdb945db6131802e6954
+GPR,A12,4,A00,24,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A12_F4.json,20d45664ea474c27ebb51cc5aa4d8e98d67829398f5be7367309059120e476bc
+GPR,A12,5,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A12_F5.json,6cc6a216a3b8b39253e02e45deedeea209f46d00da2b3bc5878b9d55f3cddd58
+GPR,A13,1,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A13_F1.json,222ef75565b9e2defc08c45f9b342e7d2fd4809b75543c3155be7c0b91cc12ed
+GPR,A13,2,A00,31,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A13_F2.json,317ade59d0913c6da90167dd93de16fc39d4640cf46061ad5148ac6538005cb6
+GPR,A13,3,A00,30,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A13_F3.json,4393addeaf4f17117ff2fea34244fb928abec964d466a296bd206b710403e758
+GPR,A13,4,A00,24,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A13_F4.json,5610c734e03712ca85ffde961789eceb633d4cf2ef4dae55e61c8b4f84fb67f0
+GPR,A13,5,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A13_F5.json,580253bc448238bc5e04b6d746ed95b23771ae21e58026f2de27104eae5681f8
+GPR,A14,1,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A14_F1.json,5bc32a518d00fc1a52763c88cc47047b32b28e33beb01dc7d1484aea65732969
+GPR,A14,2,A00,31,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A14_F2.json,bdbd4a50c73e846795792ad3598edf3d3ba1cbde8956357ac15101af9a8a2cf7
+GPR,A14,3,A00,30,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A14_F3.json,0091d829c0adb0f8534612aa9aac44f78bb4db157f5e489fb7cbdb6035df7b6d
+GPR,A14,4,A00,24,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A14_F4.json,8f29d704acd747e1bd827af3b08bbfd96a7de7b085bffe363e390b38a4c01111
+GPR,A14,5,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A14_F5.json,be971431ed091d6e44f4670e7d6628262e3d4cbe247c0cf881f642bd073acdcd
+GPR,A15,1,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A15_F1.json,aca83ec3514ab237eadf6fdfa17c34b0084d1343decce60b6adc8ff646bda7b9
+GPR,A15,2,A00,31,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A15_F2.json,f2273e2ac1200e28e5caa55475b897745facde73c28861a80d403cc90442e921
+GPR,A15,3,A00,30,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A15_F3.json,c4c44e8b7a3efa3cb7ac8d778ff8fd7a150c09ed32a205ad670a4b5a5f138f96
+GPR,A15,4,A00,24,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A15_F4.json,945f4fba87eecbf8b73dccf1619652c1acc9d56379a95bfc90aa3cbe9e30a621
+GPR,A15,5,A00,25,Fit controlled candidate,Computed,1,1,1,checkpoints/ablation_v1/controlled/M05_A15_F5.json,6c782a46aeaccf7c4fe4a3668dd1348803f7a839bac4c402c60121423e2bc14e

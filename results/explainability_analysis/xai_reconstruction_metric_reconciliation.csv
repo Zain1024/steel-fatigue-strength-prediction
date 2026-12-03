@@ -1,0 +1,433 @@
+Scope,Source,Model,Configuration,Fold,Metric,Frozen Value,Reconstructed Value,Difference,Status
+Outer fold,Optimized,Linear Regression,Composition Only,1,MAE,101.30442945155963,101.30442945155963,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition Only,1,RMSE,135.14193694048353,135.14193694048353,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition Only,1,R2,0.4999658646566424,0.4999658646566424,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition Only,2,MAE,113.82375134343414,113.82375134343414,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition Only,2,RMSE,153.79061458022449,153.79061458022449,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition Only,2,R2,0.3930913035685103,0.3930913035685103,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition Only,3,MAE,135.10001201344207,135.10001201344207,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition Only,3,RMSE,181.63850797663952,181.63850797663952,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition Only,3,R2,0.08889097222165465,0.08889097222165465,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition Only,4,MAE,98.36669394795851,98.36669394795851,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition Only,4,RMSE,140.5620786891731,140.5620786891731,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition Only,4,R2,0.40199744043649976,0.40199744043649976,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition Only,5,MAE,105.1791464400242,105.1791464400242,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition Only,5,RMSE,138.9296039939964,138.9296039939964,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition Only,5,R2,0.24496638095778944,0.24496638095778944,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition and Heat Treatment,1,MAE,23.3045489663647,23.3045489663647,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition and Heat Treatment,1,RMSE,32.314553493398094,32.314553493398094,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition and Heat Treatment,1,R2,0.9714098987535066,0.9714098987535066,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition and Heat Treatment,2,MAE,31.73907524286435,31.73907524286435,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition and Heat Treatment,2,RMSE,45.30229876355245,45.30229876355245,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition and Heat Treatment,2,R2,0.9473371722054817,0.9473371722054817,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition and Heat Treatment,3,MAE,28.585626604002858,28.585626604002858,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition and Heat Treatment,3,RMSE,42.19121551723914,42.19121551723914,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition and Heat Treatment,3,R2,0.9508415055931602,0.9508415055931602,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition and Heat Treatment,4,MAE,26.175259638093003,26.175259638093003,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition and Heat Treatment,4,RMSE,36.715499796013155,36.715499796013155,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition and Heat Treatment,4,R2,0.959199490189293,0.959199490189293,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition and Heat Treatment,5,MAE,22.881399554974145,22.881399554974145,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition and Heat Treatment,5,RMSE,28.984496256377593,28.984496256377593,0.0,PASS
+Outer fold,Optimized,Linear Regression,Composition and Heat Treatment,5,R2,0.9671369242576568,0.9671369242576568,0.0,PASS
+Outer fold,Optimized,Linear Regression,Physics-Guided Augmented,1,MAE,23.280632700174287,23.280632700174287,0.0,PASS
+Outer fold,Optimized,Linear Regression,Physics-Guided Augmented,1,RMSE,32.44789407948117,32.44789407948117,0.0,PASS
+Outer fold,Optimized,Linear Regression,Physics-Guided Augmented,1,R2,0.9711734674438675,0.9711734674438675,0.0,PASS
+Outer fold,Adaptive,Linear Regression,Fold-adaptive,1,MAE,23.280632700174287,23.280632700174287,0.0,PASS
+Outer fold,Adaptive,Linear Regression,Fold-adaptive,1,RMSE,32.44789407948117,32.44789407948117,0.0,PASS
+Outer fold,Adaptive,Linear Regression,Fold-adaptive,1,R2,0.9711734674438675,0.9711734674438675,0.0,PASS
+Outer fold,Optimized,Linear Regression,Physics-Guided Augmented,2,MAE,31.7872935062493,31.7872935062493,0.0,PASS
+Outer fold,Optimized,Linear Regression,Physics-Guided Augmented,2,RMSE,45.014896829943815,45.014896829943815,0.0,PASS
+Outer fold,Optimized,Linear Regression,Physics-Guided Augmented,2,R2,0.9480032482665988,0.9480032482665988,0.0,PASS
+Outer fold,Optimized,Linear Regression,Physics-Guided Augmented,3,MAE,28.58563394423123,28.58563394423123,0.0,PASS
+Outer fold,Optimized,Linear Regression,Physics-Guided Augmented,3,RMSE,41.870216071609825,41.870216071609825,0.0,PASS
+Outer fold,Optimized,Linear Regression,Physics-Guided Augmented,3,R2,0.9515866759367835,0.9515866759367835,0.0,PASS
+Outer fold,Optimized,Linear Regression,Physics-Guided Augmented,4,MAE,26.41736787858088,26.41736787858088,0.0,PASS
+Outer fold,Optimized,Linear Regression,Physics-Guided Augmented,4,RMSE,37.465780471467795,37.465780471467795,0.0,PASS
+Outer fold,Optimized,Linear Regression,Physics-Guided Augmented,4,R2,0.9575149367766287,0.9575149367766287,0.0,PASS
+Outer fold,Optimized,Linear Regression,Physics-Guided Augmented,5,MAE,22.68990986932662,22.68990986932662,0.0,PASS
+Outer fold,Optimized,Linear Regression,Physics-Guided Augmented,5,RMSE,28.586222739688772,28.586222739688772,0.0,PASS
+Outer fold,Optimized,Linear Regression,Physics-Guided Augmented,5,R2,0.9680338567896618,0.9680338567896618,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition Only,1,MAE,101.1561096720409,101.1561096720409,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition Only,1,RMSE,139.19254196127076,139.19254196127076,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition Only,1,R2,0.46954162978064573,0.46954162978064573,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition Only,2,MAE,108.26922297875066,108.26922297875066,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition Only,2,RMSE,152.56421799417708,152.56421799417708,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition Only,2,R2,0.40273224321178747,0.40273224321178747,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition Only,3,MAE,122.31284491783236,122.31284491783236,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition Only,3,RMSE,174.3439963121988,174.3439963121988,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition Only,3,R2,0.16060091488158745,0.16060091488158745,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition Only,4,MAE,92.54027768133994,92.54027768133994,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition Only,4,RMSE,140.56222673033514,140.56222673033514,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition Only,4,R2,0.4019961807931981,0.4019961807931981,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition Only,5,MAE,101.41210790614097,101.41210790614097,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition Only,5,RMSE,137.97081387001967,137.97081387001967,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition Only,5,R2,0.25535179599563085,0.25535179599563085,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition and Heat Treatment,1,MAE,22.2764957361612,22.2764957361612,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition and Heat Treatment,1,RMSE,30.73049972238791,30.73049972238791,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition and Heat Treatment,1,R2,0.9741441619058094,0.9741441619058094,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition and Heat Treatment,2,MAE,32.19028401181906,32.19028401181906,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition and Heat Treatment,2,RMSE,45.33895887567823,45.33895887567823,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition and Heat Treatment,2,R2,0.9472519047295586,0.9472519047295586,0.0,PASS
+Outer fold,Adaptive,Ridge Regression,Fold-adaptive,2,MAE,32.19028401181906,32.19028401181906,0.0,PASS
+Outer fold,Adaptive,Ridge Regression,Fold-adaptive,2,RMSE,45.33895887567823,45.33895887567823,0.0,PASS
+Outer fold,Adaptive,Ridge Regression,Fold-adaptive,2,R2,0.9472519047295586,0.9472519047295586,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition and Heat Treatment,3,MAE,28.917980397179445,28.917980397179445,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition and Heat Treatment,3,RMSE,42.24750253934645,42.24750253934645,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition and Heat Treatment,3,R2,0.9507102540548539,0.9507102540548539,0.0,PASS
+Outer fold,Adaptive,Ridge Regression,Fold-adaptive,3,MAE,28.917980397179445,28.917980397179445,0.0,PASS
+Outer fold,Adaptive,Ridge Regression,Fold-adaptive,3,RMSE,42.24750253934645,42.24750253934645,0.0,PASS
+Outer fold,Adaptive,Ridge Regression,Fold-adaptive,3,R2,0.9507102540548539,0.9507102540548539,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition and Heat Treatment,4,MAE,26.822113916822417,26.822113916822417,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition and Heat Treatment,4,RMSE,37.08787921374077,37.08787921374077,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition and Heat Treatment,4,R2,0.9583676716122769,0.9583676716122769,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition and Heat Treatment,5,MAE,23.240740157263996,23.240740157263996,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition and Heat Treatment,5,RMSE,28.71988679053454,28.71988679053454,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Composition and Heat Treatment,5,R2,0.9677342219987046,0.9677342219987046,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Physics-Guided Augmented,1,MAE,22.289795701068257,22.289795701068257,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Physics-Guided Augmented,1,RMSE,30.735794946117064,30.735794946117064,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Physics-Guided Augmented,1,R2,0.9741352506128297,0.9741352506128297,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Physics-Guided Augmented,2,MAE,32.23039405293944,32.23039405293944,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Physics-Guided Augmented,2,RMSE,45.368407006251985,45.368407006251985,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Physics-Guided Augmented,2,R2,0.9471833615918877,0.9471833615918877,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Physics-Guided Augmented,3,MAE,28.911652180923163,28.911652180923163,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Physics-Guided Augmented,3,RMSE,42.214807697368116,42.214807697368116,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Physics-Guided Augmented,3,R2,0.9507865140366139,0.9507865140366139,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Physics-Guided Augmented,4,MAE,26.905711115500058,26.905711115500058,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Physics-Guided Augmented,4,RMSE,37.205494392259354,37.205494392259354,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Physics-Guided Augmented,4,R2,0.9581031993363298,0.9581031993363298,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Physics-Guided Augmented,5,MAE,23.008337607413285,23.008337607413285,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Physics-Guided Augmented,5,RMSE,28.66663270066983,28.66663270066983,0.0,PASS
+Outer fold,Optimized,Ridge Regression,Physics-Guided Augmented,5,R2,0.9678537692366123,0.9678537692366123,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition Only,1,MAE,57.19132364818821,57.19132364818822,7.105427357601002e-15,PASS
+Outer fold,Optimized,Random Forest,Composition Only,1,RMSE,133.99746241463978,133.99746241463978,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition Only,1,R2,0.5083992662905282,0.5083992662905282,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition Only,2,MAE,42.84212739996322,42.84212739996322,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition Only,2,RMSE,53.88358864142828,53.883588641428275,-7.105427357601002e-15,PASS
+Outer fold,Optimized,Random Forest,Composition Only,2,R2,0.9254964924138612,0.9254964924138612,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition Only,3,MAE,49.1900875469768,49.1900875469768,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition Only,3,RMSE,77.37024022354124,77.37024022354124,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition Only,3,R2,0.8346887580088762,0.8346887580088762,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition Only,4,MAE,49.23355034030782,49.23355034030782,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition Only,4,RMSE,72.06254943139967,72.06254943139967,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition Only,4,R2,0.8428241036204178,0.8428241036204178,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition Only,5,MAE,41.996472232180395,41.996472232180395,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition Only,5,RMSE,54.955746089197476,54.955746089197476,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition Only,5,R2,0.8818583830083545,0.8818583830083545,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition and Heat Treatment,1,MAE,27.499166666666667,27.499166666666667,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition and Heat Treatment,1,RMSE,39.713587795055176,39.713587795055176,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition and Heat Treatment,1,R2,0.9568185101817265,0.9568185101817265,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition and Heat Treatment,2,MAE,32.07471507048091,32.07471507048091,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition and Heat Treatment,2,RMSE,51.628949356435854,51.628949356435854,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition and Heat Treatment,2,R2,0.9316009184388603,0.9316009184388603,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition and Heat Treatment,3,MAE,24.810393586770374,24.810393586770374,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition and Heat Treatment,3,RMSE,37.429357520492836,37.429357520492836,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition and Heat Treatment,3,R2,0.9613117359634258,0.9613117359634258,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition and Heat Treatment,4,MAE,23.860184296536797,23.860184296536797,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition and Heat Treatment,4,RMSE,38.031279163288346,38.031279163288346,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition and Heat Treatment,4,R2,0.9562227409236346,0.9562227409236346,0.0,PASS
+Outer fold,Optimized,Random Forest,Composition and Heat Treatment,5,MAE,19.46917009438016,19.469170094380168,7.105427357601002e-15,PASS
+Outer fold,Optimized,Random Forest,Composition and Heat Treatment,5,RMSE,25.487604789285275,25.487604789285278,3.552713678800501e-15,PASS
+Outer fold,Optimized,Random Forest,Composition and Heat Treatment,5,R2,0.9745882401307233,0.9745882401307233,0.0,PASS
+Outer fold,Optimized,Random Forest,Physics-Guided Augmented,1,MAE,31.51763888888889,31.51763888888889,0.0,PASS
+Outer fold,Optimized,Random Forest,Physics-Guided Augmented,1,RMSE,47.97026482045356,47.97026482045356,0.0,PASS
+Outer fold,Optimized,Random Forest,Physics-Guided Augmented,1,R2,0.9369966551945331,0.9369966551945331,0.0,PASS
+Outer fold,Optimized,Random Forest,Physics-Guided Augmented,2,MAE,26.35462686567164,26.35462686567164,0.0,PASS
+Outer fold,Optimized,Random Forest,Physics-Guided Augmented,2,RMSE,39.43826242728731,39.43826242728731,0.0,PASS
+Outer fold,Optimized,Random Forest,Physics-Guided Augmented,2,R2,0.9600883906000768,0.9600883906000768,0.0,PASS
+Outer fold,Optimized,Random Forest,Physics-Guided Augmented,3,MAE,25.708714285714283,25.708714285714283,0.0,PASS
+Outer fold,Optimized,Random Forest,Physics-Guided Augmented,3,RMSE,44.04947110108945,44.04947110108945,0.0,PASS
+Outer fold,Optimized,Random Forest,Physics-Guided Augmented,3,R2,0.9464159056765141,0.9464159056765141,0.0,PASS
+Outer fold,Optimized,Random Forest,Physics-Guided Augmented,4,MAE,22.36559253968254,22.36559253968254,0.0,PASS
+Outer fold,Optimized,Random Forest,Physics-Guided Augmented,4,RMSE,36.42518713600965,36.425187136009654,7.105427357601002e-15,PASS
+Outer fold,Optimized,Random Forest,Physics-Guided Augmented,4,R2,0.9598421656397943,0.9598421656397943,0.0,PASS
+Outer fold,Optimized,Random Forest,Physics-Guided Augmented,5,MAE,18.239848484848483,18.239848484848483,0.0,PASS
+Outer fold,Optimized,Random Forest,Physics-Guided Augmented,5,RMSE,24.14051619103653,24.14051619103653,0.0,PASS
+Outer fold,Optimized,Random Forest,Physics-Guided Augmented,5,R2,0.9772034147135406,0.9772034147135406,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition Only,1,MAE,65.09727138943143,65.09727138943143,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition Only,1,RMSE,141.6091831422205,141.6091831422205,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition Only,1,R2,0.45096224548088004,0.45096224548088004,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition Only,2,MAE,43.51820054694788,43.51820054694788,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition Only,2,RMSE,56.32095878169929,56.32095878169929,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition Only,2,R2,0.9186038666764493,0.9186038666764493,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition Only,3,MAE,40.79338008335659,40.79338008335659,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition Only,3,RMSE,54.36807362115375,54.36807362115375,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition Only,3,R2,0.9183713923460891,0.9183713923460891,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition Only,4,MAE,40.49815551757813,40.49815551757813,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition Only,4,RMSE,49.58819898476128,49.58819898476128,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition Only,4,R2,0.9255742240473801,0.9255742240473801,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition Only,5,MAE,44.42964588512074,44.42964588512074,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition Only,5,RMSE,57.62042285573797,57.62042285573797,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition Only,5,R2,0.8701237991039501,0.8701237991039501,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition and Heat Treatment,1,MAE,42.566955990261505,42.566955990261505,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition and Heat Treatment,1,RMSE,97.39213366818385,97.39213366818385,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition and Heat Treatment,1,R2,0.7403028788018291,0.7403028788018291,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition and Heat Treatment,2,MAE,30.09986148663421,30.09986148663421,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition and Heat Treatment,2,RMSE,43.73290819641543,43.73290819641543,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition and Heat Treatment,2,R2,0.9509227281750331,0.9509227281750331,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition and Heat Treatment,3,MAE,28.438206699916293,28.438206699916293,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition and Heat Treatment,3,RMSE,42.93978737119646,42.93978737119646,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition and Heat Treatment,3,R2,0.9490816552320638,0.9490816552320638,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition and Heat Treatment,4,MAE,22.671102701822917,22.671102701822917,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition and Heat Treatment,4,RMSE,35.44023111320741,35.44023111320741,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition and Heat Treatment,4,R2,0.961984580136631,0.961984580136631,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition and Heat Treatment,5,MAE,26.253610321969695,26.253610321969695,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition and Heat Treatment,5,RMSE,36.83389687582355,36.83389687582355,0.0,PASS
+Outer fold,Optimized,XGBoost,Composition and Heat Treatment,5,R2,0.9469271964302958,0.9469271964302958,0.0,PASS
+Outer fold,Adaptive,XGBoost,Fold-adaptive,5,MAE,26.253610321969695,26.253610321969695,0.0,PASS
+Outer fold,Adaptive,XGBoost,Fold-adaptive,5,RMSE,36.83389687582355,36.83389687582355,0.0,PASS
+Outer fold,Adaptive,XGBoost,Fold-adaptive,5,R2,0.9469271964302958,0.9469271964302958,0.0,PASS
+Outer fold,Optimized,XGBoost,Physics-Guided Augmented,1,MAE,40.71497472127279,40.71497472127279,0.0,PASS
+Outer fold,Optimized,XGBoost,Physics-Guided Augmented,1,RMSE,97.44570275092211,97.44570275092211,0.0,PASS
+Outer fold,Optimized,XGBoost,Physics-Guided Augmented,1,R2,0.7400171152186878,0.7400171152186878,0.0,PASS
+Outer fold,Adaptive,XGBoost,Fold-adaptive,1,MAE,40.71497472127279,40.71497472127279,0.0,PASS
+Outer fold,Adaptive,XGBoost,Fold-adaptive,1,RMSE,97.44570275092211,97.44570275092211,0.0,PASS
+Outer fold,Adaptive,XGBoost,Fold-adaptive,1,R2,0.7400171152186878,0.7400171152186878,0.0,PASS
+Outer fold,Optimized,XGBoost,Physics-Guided Augmented,2,MAE,25.25248900456215,25.25248900456215,0.0,PASS
+Outer fold,Optimized,XGBoost,Physics-Guided Augmented,2,RMSE,37.777117999700764,37.777117999700764,0.0,PASS
+Outer fold,Optimized,XGBoost,Physics-Guided Augmented,2,R2,0.9633797469466424,0.9633797469466424,0.0,PASS
+Outer fold,Optimized,XGBoost,Physics-Guided Augmented,3,MAE,30.1943843296596,30.1943843296596,0.0,PASS
+Outer fold,Optimized,XGBoost,Physics-Guided Augmented,3,RMSE,52.46088144789918,52.46088144789918,0.0,PASS
+Outer fold,Optimized,XGBoost,Physics-Guided Augmented,3,R2,0.9239978873094591,0.9239978873094591,0.0,PASS
+Outer fold,Optimized,XGBoost,Physics-Guided Augmented,4,MAE,26.843555908203125,26.843555908203125,0.0,PASS
+Outer fold,Optimized,XGBoost,Physics-Guided Augmented,4,RMSE,38.78156966604532,38.78156966604532,0.0,PASS
+Outer fold,Optimized,XGBoost,Physics-Guided Augmented,4,R2,0.954478405411935,0.954478405411935,0.0,PASS
+Outer fold,Optimized,XGBoost,Physics-Guided Augmented,5,MAE,22.172848788174715,22.172848788174715,0.0,PASS
+Outer fold,Optimized,XGBoost,Physics-Guided Augmented,5,RMSE,30.07219654195301,30.07219654195301,0.0,PASS
+Outer fold,Optimized,XGBoost,Physics-Guided Augmented,5,R2,0.964624140829192,0.964624140829192,0.0,PASS
+Outer fold,Optimized,SVR,Composition Only,1,MAE,64.5569399043019,64.5569399043019,0.0,PASS
+Outer fold,Optimized,SVR,Composition Only,1,RMSE,104.4168982049754,104.4168982049754,0.0,PASS
+Outer fold,Optimized,SVR,Composition Only,1,R2,0.7014885799718005,0.7014885799718005,0.0,PASS
+Outer fold,Optimized,SVR,Composition Only,2,MAE,53.41470013538116,53.41470013538116,0.0,PASS
+Outer fold,Optimized,SVR,Composition Only,2,RMSE,70.2421599598974,70.2421599598974,0.0,PASS
+Outer fold,Optimized,SVR,Composition Only,2,R2,0.8733925064596681,0.8733925064596681,0.0,PASS
+Outer fold,Optimized,SVR,Composition Only,3,MAE,82.95050596815388,82.95050596815388,0.0,PASS
+Outer fold,Optimized,SVR,Composition Only,3,RMSE,139.22186335325438,139.22186335325438,0.0,PASS
+Outer fold,Optimized,SVR,Composition Only,3,R2,0.4647343396424163,0.4647343396424163,0.0,PASS
+Outer fold,Optimized,SVR,Composition Only,4,MAE,58.98233339810517,58.98233339810517,0.0,PASS
+Outer fold,Optimized,SVR,Composition Only,4,RMSE,89.8876691551654,89.8876691551654,0.0,PASS
+Outer fold,Optimized,SVR,Composition Only,4,R2,0.7554504101258953,0.7554504101258953,0.0,PASS
+Outer fold,Optimized,SVR,Composition Only,5,MAE,60.620403035990165,60.620403035990165,0.0,PASS
+Outer fold,Optimized,SVR,Composition Only,5,RMSE,90.7169974847073,90.7169974847073,0.0,PASS
+Outer fold,Optimized,SVR,Composition Only,5,R2,0.6780755002833896,0.6780755002833896,0.0,PASS
+Outer fold,Optimized,SVR,Composition and Heat Treatment,1,MAE,24.136139978277413,24.136139978277413,0.0,PASS
+Outer fold,Optimized,SVR,Composition and Heat Treatment,1,RMSE,37.93830599830726,37.93830599830726,0.0,PASS
+Outer fold,Optimized,SVR,Composition and Heat Treatment,1,R2,0.9605928302504876,0.9605928302504876,0.0,PASS
+Outer fold,Optimized,SVR,Composition and Heat Treatment,2,MAE,28.829770154589582,28.829770154589582,0.0,PASS
+Outer fold,Optimized,SVR,Composition and Heat Treatment,2,RMSE,41.57263887082833,41.57263887082833,0.0,PASS
+Outer fold,Optimized,SVR,Composition and Heat Treatment,2,R2,0.955651505535031,0.955651505535031,0.0,PASS
+Outer fold,Optimized,SVR,Composition and Heat Treatment,3,MAE,26.013936823766446,26.013936823766446,0.0,PASS
+Outer fold,Optimized,SVR,Composition and Heat Treatment,3,RMSE,41.35208494051103,41.35208494051103,0.0,PASS
+Outer fold,Optimized,SVR,Composition and Heat Treatment,3,R2,0.9527774624428759,0.9527774624428759,0.0,PASS
+Outer fold,Optimized,SVR,Composition and Heat Treatment,4,MAE,22.00142860855986,22.00142860855986,0.0,PASS
+Outer fold,Optimized,SVR,Composition and Heat Treatment,4,RMSE,30.90703115107951,30.90703115107951,0.0,PASS
+Outer fold,Optimized,SVR,Composition and Heat Treatment,4,R2,0.9710877906118403,0.9710877906118403,0.0,PASS
+Outer fold,Optimized,SVR,Composition and Heat Treatment,5,MAE,17.96823829793048,17.96823829793048,0.0,PASS
+Outer fold,Optimized,SVR,Composition and Heat Treatment,5,RMSE,21.969604389124846,21.969604389124846,0.0,PASS
+Outer fold,Optimized,SVR,Composition and Heat Treatment,5,R2,0.9811191662919055,0.9811191662919055,0.0,PASS
+Outer fold,Optimized,SVR,Physics-Guided Augmented,1,MAE,24.838849727855763,24.838849727855763,0.0,PASS
+Outer fold,Optimized,SVR,Physics-Guided Augmented,1,RMSE,39.3574514205327,39.3574514205327,0.0,PASS
+Outer fold,Optimized,SVR,Physics-Guided Augmented,1,R2,0.9575895080094086,0.9575895080094086,0.0,PASS
+Outer fold,Optimized,SVR,Physics-Guided Augmented,2,MAE,29.628631484486576,29.628631484486576,0.0,PASS
+Outer fold,Optimized,SVR,Physics-Guided Augmented,2,RMSE,44.70189683614224,44.70189683614224,0.0,PASS
+Outer fold,Optimized,SVR,Physics-Guided Augmented,2,R2,0.9487238275445874,0.9487238275445874,0.0,PASS
+Outer fold,Optimized,SVR,Physics-Guided Augmented,3,MAE,26.531120498588066,26.531120498588066,0.0,PASS
+Outer fold,Optimized,SVR,Physics-Guided Augmented,3,RMSE,42.0831843215572,42.0831843215572,0.0,PASS
+Outer fold,Optimized,SVR,Physics-Guided Augmented,3,R2,0.9510929253195555,0.9510929253195555,0.0,PASS
+Outer fold,Optimized,SVR,Physics-Guided Augmented,4,MAE,29.22993050906526,29.22993050906526,0.0,PASS
+Outer fold,Optimized,SVR,Physics-Guided Augmented,4,RMSE,42.25324342214859,42.25324342214859,0.0,PASS
+Outer fold,Optimized,SVR,Physics-Guided Augmented,4,R2,0.9459635507028056,0.9459635507028056,0.0,PASS
+Outer fold,Optimized,SVR,Physics-Guided Augmented,5,MAE,16.76284528466322,16.76284528466322,0.0,PASS
+Outer fold,Optimized,SVR,Physics-Guided Augmented,5,RMSE,21.054907003113986,21.054907003113986,0.0,PASS
+Outer fold,Optimized,SVR,Physics-Guided Augmented,5,R2,0.9826586322115684,0.9826586322115684,0.0,PASS
+Outer fold,Adaptive,SVR,Fold-adaptive,5,MAE,16.76284528466322,16.76284528466322,0.0,PASS
+Outer fold,Adaptive,SVR,Fold-adaptive,5,RMSE,21.054907003113986,21.054907003113986,0.0,PASS
+Outer fold,Adaptive,SVR,Fold-adaptive,5,R2,0.9826586322115684,0.9826586322115684,0.0,PASS
+Outer fold,Optimized,GPR,Composition Only,1,MAE,56.4633176119287,56.4633176119287,0.0,PASS
+Outer fold,Optimized,GPR,Composition Only,1,RMSE,89.45303827447336,89.45303827447336,0.0,PASS
+Outer fold,Optimized,GPR,Composition Only,1,R2,0.7809165524770463,0.7809165524770463,0.0,PASS
+Outer fold,Optimized,GPR,Composition Only,2,MAE,55.81690110237641,55.81690110237641,0.0,PASS
+Outer fold,Optimized,GPR,Composition Only,2,RMSE,75.29532495430203,75.29532495430203,0.0,PASS
+Outer fold,Optimized,GPR,Composition Only,2,R2,0.8545211968452366,0.8545211968452366,0.0,PASS
+Outer fold,Optimized,GPR,Composition Only,3,MAE,77.25669484717454,77.25669484717454,0.0,PASS
+Outer fold,Optimized,GPR,Composition Only,3,RMSE,134.18619933205989,134.18619933205989,0.0,PASS
+Outer fold,Optimized,GPR,Composition Only,3,R2,0.5027552544553422,0.5027552544553422,0.0,PASS
+Outer fold,Optimized,GPR,Composition Only,4,MAE,57.220571776671726,57.220571776671726,0.0,PASS
+Outer fold,Optimized,GPR,Composition Only,4,RMSE,87.35557727082266,87.35557727082266,0.0,PASS
+Outer fold,Optimized,GPR,Composition Only,4,R2,0.7690340405831614,0.7690340405831614,0.0,PASS
+Outer fold,Optimized,GPR,Composition Only,5,MAE,58.58981110195848,58.58981110195848,0.0,PASS
+Outer fold,Optimized,GPR,Composition Only,5,RMSE,85.9583777941144,85.9583777941144,0.0,PASS
+Outer fold,Optimized,GPR,Composition Only,5,R2,0.710963216316385,0.710963216316385,0.0,PASS
+Outer fold,Optimized,GPR,Composition and Heat Treatment,1,MAE,23.12809055165842,23.12809055165842,0.0,PASS
+Outer fold,Optimized,GPR,Composition and Heat Treatment,1,RMSE,37.294011924004,37.294011924004,0.0,PASS
+Outer fold,Optimized,GPR,Composition and Heat Treatment,1,R2,0.9619199434058834,0.9619199434058834,0.0,PASS
+Outer fold,Optimized,GPR,Composition and Heat Treatment,2,MAE,31.095823465874957,31.095823465874957,0.0,PASS
+Outer fold,Optimized,GPR,Composition and Heat Treatment,2,RMSE,45.42894083377485,45.42894083377485,0.0,PASS
+Outer fold,Optimized,GPR,Composition and Heat Treatment,2,R2,0.9470423239643964,0.9470423239643964,0.0,PASS
+Outer fold,Optimized,GPR,Composition and Heat Treatment,3,MAE,25.873664585548166,25.873664585548166,0.0,PASS
+Outer fold,Optimized,GPR,Composition and Heat Treatment,3,RMSE,41.86488711968267,41.86488711968267,0.0,PASS
+Outer fold,Optimized,GPR,Composition and Heat Treatment,3,R2,0.9515989985796086,0.9515989985796086,0.0,PASS
+Outer fold,Optimized,GPR,Composition and Heat Treatment,4,MAE,25.546053242788275,25.546053242788275,0.0,PASS
+Outer fold,Optimized,GPR,Composition and Heat Treatment,4,RMSE,36.534390304801576,36.534390304801576,0.0,PASS
+Outer fold,Optimized,GPR,Composition and Heat Treatment,4,R2,0.9596010173138354,0.9596010173138354,0.0,PASS
+Outer fold,Optimized,GPR,Composition and Heat Treatment,5,MAE,15.751855086122722,15.751855086122722,0.0,PASS
+Outer fold,Optimized,GPR,Composition and Heat Treatment,5,RMSE,19.86449185257904,19.86449185257904,0.0,PASS
+Outer fold,Optimized,GPR,Composition and Heat Treatment,5,R2,0.984564112166725,0.984564112166725,0.0,PASS
+Outer fold,Optimized,GPR,Physics-Guided Augmented,1,MAE,23.867010654256294,23.867010654256294,0.0,PASS
+Outer fold,Optimized,GPR,Physics-Guided Augmented,1,RMSE,38.830994022147316,38.830994022147316,0.0,PASS
+Outer fold,Optimized,GPR,Physics-Guided Augmented,1,R2,0.9587165113055597,0.9587165113055597,0.0,PASS
+Outer fold,Optimized,GPR,Physics-Guided Augmented,2,MAE,32.39769907119511,32.39769907119511,0.0,PASS
+Outer fold,Optimized,GPR,Physics-Guided Augmented,2,RMSE,47.31402325748663,47.31402325748663,0.0,PASS
+Outer fold,Optimized,GPR,Physics-Guided Augmented,2,R2,0.9425561613512791,0.9425561613512791,0.0,PASS
+Outer fold,Optimized,GPR,Physics-Guided Augmented,3,MAE,25.89079806330414,25.89079806330414,0.0,PASS
+Outer fold,Optimized,GPR,Physics-Guided Augmented,3,RMSE,40.9181920864046,40.9181920864046,0.0,PASS
+Outer fold,Optimized,GPR,Physics-Guided Augmented,3,R2,0.9537632423358844,0.9537632423358844,0.0,PASS
+Outer fold,Optimized,GPR,Physics-Guided Augmented,4,MAE,25.088252665447794,25.088252665447794,0.0,PASS
+Outer fold,Optimized,GPR,Physics-Guided Augmented,4,RMSE,36.72653966577725,36.72653966577725,0.0,PASS
+Outer fold,Optimized,GPR,Physics-Guided Augmented,4,R2,0.9591749501429,0.9591749501429,0.0,PASS
+Outer fold,Optimized,GPR,Physics-Guided Augmented,5,MAE,17.907622060303083,17.907622060303083,0.0,PASS
+Outer fold,Optimized,GPR,Physics-Guided Augmented,5,RMSE,22.550266505674102,22.550266505674102,0.0,PASS
+Outer fold,Optimized,GPR,Physics-Guided Augmented,5,R2,0.9801079266571044,0.9801079266571044,0.0,PASS
+Outer fold,Adaptive,GPR,Fold-adaptive,5,MAE,17.907622060303083,17.907622060303083,0.0,PASS
+Outer fold,Adaptive,GPR,Fold-adaptive,5,RMSE,22.550266505674102,22.550266505674102,0.0,PASS
+Outer fold,Adaptive,GPR,Fold-adaptive,5,R2,0.9801079266571044,0.9801079266571044,0.0,PASS
+Outer fold,Adaptive,Linear Regression,Fold-adaptive,2,MAE,31.787293506250826,31.787293506250826,0.0,PASS
+Outer fold,Adaptive,Linear Regression,Fold-adaptive,2,RMSE,45.014896829944746,45.014896829944746,0.0,PASS
+Outer fold,Adaptive,Linear Regression,Fold-adaptive,2,R2,0.9480032482665967,0.9480032482665967,0.0,PASS
+Outer fold,Adaptive,Linear Regression,Fold-adaptive,3,MAE,28.58562660400285,28.58562660400285,0.0,PASS
+Outer fold,Adaptive,Linear Regression,Fold-adaptive,3,RMSE,42.19121551723915,42.19121551723915,0.0,PASS
+Outer fold,Adaptive,Linear Regression,Fold-adaptive,3,R2,0.9508415055931602,0.9508415055931602,0.0,PASS
+Outer fold,Adaptive,Linear Regression,Fold-adaptive,4,MAE,26.417367878580784,26.417367878580784,0.0,PASS
+Outer fold,Adaptive,Linear Regression,Fold-adaptive,4,RMSE,37.46578047146655,37.46578047146655,0.0,PASS
+Outer fold,Adaptive,Linear Regression,Fold-adaptive,4,R2,0.9575149367766315,0.9575149367766315,0.0,PASS
+Outer fold,Adaptive,Linear Regression,Fold-adaptive,5,MAE,22.689909869327188,22.689909869327188,0.0,PASS
+Outer fold,Adaptive,Linear Regression,Fold-adaptive,5,RMSE,28.58622273968883,28.58622273968883,0.0,PASS
+Outer fold,Adaptive,Linear Regression,Fold-adaptive,5,R2,0.9680338567896617,0.9680338567896617,0.0,PASS
+Outer fold,Adaptive,Ridge Regression,Fold-adaptive,1,MAE,22.28399802360471,22.28399802360471,0.0,PASS
+Outer fold,Adaptive,Ridge Regression,Fold-adaptive,1,RMSE,30.73276485076376,30.73276485076376,0.0,PASS
+Outer fold,Adaptive,Ridge Regression,Fold-adaptive,1,R2,0.9741403501258813,0.9741403501258813,0.0,PASS
+Outer fold,Adaptive,Ridge Regression,Fold-adaptive,4,MAE,26.797870587407754,26.797870587407754,0.0,PASS
+Outer fold,Adaptive,Ridge Regression,Fold-adaptive,4,RMSE,37.11738866862948,37.11738866862948,0.0,PASS
+Outer fold,Adaptive,Ridge Regression,Fold-adaptive,4,R2,0.9583013946453878,0.9583013946453878,0.0,PASS
+Outer fold,Adaptive,Ridge Regression,Fold-adaptive,5,MAE,23.149857618134252,23.149857618134252,0.0,PASS
+Outer fold,Adaptive,Ridge Regression,Fold-adaptive,5,RMSE,28.68598881338572,28.68598881338572,0.0,PASS
+Outer fold,Adaptive,Ridge Regression,Fold-adaptive,5,R2,0.9678103434083727,0.9678103434083727,0.0,PASS
+Outer fold,Adaptive,Random Forest,Fold-adaptive,1,MAE,27.508472222222224,27.508472222222224,0.0,PASS
+Outer fold,Adaptive,Random Forest,Fold-adaptive,1,RMSE,40.58822528695291,40.58822528695291,0.0,PASS
+Outer fold,Adaptive,Random Forest,Fold-adaptive,1,R2,0.9548955388254599,0.9548955388254599,0.0,PASS
+Outer fold,Adaptive,Random Forest,Fold-adaptive,2,MAE,26.762238805970153,26.762238805970153,0.0,PASS
+Outer fold,Adaptive,Random Forest,Fold-adaptive,2,RMSE,39.3499248610104,39.3499248610104,0.0,PASS
+Outer fold,Adaptive,Random Forest,Fold-adaptive,2,R2,0.9602669859859373,0.9602669859859373,0.0,PASS
+Outer fold,Adaptive,Random Forest,Fold-adaptive,3,MAE,23.766,23.766,0.0,PASS
+Outer fold,Adaptive,Random Forest,Fold-adaptive,3,RMSE,37.81652393937262,37.81652393937262,0.0,PASS
+Outer fold,Adaptive,Random Forest,Fold-adaptive,3,R2,0.9605072195409164,0.9605072195409164,0.0,PASS
+Outer fold,Adaptive,Random Forest,Fold-adaptive,4,MAE,22.506466465849012,22.506466465849012,0.0,PASS
+Outer fold,Adaptive,Random Forest,Fold-adaptive,4,RMSE,36.93746114428892,36.93746114428891,-7.105427357601002e-15,PASS
+Outer fold,Adaptive,Random Forest,Fold-adaptive,4,R2,0.9587046849772185,0.9587046849772185,0.0,PASS
+Outer fold,Adaptive,Random Forest,Fold-adaptive,5,MAE,16.856060606060606,16.856060606060606,0.0,PASS
+Outer fold,Adaptive,Random Forest,Fold-adaptive,5,RMSE,22.216545567880193,22.216545567880193,0.0,PASS
+Outer fold,Adaptive,Random Forest,Fold-adaptive,5,R2,0.9806923348799703,0.9806923348799703,0.0,PASS
+Outer fold,Adaptive,XGBoost,Fold-adaptive,2,MAE,24.800579469595384,24.800579469595384,0.0,PASS
+Outer fold,Adaptive,XGBoost,Fold-adaptive,2,RMSE,36.91074721290189,36.91074721290189,0.0,PASS
+Outer fold,Adaptive,XGBoost,Fold-adaptive,2,R2,0.9650401653633566,0.9650401653633566,0.0,PASS
+Outer fold,Adaptive,XGBoost,Fold-adaptive,3,MAE,30.738324410574776,30.738324410574776,0.0,PASS
+Outer fold,Adaptive,XGBoost,Fold-adaptive,3,RMSE,53.260092144162336,53.260092144162336,0.0,PASS
+Outer fold,Adaptive,XGBoost,Fold-adaptive,3,R2,0.921664553146084,0.921664553146084,0.0,PASS
+Outer fold,Adaptive,XGBoost,Fold-adaptive,4,MAE,24.456074015299478,24.456074015299478,0.0,PASS
+Outer fold,Adaptive,XGBoost,Fold-adaptive,4,RMSE,36.39747383894512,36.39747383894512,0.0,PASS
+Outer fold,Adaptive,XGBoost,Fold-adaptive,4,R2,0.9599032487921744,0.9599032487921744,0.0,PASS
+Outer fold,Adaptive,SVR,Fold-adaptive,1,MAE,24.273727864863133,24.273727864863133,0.0,PASS
+Outer fold,Adaptive,SVR,Fold-adaptive,1,RMSE,37.642101439291366,37.642101439291366,0.0,PASS
+Outer fold,Adaptive,SVR,Fold-adaptive,1,R2,0.9612057736065275,0.9612057736065275,0.0,PASS
+Outer fold,Adaptive,SVR,Fold-adaptive,2,MAE,30.32031859451471,30.32031859451471,0.0,PASS
+Outer fold,Adaptive,SVR,Fold-adaptive,2,RMSE,44.5817620094391,44.5817620094391,0.0,PASS
+Outer fold,Adaptive,SVR,Fold-adaptive,2,R2,0.94899906314126,0.94899906314126,0.0,PASS
+Outer fold,Adaptive,SVR,Fold-adaptive,3,MAE,26.017624858057516,26.017624858057516,0.0,PASS
+Outer fold,Adaptive,SVR,Fold-adaptive,3,RMSE,41.341970841946974,41.341970841946974,0.0,PASS
+Outer fold,Adaptive,SVR,Fold-adaptive,3,R2,0.9528005594640517,0.9528005594640517,0.0,PASS
+Outer fold,Adaptive,SVR,Fold-adaptive,4,MAE,29.359179831410227,29.359179831410227,0.0,PASS
+Outer fold,Adaptive,SVR,Fold-adaptive,4,RMSE,42.341474691761896,42.341474691761896,0.0,PASS
+Outer fold,Adaptive,SVR,Fold-adaptive,4,R2,0.9457376422522141,0.9457376422522141,0.0,PASS
+Outer fold,Adaptive,GPR,Fold-adaptive,1,MAE,23.372571116492125,23.372571116492125,0.0,PASS
+Outer fold,Adaptive,GPR,Fold-adaptive,1,RMSE,37.66273475520227,37.66273475520227,0.0,PASS
+Outer fold,Adaptive,GPR,Fold-adaptive,1,R2,0.9611632322562715,0.9611632322562715,0.0,PASS
+Outer fold,Adaptive,GPR,Fold-adaptive,2,MAE,32.19691583425744,32.19691583425744,0.0,PASS
+Outer fold,Adaptive,GPR,Fold-adaptive,2,RMSE,47.093251231600924,47.093251231600924,0.0,PASS
+Outer fold,Adaptive,GPR,Fold-adaptive,2,R2,0.943090988196718,0.943090988196718,0.0,PASS
+Outer fold,Adaptive,GPR,Fold-adaptive,3,MAE,25.956406335239933,25.956406335239933,0.0,PASS
+Outer fold,Adaptive,GPR,Fold-adaptive,3,RMSE,41.86729306126242,41.86729306126242,0.0,PASS
+Outer fold,Adaptive,GPR,Fold-adaptive,3,R2,0.951593435286072,0.951593435286072,0.0,PASS
+Outer fold,Adaptive,GPR,Fold-adaptive,4,MAE,25.152375035737702,25.152375035737702,0.0,PASS
+Outer fold,Adaptive,GPR,Fold-adaptive,4,RMSE,36.61462115041425,36.61462115041425,0.0,PASS
+Outer fold,Adaptive,GPR,Fold-adaptive,4,R2,0.9594233872255271,0.9594233872255271,0.0,PASS
+Pooled OOF,Optimized,Linear Regression,Composition Only,0,MAE,110.56124803600517,110.56124803600517,0.0,PASS
+Pooled OOF,Optimized,Linear Regression,Composition Only,0,RMSE,150.85295720106146,150.85295720106146,0.0,PASS
+Pooled OOF,Optimized,Linear Regression,Composition Only,0,R2,0.3384478645558766,0.3384478645558766,0.0,PASS
+Pooled OOF,Optimized,Linear Regression,Composition and Heat Treatment,0,MAE,26.510732207473254,26.510732207473254,0.0,PASS
+Pooled OOF,Optimized,Linear Regression,Composition and Heat Treatment,0,RMSE,37.56306085859995,37.56306085859995,0.0,PASS
+Pooled OOF,Optimized,Linear Regression,Composition and Heat Treatment,0,R2,0.958981632939417,0.958981632939417,0.0,PASS
+Pooled OOF,Optimized,Linear Regression,Physics-Guided Augmented,0,MAE,26.53081496484732,26.53081496484732,0.0,PASS
+Pooled OOF,Optimized,Linear Regression,Physics-Guided Augmented,0,RMSE,37.549926600209275,37.549926600209275,0.0,PASS
+Pooled OOF,Optimized,Linear Regression,Physics-Guided Augmented,0,R2,0.9590103127983416,0.9590103127983416,0.0,PASS
+Pooled OOF,Adaptive,Linear Regression,Fold-adaptive,0,MAE,26.53081349680201,26.53081349680201,0.0,PASS
+Pooled OOF,Adaptive,Linear Regression,Fold-adaptive,0,RMSE,37.62171875750584,37.62171875750584,0.0,PASS
+Pooled OOF,Adaptive,Linear Regression,Fold-adaptive,0,R2,0.958853425610216,0.958853425610216,0.0,PASS
+Pooled OOF,Optimized,Ridge Regression,Composition Only,0,MAE,104.95113408033515,104.95113408033515,0.0,PASS
+Pooled OOF,Optimized,Ridge Regression,Composition Only,0,RMSE,149.47872102806082,149.47872102806082,0.0,PASS
+Pooled OOF,Optimized,Ridge Regression,Composition Only,0,R2,0.3504461430500643,0.3504461430500643,0.0,PASS
+Pooled OOF,Optimized,Ridge Regression,Composition and Heat Treatment,0,MAE,26.65846498211186,26.65846498211186,0.0,PASS
+Pooled OOF,Optimized,Ridge Regression,Composition and Heat Treatment,0,RMSE,37.35018137373861,37.35018137373861,0.0,PASS
+Pooled OOF,Optimized,Ridge Regression,Composition and Heat Treatment,0,R2,0.9594452386999129,0.9594452386999129,0.0,PASS
+Pooled OOF,Adaptive,Ridge Regression,Fold-adaptive,0,MAE,26.637675460418343,26.637675460418343,0.0,PASS
+Pooled OOF,Adaptive,Ridge Regression,Fold-adaptive,0,RMSE,37.351933993098044,37.351933993098044,0.0,PASS
+Pooled OOF,Adaptive,Ridge Regression,Fold-adaptive,0,R2,0.9594414326285758,0.9594414326285758,0.0,PASS
+Pooled OOF,Optimized,Ridge Regression,Physics-Guided Augmented,0,MAE,26.641702744115026,26.641702744115026,0.0,PASS
+Pooled OOF,Optimized,Ridge Regression,Physics-Guided Augmented,0,RMSE,37.3678764751119,37.3678764751119,0.0,PASS
+Pooled OOF,Optimized,Ridge Regression,Physics-Guided Augmented,0,R2,0.9594068029774233,0.9594068029774233,0.0,PASS
+Pooled OOF,Optimized,Random Forest,Composition Only,0,MAE,48.273678313149865,48.273678313149865,0.0,PASS
+Pooled OOF,Optimized,Random Forest,Composition Only,0,RMSE,84.43338961732408,84.43338961732408,0.0,PASS
+Pooled OOF,Optimized,Random Forest,Composition Only,0,R2,0.7927546149284082,0.7927546149284082,0.0,PASS
+Pooled OOF,Optimized,Random Forest,Composition and Heat Treatment,0,MAE,25.543292883615706,25.543292883615713,7.105427357601002e-15,PASS
+Pooled OOF,Optimized,Random Forest,Composition and Heat Treatment,0,RMSE,39.33620812428767,39.33620812428767,0.0,PASS
+Pooled OOF,Optimized,Random Forest,Composition and Heat Treatment,0,R2,0.955017726115451,0.955017726115451,0.0,PASS
+Pooled OOF,Optimized,Random Forest,Physics-Guided Augmented,0,MAE,24.9025412585034,24.9025412585034,0.0,PASS
+Pooled OOF,Optimized,Random Forest,Physics-Guided Augmented,0,RMSE,39.41318501618459,39.41318501618459,0.0,PASS
+Pooled OOF,Optimized,Random Forest,Physics-Guided Augmented,0,R2,0.9548415025407766,0.9548415025407766,0.0,PASS
+Pooled OOF,Optimized,XGBoost,Composition Only,0,MAE,46.937079642159595,46.937079642159595,0.0,PASS
+Pooled OOF,Optimized,XGBoost,Composition Only,0,RMSE,80.47748129068677,80.47748129068677,0.0,PASS
+Pooled OOF,Optimized,XGBoost,Composition Only,0,R2,0.8117195745930617,0.8117195745930617,0.0,PASS
+Pooled OOF,Optimized,XGBoost,Composition and Heat Treatment,0,MAE,30.01502001081194,30.01502001081194,0.0,PASS
+Pooled OOF,Optimized,XGBoost,Composition and Heat Treatment,0,RMSE,56.66673240395501,56.66673240395501,0.0,PASS
+Pooled OOF,Optimized,XGBoost,Composition and Heat Treatment,0,R2,0.9066503357476718,0.9066503357476718,0.0,PASS
+Pooled OOF,Adaptive,XGBoost,Fold-adaptive,0,MAE,29.46212441580636,29.46212441580636,0.0,PASS
+Pooled OOF,Adaptive,XGBoost,Fold-adaptive,0,RMSE,57.630257362945436,57.630257362945436,0.0,PASS
+Pooled OOF,Adaptive,XGBoost,Fold-adaptive,0,R2,0.903448830773511,0.903448830773511,0.0,PASS
+Pooled OOF,Optimized,XGBoost,Physics-Guided Augmented,0,MAE,29.181933026994976,29.181933026994976,0.0,PASS
+Pooled OOF,Optimized,XGBoost,Physics-Guided Augmented,0,RMSE,57.182449382360794,57.182449382360794,0.0,PASS
+Pooled OOF,Optimized,XGBoost,Physics-Guided Augmented,0,R2,0.9049434762913358,0.9049434762913358,0.0,PASS
+Pooled OOF,Optimized,SVR,Composition Only,0,MAE,64.16583315766938,64.16583315766938,0.0,PASS
+Pooled OOF,Optimized,SVR,Composition Only,0,RMSE,101.72105579220992,101.72105579220992,0.0,PASS
+Pooled OOF,Optimized,SVR,Composition Only,0,R2,0.6991997881940499,0.6991997881940499,0.0,PASS
+Pooled OOF,Optimized,SVR,Composition and Heat Treatment,0,MAE,23.789666085035794,23.789666085035794,0.0,PASS
+Pooled OOF,Optimized,SVR,Composition and Heat Treatment,0,RMSE,35.561797840872664,35.561797840872664,0.0,PASS
+Pooled OOF,Optimized,SVR,Composition and Heat Treatment,0,R2,0.9632359086202581,0.9632359086202581,0.0,PASS
+Pooled OOF,Optimized,SVR,Physics-Guided Augmented,0,MAE,25.512247147814424,25.512247147814424,0.0,PASS
+Pooled OOF,Optimized,SVR,Physics-Guided Augmented,0,RMSE,39.00696976135154,39.00696976135154,0.0,PASS
+Pooled OOF,Optimized,SVR,Physics-Guided Augmented,0,R2,0.9557675651365677,0.9557675651365677,0.0,PASS
+Pooled OOF,Adaptive,SVR,Fold-adaptive,0,MAE,25.453399338029133,25.453399338029133,0.0,PASS
+Pooled OOF,Adaptive,SVR,Fold-adaptive,0,RMSE,38.4909296272497,38.4909296272497,0.0,PASS
+Pooled OOF,Adaptive,SVR,Fold-adaptive,0,R2,0.956930163827725,0.956930163827725,0.0,PASS
+Pooled OOF,Optimized,GPR,Composition Only,0,MAE,61.06151513485698,61.06151513485698,0.0,PASS
+Pooled OOF,Optimized,GPR,Composition Only,0,RMSE,96.75278787940765,96.75278787940765,0.0,PASS
+Pooled OOF,Optimized,GPR,Composition Only,0,R2,0.7278656304548556,0.7278656304548556,0.0,PASS
+Pooled OOF,Optimized,GPR,Composition and Heat Treatment,0,MAE,24.329644690898917,24.329644690898917,0.0,PASS
+Pooled OOF,Optimized,GPR,Composition and Heat Treatment,0,RMSE,37.31150608375981,37.31150608375981,0.0,PASS
+Pooled OOF,Optimized,GPR,Composition and Heat Treatment,0,R2,0.9595291823402944,0.9595291823402944,0.0,PASS
+Pooled OOF,Optimized,GPR,Physics-Guided Augmented,0,MAE,25.04270992913258,25.04270992913258,0.0,PASS
+Pooled OOF,Optimized,GPR,Physics-Guided Augmented,0,RMSE,38.19042502952958,38.19042502952958,0.0,PASS
+Pooled OOF,Optimized,GPR,Physics-Guided Augmented,0,R2,0.9576000442986743,0.9576000442986743,0.0,PASS
+Pooled OOF,Adaptive,GPR,Fold-adaptive,0,MAE,24.929423166885172,24.929423166885172,0.0,PASS
+Pooled OOF,Adaptive,GPR,Fold-adaptive,0,RMSE,38.08005528635206,38.08005528635206,0.0,PASS
+Pooled OOF,Adaptive,GPR,Fold-adaptive,0,R2,0.9578447606183995,0.9578447606183995,0.0,PASS
+Pooled OOF,Adaptive,Random Forest,Fold-adaptive,0,MAE,23.536528528396218,23.536528528396218,0.0,PASS
+Pooled OOF,Adaptive,Random Forest,Fold-adaptive,0,RMSE,36.149191308241264,36.14919130824126,-7.105427357601002e-15,PASS
+Pooled OOF,Adaptive,Random Forest,Fold-adaptive,0,R2,0.962011373502308,0.962011373502308,0.0,PASS

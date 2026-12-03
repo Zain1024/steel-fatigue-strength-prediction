@@ -1,0 +1,37 @@
+Stage,Model,Feature Configuration,MAE Difference,RMSE Difference,Group MAE Difference,Group RMSE Difference,Status
+Baseline,Linear Regression,Composition Only,2.842170943040401e-14,0.0,0.0,0.0,PASS
+Baseline,Linear Regression,Composition and Heat Treatment,3.552713678800501e-15,0.0,0.0,0.0,PASS
+Baseline,Linear Regression,Physics-Guided Augmented,0.0,7.105427357601002e-15,3.552713678800501e-15,0.0,PASS
+Baseline,Ridge Regression,Composition Only,2.842170943040401e-14,0.0,0.0,2.842170943040401e-14,PASS
+Baseline,Ridge Regression,Composition and Heat Treatment,0.0,0.0,3.552713678800501e-15,0.0,PASS
+Baseline,Ridge Regression,Physics-Guided Augmented,7.105427357601002e-15,0.0,3.552713678800501e-15,0.0,PASS
+Baseline,Random Forest,Composition Only,0.0,0.0,0.0,1.4210854715202004e-14,PASS
+Baseline,Random Forest,Composition and Heat Treatment,3.552713678800501e-15,0.0,0.0,7.105427357601002e-15,PASS
+Baseline,Random Forest,Physics-Guided Augmented,0.0,7.105427357601002e-15,3.552713678800501e-15,7.105427357601002e-15,PASS
+Baseline,XGBoost,Composition Only,0.0,0.0,7.105427357601002e-15,0.0,PASS
+Baseline,XGBoost,Composition and Heat Treatment,0.0,0.0,7.105427357601002e-15,0.0,PASS
+Baseline,XGBoost,Physics-Guided Augmented,0.0,0.0,0.0,2.842170943040401e-14,PASS
+Baseline,SVR,Composition Only,2.1316282072803006e-14,0.0,1.4210854715202004e-14,1.4210854715202004e-14,PASS
+Baseline,SVR,Composition and Heat Treatment,7.105427357601002e-15,0.0,0.0,7.105427357601002e-15,PASS
+Baseline,SVR,Physics-Guided Augmented,0.0,7.105427357601002e-15,1.0658141036401503e-14,0.0,PASS
+Baseline,GPR,Composition Only,2.842170943040401e-14,2.842170943040401e-14,0.0,1.4210854715202004e-14,PASS
+Baseline,GPR,Composition and Heat Treatment,0.0,0.0,1.4210854715202004e-14,1.4210854715202004e-14,PASS
+Baseline,GPR,Physics-Guided Augmented,0.0,0.0,0.0,0.0,PASS
+Optimized,Linear Regression,Composition Only,2.842170943040401e-14,0.0,0.0,0.0,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,3.552713678800501e-15,0.0,0.0,0.0,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,0.0,7.105427357601002e-15,3.552713678800501e-15,0.0,PASS
+Optimized,Ridge Regression,Composition Only,0.0,2.842170943040401e-14,2.842170943040401e-14,0.0,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,0.0,0.0,3.552713678800501e-15,0.0,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,7.105427357601002e-15,0.0,3.552713678800501e-15,7.105427357601002e-15,PASS
+Optimized,Random Forest,Composition Only,1.4210854715202004e-14,0.0,1.4210854715202004e-14,1.4210854715202004e-14,PASS
+Optimized,Random Forest,Composition and Heat Treatment,0.0,0.0,0.0,0.0,PASS
+Optimized,Random Forest,Physics-Guided Augmented,3.552713678800501e-15,7.105427357601002e-15,7.105427357601002e-15,7.105427357601002e-15,PASS
+Optimized,XGBoost,Composition Only,0.0,0.0,7.105427357601002e-15,0.0,PASS
+Optimized,XGBoost,Composition and Heat Treatment,0.0,0.0,7.105427357601002e-15,1.4210854715202004e-14,PASS
+Optimized,XGBoost,Physics-Guided Augmented,0.0,0.0,0.0,1.4210854715202004e-14,PASS
+Optimized,SVR,Composition Only,0.0,0.0,7.105427357601002e-15,1.4210854715202004e-14,PASS
+Optimized,SVR,Composition and Heat Treatment,0.0,7.105427357601002e-15,7.105427357601002e-15,0.0,PASS
+Optimized,SVR,Physics-Guided Augmented,0.0,7.105427357601002e-15,3.552713678800501e-15,0.0,PASS
+Optimized,GPR,Composition Only,7.105427357601002e-15,0.0,7.105427357601002e-15,1.4210854715202004e-14,PASS
+Optimized,GPR,Composition and Heat Treatment,0.0,0.0,3.552713678800501e-15,7.105427357601002e-15,PASS
+Optimized,GPR,Physics-Guided Augmented,7.105427357601002e-15,0.0,3.552713678800501e-15,0.0,PASS

@@ -1,0 +1,2 @@
+Feature,Category,Working Unit,Count,Mean,Standard Deviation,Minimum,Q1,Median,Q3,Maximum,Range,IQR,Skewness,Excess Kurtosis,Unique Values,Zero Count,Zero Percentage,Missing Values,Constant Feature
+Fatigue,Target,MPa,359,561.2534818941505,199.22241250839167,232.0,440.0,502.0,582.0,1190.0,958.0,142.0,1.4823644441999273,1.4270411853176388,233,0,0.0,0,False

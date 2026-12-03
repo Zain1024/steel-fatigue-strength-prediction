@@ -1,0 +1,3 @@
+Feature Configuration,Total Features,VIF Below 5,VIF 5 to Below 10,Finite VIF At Least 10,Infinite VIF
+Composition Only,9,9,0,0,0
+Composition and Heat Treatment,21,6,2,9,4

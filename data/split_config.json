@@ -1,0 +1,104 @@
+{
+    "schema_version": 2,
+    "split_version": "split_v2",
+    "dataset": {
+        "path": "data/raw/Fatigue-Dataset.csv",
+        "sha256": "b7438823ff6c03686d894e5d9e40cd4021abb30119599fdeac423e8f8e91fda4",
+        "total_observations": 437,
+        "input_features": [
+            "C",
+            "Si",
+            "Mn",
+            "P",
+            "S",
+            "Ni",
+            "Cr",
+            "Cu",
+            "Mo",
+            "NT",
+            "THT",
+            "THt",
+            "THQCr",
+            "CT",
+            "Ct",
+            "DT",
+            "Dt",
+            "QmT",
+            "TT",
+            "Tt",
+            "TCr"
+        ],
+        "target": "Fatigue",
+        "composition_groups": 155
+    },
+    "partition_file": {
+        "path": "data/splits.csv",
+        "sha256": "5ed05c4a3b8eef5442a712ae82c6ba3827ece1158eb79d133c27cf281f3537fd"
+    },
+    "train_test_split": {
+        "method": "Regime-aware composition-group exchange",
+        "random_state": 42,
+        "requested_test_group_fraction": 0.2,
+        "requested_test_observation_fraction": 0.2,
+        "grouping_features": [
+            "C",
+            "Si",
+            "Mn",
+            "P",
+            "S",
+            "Ni",
+            "Cr",
+            "Cu",
+            "Mo"
+        ],
+        "training_observations": 350,
+        "testing_observations": 87,
+        "training_groups": 124,
+        "testing_groups": 31,
+        "target_used_for_selection": false
+    },
+    "cross_validation": {
+        "method": "StratifiedKFold on unique composition groups",
+        "stratification_variable": "Treatment_Regime",
+        "n_splits": 5,
+        "shuffle": true,
+        "random_state": 42,
+        "training_partition_only": true,
+        "validation_fold_numbering": "1 to 5",
+        "test_fold_identifier": -1
+    },
+    "revision": {
+        "original_archive": "archive/split_v1",
+        "original_split_sha256": "d1b76c07508490d263f65b36801ece20ecf05c5b4478e5d75b481db99ec9fe67",
+        "original_config_sha256": "25a3615abaacca32c6273d880bc3e404380469329ec2d67b6d7ec9c55f4234e8",
+        "groups_moved_to_test": [
+            0,
+            7,
+            8
+        ],
+        "groups_moved_to_train": [
+            9,
+            15,
+            18
+        ],
+        "retained_original_test_observations": 75,
+        "previously_explored_test_observations": 12,
+        "original_test_to_train_observations": 3,
+        "evaluation_type": "Revised internal holdout"
+    },
+    "software_versions": {
+        "python": "3.12.10",
+        "pandas": "3.1.1",
+        "numpy": "2.5.5",
+        "scikit_learn": "1.9.1"
+    },
+    "supporting_files_sha256": {
+        "results/data_splitting/train_test_summary.csv": "82015153e75b2444afd281057e3dc4902a0adda19451c5da88a2858a98ac77f5",
+        "results/data_splitting/partition_integrity_report.csv": "cc5ed851774b33c8e62aab5d1efa494aec99d00968e87ac8705c58c8dc15e937",
+        "results/data_splitting/cross_validation_summary.csv": "1c76582ce83ab74ffc99813ddb2dadaf5730ea3503fe6a6f1e9194bacd24c4d1",
+        "results/data_splitting/treatment_regime_split_summary.csv": "2341b088675f64409f8a019402e9e1f400030ac805cd57aa1d9df41d118a9898",
+        "results/data_splitting/treatment_regime_cv_summary.csv": "ffc7da7de40c7676346a4c8e2748de113d036d7207fd5964b1639163facb7173",
+        "results/data_splitting/split_revision_report.csv": "7749f27ab764550fb01b41bec4b0cbaff65a2ab25e3a416cee6e77622f744e25",
+        "documentation/split_methodology.md": "ddb873709a397ade9c18f362e81493cd2da1c1d6ba91534b726b3c96a571273d"
+    }
+}

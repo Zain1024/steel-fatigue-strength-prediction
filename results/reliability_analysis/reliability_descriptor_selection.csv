@@ -1,0 +1,25 @@
+Model,Descriptor,Derived Feature,Selected Outer Folds,Selection Frequency (%),Selected Fold IDs JSON
+Linear Regression,CET,Carbon_Equivalent_CET,1,20.0,[1]
+Linear Regression,HJP,Hollomon_Jaffe_Parameter,4,80.0,"[1, 2, 4, 5]"
+Linear Regression,Ms,Martensite_Start_Temperature,3,60.0,"[1, 3, 5]"
+Linear Regression,TRAC,Total_Recorded_Alloying_Content,1,20.0,[1]
+Ridge Regression,CET,Carbon_Equivalent_CET,0,0.0,[]
+Ridge Regression,HJP,Hollomon_Jaffe_Parameter,3,60.0,"[1, 4, 5]"
+Ridge Regression,Ms,Martensite_Start_Temperature,0,0.0,[]
+Ridge Regression,TRAC,Total_Recorded_Alloying_Content,0,0.0,[]
+Random Forest,CET,Carbon_Equivalent_CET,2,40.0,"[1, 5]"
+Random Forest,HJP,Hollomon_Jaffe_Parameter,1,20.0,[4]
+Random Forest,Ms,Martensite_Start_Temperature,3,60.0,"[2, 3, 4]"
+Random Forest,TRAC,Total_Recorded_Alloying_Content,3,60.0,"[1, 2, 5]"
+XGBoost,CET,Carbon_Equivalent_CET,1,20.0,[1]
+XGBoost,HJP,Hollomon_Jaffe_Parameter,4,80.0,"[1, 2, 3, 4]"
+XGBoost,Ms,Martensite_Start_Temperature,2,40.0,"[1, 2]"
+XGBoost,TRAC,Total_Recorded_Alloying_Content,4,80.0,"[1, 2, 3, 4]"
+SVR,CET,Carbon_Equivalent_CET,3,60.0,"[2, 4, 5]"
+SVR,HJP,Hollomon_Jaffe_Parameter,4,80.0,"[2, 3, 4, 5]"
+SVR,Ms,Martensite_Start_Temperature,4,80.0,"[1, 2, 4, 5]"
+SVR,TRAC,Total_Recorded_Alloying_Content,1,20.0,[5]
+GPR,CET,Carbon_Equivalent_CET,4,80.0,"[1, 2, 4, 5]"
+GPR,HJP,Hollomon_Jaffe_Parameter,5,100.0,"[1, 2, 3, 4, 5]"
+GPR,Ms,Martensite_Start_Temperature,3,60.0,"[1, 2, 5]"
+GPR,TRAC,Total_Recorded_Alloying_Content,2,40.0,"[4, 5]"

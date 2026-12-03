@@ -1,0 +1,481 @@
+Model,Subset ID,Fold,Candidates Verified,Selected Candidate ID,Status
+Linear Regression,A00,1,1,0,PASS
+Linear Regression,A00,2,1,0,PASS
+Linear Regression,A00,3,1,0,PASS
+Linear Regression,A00,4,1,0,PASS
+Linear Regression,A00,5,1,0,PASS
+Linear Regression,A01,1,1,0,PASS
+Linear Regression,A01,2,1,0,PASS
+Linear Regression,A01,3,1,0,PASS
+Linear Regression,A01,4,1,0,PASS
+Linear Regression,A01,5,1,0,PASS
+Linear Regression,A02,1,1,0,PASS
+Linear Regression,A02,2,1,0,PASS
+Linear Regression,A02,3,1,0,PASS
+Linear Regression,A02,4,1,0,PASS
+Linear Regression,A02,5,1,0,PASS
+Linear Regression,A03,1,1,0,PASS
+Linear Regression,A03,2,1,0,PASS
+Linear Regression,A03,3,1,0,PASS
+Linear Regression,A03,4,1,0,PASS
+Linear Regression,A03,5,1,0,PASS
+Linear Regression,A04,1,1,0,PASS
+Linear Regression,A04,2,1,0,PASS
+Linear Regression,A04,3,1,0,PASS
+Linear Regression,A04,4,1,0,PASS
+Linear Regression,A04,5,1,0,PASS
+Linear Regression,A05,1,1,0,PASS
+Linear Regression,A05,2,1,0,PASS
+Linear Regression,A05,3,1,0,PASS
+Linear Regression,A05,4,1,0,PASS
+Linear Regression,A05,5,1,0,PASS
+Linear Regression,A06,1,1,0,PASS
+Linear Regression,A06,2,1,0,PASS
+Linear Regression,A06,3,1,0,PASS
+Linear Regression,A06,4,1,0,PASS
+Linear Regression,A06,5,1,0,PASS
+Linear Regression,A07,1,1,0,PASS
+Linear Regression,A07,2,1,0,PASS
+Linear Regression,A07,3,1,0,PASS
+Linear Regression,A07,4,1,0,PASS
+Linear Regression,A07,5,1,0,PASS
+Linear Regression,A08,1,1,0,PASS
+Linear Regression,A08,2,1,0,PASS
+Linear Regression,A08,3,1,0,PASS
+Linear Regression,A08,4,1,0,PASS
+Linear Regression,A08,5,1,0,PASS
+Linear Regression,A09,1,1,0,PASS
+Linear Regression,A09,2,1,0,PASS
+Linear Regression,A09,3,1,0,PASS
+Linear Regression,A09,4,1,0,PASS
+Linear Regression,A09,5,1,0,PASS
+Linear Regression,A10,1,1,0,PASS
+Linear Regression,A10,2,1,0,PASS
+Linear Regression,A10,3,1,0,PASS
+Linear Regression,A10,4,1,0,PASS
+Linear Regression,A10,5,1,0,PASS
+Linear Regression,A11,1,1,0,PASS
+Linear Regression,A11,2,1,0,PASS
+Linear Regression,A11,3,1,0,PASS
+Linear Regression,A11,4,1,0,PASS
+Linear Regression,A11,5,1,0,PASS
+Linear Regression,A12,1,1,0,PASS
+Linear Regression,A12,2,1,0,PASS
+Linear Regression,A12,3,1,0,PASS
+Linear Regression,A12,4,1,0,PASS
+Linear Regression,A12,5,1,0,PASS
+Linear Regression,A13,1,1,0,PASS
+Linear Regression,A13,2,1,0,PASS
+Linear Regression,A13,3,1,0,PASS
+Linear Regression,A13,4,1,0,PASS
+Linear Regression,A13,5,1,0,PASS
+Linear Regression,A14,1,1,0,PASS
+Linear Regression,A14,2,1,0,PASS
+Linear Regression,A14,3,1,0,PASS
+Linear Regression,A14,4,1,0,PASS
+Linear Regression,A14,5,1,0,PASS
+Linear Regression,A15,1,1,0,PASS
+Linear Regression,A15,2,1,0,PASS
+Linear Regression,A15,3,1,0,PASS
+Linear Regression,A15,4,1,0,PASS
+Linear Regression,A15,5,1,0,PASS
+Ridge Regression,A00,1,9,4,PASS
+Ridge Regression,A00,2,9,4,PASS
+Ridge Regression,A00,3,9,4,PASS
+Ridge Regression,A00,4,9,0,PASS
+Ridge Regression,A00,5,9,0,PASS
+Ridge Regression,A01,1,9,4,PASS
+Ridge Regression,A01,2,9,4,PASS
+Ridge Regression,A01,3,9,4,PASS
+Ridge Regression,A01,4,9,0,PASS
+Ridge Regression,A01,5,9,0,PASS
+Ridge Regression,A02,1,9,4,PASS
+Ridge Regression,A02,2,9,4,PASS
+Ridge Regression,A02,3,9,4,PASS
+Ridge Regression,A02,4,9,0,PASS
+Ridge Regression,A02,5,9,0,PASS
+Ridge Regression,A03,1,9,4,PASS
+Ridge Regression,A03,2,9,4,PASS
+Ridge Regression,A03,3,9,4,PASS
+Ridge Regression,A03,4,9,0,PASS
+Ridge Regression,A03,5,9,0,PASS
+Ridge Regression,A04,1,9,4,PASS
+Ridge Regression,A04,2,9,4,PASS
+Ridge Regression,A04,3,9,4,PASS
+Ridge Regression,A04,4,9,0,PASS
+Ridge Regression,A04,5,9,0,PASS
+Ridge Regression,A05,1,9,4,PASS
+Ridge Regression,A05,2,9,4,PASS
+Ridge Regression,A05,3,9,4,PASS
+Ridge Regression,A05,4,9,0,PASS
+Ridge Regression,A05,5,9,0,PASS
+Ridge Regression,A06,1,9,4,PASS
+Ridge Regression,A06,2,9,4,PASS
+Ridge Regression,A06,3,9,4,PASS
+Ridge Regression,A06,4,9,0,PASS
+Ridge Regression,A06,5,9,0,PASS
+Ridge Regression,A07,1,9,4,PASS
+Ridge Regression,A07,2,9,4,PASS
+Ridge Regression,A07,3,9,4,PASS
+Ridge Regression,A07,4,9,4,PASS
+Ridge Regression,A07,5,9,0,PASS
+Ridge Regression,A08,1,9,4,PASS
+Ridge Regression,A08,2,9,4,PASS
+Ridge Regression,A08,3,9,4,PASS
+Ridge Regression,A08,4,9,0,PASS
+Ridge Regression,A08,5,9,0,PASS
+Ridge Regression,A09,1,9,4,PASS
+Ridge Regression,A09,2,9,4,PASS
+Ridge Regression,A09,3,9,4,PASS
+Ridge Regression,A09,4,9,0,PASS
+Ridge Regression,A09,5,9,0,PASS
+Ridge Regression,A10,1,9,4,PASS
+Ridge Regression,A10,2,9,4,PASS
+Ridge Regression,A10,3,9,4,PASS
+Ridge Regression,A10,4,9,4,PASS
+Ridge Regression,A10,5,9,0,PASS
+Ridge Regression,A11,1,9,4,PASS
+Ridge Regression,A11,2,9,4,PASS
+Ridge Regression,A11,3,9,4,PASS
+Ridge Regression,A11,4,9,0,PASS
+Ridge Regression,A11,5,9,0,PASS
+Ridge Regression,A12,1,9,4,PASS
+Ridge Regression,A12,2,9,4,PASS
+Ridge Regression,A12,3,9,4,PASS
+Ridge Regression,A12,4,9,0,PASS
+Ridge Regression,A12,5,9,0,PASS
+Ridge Regression,A13,1,9,4,PASS
+Ridge Regression,A13,2,9,4,PASS
+Ridge Regression,A13,3,9,4,PASS
+Ridge Regression,A13,4,9,4,PASS
+Ridge Regression,A13,5,9,0,PASS
+Ridge Regression,A14,1,9,4,PASS
+Ridge Regression,A14,2,9,4,PASS
+Ridge Regression,A14,3,9,4,PASS
+Ridge Regression,A14,4,9,0,PASS
+Ridge Regression,A14,5,9,0,PASS
+Ridge Regression,A15,1,9,4,PASS
+Ridge Regression,A15,2,9,4,PASS
+Ridge Regression,A15,3,9,4,PASS
+Ridge Regression,A15,4,9,0,PASS
+Ridge Regression,A15,5,9,0,PASS
+Random Forest,A00,1,25,4,PASS
+Random Forest,A00,2,25,22,PASS
+Random Forest,A00,3,25,22,PASS
+Random Forest,A00,4,25,22,PASS
+Random Forest,A00,5,25,16,PASS
+Random Forest,A01,1,25,5,PASS
+Random Forest,A01,2,25,22,PASS
+Random Forest,A01,3,25,22,PASS
+Random Forest,A01,4,25,23,PASS
+Random Forest,A01,5,25,23,PASS
+Random Forest,A02,1,25,4,PASS
+Random Forest,A02,2,25,22,PASS
+Random Forest,A02,3,25,22,PASS
+Random Forest,A02,4,25,16,PASS
+Random Forest,A02,5,25,23,PASS
+Random Forest,A03,1,25,5,PASS
+Random Forest,A03,2,25,0,PASS
+Random Forest,A03,3,25,4,PASS
+Random Forest,A03,4,25,16,PASS
+Random Forest,A03,5,25,23,PASS
+Random Forest,A04,1,25,4,PASS
+Random Forest,A04,2,25,22,PASS
+Random Forest,A04,3,25,14,PASS
+Random Forest,A04,4,25,1,PASS
+Random Forest,A04,5,25,0,PASS
+Random Forest,A05,1,25,1,PASS
+Random Forest,A05,2,25,0,PASS
+Random Forest,A05,3,25,14,PASS
+Random Forest,A05,4,25,4,PASS
+Random Forest,A05,5,25,23,PASS
+Random Forest,A06,1,25,4,PASS
+Random Forest,A06,2,25,4,PASS
+Random Forest,A06,3,25,0,PASS
+Random Forest,A06,4,25,22,PASS
+Random Forest,A06,5,25,23,PASS
+Random Forest,A07,1,25,4,PASS
+Random Forest,A07,2,25,0,PASS
+Random Forest,A07,3,25,5,PASS
+Random Forest,A07,4,25,21,PASS
+Random Forest,A07,5,25,1,PASS
+Random Forest,A08,1,25,6,PASS
+Random Forest,A08,2,25,4,PASS
+Random Forest,A08,3,25,0,PASS
+Random Forest,A08,4,25,21,PASS
+Random Forest,A08,5,25,5,PASS
+Random Forest,A09,1,25,14,PASS
+Random Forest,A09,2,25,0,PASS
+Random Forest,A09,3,25,4,PASS
+Random Forest,A09,4,25,5,PASS
+Random Forest,A09,5,25,4,PASS
+Random Forest,A10,1,25,4,PASS
+Random Forest,A10,2,25,4,PASS
+Random Forest,A10,3,25,5,PASS
+Random Forest,A10,4,25,21,PASS
+Random Forest,A10,5,25,5,PASS
+Random Forest,A11,1,25,15,PASS
+Random Forest,A11,2,25,22,PASS
+Random Forest,A11,3,25,6,PASS
+Random Forest,A11,4,25,6,PASS
+Random Forest,A11,5,25,21,PASS
+Random Forest,A12,1,25,5,PASS
+Random Forest,A12,2,25,22,PASS
+Random Forest,A12,3,25,4,PASS
+Random Forest,A12,4,25,18,PASS
+Random Forest,A12,5,25,16,PASS
+Random Forest,A13,1,25,14,PASS
+Random Forest,A13,2,25,5,PASS
+Random Forest,A13,3,25,14,PASS
+Random Forest,A13,4,25,5,PASS
+Random Forest,A13,5,25,5,PASS
+Random Forest,A14,1,25,5,PASS
+Random Forest,A14,2,25,22,PASS
+Random Forest,A14,3,25,1,PASS
+Random Forest,A14,4,25,19,PASS
+Random Forest,A14,5,25,5,PASS
+Random Forest,A15,1,25,1,PASS
+Random Forest,A15,2,25,4,PASS
+Random Forest,A15,3,25,1,PASS
+Random Forest,A15,4,25,18,PASS
+Random Forest,A15,5,25,0,PASS
+XGBoost,A00,1,25,15,PASS
+XGBoost,A00,2,25,6,PASS
+XGBoost,A00,3,25,16,PASS
+XGBoost,A00,4,25,5,PASS
+XGBoost,A00,5,25,11,PASS
+XGBoost,A01,1,25,20,PASS
+XGBoost,A01,2,25,6,PASS
+XGBoost,A01,3,25,14,PASS
+XGBoost,A01,4,25,5,PASS
+XGBoost,A01,5,25,11,PASS
+XGBoost,A02,1,25,15,PASS
+XGBoost,A02,2,25,11,PASS
+XGBoost,A02,3,25,5,PASS
+XGBoost,A02,4,25,11,PASS
+XGBoost,A02,5,25,14,PASS
+XGBoost,A03,1,25,4,PASS
+XGBoost,A03,2,25,6,PASS
+XGBoost,A03,3,25,6,PASS
+XGBoost,A03,4,25,5,PASS
+XGBoost,A03,5,25,11,PASS
+XGBoost,A04,1,25,4,PASS
+XGBoost,A04,2,25,6,PASS
+XGBoost,A04,3,25,15,PASS
+XGBoost,A04,4,25,2,PASS
+XGBoost,A04,5,25,13,PASS
+XGBoost,A05,1,25,6,PASS
+XGBoost,A05,2,25,11,PASS
+XGBoost,A05,3,25,14,PASS
+XGBoost,A05,4,25,5,PASS
+XGBoost,A05,5,25,7,PASS
+XGBoost,A06,1,25,4,PASS
+XGBoost,A06,2,25,11,PASS
+XGBoost,A06,3,25,5,PASS
+XGBoost,A06,4,25,5,PASS
+XGBoost,A06,5,25,7,PASS
+XGBoost,A07,1,25,6,PASS
+XGBoost,A07,2,25,6,PASS
+XGBoost,A07,3,25,14,PASS
+XGBoost,A07,4,25,4,PASS
+XGBoost,A07,5,25,14,PASS
+XGBoost,A08,1,25,6,PASS
+XGBoost,A08,2,25,11,PASS
+XGBoost,A08,3,25,5,PASS
+XGBoost,A08,4,25,5,PASS
+XGBoost,A08,5,25,11,PASS
+XGBoost,A09,1,25,4,PASS
+XGBoost,A09,2,25,7,PASS
+XGBoost,A09,3,25,14,PASS
+XGBoost,A09,4,25,10,PASS
+XGBoost,A09,5,25,15,PASS
+XGBoost,A10,1,25,4,PASS
+XGBoost,A10,2,25,4,PASS
+XGBoost,A10,3,25,6,PASS
+XGBoost,A10,4,25,9,PASS
+XGBoost,A10,5,25,14,PASS
+XGBoost,A11,1,25,4,PASS
+XGBoost,A11,2,25,6,PASS
+XGBoost,A11,3,25,6,PASS
+XGBoost,A11,4,25,4,PASS
+XGBoost,A11,5,25,9,PASS
+XGBoost,A12,1,25,4,PASS
+XGBoost,A12,2,25,11,PASS
+XGBoost,A12,3,25,14,PASS
+XGBoost,A12,4,25,4,PASS
+XGBoost,A12,5,25,14,PASS
+XGBoost,A13,1,25,6,PASS
+XGBoost,A13,2,25,16,PASS
+XGBoost,A13,3,25,6,PASS
+XGBoost,A13,4,25,4,PASS
+XGBoost,A13,5,25,14,PASS
+XGBoost,A14,1,25,4,PASS
+XGBoost,A14,2,25,11,PASS
+XGBoost,A14,3,25,14,PASS
+XGBoost,A14,4,25,10,PASS
+XGBoost,A14,5,25,12,PASS
+XGBoost,A15,1,25,4,PASS
+XGBoost,A15,2,25,12,PASS
+XGBoost,A15,3,25,14,PASS
+XGBoost,A15,4,25,10,PASS
+XGBoost,A15,5,25,14,PASS
+SVR,A00,1,36,19,PASS
+SVR,A00,2,36,22,PASS
+SVR,A00,3,36,19,PASS
+SVR,A00,4,36,19,PASS
+SVR,A00,5,36,19,PASS
+SVR,A01,1,36,19,PASS
+SVR,A01,2,36,19,PASS
+SVR,A01,3,36,19,PASS
+SVR,A01,4,36,19,PASS
+SVR,A01,5,36,19,PASS
+SVR,A02,1,36,19,PASS
+SVR,A02,2,36,22,PASS
+SVR,A02,3,36,19,PASS
+SVR,A02,4,36,19,PASS
+SVR,A02,5,36,19,PASS
+SVR,A03,1,36,19,PASS
+SVR,A03,2,36,19,PASS
+SVR,A03,3,36,19,PASS
+SVR,A03,4,36,19,PASS
+SVR,A03,5,36,19,PASS
+SVR,A04,1,36,19,PASS
+SVR,A04,2,36,22,PASS
+SVR,A04,3,36,19,PASS
+SVR,A04,4,36,19,PASS
+SVR,A04,5,36,19,PASS
+SVR,A05,1,36,19,PASS
+SVR,A05,2,36,22,PASS
+SVR,A05,3,36,19,PASS
+SVR,A05,4,36,11,PASS
+SVR,A05,5,36,19,PASS
+SVR,A06,1,36,19,PASS
+SVR,A06,2,36,22,PASS
+SVR,A06,3,36,19,PASS
+SVR,A06,4,36,22,PASS
+SVR,A06,5,36,19,PASS
+SVR,A07,1,36,19,PASS
+SVR,A07,2,36,22,PASS
+SVR,A07,3,36,19,PASS
+SVR,A07,4,36,19,PASS
+SVR,A07,5,36,19,PASS
+SVR,A08,1,36,19,PASS
+SVR,A08,2,36,22,PASS
+SVR,A08,3,36,19,PASS
+SVR,A08,4,36,11,PASS
+SVR,A08,5,36,19,PASS
+SVR,A09,1,36,19,PASS
+SVR,A09,2,36,22,PASS
+SVR,A09,3,36,19,PASS
+SVR,A09,4,36,19,PASS
+SVR,A09,5,36,19,PASS
+SVR,A10,1,36,19,PASS
+SVR,A10,2,36,22,PASS
+SVR,A10,3,36,19,PASS
+SVR,A10,4,36,19,PASS
+SVR,A10,5,36,19,PASS
+SVR,A11,1,36,19,PASS
+SVR,A11,2,36,22,PASS
+SVR,A11,3,36,19,PASS
+SVR,A11,4,36,11,PASS
+SVR,A11,5,36,19,PASS
+SVR,A12,1,36,19,PASS
+SVR,A12,2,36,19,PASS
+SVR,A12,3,36,19,PASS
+SVR,A12,4,36,11,PASS
+SVR,A12,5,36,19,PASS
+SVR,A13,1,36,19,PASS
+SVR,A13,2,36,19,PASS
+SVR,A13,3,36,19,PASS
+SVR,A13,4,36,22,PASS
+SVR,A13,5,36,19,PASS
+SVR,A14,1,36,19,PASS
+SVR,A14,2,36,22,PASS
+SVR,A14,3,36,19,PASS
+SVR,A14,4,36,11,PASS
+SVR,A14,5,36,19,PASS
+SVR,A15,1,36,19,PASS
+SVR,A15,2,36,19,PASS
+SVR,A15,3,36,19,PASS
+SVR,A15,4,36,11,PASS
+SVR,A15,5,36,19,PASS
+GPR,A00,1,36,25,PASS
+GPR,A00,2,36,31,PASS
+GPR,A00,3,36,30,PASS
+GPR,A00,4,36,24,PASS
+GPR,A00,5,36,25,PASS
+GPR,A01,1,36,25,PASS
+GPR,A01,2,36,31,PASS
+GPR,A01,3,36,30,PASS
+GPR,A01,4,36,24,PASS
+GPR,A01,5,36,24,PASS
+GPR,A02,1,36,25,PASS
+GPR,A02,2,36,31,PASS
+GPR,A02,3,36,30,PASS
+GPR,A02,4,36,24,PASS
+GPR,A02,5,36,25,PASS
+GPR,A03,1,36,25,PASS
+GPR,A03,2,36,31,PASS
+GPR,A03,3,36,31,PASS
+GPR,A03,4,36,24,PASS
+GPR,A03,5,36,24,PASS
+GPR,A04,1,36,25,PASS
+GPR,A04,2,36,31,PASS
+GPR,A04,3,36,31,PASS
+GPR,A04,4,36,24,PASS
+GPR,A04,5,36,25,PASS
+GPR,A05,1,36,25,PASS
+GPR,A05,2,36,31,PASS
+GPR,A05,3,36,30,PASS
+GPR,A05,4,36,24,PASS
+GPR,A05,5,36,24,PASS
+GPR,A06,1,36,25,PASS
+GPR,A06,2,36,31,PASS
+GPR,A06,3,36,31,PASS
+GPR,A06,4,36,24,PASS
+GPR,A06,5,36,24,PASS
+GPR,A07,1,36,25,PASS
+GPR,A07,2,36,31,PASS
+GPR,A07,3,36,31,PASS
+GPR,A07,4,36,24,PASS
+GPR,A07,5,36,24,PASS
+GPR,A08,1,36,25,PASS
+GPR,A08,2,36,31,PASS
+GPR,A08,3,36,30,PASS
+GPR,A08,4,36,24,PASS
+GPR,A08,5,36,24,PASS
+GPR,A09,1,36,25,PASS
+GPR,A09,2,36,31,PASS
+GPR,A09,3,36,31,PASS
+GPR,A09,4,36,24,PASS
+GPR,A09,5,36,24,PASS
+GPR,A10,1,36,25,PASS
+GPR,A10,2,36,31,PASS
+GPR,A10,3,36,31,PASS
+GPR,A10,4,36,24,PASS
+GPR,A10,5,36,24,PASS
+GPR,A11,1,36,25,PASS
+GPR,A11,2,36,31,PASS
+GPR,A11,3,36,30,PASS
+GPR,A11,4,36,24,PASS
+GPR,A11,5,36,24,PASS
+GPR,A12,1,36,25,PASS
+GPR,A12,2,36,31,PASS
+GPR,A12,3,36,31,PASS
+GPR,A12,4,36,24,PASS
+GPR,A12,5,36,24,PASS
+GPR,A13,1,36,25,PASS
+GPR,A13,2,36,31,PASS
+GPR,A13,3,36,31,PASS
+GPR,A13,4,36,24,PASS
+GPR,A13,5,36,24,PASS
+GPR,A14,1,36,25,PASS
+GPR,A14,2,36,31,PASS
+GPR,A14,3,36,31,PASS
+GPR,A14,4,36,24,PASS
+GPR,A14,5,36,24,PASS
+GPR,A15,1,36,25,PASS
+GPR,A15,2,36,31,PASS
+GPR,A15,3,36,31,PASS
+GPR,A15,4,36,24,PASS
+GPR,A15,5,36,24,PASS

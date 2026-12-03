@@ -1,0 +1,10 @@
+Inner Fold,Treatment Regime,Training Groups,Validation Groups
+1,TH + T,70,36
+1,C + D + T,6,3
+1,None of four,6,3
+2,TH + T,74,32
+2,C + D + T,5,4
+2,None of four,4,5
+3,TH + T,68,38
+3,C + D + T,7,2
+3,None of four,8,1

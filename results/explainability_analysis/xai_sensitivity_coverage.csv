@@ -1,0 +1,22 @@
+Feature,Feature Type,Planned Observations,Planned Scenarios,Reference Available Scenarios,Paired Supported Scenarios,Common Supported Observations,Common Supported Composition Groups,Common Supported Scenarios,Common Supported Changed Inputs
+C,Chemical Composition,350,1750,1750,1570,308,106,1540,1462
+CT,Heat Treatment,350,1750,1750,1590,318,111,1590,0
+Cr,Chemical Composition,350,1750,1750,1475,251,88,1255,1210
+Ct,Heat Treatment,350,1750,1750,1573,308,109,1540,69
+Cu,Chemical Composition,350,1750,1750,1574,304,106,1520,1362
+DT,Heat Treatment,350,1750,1750,1590,318,111,1590,100
+Dt,Heat Treatment,350,1750,1750,1559,305,108,1525,53
+Mn,Chemical Composition,350,1750,1750,1462,191,67,955,927
+Mo,Chemical Composition,350,1750,1750,1541,285,99,1425,897
+NT,Heat Treatment,350,1750,1750,1560,309,108,1545,774
+Ni,Chemical Composition,350,1750,1750,1510,255,89,1275,1177
+P,Chemical Composition,350,1750,1750,1572,307,107,1535,1437
+QmT,Heat Treatment,350,1750,1750,1583,311,110,1555,36
+S,Chemical Composition,350,1750,1750,1577,307,106,1535,1458
+Si,Chemical Composition,350,1750,1750,1577,313,109,1565,1459
+TCr,Heat Treatment,350,1750,1750,1590,318,111,1590,0
+THQCr,Heat Treatment,350,1750,1750,1501,284,99,1420,571
+THT,Heat Treatment,350,1750,1750,1575,315,110,1575,888
+THt,Heat Treatment,350,1750,1750,1590,318,111,1590,0
+TT,Heat Treatment,350,1750,1750,1589,317,110,1585,1062
+Tt,Heat Treatment,350,1750,1750,1590,318,111,1590,0

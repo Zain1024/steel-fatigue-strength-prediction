@@ -1,0 +1,4 @@
+Treatment_Regime,Row_ID,Previous Prediction (MPa),Reproduced Prediction (MPa),Prediction Status,Structured Metadata Identical,Verification
+TH + T,124,519.7501999860816,519.7501999860816,predicted,True,PASS
+C + D + T,405,1022.0668019111552,1022.0668019111552,predicted_with_warnings,True,PASS
+None of four,7,244.80125700483512,244.80125700483512,predicted_with_warnings,True,PASS

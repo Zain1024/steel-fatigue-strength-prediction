@@ -1,0 +1,16 @@
+Fold,Treatment Regime,Fitting Observations,Validation Observations,Fitting Composition Groups,Validation Composition Groups
+1,C + D + T,28,8,7,2
+1,None of four,7,2,7,2
+1,TH + T,243,62,85,21
+2,C + D + T,28,8,7,2
+2,None of four,7,2,7,2
+2,TH + T,248,57,85,21
+3,C + D + T,28,8,7,2
+3,None of four,7,2,7,2
+3,TH + T,245,60,85,21
+4,C + D + T,28,8,7,2
+4,None of four,8,1,8,1
+4,TH + T,239,66,84,22
+5,C + D + T,32,4,8,1
+5,None of four,7,2,7,2
+5,TH + T,245,60,85,21

@@ -1,0 +1,6 @@
+Test Case,Expected Prediction Generated,Observed Prediction Generated,Model Invoked,Prediction Status,Verification
+Reversed input feature order,True,True,True,predicted,PASS
+Negative composition,False,False,False,rejected,PASS
+Missing required input,False,False,False,rejected,PASS
+Synthetic distant normalizing input,True,True,True,predicted_with_warnings,PASS
+Unrepresented treatment activation pattern,True,True,True,predicted_with_warnings,PASS

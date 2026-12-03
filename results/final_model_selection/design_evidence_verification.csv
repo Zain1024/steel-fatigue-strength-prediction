@@ -1,0 +1,5 @@
+Report,Required Columns,Verified Columns,Status
+reliability_pooled_summary,8,8,PASS
+reliability_regime_summary,8,8,PASS
+reliability_fold_stability,6,6,PASS
+reliability_bootstrap_summary,8,8,PASS

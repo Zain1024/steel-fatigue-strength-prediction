@@ -1,0 +1,17 @@
+Activation Pattern,TH,C,D,T,Expected Regime,Observed Regime,Represented,Limited Support Warning,Unrepresented Regime Warning,Verification
+0000,0,0,0,0,None of four,None of four,True,True,False,PASS
+0001,0,0,0,1,Unrepresented treatment combination,Unrepresented treatment combination,False,False,True,PASS
+0010,0,0,1,0,Unrepresented treatment combination,Unrepresented treatment combination,False,False,True,PASS
+0011,0,0,1,1,Unrepresented treatment combination,Unrepresented treatment combination,False,False,True,PASS
+0100,0,1,0,0,Unrepresented treatment combination,Unrepresented treatment combination,False,False,True,PASS
+0101,0,1,0,1,Unrepresented treatment combination,Unrepresented treatment combination,False,False,True,PASS
+0110,0,1,1,0,Unrepresented treatment combination,Unrepresented treatment combination,False,False,True,PASS
+0111,0,1,1,1,C + D + T,C + D + T,True,True,False,PASS
+1000,1,0,0,0,Unrepresented treatment combination,Unrepresented treatment combination,False,False,True,PASS
+1001,1,0,0,1,TH + T,TH + T,True,False,False,PASS
+1010,1,0,1,0,Unrepresented treatment combination,Unrepresented treatment combination,False,False,True,PASS
+1011,1,0,1,1,Unrepresented treatment combination,Unrepresented treatment combination,False,False,True,PASS
+1100,1,1,0,0,Unrepresented treatment combination,Unrepresented treatment combination,False,False,True,PASS
+1101,1,1,0,1,Unrepresented treatment combination,Unrepresented treatment combination,False,False,True,PASS
+1110,1,1,1,0,Unrepresented treatment combination,Unrepresented treatment combination,False,False,True,PASS
+1111,1,1,1,1,Unrepresented treatment combination,Unrepresented treatment combination,False,False,True,PASS

@@ -1,0 +1,3 @@
+Feature Configuration,Observations,Features,Matrix Rank,Rank Deficiency,Largest Singular Value,Smallest Singular Value,Condition Number,Full Column Rank
+Composition Only,350,9,9,0,30.206851066061613,8.994710022549198,3.358290705351796,True
+Composition and Heat Treatment,350,21,19,2,59.60053124820574,3.8930658572086495e-15,inf,False

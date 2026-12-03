@@ -1,0 +1,61 @@
+Model,Fold A,Fold B,Intersection Size,Union Size,Both Empty,Jaccard Similarity,Exact Subset Agreement
+Linear Regression,1,2,1,4,False,0.25,False
+Linear Regression,1,3,1,4,False,0.25,False
+Linear Regression,1,4,1,4,False,0.25,False
+Linear Regression,1,5,2,4,False,0.5,False
+Linear Regression,2,3,0,2,False,0.0,False
+Linear Regression,2,4,1,1,False,1.0,True
+Linear Regression,2,5,1,2,False,0.5,False
+Linear Regression,3,4,0,2,False,0.0,False
+Linear Regression,3,5,1,2,False,0.5,False
+Linear Regression,4,5,1,2,False,0.5,False
+Ridge Regression,1,2,0,1,False,0.0,False
+Ridge Regression,1,3,0,1,False,0.0,False
+Ridge Regression,1,4,1,1,False,1.0,True
+Ridge Regression,1,5,1,1,False,1.0,True
+Ridge Regression,2,3,0,0,True,1.0,True
+Ridge Regression,2,4,0,1,False,0.0,False
+Ridge Regression,2,5,0,1,False,0.0,False
+Ridge Regression,3,4,0,1,False,0.0,False
+Ridge Regression,3,5,0,1,False,0.0,False
+Ridge Regression,4,5,1,1,False,1.0,True
+Random Forest,1,2,1,3,False,0.3333333333333333,False
+Random Forest,1,3,0,3,False,0.0,False
+Random Forest,1,4,0,4,False,0.0,False
+Random Forest,1,5,2,2,False,1.0,True
+Random Forest,2,3,1,2,False,0.5,False
+Random Forest,2,4,1,3,False,0.3333333333333333,False
+Random Forest,2,5,1,3,False,0.3333333333333333,False
+Random Forest,3,4,1,2,False,0.5,False
+Random Forest,3,5,0,3,False,0.0,False
+Random Forest,4,5,0,4,False,0.0,False
+XGBoost,1,2,3,4,False,0.75,False
+XGBoost,1,3,2,4,False,0.5,False
+XGBoost,1,4,2,4,False,0.5,False
+XGBoost,1,5,0,4,False,0.0,False
+XGBoost,2,3,2,3,False,0.6666666666666666,False
+XGBoost,2,4,2,3,False,0.6666666666666666,False
+XGBoost,2,5,0,3,False,0.0,False
+XGBoost,3,4,2,2,False,1.0,True
+XGBoost,3,5,0,2,False,0.0,False
+XGBoost,4,5,0,2,False,0.0,False
+SVR,1,2,1,3,False,0.3333333333333333,False
+SVR,1,3,0,2,False,0.0,False
+SVR,1,4,1,3,False,0.3333333333333333,False
+SVR,1,5,1,4,False,0.25,False
+SVR,2,3,1,3,False,0.3333333333333333,False
+SVR,2,4,3,3,False,1.0,True
+SVR,2,5,3,4,False,0.75,False
+SVR,3,4,1,3,False,0.3333333333333333,False
+SVR,3,5,1,4,False,0.25,False
+SVR,4,5,3,4,False,0.75,False
+GPR,1,2,3,3,False,1.0,True
+GPR,1,3,1,3,False,0.3333333333333333,False
+GPR,1,4,2,4,False,0.5,False
+GPR,1,5,3,4,False,0.75,False
+GPR,2,3,1,3,False,0.3333333333333333,False
+GPR,2,4,2,4,False,0.5,False
+GPR,2,5,3,4,False,0.75,False
+GPR,3,4,1,3,False,0.3333333333333333,False
+GPR,3,5,1,4,False,0.25,False
+GPR,4,5,3,4,False,0.75,False

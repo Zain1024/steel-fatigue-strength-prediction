@@ -1,0 +1,56 @@
+Feature Configuration,Singular Value Number,Singular Value,Above Rank Tolerance
+Composition Only,1,30.206851066061613,True
+Composition Only,2,22.6592535546543,True
+Composition Only,3,20.338714063684918,True
+Composition Only,4,19.268645461631422,True
+Composition Only,5,17.40883019269115,True
+Composition Only,6,14.563151296477143,True
+Composition Only,7,14.056632395342394,True
+Composition Only,8,12.062915165029537,True
+Composition Only,9,8.994710022549198,True
+Composition and Heat Treatment,1,59.60053124820574,True
+Composition and Heat Treatment,2,30.70873746370022,True
+Composition and Heat Treatment,3,22.540977891315634,True
+Composition and Heat Treatment,4,20.851125795534607,True
+Composition and Heat Treatment,5,20.139832949091726,True
+Composition and Heat Treatment,6,19.082331266360253,True
+Composition and Heat Treatment,7,17.57882714388661,True
+Composition and Heat Treatment,8,14.633840714975285,True
+Composition and Heat Treatment,9,12.411793743051774,True
+Composition and Heat Treatment,10,11.213248919544498,True
+Composition and Heat Treatment,11,11.068685694641276,True
+Composition and Heat Treatment,12,10.13362196792839,True
+Composition and Heat Treatment,13,6.743544412826839,True
+Composition and Heat Treatment,14,6.324032434136327,True
+Composition and Heat Treatment,15,4.118353857878262,True
+Composition and Heat Treatment,16,2.675357776550319,True
+Composition and Heat Treatment,17,2.0701695281474075,True
+Composition and Heat Treatment,18,0.2544209020636443,True
+Composition and Heat Treatment,19,0.19781797640657564,True
+Composition and Heat Treatment,20,7.572737974266577e-15,False
+Composition and Heat Treatment,21,3.8930658572086495e-15,False
+Physics-Guided Augmented,1,64.4035762407614,True
+Physics-Guided Augmented,2,35.94040941811515,True
+Physics-Guided Augmented,3,25.314725546239092,True
+Physics-Guided Augmented,4,22.630935595429918,True
+Physics-Guided Augmented,5,21.218418519450037,True
+Physics-Guided Augmented,6,20.166332231766805,True
+Physics-Guided Augmented,7,17.741468249725493,True
+Physics-Guided Augmented,8,16.075505426973145,True
+Physics-Guided Augmented,9,14.993898490631922,True
+Physics-Guided Augmented,10,12.239488469966838,True
+Physics-Guided Augmented,11,11.245561977032542,True
+Physics-Guided Augmented,12,10.241634603766514,True
+Physics-Guided Augmented,13,6.780102718576042,True
+Physics-Guided Augmented,14,6.343445221159467,True
+Physics-Guided Augmented,15,4.6716150724112415,True
+Physics-Guided Augmented,16,2.890338779653369,True
+Physics-Guided Augmented,17,2.2182531709063924,True
+Physics-Guided Augmented,18,0.25469766896469775,True
+Physics-Guided Augmented,19,0.19864440324012844,True
+Physics-Guided Augmented,20,0.0050397840880543774,True
+Physics-Guided Augmented,21,2.135327951406982e-14,False
+Physics-Guided Augmented,22,9.177845724418184e-15,False
+Physics-Guided Augmented,23,6.197963721321867e-15,False
+Physics-Guided Augmented,24,4.88934312266783e-15,False
+Physics-Guided Augmented,25,2.952535224046975e-15,False

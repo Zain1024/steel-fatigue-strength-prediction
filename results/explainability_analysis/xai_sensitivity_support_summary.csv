@@ -1,0 +1,345 @@
+Feature,Quantile,Sensitivity Support Status,Scenario Count
+C,0.1,Baseline outside reference,32
+C,0.1,Common support,308
+C,0.1,Not supported across all quantiles,4
+C,0.1,Perturbed input outside reference,6
+C,0.25,Baseline outside reference,32
+C,0.25,Common support,308
+C,0.25,Not supported across all quantiles,4
+C,0.25,Perturbed input outside reference,6
+C,0.5,Baseline outside reference,32
+C,0.5,Common support,308
+C,0.5,Not supported across all quantiles,7
+C,0.5,Perturbed input outside reference,3
+C,0.75,Baseline outside reference,32
+C,0.75,Common support,308
+C,0.75,Not supported across all quantiles,9
+C,0.75,Perturbed input outside reference,1
+C,0.9,Baseline outside reference,32
+C,0.9,Common support,308
+C,0.9,Not supported across all quantiles,6
+C,0.9,Perturbed input outside reference,4
+CT,0.1,Baseline outside reference,32
+CT,0.1,Common support,318
+CT,0.25,Baseline outside reference,32
+CT,0.25,Common support,318
+CT,0.5,Baseline outside reference,32
+CT,0.5,Common support,318
+CT,0.75,Baseline outside reference,32
+CT,0.75,Common support,318
+CT,0.9,Baseline outside reference,32
+CT,0.9,Common support,318
+Cr,0.1,Baseline outside reference,32
+Cr,0.1,Common support,251
+Cr,0.1,Not supported across all quantiles,38
+Cr,0.1,Perturbed input outside reference,29
+Cr,0.25,Baseline outside reference,32
+Cr,0.25,Common support,251
+Cr,0.25,Not supported across all quantiles,53
+Cr,0.25,Perturbed input outside reference,14
+Cr,0.5,Baseline outside reference,32
+Cr,0.5,Common support,251
+Cr,0.5,Not supported across all quantiles,53
+Cr,0.5,Perturbed input outside reference,14
+Cr,0.75,Baseline outside reference,32
+Cr,0.75,Common support,251
+Cr,0.75,Not supported across all quantiles,45
+Cr,0.75,Perturbed input outside reference,22
+Cr,0.9,Baseline outside reference,32
+Cr,0.9,Common support,251
+Cr,0.9,Not supported across all quantiles,31
+Cr,0.9,Perturbed input outside reference,36
+Ct,0.1,Baseline outside reference,32
+Ct,0.1,Common support,308
+Ct,0.1,Not supported across all quantiles,1
+Ct,0.1,Perturbed input outside reference,9
+Ct,0.25,Baseline outside reference,32
+Ct,0.25,Common support,308
+Ct,0.25,Not supported across all quantiles,8
+Ct,0.25,Perturbed input outside reference,2
+Ct,0.5,Baseline outside reference,32
+Ct,0.5,Common support,308
+Ct,0.5,Not supported across all quantiles,8
+Ct,0.5,Perturbed input outside reference,2
+Ct,0.75,Baseline outside reference,32
+Ct,0.75,Common support,308
+Ct,0.75,Not supported across all quantiles,8
+Ct,0.75,Perturbed input outside reference,2
+Ct,0.9,Baseline outside reference,32
+Ct,0.9,Common support,308
+Ct,0.9,Not supported across all quantiles,8
+Ct,0.9,Perturbed input outside reference,2
+Cu,0.1,Baseline outside reference,32
+Cu,0.1,Common support,304
+Cu,0.1,Not supported across all quantiles,12
+Cu,0.1,Perturbed input outside reference,2
+Cu,0.25,Baseline outside reference,32
+Cu,0.25,Common support,304
+Cu,0.25,Not supported across all quantiles,12
+Cu,0.25,Perturbed input outside reference,2
+Cu,0.5,Baseline outside reference,32
+Cu,0.5,Common support,304
+Cu,0.5,Not supported across all quantiles,14
+Cu,0.75,Baseline outside reference,32
+Cu,0.75,Common support,304
+Cu,0.75,Not supported across all quantiles,14
+Cu,0.9,Baseline outside reference,32
+Cu,0.9,Common support,304
+Cu,0.9,Not supported across all quantiles,2
+Cu,0.9,Perturbed input outside reference,12
+DT,0.1,Baseline outside reference,32
+DT,0.1,Common support,318
+DT,0.25,Baseline outside reference,32
+DT,0.25,Common support,318
+DT,0.5,Baseline outside reference,32
+DT,0.5,Common support,318
+DT,0.75,Baseline outside reference,32
+DT,0.75,Common support,318
+DT,0.9,Baseline outside reference,32
+DT,0.9,Common support,318
+Dt,0.1,Baseline outside reference,32
+Dt,0.1,Common support,305
+Dt,0.1,Not supported across all quantiles,7
+Dt,0.1,Perturbed input outside reference,6
+Dt,0.25,Baseline outside reference,32
+Dt,0.25,Common support,305
+Dt,0.25,Not supported across all quantiles,9
+Dt,0.25,Perturbed input outside reference,4
+Dt,0.5,Baseline outside reference,32
+Dt,0.5,Common support,305
+Dt,0.5,Not supported across all quantiles,9
+Dt,0.5,Perturbed input outside reference,4
+Dt,0.75,Baseline outside reference,32
+Dt,0.75,Common support,305
+Dt,0.75,Not supported across all quantiles,5
+Dt,0.75,Perturbed input outside reference,8
+Dt,0.9,Baseline outside reference,32
+Dt,0.9,Common support,305
+Dt,0.9,Not supported across all quantiles,4
+Dt,0.9,Perturbed input outside reference,9
+Mn,0.1,Baseline outside reference,32
+Mn,0.1,Common support,191
+Mn,0.1,Not supported across all quantiles,123
+Mn,0.1,Perturbed input outside reference,4
+Mn,0.25,Baseline outside reference,32
+Mn,0.25,Common support,191
+Mn,0.25,Not supported across all quantiles,126
+Mn,0.25,Perturbed input outside reference,1
+Mn,0.5,Baseline outside reference,32
+Mn,0.5,Common support,191
+Mn,0.5,Not supported across all quantiles,127
+Mn,0.75,Baseline outside reference,32
+Mn,0.75,Common support,191
+Mn,0.75,Not supported across all quantiles,127
+Mn,0.9,Baseline outside reference,32
+Mn,0.9,Common support,191
+Mn,0.9,Not supported across all quantiles,4
+Mn,0.9,Perturbed input outside reference,123
+Mo,0.1,Baseline outside reference,32
+Mo,0.1,Common support,285
+Mo,0.1,Not supported across all quantiles,33
+Mo,0.25,Baseline outside reference,32
+Mo,0.25,Common support,285
+Mo,0.25,Not supported across all quantiles,33
+Mo,0.5,Baseline outside reference,32
+Mo,0.5,Common support,285
+Mo,0.5,Not supported across all quantiles,33
+Mo,0.75,Baseline outside reference,32
+Mo,0.75,Common support,285
+Mo,0.75,Not supported across all quantiles,17
+Mo,0.75,Perturbed input outside reference,16
+Mo,0.9,Baseline outside reference,32
+Mo,0.9,Common support,285
+Mo,0.9,Perturbed input outside reference,33
+NT,0.1,Baseline outside reference,32
+NT,0.1,Common support,309
+NT,0.1,Not supported across all quantiles,3
+NT,0.1,Perturbed input outside reference,6
+NT,0.25,Baseline outside reference,32
+NT,0.25,Common support,309
+NT,0.25,Not supported across all quantiles,3
+NT,0.25,Perturbed input outside reference,6
+NT,0.5,Baseline outside reference,32
+NT,0.5,Common support,309
+NT,0.5,Not supported across all quantiles,3
+NT,0.5,Perturbed input outside reference,6
+NT,0.75,Baseline outside reference,32
+NT,0.75,Common support,309
+NT,0.75,Not supported across all quantiles,3
+NT,0.75,Perturbed input outside reference,6
+NT,0.9,Baseline outside reference,32
+NT,0.9,Common support,309
+NT,0.9,Not supported across all quantiles,3
+NT,0.9,Perturbed input outside reference,6
+Ni,0.1,Baseline outside reference,32
+Ni,0.1,Common support,255
+Ni,0.1,Not supported across all quantiles,59
+Ni,0.1,Perturbed input outside reference,4
+Ni,0.25,Baseline outside reference,32
+Ni,0.25,Common support,255
+Ni,0.25,Not supported across all quantiles,58
+Ni,0.25,Perturbed input outside reference,5
+Ni,0.5,Baseline outside reference,32
+Ni,0.5,Common support,255
+Ni,0.5,Not supported across all quantiles,58
+Ni,0.5,Perturbed input outside reference,5
+Ni,0.75,Baseline outside reference,32
+Ni,0.75,Common support,255
+Ni,0.75,Not supported across all quantiles,56
+Ni,0.75,Perturbed input outside reference,7
+Ni,0.9,Baseline outside reference,32
+Ni,0.9,Common support,255
+Ni,0.9,Not supported across all quantiles,4
+Ni,0.9,Perturbed input outside reference,59
+P,0.1,Baseline outside reference,32
+P,0.1,Common support,307
+P,0.1,Not supported across all quantiles,7
+P,0.1,Perturbed input outside reference,4
+P,0.25,Baseline outside reference,32
+P,0.25,Common support,307
+P,0.25,Not supported across all quantiles,11
+P,0.5,Baseline outside reference,32
+P,0.5,Common support,307
+P,0.5,Not supported across all quantiles,8
+P,0.5,Perturbed input outside reference,3
+P,0.75,Baseline outside reference,32
+P,0.75,Common support,307
+P,0.75,Not supported across all quantiles,7
+P,0.75,Perturbed input outside reference,4
+P,0.9,Baseline outside reference,32
+P,0.9,Common support,307
+P,0.9,Not supported across all quantiles,4
+P,0.9,Perturbed input outside reference,7
+QmT,0.1,Baseline outside reference,32
+QmT,0.1,Common support,311
+QmT,0.1,Not supported across all quantiles,7
+QmT,0.25,Baseline outside reference,32
+QmT,0.25,Common support,311
+QmT,0.25,Not supported across all quantiles,7
+QmT,0.5,Baseline outside reference,32
+QmT,0.5,Common support,311
+QmT,0.5,Not supported across all quantiles,7
+QmT,0.75,Baseline outside reference,32
+QmT,0.75,Common support,311
+QmT,0.75,Not supported across all quantiles,7
+QmT,0.9,Baseline outside reference,32
+QmT,0.9,Common support,311
+QmT,0.9,Perturbed input outside reference,7
+S,0.1,Baseline outside reference,32
+S,0.1,Common support,307
+S,0.1,Not supported across all quantiles,5
+S,0.1,Perturbed input outside reference,6
+S,0.25,Baseline outside reference,32
+S,0.25,Common support,307
+S,0.25,Not supported across all quantiles,11
+S,0.5,Baseline outside reference,32
+S,0.5,Common support,307
+S,0.5,Not supported across all quantiles,10
+S,0.5,Perturbed input outside reference,1
+S,0.75,Baseline outside reference,32
+S,0.75,Common support,307
+S,0.75,Not supported across all quantiles,10
+S,0.75,Perturbed input outside reference,1
+S,0.9,Baseline outside reference,32
+S,0.9,Common support,307
+S,0.9,Not supported across all quantiles,6
+S,0.9,Perturbed input outside reference,5
+Si,0.1,Baseline outside reference,32
+Si,0.1,Common support,313
+Si,0.1,Not supported across all quantiles,3
+Si,0.1,Perturbed input outside reference,2
+Si,0.25,Baseline outside reference,32
+Si,0.25,Common support,313
+Si,0.25,Not supported across all quantiles,3
+Si,0.25,Perturbed input outside reference,2
+Si,0.5,Baseline outside reference,32
+Si,0.5,Common support,313
+Si,0.5,Not supported across all quantiles,3
+Si,0.5,Perturbed input outside reference,2
+Si,0.75,Baseline outside reference,32
+Si,0.75,Common support,313
+Si,0.75,Not supported across all quantiles,3
+Si,0.75,Perturbed input outside reference,2
+Si,0.9,Baseline outside reference,32
+Si,0.9,Common support,313
+Si,0.9,Perturbed input outside reference,5
+TCr,0.1,Baseline outside reference,32
+TCr,0.1,Common support,318
+TCr,0.25,Baseline outside reference,32
+TCr,0.25,Common support,318
+TCr,0.5,Baseline outside reference,32
+TCr,0.5,Common support,318
+TCr,0.75,Baseline outside reference,32
+TCr,0.75,Common support,318
+TCr,0.9,Baseline outside reference,32
+TCr,0.9,Common support,318
+THQCr,0.1,Baseline outside reference,32
+THQCr,0.1,Common support,284
+THQCr,0.1,Not supported across all quantiles,13
+THQCr,0.1,Perturbed input outside reference,21
+THQCr,0.25,Baseline outside reference,32
+THQCr,0.25,Common support,284
+THQCr,0.25,Not supported across all quantiles,13
+THQCr,0.25,Perturbed input outside reference,21
+THQCr,0.5,Baseline outside reference,32
+THQCr,0.5,Common support,284
+THQCr,0.5,Not supported across all quantiles,13
+THQCr,0.5,Perturbed input outside reference,21
+THQCr,0.75,Baseline outside reference,32
+THQCr,0.75,Common support,284
+THQCr,0.75,Not supported across all quantiles,21
+THQCr,0.75,Perturbed input outside reference,13
+THQCr,0.9,Baseline outside reference,32
+THQCr,0.9,Common support,284
+THQCr,0.9,Not supported across all quantiles,21
+THQCr,0.9,Perturbed input outside reference,13
+THT,0.1,Baseline outside reference,32
+THT,0.1,Common support,315
+THT,0.1,Perturbed input outside reference,3
+THT,0.25,Baseline outside reference,32
+THT,0.25,Common support,315
+THT,0.25,Perturbed input outside reference,3
+THT,0.5,Baseline outside reference,32
+THT,0.5,Common support,315
+THT,0.5,Perturbed input outside reference,3
+THT,0.75,Baseline outside reference,32
+THT,0.75,Common support,315
+THT,0.75,Perturbed input outside reference,3
+THT,0.9,Baseline outside reference,32
+THT,0.9,Common support,315
+THT,0.9,Perturbed input outside reference,3
+THt,0.1,Baseline outside reference,32
+THt,0.1,Common support,318
+THt,0.25,Baseline outside reference,32
+THt,0.25,Common support,318
+THt,0.5,Baseline outside reference,32
+THt,0.5,Common support,318
+THt,0.75,Baseline outside reference,32
+THt,0.75,Common support,318
+THt,0.9,Baseline outside reference,32
+THt,0.9,Common support,318
+TT,0.1,Baseline outside reference,32
+TT,0.1,Common support,317
+TT,0.1,Not supported across all quantiles,1
+TT,0.25,Baseline outside reference,32
+TT,0.25,Common support,317
+TT,0.25,Not supported across all quantiles,1
+TT,0.5,Baseline outside reference,32
+TT,0.5,Common support,317
+TT,0.5,Not supported across all quantiles,1
+TT,0.75,Baseline outside reference,32
+TT,0.75,Common support,317
+TT,0.75,Not supported across all quantiles,1
+TT,0.9,Baseline outside reference,32
+TT,0.9,Common support,317
+TT,0.9,Perturbed input outside reference,1
+Tt,0.1,Baseline outside reference,32
+Tt,0.1,Common support,318
+Tt,0.25,Baseline outside reference,32
+Tt,0.25,Common support,318
+Tt,0.5,Baseline outside reference,32
+Tt,0.5,Common support,318
+Tt,0.75,Baseline outside reference,32
+Tt,0.75,Common support,318
+Tt,0.9,Baseline outside reference,32
+Tt,0.9,Common support,318

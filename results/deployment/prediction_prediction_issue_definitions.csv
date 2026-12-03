@@ -1,0 +1,5 @@
+Issue Code,Severity,Description
+PREDICTION_EXECUTION_FAILURE,ERROR,The fitted prediction pipeline could not generate a usable numerical prediction.
+INVALID_PREDICTION_SHAPE,ERROR,The prediction pipeline returned an unexpected output shape.
+NONFINITE_PREDICTION,ERROR,The prediction pipeline returned NaN or infinity.
+NONPOSITIVE_PREDICTION,ERROR,The predicted fatigue strength is nonpositive and cannot be reported as a usable fatigue-strength estimate.

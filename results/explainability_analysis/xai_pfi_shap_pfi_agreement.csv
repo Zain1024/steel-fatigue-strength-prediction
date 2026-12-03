@@ -1,0 +1,25 @@
+Source,Model,Configuration,Compared Physical Features,Observation Weighted Spearman,Group Weighted Spearman
+Optimized,Linear Regression,Composition Only,9,0.16666666666666669,0.016666666666666666
+Optimized,Linear Regression,Composition and Heat Treatment,21,0.07296455646611641,0.08534247229518975
+Optimized,Linear Regression,Physics-Guided Augmented,21,0.013029385083235067,0.02540730091230835
+Adaptive,Linear Regression,Fold-adaptive,21,0.14332323591558577,0.1635187827946001
+Optimized,Ridge Regression,Composition Only,9,-0.2833333333333333,-0.3
+Optimized,Ridge Regression,Composition and Heat Treatment,21,0.32443168857255333,0.32638609633503846
+Adaptive,Ridge Regression,Fold-adaptive,21,0.3022817339310536,0.32638609633503846
+Optimized,Ridge Regression,Physics-Guided Augmented,21,0.17524522936951173,0.2416950932940106
+Optimized,Random Forest,Composition Only,9,0.7999999999999999,0.8499999999999999
+Optimized,Random Forest,Composition and Heat Treatment,21,0.4084712223594194,0.4032594683261254
+Optimized,Random Forest,Physics-Guided Augmented,21,0.19348636848604076,0.2013039995359818
+Optimized,XGBoost,Composition Only,9,0.7999999999999999,0.7999999999999999
+Optimized,XGBoost,Composition and Heat Treatment,21,0.766127842894222,0.7765513509608102
+Adaptive,XGBoost,Fold-adaptive,21,0.6618927622283416,0.6228046069786362
+Optimized,XGBoost,Physics-Guided Augmented,21,0.65016631565343,0.6566810081950476
+Optimized,SVR,Composition Only,9,0.7999999999999999,0.7333333333333334
+Optimized,SVR,Composition and Heat Treatment,21,0.330294911860009,0.33550666589330297
+Optimized,SVR,Physics-Guided Augmented,21,0.2605877016647014,0.3166140575226121
+Adaptive,SVR,Fold-adaptive,21,0.3185684652850974,0.40586534534277247
+Optimized,GPR,Composition Only,9,0.8499999999999999,0.9
+Optimized,GPR,Composition and Heat Treatment,21,0.3211966304818598,0.32119663048185987
+Optimized,GPR,Physics-Guided Augmented,21,0.17165164058139878,0.23537081019116052
+Adaptive,GPR,Fold-adaptive,21,0.31469467439923116,0.33940210751322036
+Adaptive,Random Forest,Fold-adaptive,21,0.2013039995359819,0.322477280810068

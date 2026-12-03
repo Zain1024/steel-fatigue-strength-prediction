@@ -1,0 +1,4 @@
+Test Case,Explanation Generated,Model Invoked,Reason,Verification
+Invalid prediction,False,False,No valid numerical prediction is available.,PASS
+Applicability-flagged prediction,False,False,Local explanation withheld because the prediction input is applicability-flagged.,PASS
+Unrepresented treatment prediction,False,False,Local explanation withheld because the prediction input is applicability-flagged.,PASS

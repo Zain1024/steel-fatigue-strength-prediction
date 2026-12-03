@@ -1,0 +1,8 @@
+Test,Expected Distance,Observed Distance,Expected Category,Observed Category,Verification
+Below threshold,0.999999,0.999999,Within reference,Within reference,PASS
+Exactly at threshold,1.0,1.0,Within reference,Within reference,PASS
+Above threshold,1.000001,1.000001,Distance flagged only,Distance flagged only,PASS
+Range flagged only,0.1,0.10000000000000009,Range flagged only,Range flagged only,PASS
+Both applicability flags,2.0,2.0,Both flagged,Both flagged,PASS
+Within range tolerance,5e-09,4.999999969612645e-09,Within reference,Within reference,PASS
+Outside range tolerance,2e-08,2.0000000100495186e-08,Range flagged only,Range flagged only,PASS

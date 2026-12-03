@@ -1,0 +1,19 @@
+Model,Feature Configuration,Features,Candidates Available,Distinct Selected Candidates,Modal Candidate ID,Modal Parameters JSON,Modal Candidate Selected Folds,Modal Selection Share (%),Candidates Tied for Mode,Baseline Selected Folds,Mean Inner MAE Improvement,Interpretation
+Linear Regression,Composition Only,9,1,1,0,{},5,100.0,1,5,0.0,Fixed reference; no parameter search
+Linear Regression,Composition and Heat Treatment,21,1,1,0,{},5,100.0,1,5,0.0,Fixed reference; no parameter search
+Linear Regression,Physics-Guided Augmented,25,1,1,0,{},5,100.0,1,5,0.0,Fixed reference; no parameter search
+Ridge Regression,Composition Only,9,9,1,6,"{""alpha"":100.0}",5,100.0,1,0,8.94008871878945,Descriptive selection stability
+Ridge Regression,Composition and Heat Treatment,21,9,2,4,"{""alpha"":0.1}",3,60.0,1,2,0.17681961355734047,Descriptive selection stability
+Ridge Regression,Physics-Guided Augmented,25,9,2,4,"{""alpha"":0.1}",3,60.0,1,2,0.24159685631860625,Descriptive selection stability
+Random Forest,Composition Only,9,25,5,0,"{""max_depth"":null,""max_features"":1.0,""min_samples_leaf"":1,""n_estimators"":200}",1,20.0,5,1,3.3543623120692034,Descriptive selection stability
+Random Forest,Composition and Heat Treatment,21,25,3,22,"{""max_depth"":16,""max_features"":1.0,""min_samples_leaf"":1,""n_estimators"":400}",3,60.0,1,0,0.3201215572658434,Descriptive selection stability
+Random Forest,Physics-Guided Augmented,25,25,4,1,"{""max_depth"":null,""max_features"":0.5,""min_samples_leaf"":1,""n_estimators"":100}",2,40.0,1,1,0.6130159242511525,Descriptive selection stability
+XGBoost,Composition Only,9,25,4,21,"{""colsample_bytree"":1.0,""learning_rate"":0.1,""max_depth"":4,""min_child_weight"":1.0,""n_estimators"":300,""reg_alpha"":0.0,""reg_lambda"":1.0,""subsample"":1.0}",2,40.0,1,0,1.756697694314525,Descriptive selection stability
+XGBoost,Composition and Heat Treatment,21,25,5,5,"{""colsample_bytree"":0.8,""learning_rate"":0.03,""max_depth"":4,""min_child_weight"":1.0,""n_estimators"":300,""reg_alpha"":0.1,""reg_lambda"":1.0,""subsample"":1.0}",1,20.0,5,0,4.551036408005622,Descriptive selection stability
+XGBoost,Physics-Guided Augmented,25,25,4,14,"{""colsample_bytree"":0.8,""learning_rate"":0.1,""max_depth"":6,""min_child_weight"":1.0,""n_estimators"":300,""reg_alpha"":0.0,""reg_lambda"":10.0,""subsample"":0.8}",2,40.0,1,0,4.693933175533398,Descriptive selection stability
+SVR,Composition Only,9,36,5,18,"{""C"":10.0,""epsilon"":0.025,""gamma"":""scale""}",1,20.0,5,0,4.124997195269655,Descriptive selection stability
+SVR,Composition and Heat Treatment,21,36,2,19,"{""C"":10.0,""epsilon"":0.025,""gamma"":0.01}",4,80.0,1,0,7.603443079834321,Descriptive selection stability
+SVR,Physics-Guided Augmented,25,36,2,19,"{""C"":10.0,""epsilon"":0.025,""gamma"":0.01}",4,80.0,1,0,6.572572119930131,Descriptive selection stability
+GPR,Composition Only,9,36,3,19,"{""length_scale"":4.0,""noise_level"":0.01,""nu"":2.5}",2,40.0,2,0,21.369120796637674,Descriptive selection stability
+GPR,Composition and Heat Treatment,21,36,4,25,"{""length_scale"":8.0,""noise_level"":0.01,""nu"":2.5}",2,40.0,1,0,52.56072853030757,Descriptive selection stability
+GPR,Physics-Guided Augmented,25,36,3,24,"{""length_scale"":8.0,""noise_level"":0.01,""nu"":1.5}",2,40.0,2,0,55.46082766016256,Descriptive selection stability

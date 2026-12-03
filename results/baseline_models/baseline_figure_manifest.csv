@@ -1,0 +1,9 @@
+File Name,Description,Width (px),Height (px),DPI,File Size (Bytes),SHA256
+baseline_oof_mae.png,"Pooled grouped OOF MAE, all 18 combinations",2700,1500,300,74815,48c84d0c6d82aa495cca409a1960620febb16e011f029dff7eee274384885ba7
+baseline_oof_rmse.png,"Pooled grouped OOF RMSE, all 18 combinations",2700,1500,300,76610,ae1c8e7d00262cff3c7ab16d0f3c2ae4a77118c69c9ce71aad7a8606a484cdc4
+baseline_fold_mae_variability.png,Five validation fold MAEs and mean per combination,2700,1500,300,149686,023682439225177c15335fea50b5cc3c2c17fd6c26f50bac5cad88088fa053fb
+baseline_feature_effects.png,Paired 9-to-21 and 21-to-25 input MAE changes,3600,1440,300,128099,55145ea3afc21e97c3d6342ab40ed700cc3534a69c8c14609a173b496c8c3743
+baseline_mae_gap.png,Difference between mean validation and mean fitting MAE,2700,1500,300,82623,0979391e7003c285243d9ed9922aa1403941895e08e62708d097e52c2822dff1
+baseline_actual_vs_predicted.png,All 6300 OOF predictions; common axes and identity line,3600,5100,300,886276,7863dc32c8e1bd7ca7bc2e3522ab0c362ed1a0d7fb7d176508fd3230255bf1e7
+baseline_regime_mae.png,"Treatment-regime MAE, all model-feature combinations",2700,3300,300,224286,7bda121f9f0e8a628022ecbeaf5724e5140a7552b7c23799914afcbfac31f923
+baseline_regime_error_shares.png,Regime shares of squared error versus observation shares,2700,2700,300,184267,63ebcb3043111259272ea7068a4b554cfe4a93ce1dfaf15c6e4f532ad5b041a6

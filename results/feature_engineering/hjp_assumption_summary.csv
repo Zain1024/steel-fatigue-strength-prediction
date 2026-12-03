@@ -1,0 +1,4 @@
+Scenario,Active Observations,Minimum HJP,Maximum HJP,Mean Absolute Change,Maximum Absolute Change
+"Baseline: minutes, C_HJ=20",341,8793.391142621853,19063.0,0.0,0.0
+"Sensitivity: seconds, C_HJ=20",341,8023.184928518178,17368.15513569683,1467.9089627879323,1694.8448643031697
+"Sensitivity: minutes, C_HJ=19.5",341,8576.816142621852,18586.425,412.7626832844582,476.5750000000007

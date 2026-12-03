@@ -1,0 +1,13 @@
+Analysis ID,Analysis,Purpose
+FS01,Candidate eligibility,Identify unique independently optimized fixed-feature model candidates
+FS02,Predictive performance comparison,Compare pooled development OOF errors and coefficient of determination
+FS03,Composition-group reliability,Assess predictive errors with equal weight assigned to composition groups
+FS04,Treatment-regime reliability,Assess performance across the three frozen treatment regimes
+FS05,Cross-validation stability,Investigate variation across the five frozen outer folds
+FS06,Statistical uncertainty,Evaluate composition-group bootstrap intervals and paired comparisons
+FS07,Applicability-domain assessment,Investigate prediction reliability inside and outside development support
+FS08,Feature complexity and explainability,"Assess feature counts, descriptor contribution and explanation stability"
+FS09,Deterministic final model selection,Freeze one algorithm and one fixed feature configuration using development data
+FS10,Full-development grouped optimization,Select final hyperparameters without using holdout outcomes
+FS11,Independent holdout evaluation,Evaluate the frozen final model on the 87 reserved observations after final training
+FS12,Model serialization and reproducibility,"Permanently preserve the fitted model, evaluation results and configuration"

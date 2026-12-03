@@ -1,0 +1,8 @@
+Report,Records,Status
+Regime performance,576,PASS
+Adaptive regime performance,18,PASS
+Regime marginal effects,1152,PASS
+Regime descriptor summary,144,PASS
+Regime interactions,864,PASS
+Regime interaction summary,216,PASS
+Regime tuning comparison,288,PASS

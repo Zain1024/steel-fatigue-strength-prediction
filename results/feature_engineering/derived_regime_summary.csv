@@ -1,0 +1,13 @@
+Derived Feature,Treatment Regime,Observations,Composition Groups,Minimum,Median,Mean,Maximum,Standard Deviation,Interpretation
+Carbon_Equivalent_CET,C + D + T,36,9,0.324,0.341,0.351,0.3755,0.02003746490951387,Calculated descriptor
+Carbon_Equivalent_CET,None of four,9,9,0.26425,0.3095,0.3048888888888889,0.3325,0.023492389429581467,Calculated descriptor
+Carbon_Equivalent_CET,TH + T,305,106,0.3935,0.551,0.5481622950819672,0.7575,0.06860564009808452,Calculated descriptor
+Hollomon_Jaffe_Parameter,C + D + T,36,9,8793.391142621853,8793.391142621853,8996.401442578492,9605.432342448412,356.611979766579,Calculated descriptor
+Hollomon_Jaffe_Parameter,None of four,9,9,0.0,0.0,0.0,0.0,0.0,Inactive encoding only
+Hollomon_Jaffe_Parameter,TH + T,305,106,13863.0,17463.0,17413.16393442623,19063.0,1027.0718659246504,Calculated descriptor
+Martensite_Start_Temperature,C + D + T,36,9,388.28799999999995,415.73799999999994,409.23333333333335,423.41200000000003,12.60590911777943,Calculated descriptor
+Martensite_Start_Temperature,None of four,9,9,404.64300000000003,414.381,416.3762222222222,432.753,9.58390487715965,Calculated descriptor
+Martensite_Start_Temperature,TH + T,305,106,238.69500000000002,324.21599999999995,322.83895737704916,382.216,29.184740453705437,Calculated descriptor
+Total_Recorded_Alloying_Content,C + D + T,36,9,2.2489999999999997,2.662,2.806333333333333,3.6409999999999996,0.46966054610902597,Calculated descriptor
+Total_Recorded_Alloying_Content,None of four,9,9,0.9280000000000002,1.082,1.0843333333333334,1.1760000000000002,0.08486901672577572,Calculated descriptor
+Total_Recorded_Alloying_Content,TH + T,305,106,1.4,2.5850000000000004,2.6613114754098364,4.789,0.9496297363796933,Calculated descriptor

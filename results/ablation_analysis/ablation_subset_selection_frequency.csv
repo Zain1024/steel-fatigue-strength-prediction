@@ -1,0 +1,97 @@
+Model,Subset ID,Selected Outer Folds
+Linear Regression,A00,0
+Linear Regression,A01,0
+Linear Regression,A02,2
+Linear Regression,A03,1
+Linear Regression,A04,0
+Linear Regression,A05,0
+Linear Regression,A06,0
+Linear Regression,A07,0
+Linear Regression,A08,1
+Linear Regression,A09,0
+Linear Regression,A10,0
+Linear Regression,A11,0
+Linear Regression,A12,0
+Linear Regression,A13,0
+Linear Regression,A14,0
+Linear Regression,A15,1
+Ridge Regression,A00,2
+Ridge Regression,A01,0
+Ridge Regression,A02,3
+Ridge Regression,A03,0
+Ridge Regression,A04,0
+Ridge Regression,A05,0
+Ridge Regression,A06,0
+Ridge Regression,A07,0
+Ridge Regression,A08,0
+Ridge Regression,A09,0
+Ridge Regression,A10,0
+Ridge Regression,A11,0
+Ridge Regression,A12,0
+Ridge Regression,A13,0
+Ridge Regression,A14,0
+Ridge Regression,A15,0
+Random Forest,A00,0
+Random Forest,A01,0
+Random Forest,A02,0
+Random Forest,A03,1
+Random Forest,A04,0
+Random Forest,A05,0
+Random Forest,A06,0
+Random Forest,A07,2
+Random Forest,A08,1
+Random Forest,A09,0
+Random Forest,A10,1
+Random Forest,A11,0
+Random Forest,A12,0
+Random Forest,A13,0
+Random Forest,A14,0
+Random Forest,A15,0
+XGBoost,A00,1
+XGBoost,A01,0
+XGBoost,A02,0
+XGBoost,A03,0
+XGBoost,A04,0
+XGBoost,A05,0
+XGBoost,A06,0
+XGBoost,A07,0
+XGBoost,A08,0
+XGBoost,A09,2
+XGBoost,A10,0
+XGBoost,A11,0
+XGBoost,A12,0
+XGBoost,A13,0
+XGBoost,A14,1
+XGBoost,A15,1
+SVR,A00,0
+SVR,A01,0
+SVR,A02,1
+SVR,A03,1
+SVR,A04,0
+SVR,A05,0
+SVR,A06,0
+SVR,A07,0
+SVR,A08,0
+SVR,A09,0
+SVR,A10,0
+SVR,A11,2
+SVR,A12,0
+SVR,A13,0
+SVR,A14,0
+SVR,A15,1
+GPR,A00,0
+GPR,A01,0
+GPR,A02,1
+GPR,A03,0
+GPR,A04,0
+GPR,A05,0
+GPR,A06,0
+GPR,A07,0
+GPR,A08,0
+GPR,A09,0
+GPR,A10,0
+GPR,A11,2
+GPR,A12,1
+GPR,A13,0
+GPR,A14,0
+GPR,A15,1

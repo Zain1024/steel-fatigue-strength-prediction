@@ -1,0 +1,17 @@
+Issue Code,Severity,Description
+INVALID_INPUT_CONTAINER,ERROR,Input must be a feature-to-value mapping.
+MISSING_FEATURE,ERROR,A required model input was not supplied.
+UNKNOWN_FEATURE,ERROR,An unexpected model input was supplied.
+INVALID_NUMERIC_TYPE,ERROR,Input is not a supported real numeric scalar.
+NONFINITE_VALUE,ERROR,Input contains NaN or infinity.
+NUMERIC_MAGNITUDE_EXCEEDED,ERROR,Input exceeds the computational magnitude guard.
+NEGATIVE_COMPOSITION,ERROR,Recorded concentration cannot be negative.
+COMPOSITION_ABOVE_100,ERROR,Individual concentration exceeds 100 wt.%.
+COMPOSITION_TOTAL_ABOVE_100,ERROR,Total recorded elemental concentration exceeds 100 wt.%.
+NEGATIVE_DURATION,ERROR,Treatment duration cannot be negative.
+NEGATIVE_COOLING_RATE,ERROR,Recorded cooling-rate magnitude cannot be negative.
+TEMPERATURE_BELOW_ABSOLUTE_ZERO,ERROR,Temperature is below absolute zero.
+UNREPRESENTED_REGIME,WARNING,Treatment activation pattern was not represented in the development dataset.
+LIMITED_REGIME_SUPPORT,WARNING,Treatment regime has limited development composition-group support.
+INACTIVE_RECORDING_MISMATCH,WARNING,Inactive-treatment recording differs from observed development conventions.
+ACTIVE_RECORDING_MISMATCH,WARNING,Active-treatment temperature or cooling-rate recording differs from observed active-treatment ranges.

@@ -1,0 +1,61 @@
+Model,Feature Addition,Before,After,Fold,MAE Before,MAE After,MAE Improvement
+Linear Regression,Heat Treatment,Composition Only,Composition and Heat Treatment,1,101.30442945155963,23.3045489663647,77.99988048519492
+Linear Regression,Heat Treatment,Composition Only,Composition and Heat Treatment,2,113.82375134343414,31.73907524286435,82.0846761005698
+Linear Regression,Heat Treatment,Composition Only,Composition and Heat Treatment,3,135.10001201344207,28.585626604002858,106.51438540943921
+Linear Regression,Heat Treatment,Composition Only,Composition and Heat Treatment,4,98.36669394795851,26.175259638093003,72.19143430986551
+Linear Regression,Heat Treatment,Composition Only,Composition and Heat Treatment,5,105.1791464400242,22.881399554974145,82.29774688505006
+Linear Regression,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,1,23.3045489663647,23.280632700174287,0.02391626619041176
+Linear Regression,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,2,31.73907524286435,31.7872935062493,-0.04821826338494972
+Linear Regression,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,3,28.585626604002858,28.58563394423123,-7.340228371788271e-06
+Linear Regression,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,4,26.175259638093003,26.41736787858088,-0.2421082404878767
+Linear Regression,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,5,22.881399554974145,22.68990986932662,0.19148968564752522
+Ridge Regression,Heat Treatment,Composition Only,Composition and Heat Treatment,1,101.1561096720409,22.2764957361612,78.8796139358797
+Ridge Regression,Heat Treatment,Composition Only,Composition and Heat Treatment,2,108.26922297875066,32.19028401181906,76.0789389669316
+Ridge Regression,Heat Treatment,Composition Only,Composition and Heat Treatment,3,122.31284491783236,28.917980397179445,93.39486452065292
+Ridge Regression,Heat Treatment,Composition Only,Composition and Heat Treatment,4,92.54027768133994,26.822113916822417,65.71816376451753
+Ridge Regression,Heat Treatment,Composition Only,Composition and Heat Treatment,5,101.41210790614097,23.240740157263996,78.17136774887697
+Ridge Regression,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,1,22.2764957361612,22.289795701068257,-0.013299964907059092
+Ridge Regression,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,2,32.19028401181906,32.23039405293944,-0.040110041120378526
+Ridge Regression,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,3,28.917980397179445,28.911652180923163,0.006328216256282104
+Ridge Regression,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,4,26.822113916822417,26.905711115500058,-0.0835971986776407
+Ridge Regression,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,5,23.240740157263996,23.008337607413285,0.23240254985071118
+Random Forest,Heat Treatment,Composition Only,Composition and Heat Treatment,1,57.19132364818821,27.499166666666667,29.692156981521542
+Random Forest,Heat Treatment,Composition Only,Composition and Heat Treatment,2,42.84212739996322,32.07471507048091,10.767412329482305
+Random Forest,Heat Treatment,Composition Only,Composition and Heat Treatment,3,49.1900875469768,24.810393586770374,24.379693960206424
+Random Forest,Heat Treatment,Composition Only,Composition and Heat Treatment,4,49.23355034030782,23.860184296536797,25.373366043771025
+Random Forest,Heat Treatment,Composition Only,Composition and Heat Treatment,5,41.996472232180395,19.46917009438016,22.527302137800234
+Random Forest,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,1,27.499166666666667,31.51763888888889,-4.018472222222222
+Random Forest,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,2,32.07471507048091,26.35462686567164,5.720088204809272
+Random Forest,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,3,24.810393586770374,25.708714285714283,-0.898320698943909
+Random Forest,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,4,23.860184296536797,22.36559253968254,1.4945917568542555
+Random Forest,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,5,19.46917009438016,18.239848484848483,1.2293216095316772
+XGBoost,Heat Treatment,Composition Only,Composition and Heat Treatment,1,65.09727138943143,42.566955990261505,22.530315399169922
+XGBoost,Heat Treatment,Composition Only,Composition and Heat Treatment,2,43.51820054694788,30.09986148663421,13.41833906031367
+XGBoost,Heat Treatment,Composition Only,Composition and Heat Treatment,3,40.79338008335659,28.438206699916293,12.355173383440295
+XGBoost,Heat Treatment,Composition Only,Composition and Heat Treatment,4,40.49815551757813,22.671102701822917,17.82705281575521
+XGBoost,Heat Treatment,Composition Only,Composition and Heat Treatment,5,44.42964588512074,26.253610321969695,18.176035563151046
+XGBoost,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,1,42.566955990261505,40.71497472127279,1.851981268988716
+XGBoost,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,2,30.09986148663421,25.25248900456215,4.8473724820720605
+XGBoost,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,3,28.438206699916293,30.1943843296596,-1.7561776297433056
+XGBoost,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,4,22.671102701822917,26.843555908203125,-4.172453206380208
+XGBoost,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,5,26.253610321969695,22.172848788174715,4.0807615337949805
+SVR,Heat Treatment,Composition Only,Composition and Heat Treatment,1,64.5569399043019,24.136139978277413,40.420799926024486
+SVR,Heat Treatment,Composition Only,Composition and Heat Treatment,2,53.41470013538116,28.829770154589582,24.58492998079158
+SVR,Heat Treatment,Composition Only,Composition and Heat Treatment,3,82.95050596815388,26.013936823766446,56.936569144387434
+SVR,Heat Treatment,Composition Only,Composition and Heat Treatment,4,58.98233339810517,22.00142860855986,36.980904789545306
+SVR,Heat Treatment,Composition Only,Composition and Heat Treatment,5,60.620403035990165,17.96823829793048,42.65216473805968
+SVR,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,1,24.136139978277413,24.838849727855763,-0.7027097495783501
+SVR,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,2,28.829770154589582,29.628631484486576,-0.7988613298969938
+SVR,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,3,26.013936823766446,26.531120498588066,-0.5171836748216201
+SVR,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,4,22.00142860855986,29.22993050906526,-7.2285019005054
+SVR,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,5,17.96823829793048,16.76284528466322,1.2053930132672583
+GPR,Heat Treatment,Composition Only,Composition and Heat Treatment,1,56.4633176119287,23.12809055165842,33.335227060270284
+GPR,Heat Treatment,Composition Only,Composition and Heat Treatment,2,55.81690110237641,31.095823465874957,24.721077636501455
+GPR,Heat Treatment,Composition Only,Composition and Heat Treatment,3,77.25669484717454,25.873664585548166,51.383030261626374
+GPR,Heat Treatment,Composition Only,Composition and Heat Treatment,4,57.220571776671726,25.546053242788275,31.67451853388345
+GPR,Heat Treatment,Composition Only,Composition and Heat Treatment,5,58.58981110195848,15.751855086122722,42.83795601583576
+GPR,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,1,23.12809055165842,23.867010654256294,-0.7389201025978736
+GPR,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,2,31.095823465874957,32.39769907119511,-1.3018756053201557
+GPR,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,3,25.873664585548166,25.89079806330414,-0.017133477755972848
+GPR,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,4,25.546053242788275,25.088252665447794,0.45780057734048185
+GPR,Physics-Guided Features,Composition and Heat Treatment,Physics-Guided Augmented,5,15.751855086122722,17.907622060303083,-2.155766974180361

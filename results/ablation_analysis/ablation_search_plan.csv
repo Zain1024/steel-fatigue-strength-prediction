@@ -1,0 +1,481 @@
+Model,Subset ID,Fold,Features,Action,Source Configuration,Candidate Evaluations,Inner Fits,Outer Refits,Total Fits,New Fits
+Linear Regression,A00,1,21,Reuse optimization_v1,Composition and Heat Treatment,1,3,1,4,0
+Linear Regression,A00,2,21,Reuse optimization_v1,Composition and Heat Treatment,1,3,1,4,0
+Linear Regression,A00,3,21,Reuse optimization_v1,Composition and Heat Treatment,1,3,1,4,0
+Linear Regression,A00,4,21,Reuse optimization_v1,Composition and Heat Treatment,1,3,1,4,0
+Linear Regression,A00,5,21,Reuse optimization_v1,Composition and Heat Treatment,1,3,1,4,0
+Linear Regression,A01,1,22,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A01,2,22,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A01,3,22,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A01,4,22,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A01,5,22,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A02,1,22,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A02,2,22,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A02,3,22,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A02,4,22,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A02,5,22,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A03,1,22,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A03,2,22,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A03,3,22,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A03,4,22,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A03,5,22,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A04,1,22,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A04,2,22,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A04,3,22,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A04,4,22,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A04,5,22,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A05,1,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A05,2,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A05,3,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A05,4,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A05,5,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A06,1,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A06,2,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A06,3,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A06,4,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A06,5,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A07,1,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A07,2,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A07,3,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A07,4,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A07,5,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A08,1,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A08,2,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A08,3,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A08,4,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A08,5,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A09,1,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A09,2,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A09,3,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A09,4,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A09,5,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A10,1,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A10,2,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A10,3,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A10,4,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A10,5,23,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A11,1,24,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A11,2,24,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A11,3,24,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A11,4,24,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A11,5,24,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A12,1,24,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A12,2,24,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A12,3,24,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A12,4,24,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A12,5,24,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A13,1,24,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A13,2,24,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A13,3,24,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A13,4,24,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A13,5,24,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A14,1,24,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A14,2,24,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A14,3,24,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A14,4,24,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A14,5,24,Run nested search,Not applicable,1,3,1,4,4
+Linear Regression,A15,1,25,Reuse optimization_v1,Physics-Guided Augmented,1,3,1,4,0
+Linear Regression,A15,2,25,Reuse optimization_v1,Physics-Guided Augmented,1,3,1,4,0
+Linear Regression,A15,3,25,Reuse optimization_v1,Physics-Guided Augmented,1,3,1,4,0
+Linear Regression,A15,4,25,Reuse optimization_v1,Physics-Guided Augmented,1,3,1,4,0
+Linear Regression,A15,5,25,Reuse optimization_v1,Physics-Guided Augmented,1,3,1,4,0
+Ridge Regression,A00,1,21,Reuse optimization_v1,Composition and Heat Treatment,9,27,1,28,0
+Ridge Regression,A00,2,21,Reuse optimization_v1,Composition and Heat Treatment,9,27,1,28,0
+Ridge Regression,A00,3,21,Reuse optimization_v1,Composition and Heat Treatment,9,27,1,28,0
+Ridge Regression,A00,4,21,Reuse optimization_v1,Composition and Heat Treatment,9,27,1,28,0
+Ridge Regression,A00,5,21,Reuse optimization_v1,Composition and Heat Treatment,9,27,1,28,0
+Ridge Regression,A01,1,22,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A01,2,22,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A01,3,22,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A01,4,22,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A01,5,22,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A02,1,22,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A02,2,22,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A02,3,22,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A02,4,22,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A02,5,22,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A03,1,22,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A03,2,22,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A03,3,22,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A03,4,22,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A03,5,22,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A04,1,22,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A04,2,22,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A04,3,22,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A04,4,22,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A04,5,22,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A05,1,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A05,2,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A05,3,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A05,4,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A05,5,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A06,1,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A06,2,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A06,3,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A06,4,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A06,5,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A07,1,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A07,2,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A07,3,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A07,4,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A07,5,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A08,1,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A08,2,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A08,3,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A08,4,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A08,5,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A09,1,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A09,2,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A09,3,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A09,4,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A09,5,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A10,1,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A10,2,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A10,3,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A10,4,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A10,5,23,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A11,1,24,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A11,2,24,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A11,3,24,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A11,4,24,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A11,5,24,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A12,1,24,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A12,2,24,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A12,3,24,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A12,4,24,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A12,5,24,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A13,1,24,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A13,2,24,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A13,3,24,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A13,4,24,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A13,5,24,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A14,1,24,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A14,2,24,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A14,3,24,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A14,4,24,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A14,5,24,Run nested search,Not applicable,9,27,1,28,28
+Ridge Regression,A15,1,25,Reuse optimization_v1,Physics-Guided Augmented,9,27,1,28,0
+Ridge Regression,A15,2,25,Reuse optimization_v1,Physics-Guided Augmented,9,27,1,28,0
+Ridge Regression,A15,3,25,Reuse optimization_v1,Physics-Guided Augmented,9,27,1,28,0
+Ridge Regression,A15,4,25,Reuse optimization_v1,Physics-Guided Augmented,9,27,1,28,0
+Ridge Regression,A15,5,25,Reuse optimization_v1,Physics-Guided Augmented,9,27,1,28,0
+Random Forest,A00,1,21,Reuse optimization_v1,Composition and Heat Treatment,25,75,1,76,0
+Random Forest,A00,2,21,Reuse optimization_v1,Composition and Heat Treatment,25,75,1,76,0
+Random Forest,A00,3,21,Reuse optimization_v1,Composition and Heat Treatment,25,75,1,76,0
+Random Forest,A00,4,21,Reuse optimization_v1,Composition and Heat Treatment,25,75,1,76,0
+Random Forest,A00,5,21,Reuse optimization_v1,Composition and Heat Treatment,25,75,1,76,0
+Random Forest,A01,1,22,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A01,2,22,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A01,3,22,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A01,4,22,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A01,5,22,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A02,1,22,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A02,2,22,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A02,3,22,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A02,4,22,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A02,5,22,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A03,1,22,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A03,2,22,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A03,3,22,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A03,4,22,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A03,5,22,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A04,1,22,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A04,2,22,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A04,3,22,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A04,4,22,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A04,5,22,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A05,1,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A05,2,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A05,3,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A05,4,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A05,5,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A06,1,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A06,2,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A06,3,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A06,4,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A06,5,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A07,1,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A07,2,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A07,3,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A07,4,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A07,5,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A08,1,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A08,2,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A08,3,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A08,4,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A08,5,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A09,1,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A09,2,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A09,3,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A09,4,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A09,5,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A10,1,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A10,2,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A10,3,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A10,4,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A10,5,23,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A11,1,24,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A11,2,24,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A11,3,24,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A11,4,24,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A11,5,24,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A12,1,24,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A12,2,24,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A12,3,24,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A12,4,24,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A12,5,24,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A13,1,24,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A13,2,24,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A13,3,24,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A13,4,24,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A13,5,24,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A14,1,24,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A14,2,24,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A14,3,24,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A14,4,24,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A14,5,24,Run nested search,Not applicable,25,75,1,76,76
+Random Forest,A15,1,25,Reuse optimization_v1,Physics-Guided Augmented,25,75,1,76,0
+Random Forest,A15,2,25,Reuse optimization_v1,Physics-Guided Augmented,25,75,1,76,0
+Random Forest,A15,3,25,Reuse optimization_v1,Physics-Guided Augmented,25,75,1,76,0
+Random Forest,A15,4,25,Reuse optimization_v1,Physics-Guided Augmented,25,75,1,76,0
+Random Forest,A15,5,25,Reuse optimization_v1,Physics-Guided Augmented,25,75,1,76,0
+XGBoost,A00,1,21,Reuse optimization_v1,Composition and Heat Treatment,25,75,1,76,0
+XGBoost,A00,2,21,Reuse optimization_v1,Composition and Heat Treatment,25,75,1,76,0
+XGBoost,A00,3,21,Reuse optimization_v1,Composition and Heat Treatment,25,75,1,76,0
+XGBoost,A00,4,21,Reuse optimization_v1,Composition and Heat Treatment,25,75,1,76,0
+XGBoost,A00,5,21,Reuse optimization_v1,Composition and Heat Treatment,25,75,1,76,0
+XGBoost,A01,1,22,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A01,2,22,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A01,3,22,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A01,4,22,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A01,5,22,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A02,1,22,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A02,2,22,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A02,3,22,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A02,4,22,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A02,5,22,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A03,1,22,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A03,2,22,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A03,3,22,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A03,4,22,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A03,5,22,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A04,1,22,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A04,2,22,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A04,3,22,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A04,4,22,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A04,5,22,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A05,1,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A05,2,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A05,3,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A05,4,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A05,5,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A06,1,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A06,2,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A06,3,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A06,4,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A06,5,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A07,1,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A07,2,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A07,3,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A07,4,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A07,5,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A08,1,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A08,2,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A08,3,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A08,4,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A08,5,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A09,1,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A09,2,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A09,3,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A09,4,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A09,5,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A10,1,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A10,2,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A10,3,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A10,4,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A10,5,23,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A11,1,24,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A11,2,24,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A11,3,24,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A11,4,24,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A11,5,24,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A12,1,24,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A12,2,24,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A12,3,24,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A12,4,24,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A12,5,24,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A13,1,24,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A13,2,24,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A13,3,24,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A13,4,24,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A13,5,24,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A14,1,24,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A14,2,24,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A14,3,24,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A14,4,24,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A14,5,24,Run nested search,Not applicable,25,75,1,76,76
+XGBoost,A15,1,25,Reuse optimization_v1,Physics-Guided Augmented,25,75,1,76,0
+XGBoost,A15,2,25,Reuse optimization_v1,Physics-Guided Augmented,25,75,1,76,0
+XGBoost,A15,3,25,Reuse optimization_v1,Physics-Guided Augmented,25,75,1,76,0
+XGBoost,A15,4,25,Reuse optimization_v1,Physics-Guided Augmented,25,75,1,76,0
+XGBoost,A15,5,25,Reuse optimization_v1,Physics-Guided Augmented,25,75,1,76,0
+SVR,A00,1,21,Reuse optimization_v1,Composition and Heat Treatment,36,108,1,109,0
+SVR,A00,2,21,Reuse optimization_v1,Composition and Heat Treatment,36,108,1,109,0
+SVR,A00,3,21,Reuse optimization_v1,Composition and Heat Treatment,36,108,1,109,0
+SVR,A00,4,21,Reuse optimization_v1,Composition and Heat Treatment,36,108,1,109,0
+SVR,A00,5,21,Reuse optimization_v1,Composition and Heat Treatment,36,108,1,109,0
+SVR,A01,1,22,Run nested search,Not applicable,36,108,1,109,109
+SVR,A01,2,22,Run nested search,Not applicable,36,108,1,109,109
+SVR,A01,3,22,Run nested search,Not applicable,36,108,1,109,109
+SVR,A01,4,22,Run nested search,Not applicable,36,108,1,109,109
+SVR,A01,5,22,Run nested search,Not applicable,36,108,1,109,109
+SVR,A02,1,22,Run nested search,Not applicable,36,108,1,109,109
+SVR,A02,2,22,Run nested search,Not applicable,36,108,1,109,109
+SVR,A02,3,22,Run nested search,Not applicable,36,108,1,109,109
+SVR,A02,4,22,Run nested search,Not applicable,36,108,1,109,109
+SVR,A02,5,22,Run nested search,Not applicable,36,108,1,109,109
+SVR,A03,1,22,Run nested search,Not applicable,36,108,1,109,109
+SVR,A03,2,22,Run nested search,Not applicable,36,108,1,109,109
+SVR,A03,3,22,Run nested search,Not applicable,36,108,1,109,109
+SVR,A03,4,22,Run nested search,Not applicable,36,108,1,109,109
+SVR,A03,5,22,Run nested search,Not applicable,36,108,1,109,109
+SVR,A04,1,22,Run nested search,Not applicable,36,108,1,109,109
+SVR,A04,2,22,Run nested search,Not applicable,36,108,1,109,109
+SVR,A04,3,22,Run nested search,Not applicable,36,108,1,109,109
+SVR,A04,4,22,Run nested search,Not applicable,36,108,1,109,109
+SVR,A04,5,22,Run nested search,Not applicable,36,108,1,109,109
+SVR,A05,1,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A05,2,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A05,3,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A05,4,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A05,5,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A06,1,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A06,2,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A06,3,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A06,4,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A06,5,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A07,1,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A07,2,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A07,3,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A07,4,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A07,5,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A08,1,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A08,2,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A08,3,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A08,4,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A08,5,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A09,1,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A09,2,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A09,3,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A09,4,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A09,5,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A10,1,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A10,2,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A10,3,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A10,4,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A10,5,23,Run nested search,Not applicable,36,108,1,109,109
+SVR,A11,1,24,Run nested search,Not applicable,36,108,1,109,109
+SVR,A11,2,24,Run nested search,Not applicable,36,108,1,109,109
+SVR,A11,3,24,Run nested search,Not applicable,36,108,1,109,109
+SVR,A11,4,24,Run nested search,Not applicable,36,108,1,109,109
+SVR,A11,5,24,Run nested search,Not applicable,36,108,1,109,109
+SVR,A12,1,24,Run nested search,Not applicable,36,108,1,109,109
+SVR,A12,2,24,Run nested search,Not applicable,36,108,1,109,109
+SVR,A12,3,24,Run nested search,Not applicable,36,108,1,109,109
+SVR,A12,4,24,Run nested search,Not applicable,36,108,1,109,109
+SVR,A12,5,24,Run nested search,Not applicable,36,108,1,109,109
+SVR,A13,1,24,Run nested search,Not applicable,36,108,1,109,109
+SVR,A13,2,24,Run nested search,Not applicable,36,108,1,109,109
+SVR,A13,3,24,Run nested search,Not applicable,36,108,1,109,109
+SVR,A13,4,24,Run nested search,Not applicable,36,108,1,109,109
+SVR,A13,5,24,Run nested search,Not applicable,36,108,1,109,109
+SVR,A14,1,24,Run nested search,Not applicable,36,108,1,109,109
+SVR,A14,2,24,Run nested search,Not applicable,36,108,1,109,109
+SVR,A14,3,24,Run nested search,Not applicable,36,108,1,109,109
+SVR,A14,4,24,Run nested search,Not applicable,36,108,1,109,109
+SVR,A14,5,24,Run nested search,Not applicable,36,108,1,109,109
+SVR,A15,1,25,Reuse optimization_v1,Physics-Guided Augmented,36,108,1,109,0
+SVR,A15,2,25,Reuse optimization_v1,Physics-Guided Augmented,36,108,1,109,0
+SVR,A15,3,25,Reuse optimization_v1,Physics-Guided Augmented,36,108,1,109,0
+SVR,A15,4,25,Reuse optimization_v1,Physics-Guided Augmented,36,108,1,109,0
+SVR,A15,5,25,Reuse optimization_v1,Physics-Guided Augmented,36,108,1,109,0
+GPR,A00,1,21,Reuse optimization_v1,Composition and Heat Treatment,36,108,1,109,0
+GPR,A00,2,21,Reuse optimization_v1,Composition and Heat Treatment,36,108,1,109,0
+GPR,A00,3,21,Reuse optimization_v1,Composition and Heat Treatment,36,108,1,109,0
+GPR,A00,4,21,Reuse optimization_v1,Composition and Heat Treatment,36,108,1,109,0
+GPR,A00,5,21,Reuse optimization_v1,Composition and Heat Treatment,36,108,1,109,0
+GPR,A01,1,22,Run nested search,Not applicable,36,108,1,109,109
+GPR,A01,2,22,Run nested search,Not applicable,36,108,1,109,109
+GPR,A01,3,22,Run nested search,Not applicable,36,108,1,109,109
+GPR,A01,4,22,Run nested search,Not applicable,36,108,1,109,109
+GPR,A01,5,22,Run nested search,Not applicable,36,108,1,109,109
+GPR,A02,1,22,Run nested search,Not applicable,36,108,1,109,109
+GPR,A02,2,22,Run nested search,Not applicable,36,108,1,109,109
+GPR,A02,3,22,Run nested search,Not applicable,36,108,1,109,109
+GPR,A02,4,22,Run nested search,Not applicable,36,108,1,109,109
+GPR,A02,5,22,Run nested search,Not applicable,36,108,1,109,109
+GPR,A03,1,22,Run nested search,Not applicable,36,108,1,109,109
+GPR,A03,2,22,Run nested search,Not applicable,36,108,1,109,109
+GPR,A03,3,22,Run nested search,Not applicable,36,108,1,109,109
+GPR,A03,4,22,Run nested search,Not applicable,36,108,1,109,109
+GPR,A03,5,22,Run nested search,Not applicable,36,108,1,109,109
+GPR,A04,1,22,Run nested search,Not applicable,36,108,1,109,109
+GPR,A04,2,22,Run nested search,Not applicable,36,108,1,109,109
+GPR,A04,3,22,Run nested search,Not applicable,36,108,1,109,109
+GPR,A04,4,22,Run nested search,Not applicable,36,108,1,109,109
+GPR,A04,5,22,Run nested search,Not applicable,36,108,1,109,109
+GPR,A05,1,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A05,2,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A05,3,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A05,4,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A05,5,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A06,1,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A06,2,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A06,3,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A06,4,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A06,5,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A07,1,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A07,2,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A07,3,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A07,4,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A07,5,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A08,1,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A08,2,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A08,3,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A08,4,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A08,5,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A09,1,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A09,2,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A09,3,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A09,4,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A09,5,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A10,1,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A10,2,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A10,3,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A10,4,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A10,5,23,Run nested search,Not applicable,36,108,1,109,109
+GPR,A11,1,24,Run nested search,Not applicable,36,108,1,109,109
+GPR,A11,2,24,Run nested search,Not applicable,36,108,1,109,109
+GPR,A11,3,24,Run nested search,Not applicable,36,108,1,109,109
+GPR,A11,4,24,Run nested search,Not applicable,36,108,1,109,109
+GPR,A11,5,24,Run nested search,Not applicable,36,108,1,109,109
+GPR,A12,1,24,Run nested search,Not applicable,36,108,1,109,109
+GPR,A12,2,24,Run nested search,Not applicable,36,108,1,109,109
+GPR,A12,3,24,Run nested search,Not applicable,36,108,1,109,109
+GPR,A12,4,24,Run nested search,Not applicable,36,108,1,109,109
+GPR,A12,5,24,Run nested search,Not applicable,36,108,1,109,109
+GPR,A13,1,24,Run nested search,Not applicable,36,108,1,109,109
+GPR,A13,2,24,Run nested search,Not applicable,36,108,1,109,109
+GPR,A13,3,24,Run nested search,Not applicable,36,108,1,109,109
+GPR,A13,4,24,Run nested search,Not applicable,36,108,1,109,109
+GPR,A13,5,24,Run nested search,Not applicable,36,108,1,109,109
+GPR,A14,1,24,Run nested search,Not applicable,36,108,1,109,109
+GPR,A14,2,24,Run nested search,Not applicable,36,108,1,109,109
+GPR,A14,3,24,Run nested search,Not applicable,36,108,1,109,109
+GPR,A14,4,24,Run nested search,Not applicable,36,108,1,109,109
+GPR,A14,5,24,Run nested search,Not applicable,36,108,1,109,109
+GPR,A15,1,25,Reuse optimization_v1,Physics-Guided Augmented,36,108,1,109,0
+GPR,A15,2,25,Reuse optimization_v1,Physics-Guided Augmented,36,108,1,109,0
+GPR,A15,3,25,Reuse optimization_v1,Physics-Guided Augmented,36,108,1,109,0
+GPR,A15,4,25,Reuse optimization_v1,Physics-Guided Augmented,36,108,1,109,0
+GPR,A15,5,25,Reuse optimization_v1,Physics-Guided Augmented,36,108,1,109,0

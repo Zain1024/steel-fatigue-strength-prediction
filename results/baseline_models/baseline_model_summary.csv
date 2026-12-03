@@ -1,0 +1,7 @@
+Model,Input Standardization,Target Standardization,Estimator,Status
+Linear Regression,True,None,LinearRegression,Unfitted
+Ridge Regression,True,None,Ridge,Unfitted
+Random Forest,False,None,RandomForestRegressor,Unfitted
+XGBoost,False,None,XGBRegressor,Unfitted
+SVR,True,StandardScaler via TransformedTargetRegressor,SVR,Unfitted
+GPR,True,Internal normalize_y,GaussianProcessRegressor,Unfitted

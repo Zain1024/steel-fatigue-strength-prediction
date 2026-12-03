@@ -1,0 +1,8 @@
+Priority,Criterion,Direction,Role,Rule
+1,Pooled OOF MAE,Minimize,Primary screening,Retain candidates within 1 MPa of the lowest eligible pooled OOF MAE
+2,Composition-group-balanced MAE,Minimize,Secondary screening,Retain candidates within 1 MPa of the lowest Group MAE among primary-screened candidates
+3,Worst-regime group-balanced MAE,Minimize,Ranking,Rank by the maximum Group MAE across the three treatment regimes
+4,Outer-fold MAE standard deviation,Minimize,Tie-break,Prefer lower fold-to-fold MAE variation
+5,Feature count,Minimize,Tie-break,Prefer a simpler fixed feature set when preceding criteria are tied
+6,Pooled OOF RMSE,Minimize,Tie-break,Prefer lower pooled RMSE
+7,Candidate ID,Ascending,Deterministic tie-break,Resolve remaining exact ties using the frozen candidate identifier

@@ -1,0 +1,18 @@
+Derived Feature,Scope,Observations,Composition Groups,Pearson,Spearman,Status
+Carbon_Equivalent_CET,All training observations,350,124,-0.2549055348662997,0.03833626487955149,Descriptive association
+Carbon_Equivalent_CET,C + D + T,36,9,0.5397069857586853,0.4246026734341534,Descriptive association
+Carbon_Equivalent_CET,None of four,9,9,0.5996117449050089,0.8619322310183947,Descriptive association
+Carbon_Equivalent_CET,TH + T,305,106,0.5361929318630965,0.3397170575504315,Descriptive association
+Hollomon_Jaffe_Parameter,All training observations,350,124,-0.45366607244165563,-0.5091528867925549,Descriptive association
+Hollomon_Jaffe_Parameter,Active tempering only,341,115,-0.9124274378987249,-0.6347098371149134,Descriptive association
+Hollomon_Jaffe_Parameter,C + D + T,36,9,-0.017519100259865868,-0.02778850071883642,Descriptive association
+Hollomon_Jaffe_Parameter,None of four,9,9,,,Undefined or insufficient variation
+Hollomon_Jaffe_Parameter,TH + T,305,106,-0.6189562707923196,-0.4862757762662027,Descriptive association
+Martensite_Start_Temperature,All training observations,350,124,0.294853810852476,0.007381568331744087,Descriptive association
+Martensite_Start_Temperature,C + D + T,36,9,-0.6666429884228147,-0.5892656614244715,Descriptive association
+Martensite_Start_Temperature,None of four,9,9,-0.594018661080807,-0.8451956828432803,Descriptive association
+Martensite_Start_Temperature,TH + T,305,106,-0.4785093944883701,-0.28767126330173537,Descriptive association
+Total_Recorded_Alloying_Content,All training observations,350,124,0.3732072510190008,0.6691637682115854,Descriptive association
+Total_Recorded_Alloying_Content,C + D + T,36,9,0.4909869141289639,0.34278898757732873,Descriptive association
+Total_Recorded_Alloying_Content,None of four,9,9,0.6621021056117595,0.6092436974789917,Descriptive association
+Total_Recorded_Alloying_Content,TH + T,305,106,0.5711458798029915,0.725607517420557,Descriptive association

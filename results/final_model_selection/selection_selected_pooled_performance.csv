@@ -1,0 +1,2 @@
+Candidate ID,Source,Model,Configuration,Feature Count,Original Feature Count,Derived Feature Count,Observations,Composition Groups,MAE,RMSE,R2,Group MAE,Group RMSE,Mean Residual,Group Mean Residual,Maximum Absolute Error
+FC014,Optimized,SVR,Composition and Heat Treatment,21,21,0,350,124,23.789666085035794,35.56179784087266,0.9632359086202581,23.820261443609848,35.31976387846808,2.035010509955208,1.1750613420809968,170.99812990284238

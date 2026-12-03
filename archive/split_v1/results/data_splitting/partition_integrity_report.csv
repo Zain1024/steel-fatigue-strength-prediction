@@ -1,0 +1,13 @@
+Integrity Check,Status
+No overlapping observations,PASS
+No overlapping composition groups,PASS
+No identical compositions across partitions,PASS
+All observations accounted for,PASS
+All composition groups accounted for,PASS
+No duplicate partition indices,PASS
+Training input-target-group alignment,PASS
+Testing input-target-group alignment,PASS
+Correct input feature structure,PASS
+Original input values preserved,PASS
+Original target values preserved,PASS
+Original group assignments preserved,PASS

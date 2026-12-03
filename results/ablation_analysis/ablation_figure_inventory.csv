@@ -1,0 +1,10 @@
+File Name,Description,Width (px),Height (px),DPI,File Size (Bytes),SHA256,Status
+ablation_oof_mae.png,Pooled grouped OOF MAE; common scale across protocols,3900,2100,300,493601,18c94092c57f6f09812d3bb1b929b9aea96133985b84eadfacae5b41f86bf104,PASS
+ablation_mae_gain.png,MAE improvement relative to A00; common scale across protocols,3900,2100,300,425939,d3049a936dd225c2f458f7e2ff75c4a7e7bcb2ae0f396497404a1518ae215572,PASS
+ablation_shapley.png,Shapley predictive contributions; common scale across protocols,3600,1500,300,186309,8ea3b9f57a8a6a59461fe505b6c549a0a842158089c6dc5857f6d0ae170fc5d1,PASS
+ablation_interactions.png,Mean pairwise predictive interactions; common scale across protocols,3600,1500,300,224002,d7c669c3ed84021f98cf47a95906faa007303c51a16c8a403a6f9abaa48423d6,PASS
+ablation_adaptive_comparison.png,Descriptive best fixed versus inner-selected procedure,3000,1500,300,92141,8078de2a4328273f4ea3addbeeb0cd670ded63f3a4ee01adbf5c3f702cab3a5c,PASS
+ablation_subset_frequency.png,Five outer folds per algorithm,3600,1200,300,157436,8a4b4b1f4bd3eeaed8f65991a43ed7c3392e8e7712c5b5957d4d7ea79342d274,PASS
+ablation_regime_mae.png,Common protocol scale within each regime; separate scales across regimes,5400,3000,300,466974,64c3f99fc8832b7d8b1ce4cb8a94daccb204ca5ac6677e6bbfc66141c3e6efa3,PASS
+ablation_regime_shapley.png,Common protocol scale within each regime; separate scales across regimes,3900,3000,300,472933,12ade02bb034041a61bdb35b84c8933b07ab24af2d5612b918e4b3c481cd8d4f,PASS
+ablation_regime_error_shares.png,Endpoint error concentration; zero total error has undefined share,3900,1800,300,158056,69013359cee34e71d017fa44d2ec51d676ff3799a6e239f0d78688593a7e8527,PASS

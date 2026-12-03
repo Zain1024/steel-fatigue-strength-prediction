@@ -1,0 +1,1981 @@
+Model,Feature Configuration,Fold,Candidate ID,MAE Difference,RMSE Difference,Status
+Linear Regression,Composition Only,1,0,0.0,0.0,PASS
+Linear Regression,Composition Only,2,0,0.0,0.0,PASS
+Linear Regression,Composition Only,3,0,0.0,0.0,PASS
+Linear Regression,Composition Only,4,0,0.0,0.0,PASS
+Linear Regression,Composition Only,5,0,0.0,0.0,PASS
+Linear Regression,Composition and Heat Treatment,1,0,0.0,0.0,PASS
+Linear Regression,Composition and Heat Treatment,2,0,0.0,0.0,PASS
+Linear Regression,Composition and Heat Treatment,3,0,0.0,0.0,PASS
+Linear Regression,Composition and Heat Treatment,4,0,0.0,0.0,PASS
+Linear Regression,Composition and Heat Treatment,5,0,0.0,0.0,PASS
+Linear Regression,Physics-Guided Augmented,1,0,0.0,0.0,PASS
+Linear Regression,Physics-Guided Augmented,2,0,0.0,0.0,PASS
+Linear Regression,Physics-Guided Augmented,3,0,0.0,0.0,PASS
+Linear Regression,Physics-Guided Augmented,4,0,0.0,0.0,PASS
+Linear Regression,Physics-Guided Augmented,5,0,0.0,0.0,PASS
+Ridge Regression,Composition Only,1,0,0.0,0.0,PASS
+Ridge Regression,Composition Only,1,1,0.0,0.0,PASS
+Ridge Regression,Composition Only,1,2,0.0,0.0,PASS
+Ridge Regression,Composition Only,1,3,0.0,0.0,PASS
+Ridge Regression,Composition Only,1,4,0.0,0.0,PASS
+Ridge Regression,Composition Only,1,5,0.0,0.0,PASS
+Ridge Regression,Composition Only,1,6,0.0,0.0,PASS
+Ridge Regression,Composition Only,1,7,0.0,0.0,PASS
+Ridge Regression,Composition Only,1,8,0.0,0.0,PASS
+Ridge Regression,Composition Only,2,0,0.0,0.0,PASS
+Ridge Regression,Composition Only,2,1,0.0,0.0,PASS
+Ridge Regression,Composition Only,2,2,0.0,0.0,PASS
+Ridge Regression,Composition Only,2,3,0.0,0.0,PASS
+Ridge Regression,Composition Only,2,4,0.0,0.0,PASS
+Ridge Regression,Composition Only,2,5,0.0,0.0,PASS
+Ridge Regression,Composition Only,2,6,0.0,0.0,PASS
+Ridge Regression,Composition Only,2,7,0.0,0.0,PASS
+Ridge Regression,Composition Only,2,8,0.0,0.0,PASS
+Ridge Regression,Composition Only,3,0,0.0,0.0,PASS
+Ridge Regression,Composition Only,3,1,0.0,0.0,PASS
+Ridge Regression,Composition Only,3,2,0.0,0.0,PASS
+Ridge Regression,Composition Only,3,3,0.0,0.0,PASS
+Ridge Regression,Composition Only,3,4,0.0,0.0,PASS
+Ridge Regression,Composition Only,3,5,0.0,0.0,PASS
+Ridge Regression,Composition Only,3,6,0.0,0.0,PASS
+Ridge Regression,Composition Only,3,7,0.0,0.0,PASS
+Ridge Regression,Composition Only,3,8,0.0,0.0,PASS
+Ridge Regression,Composition Only,4,0,0.0,0.0,PASS
+Ridge Regression,Composition Only,4,1,0.0,0.0,PASS
+Ridge Regression,Composition Only,4,2,0.0,0.0,PASS
+Ridge Regression,Composition Only,4,3,0.0,0.0,PASS
+Ridge Regression,Composition Only,4,4,0.0,0.0,PASS
+Ridge Regression,Composition Only,4,5,0.0,0.0,PASS
+Ridge Regression,Composition Only,4,6,0.0,0.0,PASS
+Ridge Regression,Composition Only,4,7,0.0,0.0,PASS
+Ridge Regression,Composition Only,4,8,0.0,0.0,PASS
+Ridge Regression,Composition Only,5,0,0.0,0.0,PASS
+Ridge Regression,Composition Only,5,1,0.0,0.0,PASS
+Ridge Regression,Composition Only,5,2,0.0,0.0,PASS
+Ridge Regression,Composition Only,5,3,0.0,0.0,PASS
+Ridge Regression,Composition Only,5,4,0.0,0.0,PASS
+Ridge Regression,Composition Only,5,5,0.0,0.0,PASS
+Ridge Regression,Composition Only,5,6,0.0,0.0,PASS
+Ridge Regression,Composition Only,5,7,0.0,0.0,PASS
+Ridge Regression,Composition Only,5,8,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,1,0,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,1,1,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,1,2,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,1,3,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,1,4,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,1,5,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,1,6,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,1,7,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,1,8,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,2,0,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,2,1,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,2,2,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,2,3,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,2,4,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,2,5,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,2,6,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,2,7,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,2,8,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,3,0,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,3,1,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,3,2,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,3,3,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,3,4,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,3,5,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,3,6,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,3,7,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,3,8,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,4,0,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,4,1,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,4,2,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,4,3,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,4,4,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,4,5,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,4,6,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,4,7,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,4,8,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,5,0,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,5,1,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,5,2,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,5,3,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,5,4,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,5,5,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,5,6,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,5,7,0.0,0.0,PASS
+Ridge Regression,Composition and Heat Treatment,5,8,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,1,0,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,1,1,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,1,2,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,1,3,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,1,4,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,1,5,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,1,6,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,1,7,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,1,8,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,2,0,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,2,1,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,2,2,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,2,3,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,2,4,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,2,5,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,2,6,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,2,7,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,2,8,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,3,0,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,3,1,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,3,2,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,3,3,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,3,4,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,3,5,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,3,6,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,3,7,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,3,8,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,4,0,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,4,1,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,4,2,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,4,3,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,4,4,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,4,5,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,4,6,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,4,7,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,4,8,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,5,0,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,5,1,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,5,2,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,5,3,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,5,4,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,5,5,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,5,6,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,5,7,0.0,0.0,PASS
+Ridge Regression,Physics-Guided Augmented,5,8,0.0,0.0,PASS
+Random Forest,Composition Only,1,0,0.0,0.0,PASS
+Random Forest,Composition Only,1,1,0.0,0.0,PASS
+Random Forest,Composition Only,1,2,0.0,0.0,PASS
+Random Forest,Composition Only,1,3,0.0,0.0,PASS
+Random Forest,Composition Only,1,4,0.0,0.0,PASS
+Random Forest,Composition Only,1,5,0.0,0.0,PASS
+Random Forest,Composition Only,1,6,0.0,0.0,PASS
+Random Forest,Composition Only,1,7,0.0,0.0,PASS
+Random Forest,Composition Only,1,8,0.0,0.0,PASS
+Random Forest,Composition Only,1,9,0.0,0.0,PASS
+Random Forest,Composition Only,1,10,0.0,0.0,PASS
+Random Forest,Composition Only,1,11,0.0,0.0,PASS
+Random Forest,Composition Only,1,12,0.0,0.0,PASS
+Random Forest,Composition Only,1,13,0.0,0.0,PASS
+Random Forest,Composition Only,1,14,0.0,0.0,PASS
+Random Forest,Composition Only,1,15,0.0,0.0,PASS
+Random Forest,Composition Only,1,16,0.0,0.0,PASS
+Random Forest,Composition Only,1,17,0.0,0.0,PASS
+Random Forest,Composition Only,1,18,0.0,0.0,PASS
+Random Forest,Composition Only,1,19,0.0,0.0,PASS
+Random Forest,Composition Only,1,20,0.0,0.0,PASS
+Random Forest,Composition Only,1,21,0.0,0.0,PASS
+Random Forest,Composition Only,1,22,0.0,0.0,PASS
+Random Forest,Composition Only,1,23,0.0,0.0,PASS
+Random Forest,Composition Only,1,24,0.0,0.0,PASS
+Random Forest,Composition Only,2,0,0.0,0.0,PASS
+Random Forest,Composition Only,2,1,0.0,0.0,PASS
+Random Forest,Composition Only,2,2,0.0,0.0,PASS
+Random Forest,Composition Only,2,3,0.0,0.0,PASS
+Random Forest,Composition Only,2,4,0.0,0.0,PASS
+Random Forest,Composition Only,2,5,0.0,0.0,PASS
+Random Forest,Composition Only,2,6,0.0,0.0,PASS
+Random Forest,Composition Only,2,7,0.0,0.0,PASS
+Random Forest,Composition Only,2,8,0.0,0.0,PASS
+Random Forest,Composition Only,2,9,0.0,0.0,PASS
+Random Forest,Composition Only,2,10,0.0,0.0,PASS
+Random Forest,Composition Only,2,11,0.0,0.0,PASS
+Random Forest,Composition Only,2,12,0.0,0.0,PASS
+Random Forest,Composition Only,2,13,0.0,0.0,PASS
+Random Forest,Composition Only,2,14,0.0,0.0,PASS
+Random Forest,Composition Only,2,15,0.0,0.0,PASS
+Random Forest,Composition Only,2,16,0.0,0.0,PASS
+Random Forest,Composition Only,2,17,0.0,0.0,PASS
+Random Forest,Composition Only,2,18,0.0,0.0,PASS
+Random Forest,Composition Only,2,19,0.0,0.0,PASS
+Random Forest,Composition Only,2,20,0.0,0.0,PASS
+Random Forest,Composition Only,2,21,0.0,0.0,PASS
+Random Forest,Composition Only,2,22,0.0,0.0,PASS
+Random Forest,Composition Only,2,23,0.0,0.0,PASS
+Random Forest,Composition Only,2,24,0.0,0.0,PASS
+Random Forest,Composition Only,3,0,0.0,0.0,PASS
+Random Forest,Composition Only,3,1,0.0,0.0,PASS
+Random Forest,Composition Only,3,2,0.0,0.0,PASS
+Random Forest,Composition Only,3,3,0.0,0.0,PASS
+Random Forest,Composition Only,3,4,0.0,0.0,PASS
+Random Forest,Composition Only,3,5,0.0,0.0,PASS
+Random Forest,Composition Only,3,6,0.0,0.0,PASS
+Random Forest,Composition Only,3,7,0.0,0.0,PASS
+Random Forest,Composition Only,3,8,0.0,0.0,PASS
+Random Forest,Composition Only,3,9,0.0,0.0,PASS
+Random Forest,Composition Only,3,10,0.0,0.0,PASS
+Random Forest,Composition Only,3,11,0.0,0.0,PASS
+Random Forest,Composition Only,3,12,0.0,0.0,PASS
+Random Forest,Composition Only,3,13,0.0,0.0,PASS
+Random Forest,Composition Only,3,14,0.0,0.0,PASS
+Random Forest,Composition Only,3,15,0.0,0.0,PASS
+Random Forest,Composition Only,3,16,0.0,0.0,PASS
+Random Forest,Composition Only,3,17,0.0,0.0,PASS
+Random Forest,Composition Only,3,18,0.0,0.0,PASS
+Random Forest,Composition Only,3,19,0.0,0.0,PASS
+Random Forest,Composition Only,3,20,0.0,0.0,PASS
+Random Forest,Composition Only,3,21,0.0,0.0,PASS
+Random Forest,Composition Only,3,22,0.0,0.0,PASS
+Random Forest,Composition Only,3,23,0.0,0.0,PASS
+Random Forest,Composition Only,3,24,0.0,0.0,PASS
+Random Forest,Composition Only,4,0,0.0,0.0,PASS
+Random Forest,Composition Only,4,1,0.0,0.0,PASS
+Random Forest,Composition Only,4,2,0.0,0.0,PASS
+Random Forest,Composition Only,4,3,0.0,0.0,PASS
+Random Forest,Composition Only,4,4,0.0,0.0,PASS
+Random Forest,Composition Only,4,5,0.0,0.0,PASS
+Random Forest,Composition Only,4,6,0.0,0.0,PASS
+Random Forest,Composition Only,4,7,0.0,0.0,PASS
+Random Forest,Composition Only,4,8,0.0,0.0,PASS
+Random Forest,Composition Only,4,9,0.0,0.0,PASS
+Random Forest,Composition Only,4,10,0.0,0.0,PASS
+Random Forest,Composition Only,4,11,0.0,0.0,PASS
+Random Forest,Composition Only,4,12,0.0,0.0,PASS
+Random Forest,Composition Only,4,13,0.0,0.0,PASS
+Random Forest,Composition Only,4,14,0.0,0.0,PASS
+Random Forest,Composition Only,4,15,0.0,0.0,PASS
+Random Forest,Composition Only,4,16,0.0,0.0,PASS
+Random Forest,Composition Only,4,17,0.0,0.0,PASS
+Random Forest,Composition Only,4,18,0.0,0.0,PASS
+Random Forest,Composition Only,4,19,0.0,0.0,PASS
+Random Forest,Composition Only,4,20,0.0,0.0,PASS
+Random Forest,Composition Only,4,21,0.0,0.0,PASS
+Random Forest,Composition Only,4,22,0.0,0.0,PASS
+Random Forest,Composition Only,4,23,0.0,0.0,PASS
+Random Forest,Composition Only,4,24,0.0,0.0,PASS
+Random Forest,Composition Only,5,0,0.0,0.0,PASS
+Random Forest,Composition Only,5,1,0.0,0.0,PASS
+Random Forest,Composition Only,5,2,0.0,0.0,PASS
+Random Forest,Composition Only,5,3,0.0,0.0,PASS
+Random Forest,Composition Only,5,4,0.0,0.0,PASS
+Random Forest,Composition Only,5,5,0.0,0.0,PASS
+Random Forest,Composition Only,5,6,0.0,0.0,PASS
+Random Forest,Composition Only,5,7,0.0,0.0,PASS
+Random Forest,Composition Only,5,8,0.0,0.0,PASS
+Random Forest,Composition Only,5,9,0.0,0.0,PASS
+Random Forest,Composition Only,5,10,0.0,0.0,PASS
+Random Forest,Composition Only,5,11,0.0,0.0,PASS
+Random Forest,Composition Only,5,12,0.0,0.0,PASS
+Random Forest,Composition Only,5,13,0.0,0.0,PASS
+Random Forest,Composition Only,5,14,0.0,0.0,PASS
+Random Forest,Composition Only,5,15,0.0,0.0,PASS
+Random Forest,Composition Only,5,16,0.0,0.0,PASS
+Random Forest,Composition Only,5,17,0.0,0.0,PASS
+Random Forest,Composition Only,5,18,0.0,0.0,PASS
+Random Forest,Composition Only,5,19,0.0,0.0,PASS
+Random Forest,Composition Only,5,20,0.0,0.0,PASS
+Random Forest,Composition Only,5,21,0.0,0.0,PASS
+Random Forest,Composition Only,5,22,0.0,0.0,PASS
+Random Forest,Composition Only,5,23,0.0,0.0,PASS
+Random Forest,Composition Only,5,24,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,0,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,1,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,2,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,3,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,4,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,5,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,6,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,7,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,8,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,9,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,10,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,11,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,12,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,13,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,14,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,15,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,16,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,17,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,18,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,19,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,20,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,21,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,22,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,23,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,1,24,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,0,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,1,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,2,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,3,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,4,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,5,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,6,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,7,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,8,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,9,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,10,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,11,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,12,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,13,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,14,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,15,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,16,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,17,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,18,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,19,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,20,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,21,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,22,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,23,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,2,24,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,0,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,1,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,2,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,3,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,4,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,5,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,6,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,7,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,8,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,9,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,10,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,11,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,12,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,13,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,14,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,15,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,16,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,17,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,18,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,19,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,20,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,21,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,22,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,23,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,3,24,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,0,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,1,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,2,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,3,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,4,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,5,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,6,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,7,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,8,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,9,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,10,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,11,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,12,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,13,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,14,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,15,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,16,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,17,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,18,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,19,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,20,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,21,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,22,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,23,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,4,24,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,0,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,1,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,2,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,3,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,4,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,5,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,6,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,7,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,8,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,9,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,10,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,11,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,12,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,13,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,14,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,15,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,16,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,17,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,18,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,19,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,20,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,21,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,22,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,23,0.0,0.0,PASS
+Random Forest,Composition and Heat Treatment,5,24,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,0,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,1,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,2,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,3,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,4,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,5,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,6,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,7,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,8,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,9,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,10,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,11,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,12,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,13,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,14,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,15,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,16,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,17,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,18,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,19,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,20,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,21,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,22,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,23,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,1,24,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,0,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,1,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,2,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,3,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,4,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,5,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,6,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,7,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,8,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,9,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,10,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,11,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,12,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,13,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,14,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,15,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,16,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,17,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,18,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,19,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,20,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,21,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,22,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,23,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,2,24,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,0,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,1,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,2,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,3,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,4,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,5,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,6,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,7,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,8,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,9,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,10,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,11,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,12,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,13,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,14,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,15,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,16,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,17,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,18,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,19,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,20,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,21,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,22,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,23,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,3,24,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,0,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,1,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,2,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,3,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,4,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,5,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,6,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,7,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,8,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,9,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,10,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,11,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,12,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,13,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,14,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,15,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,16,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,17,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,18,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,19,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,20,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,21,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,22,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,23,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,4,24,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,0,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,1,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,2,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,3,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,4,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,5,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,6,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,7,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,8,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,9,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,10,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,11,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,12,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,13,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,14,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,15,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,16,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,17,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,18,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,19,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,20,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,21,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,22,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,23,0.0,0.0,PASS
+Random Forest,Physics-Guided Augmented,5,24,0.0,0.0,PASS
+XGBoost,Composition Only,1,0,0.0,0.0,PASS
+XGBoost,Composition Only,1,1,0.0,0.0,PASS
+XGBoost,Composition Only,1,2,0.0,0.0,PASS
+XGBoost,Composition Only,1,3,0.0,0.0,PASS
+XGBoost,Composition Only,1,4,0.0,0.0,PASS
+XGBoost,Composition Only,1,5,0.0,0.0,PASS
+XGBoost,Composition Only,1,6,0.0,0.0,PASS
+XGBoost,Composition Only,1,7,0.0,0.0,PASS
+XGBoost,Composition Only,1,8,0.0,0.0,PASS
+XGBoost,Composition Only,1,9,0.0,0.0,PASS
+XGBoost,Composition Only,1,10,0.0,0.0,PASS
+XGBoost,Composition Only,1,11,0.0,0.0,PASS
+XGBoost,Composition Only,1,12,0.0,0.0,PASS
+XGBoost,Composition Only,1,13,0.0,0.0,PASS
+XGBoost,Composition Only,1,14,0.0,0.0,PASS
+XGBoost,Composition Only,1,15,0.0,0.0,PASS
+XGBoost,Composition Only,1,16,0.0,0.0,PASS
+XGBoost,Composition Only,1,17,0.0,0.0,PASS
+XGBoost,Composition Only,1,18,0.0,0.0,PASS
+XGBoost,Composition Only,1,19,0.0,0.0,PASS
+XGBoost,Composition Only,1,20,0.0,0.0,PASS
+XGBoost,Composition Only,1,21,0.0,0.0,PASS
+XGBoost,Composition Only,1,22,0.0,0.0,PASS
+XGBoost,Composition Only,1,23,0.0,0.0,PASS
+XGBoost,Composition Only,1,24,0.0,0.0,PASS
+XGBoost,Composition Only,2,0,0.0,0.0,PASS
+XGBoost,Composition Only,2,1,0.0,0.0,PASS
+XGBoost,Composition Only,2,2,0.0,0.0,PASS
+XGBoost,Composition Only,2,3,0.0,0.0,PASS
+XGBoost,Composition Only,2,4,0.0,0.0,PASS
+XGBoost,Composition Only,2,5,0.0,0.0,PASS
+XGBoost,Composition Only,2,6,0.0,0.0,PASS
+XGBoost,Composition Only,2,7,0.0,0.0,PASS
+XGBoost,Composition Only,2,8,0.0,0.0,PASS
+XGBoost,Composition Only,2,9,0.0,0.0,PASS
+XGBoost,Composition Only,2,10,0.0,0.0,PASS
+XGBoost,Composition Only,2,11,0.0,0.0,PASS
+XGBoost,Composition Only,2,12,0.0,0.0,PASS
+XGBoost,Composition Only,2,13,0.0,0.0,PASS
+XGBoost,Composition Only,2,14,0.0,0.0,PASS
+XGBoost,Composition Only,2,15,0.0,0.0,PASS
+XGBoost,Composition Only,2,16,0.0,0.0,PASS
+XGBoost,Composition Only,2,17,0.0,0.0,PASS
+XGBoost,Composition Only,2,18,0.0,0.0,PASS
+XGBoost,Composition Only,2,19,0.0,0.0,PASS
+XGBoost,Composition Only,2,20,0.0,0.0,PASS
+XGBoost,Composition Only,2,21,0.0,0.0,PASS
+XGBoost,Composition Only,2,22,0.0,0.0,PASS
+XGBoost,Composition Only,2,23,0.0,0.0,PASS
+XGBoost,Composition Only,2,24,0.0,0.0,PASS
+XGBoost,Composition Only,3,0,0.0,0.0,PASS
+XGBoost,Composition Only,3,1,0.0,0.0,PASS
+XGBoost,Composition Only,3,2,0.0,0.0,PASS
+XGBoost,Composition Only,3,3,0.0,0.0,PASS
+XGBoost,Composition Only,3,4,0.0,0.0,PASS
+XGBoost,Composition Only,3,5,0.0,0.0,PASS
+XGBoost,Composition Only,3,6,0.0,0.0,PASS
+XGBoost,Composition Only,3,7,0.0,0.0,PASS
+XGBoost,Composition Only,3,8,0.0,0.0,PASS
+XGBoost,Composition Only,3,9,0.0,0.0,PASS
+XGBoost,Composition Only,3,10,0.0,0.0,PASS
+XGBoost,Composition Only,3,11,0.0,0.0,PASS
+XGBoost,Composition Only,3,12,0.0,0.0,PASS
+XGBoost,Composition Only,3,13,0.0,0.0,PASS
+XGBoost,Composition Only,3,14,0.0,0.0,PASS
+XGBoost,Composition Only,3,15,0.0,0.0,PASS
+XGBoost,Composition Only,3,16,0.0,0.0,PASS
+XGBoost,Composition Only,3,17,0.0,0.0,PASS
+XGBoost,Composition Only,3,18,0.0,0.0,PASS
+XGBoost,Composition Only,3,19,0.0,0.0,PASS
+XGBoost,Composition Only,3,20,0.0,0.0,PASS
+XGBoost,Composition Only,3,21,0.0,0.0,PASS
+XGBoost,Composition Only,3,22,0.0,0.0,PASS
+XGBoost,Composition Only,3,23,0.0,0.0,PASS
+XGBoost,Composition Only,3,24,0.0,0.0,PASS
+XGBoost,Composition Only,4,0,0.0,0.0,PASS
+XGBoost,Composition Only,4,1,0.0,0.0,PASS
+XGBoost,Composition Only,4,2,0.0,0.0,PASS
+XGBoost,Composition Only,4,3,0.0,0.0,PASS
+XGBoost,Composition Only,4,4,0.0,0.0,PASS
+XGBoost,Composition Only,4,5,0.0,0.0,PASS
+XGBoost,Composition Only,4,6,0.0,0.0,PASS
+XGBoost,Composition Only,4,7,0.0,0.0,PASS
+XGBoost,Composition Only,4,8,0.0,0.0,PASS
+XGBoost,Composition Only,4,9,0.0,0.0,PASS
+XGBoost,Composition Only,4,10,0.0,0.0,PASS
+XGBoost,Composition Only,4,11,0.0,0.0,PASS
+XGBoost,Composition Only,4,12,0.0,0.0,PASS
+XGBoost,Composition Only,4,13,0.0,0.0,PASS
+XGBoost,Composition Only,4,14,0.0,0.0,PASS
+XGBoost,Composition Only,4,15,0.0,0.0,PASS
+XGBoost,Composition Only,4,16,0.0,0.0,PASS
+XGBoost,Composition Only,4,17,0.0,0.0,PASS
+XGBoost,Composition Only,4,18,0.0,0.0,PASS
+XGBoost,Composition Only,4,19,0.0,0.0,PASS
+XGBoost,Composition Only,4,20,0.0,0.0,PASS
+XGBoost,Composition Only,4,21,0.0,0.0,PASS
+XGBoost,Composition Only,4,22,0.0,0.0,PASS
+XGBoost,Composition Only,4,23,0.0,0.0,PASS
+XGBoost,Composition Only,4,24,0.0,0.0,PASS
+XGBoost,Composition Only,5,0,0.0,0.0,PASS
+XGBoost,Composition Only,5,1,0.0,0.0,PASS
+XGBoost,Composition Only,5,2,0.0,0.0,PASS
+XGBoost,Composition Only,5,3,0.0,0.0,PASS
+XGBoost,Composition Only,5,4,0.0,0.0,PASS
+XGBoost,Composition Only,5,5,0.0,0.0,PASS
+XGBoost,Composition Only,5,6,0.0,0.0,PASS
+XGBoost,Composition Only,5,7,0.0,0.0,PASS
+XGBoost,Composition Only,5,8,0.0,0.0,PASS
+XGBoost,Composition Only,5,9,0.0,0.0,PASS
+XGBoost,Composition Only,5,10,0.0,0.0,PASS
+XGBoost,Composition Only,5,11,0.0,0.0,PASS
+XGBoost,Composition Only,5,12,0.0,0.0,PASS
+XGBoost,Composition Only,5,13,0.0,0.0,PASS
+XGBoost,Composition Only,5,14,0.0,0.0,PASS
+XGBoost,Composition Only,5,15,0.0,0.0,PASS
+XGBoost,Composition Only,5,16,0.0,0.0,PASS
+XGBoost,Composition Only,5,17,0.0,0.0,PASS
+XGBoost,Composition Only,5,18,0.0,0.0,PASS
+XGBoost,Composition Only,5,19,0.0,0.0,PASS
+XGBoost,Composition Only,5,20,0.0,0.0,PASS
+XGBoost,Composition Only,5,21,0.0,0.0,PASS
+XGBoost,Composition Only,5,22,0.0,0.0,PASS
+XGBoost,Composition Only,5,23,0.0,0.0,PASS
+XGBoost,Composition Only,5,24,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,0,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,1,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,2,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,3,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,4,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,5,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,6,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,7,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,8,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,9,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,10,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,11,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,12,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,13,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,14,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,15,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,16,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,17,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,18,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,19,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,20,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,21,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,22,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,23,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,1,24,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,0,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,1,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,2,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,3,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,4,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,5,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,6,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,7,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,8,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,9,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,10,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,11,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,12,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,13,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,14,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,15,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,16,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,17,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,18,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,19,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,20,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,21,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,22,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,23,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,2,24,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,0,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,1,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,2,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,3,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,4,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,5,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,6,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,7,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,8,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,9,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,10,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,11,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,12,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,13,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,14,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,15,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,16,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,17,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,18,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,19,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,20,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,21,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,22,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,23,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,3,24,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,0,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,1,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,2,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,3,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,4,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,5,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,6,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,7,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,8,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,9,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,10,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,11,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,12,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,13,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,14,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,15,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,16,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,17,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,18,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,19,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,20,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,21,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,22,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,23,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,4,24,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,0,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,1,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,2,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,3,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,4,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,5,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,6,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,7,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,8,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,9,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,10,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,11,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,12,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,13,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,14,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,15,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,16,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,17,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,18,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,19,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,20,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,21,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,22,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,23,0.0,0.0,PASS
+XGBoost,Composition and Heat Treatment,5,24,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,0,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,1,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,2,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,3,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,4,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,5,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,6,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,7,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,8,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,9,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,10,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,11,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,12,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,13,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,14,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,15,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,16,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,17,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,18,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,19,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,20,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,21,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,22,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,23,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,1,24,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,0,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,1,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,2,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,3,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,4,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,5,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,6,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,7,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,8,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,9,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,10,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,11,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,12,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,13,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,14,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,15,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,16,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,17,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,18,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,19,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,20,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,21,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,22,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,23,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,2,24,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,0,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,1,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,2,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,3,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,4,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,5,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,6,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,7,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,8,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,9,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,10,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,11,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,12,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,13,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,14,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,15,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,16,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,17,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,18,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,19,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,20,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,21,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,22,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,23,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,3,24,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,0,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,1,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,2,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,3,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,4,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,5,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,6,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,7,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,8,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,9,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,10,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,11,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,12,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,13,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,14,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,15,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,16,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,17,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,18,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,19,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,20,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,21,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,22,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,23,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,4,24,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,0,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,1,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,2,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,3,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,4,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,5,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,6,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,7,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,8,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,9,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,10,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,11,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,12,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,13,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,14,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,15,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,16,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,17,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,18,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,19,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,20,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,21,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,22,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,23,0.0,0.0,PASS
+XGBoost,Physics-Guided Augmented,5,24,0.0,0.0,PASS
+SVR,Composition Only,1,0,0.0,0.0,PASS
+SVR,Composition Only,1,1,0.0,0.0,PASS
+SVR,Composition Only,1,2,0.0,0.0,PASS
+SVR,Composition Only,1,3,0.0,0.0,PASS
+SVR,Composition Only,1,4,0.0,0.0,PASS
+SVR,Composition Only,1,5,0.0,0.0,PASS
+SVR,Composition Only,1,6,0.0,0.0,PASS
+SVR,Composition Only,1,7,0.0,0.0,PASS
+SVR,Composition Only,1,8,0.0,0.0,PASS
+SVR,Composition Only,1,9,0.0,0.0,PASS
+SVR,Composition Only,1,10,0.0,0.0,PASS
+SVR,Composition Only,1,11,0.0,0.0,PASS
+SVR,Composition Only,1,12,0.0,0.0,PASS
+SVR,Composition Only,1,13,0.0,0.0,PASS
+SVR,Composition Only,1,14,0.0,0.0,PASS
+SVR,Composition Only,1,15,0.0,0.0,PASS
+SVR,Composition Only,1,16,0.0,0.0,PASS
+SVR,Composition Only,1,17,0.0,0.0,PASS
+SVR,Composition Only,1,18,0.0,0.0,PASS
+SVR,Composition Only,1,19,0.0,0.0,PASS
+SVR,Composition Only,1,20,0.0,0.0,PASS
+SVR,Composition Only,1,21,0.0,0.0,PASS
+SVR,Composition Only,1,22,0.0,0.0,PASS
+SVR,Composition Only,1,23,0.0,0.0,PASS
+SVR,Composition Only,1,24,0.0,0.0,PASS
+SVR,Composition Only,1,25,0.0,0.0,PASS
+SVR,Composition Only,1,26,0.0,0.0,PASS
+SVR,Composition Only,1,27,0.0,0.0,PASS
+SVR,Composition Only,1,28,0.0,0.0,PASS
+SVR,Composition Only,1,29,0.0,0.0,PASS
+SVR,Composition Only,1,30,0.0,0.0,PASS
+SVR,Composition Only,1,31,0.0,0.0,PASS
+SVR,Composition Only,1,32,0.0,0.0,PASS
+SVR,Composition Only,1,33,0.0,0.0,PASS
+SVR,Composition Only,1,34,0.0,0.0,PASS
+SVR,Composition Only,1,35,0.0,0.0,PASS
+SVR,Composition Only,2,0,0.0,0.0,PASS
+SVR,Composition Only,2,1,0.0,0.0,PASS
+SVR,Composition Only,2,2,0.0,0.0,PASS
+SVR,Composition Only,2,3,0.0,0.0,PASS
+SVR,Composition Only,2,4,0.0,0.0,PASS
+SVR,Composition Only,2,5,0.0,0.0,PASS
+SVR,Composition Only,2,6,0.0,0.0,PASS
+SVR,Composition Only,2,7,0.0,0.0,PASS
+SVR,Composition Only,2,8,0.0,0.0,PASS
+SVR,Composition Only,2,9,0.0,0.0,PASS
+SVR,Composition Only,2,10,0.0,0.0,PASS
+SVR,Composition Only,2,11,0.0,0.0,PASS
+SVR,Composition Only,2,12,0.0,0.0,PASS
+SVR,Composition Only,2,13,0.0,0.0,PASS
+SVR,Composition Only,2,14,0.0,0.0,PASS
+SVR,Composition Only,2,15,0.0,0.0,PASS
+SVR,Composition Only,2,16,0.0,0.0,PASS
+SVR,Composition Only,2,17,0.0,0.0,PASS
+SVR,Composition Only,2,18,0.0,0.0,PASS
+SVR,Composition Only,2,19,0.0,0.0,PASS
+SVR,Composition Only,2,20,0.0,0.0,PASS
+SVR,Composition Only,2,21,0.0,0.0,PASS
+SVR,Composition Only,2,22,0.0,0.0,PASS
+SVR,Composition Only,2,23,0.0,0.0,PASS
+SVR,Composition Only,2,24,0.0,0.0,PASS
+SVR,Composition Only,2,25,0.0,0.0,PASS
+SVR,Composition Only,2,26,0.0,0.0,PASS
+SVR,Composition Only,2,27,0.0,0.0,PASS
+SVR,Composition Only,2,28,0.0,0.0,PASS
+SVR,Composition Only,2,29,0.0,0.0,PASS
+SVR,Composition Only,2,30,0.0,0.0,PASS
+SVR,Composition Only,2,31,0.0,0.0,PASS
+SVR,Composition Only,2,32,0.0,0.0,PASS
+SVR,Composition Only,2,33,0.0,0.0,PASS
+SVR,Composition Only,2,34,0.0,0.0,PASS
+SVR,Composition Only,2,35,0.0,0.0,PASS
+SVR,Composition Only,3,0,0.0,0.0,PASS
+SVR,Composition Only,3,1,0.0,0.0,PASS
+SVR,Composition Only,3,2,0.0,0.0,PASS
+SVR,Composition Only,3,3,0.0,0.0,PASS
+SVR,Composition Only,3,4,0.0,0.0,PASS
+SVR,Composition Only,3,5,0.0,0.0,PASS
+SVR,Composition Only,3,6,0.0,0.0,PASS
+SVR,Composition Only,3,7,0.0,0.0,PASS
+SVR,Composition Only,3,8,0.0,0.0,PASS
+SVR,Composition Only,3,9,0.0,0.0,PASS
+SVR,Composition Only,3,10,0.0,0.0,PASS
+SVR,Composition Only,3,11,0.0,0.0,PASS
+SVR,Composition Only,3,12,0.0,0.0,PASS
+SVR,Composition Only,3,13,0.0,0.0,PASS
+SVR,Composition Only,3,14,0.0,0.0,PASS
+SVR,Composition Only,3,15,0.0,0.0,PASS
+SVR,Composition Only,3,16,0.0,0.0,PASS
+SVR,Composition Only,3,17,0.0,0.0,PASS
+SVR,Composition Only,3,18,0.0,0.0,PASS
+SVR,Composition Only,3,19,0.0,0.0,PASS
+SVR,Composition Only,3,20,0.0,0.0,PASS
+SVR,Composition Only,3,21,0.0,0.0,PASS
+SVR,Composition Only,3,22,0.0,0.0,PASS
+SVR,Composition Only,3,23,0.0,0.0,PASS
+SVR,Composition Only,3,24,0.0,0.0,PASS
+SVR,Composition Only,3,25,0.0,0.0,PASS
+SVR,Composition Only,3,26,0.0,0.0,PASS
+SVR,Composition Only,3,27,0.0,0.0,PASS
+SVR,Composition Only,3,28,0.0,0.0,PASS
+SVR,Composition Only,3,29,0.0,0.0,PASS
+SVR,Composition Only,3,30,0.0,0.0,PASS
+SVR,Composition Only,3,31,0.0,0.0,PASS
+SVR,Composition Only,3,32,0.0,0.0,PASS
+SVR,Composition Only,3,33,0.0,0.0,PASS
+SVR,Composition Only,3,34,0.0,0.0,PASS
+SVR,Composition Only,3,35,0.0,0.0,PASS
+SVR,Composition Only,4,0,0.0,0.0,PASS
+SVR,Composition Only,4,1,0.0,0.0,PASS
+SVR,Composition Only,4,2,0.0,0.0,PASS
+SVR,Composition Only,4,3,0.0,0.0,PASS
+SVR,Composition Only,4,4,0.0,0.0,PASS
+SVR,Composition Only,4,5,0.0,0.0,PASS
+SVR,Composition Only,4,6,0.0,0.0,PASS
+SVR,Composition Only,4,7,0.0,0.0,PASS
+SVR,Composition Only,4,8,0.0,0.0,PASS
+SVR,Composition Only,4,9,0.0,0.0,PASS
+SVR,Composition Only,4,10,0.0,0.0,PASS
+SVR,Composition Only,4,11,0.0,0.0,PASS
+SVR,Composition Only,4,12,0.0,0.0,PASS
+SVR,Composition Only,4,13,0.0,0.0,PASS
+SVR,Composition Only,4,14,0.0,0.0,PASS
+SVR,Composition Only,4,15,0.0,0.0,PASS
+SVR,Composition Only,4,16,0.0,0.0,PASS
+SVR,Composition Only,4,17,0.0,0.0,PASS
+SVR,Composition Only,4,18,0.0,0.0,PASS
+SVR,Composition Only,4,19,0.0,0.0,PASS
+SVR,Composition Only,4,20,0.0,0.0,PASS
+SVR,Composition Only,4,21,0.0,0.0,PASS
+SVR,Composition Only,4,22,0.0,0.0,PASS
+SVR,Composition Only,4,23,0.0,0.0,PASS
+SVR,Composition Only,4,24,0.0,0.0,PASS
+SVR,Composition Only,4,25,0.0,0.0,PASS
+SVR,Composition Only,4,26,0.0,0.0,PASS
+SVR,Composition Only,4,27,0.0,0.0,PASS
+SVR,Composition Only,4,28,0.0,0.0,PASS
+SVR,Composition Only,4,29,0.0,0.0,PASS
+SVR,Composition Only,4,30,0.0,0.0,PASS
+SVR,Composition Only,4,31,0.0,0.0,PASS
+SVR,Composition Only,4,32,0.0,0.0,PASS
+SVR,Composition Only,4,33,0.0,0.0,PASS
+SVR,Composition Only,4,34,0.0,0.0,PASS
+SVR,Composition Only,4,35,0.0,0.0,PASS
+SVR,Composition Only,5,0,0.0,0.0,PASS
+SVR,Composition Only,5,1,0.0,0.0,PASS
+SVR,Composition Only,5,2,0.0,0.0,PASS
+SVR,Composition Only,5,3,0.0,0.0,PASS
+SVR,Composition Only,5,4,0.0,0.0,PASS
+SVR,Composition Only,5,5,0.0,0.0,PASS
+SVR,Composition Only,5,6,0.0,0.0,PASS
+SVR,Composition Only,5,7,0.0,0.0,PASS
+SVR,Composition Only,5,8,0.0,0.0,PASS
+SVR,Composition Only,5,9,0.0,0.0,PASS
+SVR,Composition Only,5,10,0.0,0.0,PASS
+SVR,Composition Only,5,11,0.0,0.0,PASS
+SVR,Composition Only,5,12,0.0,0.0,PASS
+SVR,Composition Only,5,13,0.0,0.0,PASS
+SVR,Composition Only,5,14,0.0,0.0,PASS
+SVR,Composition Only,5,15,0.0,0.0,PASS
+SVR,Composition Only,5,16,0.0,0.0,PASS
+SVR,Composition Only,5,17,0.0,0.0,PASS
+SVR,Composition Only,5,18,0.0,0.0,PASS
+SVR,Composition Only,5,19,0.0,0.0,PASS
+SVR,Composition Only,5,20,0.0,0.0,PASS
+SVR,Composition Only,5,21,0.0,0.0,PASS
+SVR,Composition Only,5,22,0.0,0.0,PASS
+SVR,Composition Only,5,23,0.0,0.0,PASS
+SVR,Composition Only,5,24,0.0,0.0,PASS
+SVR,Composition Only,5,25,0.0,0.0,PASS
+SVR,Composition Only,5,26,0.0,0.0,PASS
+SVR,Composition Only,5,27,0.0,0.0,PASS
+SVR,Composition Only,5,28,0.0,0.0,PASS
+SVR,Composition Only,5,29,0.0,0.0,PASS
+SVR,Composition Only,5,30,0.0,0.0,PASS
+SVR,Composition Only,5,31,0.0,0.0,PASS
+SVR,Composition Only,5,32,0.0,0.0,PASS
+SVR,Composition Only,5,33,0.0,0.0,PASS
+SVR,Composition Only,5,34,0.0,0.0,PASS
+SVR,Composition Only,5,35,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,0,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,1,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,2,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,3,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,4,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,5,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,6,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,7,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,8,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,9,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,10,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,11,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,12,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,13,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,14,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,15,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,16,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,17,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,18,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,19,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,20,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,21,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,22,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,23,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,24,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,25,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,26,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,27,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,28,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,29,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,30,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,31,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,32,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,33,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,34,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,1,35,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,0,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,1,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,2,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,3,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,4,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,5,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,6,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,7,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,8,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,9,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,10,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,11,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,12,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,13,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,14,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,15,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,16,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,17,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,18,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,19,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,20,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,21,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,22,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,23,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,24,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,25,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,26,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,27,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,28,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,29,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,30,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,31,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,32,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,33,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,34,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,2,35,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,0,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,1,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,2,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,3,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,4,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,5,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,6,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,7,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,8,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,9,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,10,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,11,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,12,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,13,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,14,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,15,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,16,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,17,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,18,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,19,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,20,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,21,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,22,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,23,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,24,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,25,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,26,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,27,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,28,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,29,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,30,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,31,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,32,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,33,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,34,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,3,35,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,0,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,1,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,2,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,3,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,4,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,5,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,6,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,7,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,8,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,9,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,10,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,11,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,12,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,13,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,14,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,15,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,16,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,17,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,18,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,19,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,20,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,21,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,22,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,23,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,24,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,25,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,26,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,27,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,28,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,29,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,30,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,31,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,32,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,33,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,34,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,4,35,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,0,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,1,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,2,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,3,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,4,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,5,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,6,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,7,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,8,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,9,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,10,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,11,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,12,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,13,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,14,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,15,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,16,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,17,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,18,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,19,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,20,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,21,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,22,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,23,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,24,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,25,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,26,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,27,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,28,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,29,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,30,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,31,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,32,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,33,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,34,0.0,0.0,PASS
+SVR,Composition and Heat Treatment,5,35,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,0,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,1,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,2,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,3,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,4,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,5,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,6,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,7,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,8,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,9,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,10,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,11,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,12,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,13,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,14,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,15,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,16,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,17,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,18,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,19,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,20,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,21,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,22,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,23,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,24,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,25,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,26,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,27,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,28,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,29,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,30,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,31,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,32,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,33,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,34,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,1,35,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,0,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,1,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,2,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,3,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,4,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,5,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,6,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,7,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,8,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,9,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,10,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,11,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,12,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,13,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,14,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,15,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,16,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,17,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,18,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,19,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,20,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,21,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,22,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,23,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,24,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,25,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,26,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,27,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,28,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,29,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,30,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,31,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,32,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,33,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,34,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,2,35,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,0,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,1,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,2,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,3,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,4,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,5,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,6,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,7,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,8,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,9,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,10,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,11,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,12,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,13,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,14,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,15,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,16,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,17,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,18,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,19,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,20,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,21,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,22,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,23,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,24,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,25,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,26,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,27,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,28,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,29,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,30,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,31,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,32,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,33,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,34,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,3,35,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,0,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,1,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,2,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,3,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,4,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,5,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,6,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,7,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,8,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,9,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,10,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,11,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,12,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,13,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,14,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,15,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,16,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,17,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,18,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,19,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,20,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,21,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,22,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,23,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,24,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,25,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,26,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,27,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,28,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,29,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,30,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,31,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,32,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,33,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,34,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,4,35,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,0,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,1,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,2,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,3,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,4,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,5,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,6,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,7,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,8,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,9,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,10,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,11,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,12,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,13,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,14,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,15,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,16,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,17,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,18,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,19,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,20,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,21,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,22,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,23,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,24,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,25,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,26,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,27,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,28,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,29,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,30,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,31,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,32,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,33,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,34,0.0,0.0,PASS
+SVR,Physics-Guided Augmented,5,35,0.0,0.0,PASS
+GPR,Composition Only,1,0,0.0,0.0,PASS
+GPR,Composition Only,1,1,0.0,0.0,PASS
+GPR,Composition Only,1,2,0.0,0.0,PASS
+GPR,Composition Only,1,3,0.0,0.0,PASS
+GPR,Composition Only,1,4,0.0,0.0,PASS
+GPR,Composition Only,1,5,0.0,0.0,PASS
+GPR,Composition Only,1,6,0.0,0.0,PASS
+GPR,Composition Only,1,7,0.0,0.0,PASS
+GPR,Composition Only,1,8,0.0,0.0,PASS
+GPR,Composition Only,1,9,0.0,0.0,PASS
+GPR,Composition Only,1,10,0.0,0.0,PASS
+GPR,Composition Only,1,11,0.0,0.0,PASS
+GPR,Composition Only,1,12,0.0,0.0,PASS
+GPR,Composition Only,1,13,0.0,0.0,PASS
+GPR,Composition Only,1,14,0.0,0.0,PASS
+GPR,Composition Only,1,15,0.0,0.0,PASS
+GPR,Composition Only,1,16,0.0,0.0,PASS
+GPR,Composition Only,1,17,0.0,0.0,PASS
+GPR,Composition Only,1,18,0.0,0.0,PASS
+GPR,Composition Only,1,19,0.0,0.0,PASS
+GPR,Composition Only,1,20,0.0,0.0,PASS
+GPR,Composition Only,1,21,0.0,0.0,PASS
+GPR,Composition Only,1,22,0.0,0.0,PASS
+GPR,Composition Only,1,23,0.0,0.0,PASS
+GPR,Composition Only,1,24,0.0,0.0,PASS
+GPR,Composition Only,1,25,0.0,0.0,PASS
+GPR,Composition Only,1,26,0.0,0.0,PASS
+GPR,Composition Only,1,27,0.0,0.0,PASS
+GPR,Composition Only,1,28,0.0,0.0,PASS
+GPR,Composition Only,1,29,0.0,0.0,PASS
+GPR,Composition Only,1,30,0.0,0.0,PASS
+GPR,Composition Only,1,31,0.0,0.0,PASS
+GPR,Composition Only,1,32,0.0,0.0,PASS
+GPR,Composition Only,1,33,0.0,0.0,PASS
+GPR,Composition Only,1,34,0.0,0.0,PASS
+GPR,Composition Only,1,35,0.0,0.0,PASS
+GPR,Composition Only,2,0,0.0,0.0,PASS
+GPR,Composition Only,2,1,0.0,0.0,PASS
+GPR,Composition Only,2,2,0.0,0.0,PASS
+GPR,Composition Only,2,3,0.0,0.0,PASS
+GPR,Composition Only,2,4,0.0,0.0,PASS
+GPR,Composition Only,2,5,0.0,0.0,PASS
+GPR,Composition Only,2,6,0.0,0.0,PASS
+GPR,Composition Only,2,7,0.0,0.0,PASS
+GPR,Composition Only,2,8,0.0,0.0,PASS
+GPR,Composition Only,2,9,0.0,0.0,PASS
+GPR,Composition Only,2,10,0.0,0.0,PASS
+GPR,Composition Only,2,11,0.0,0.0,PASS
+GPR,Composition Only,2,12,0.0,0.0,PASS
+GPR,Composition Only,2,13,0.0,0.0,PASS
+GPR,Composition Only,2,14,0.0,0.0,PASS
+GPR,Composition Only,2,15,0.0,0.0,PASS
+GPR,Composition Only,2,16,0.0,0.0,PASS
+GPR,Composition Only,2,17,0.0,0.0,PASS
+GPR,Composition Only,2,18,0.0,0.0,PASS
+GPR,Composition Only,2,19,0.0,0.0,PASS
+GPR,Composition Only,2,20,0.0,0.0,PASS
+GPR,Composition Only,2,21,0.0,0.0,PASS
+GPR,Composition Only,2,22,0.0,0.0,PASS
+GPR,Composition Only,2,23,0.0,0.0,PASS
+GPR,Composition Only,2,24,0.0,0.0,PASS
+GPR,Composition Only,2,25,0.0,0.0,PASS
+GPR,Composition Only,2,26,0.0,0.0,PASS
+GPR,Composition Only,2,27,0.0,0.0,PASS
+GPR,Composition Only,2,28,0.0,0.0,PASS
+GPR,Composition Only,2,29,0.0,0.0,PASS
+GPR,Composition Only,2,30,0.0,0.0,PASS
+GPR,Composition Only,2,31,0.0,0.0,PASS
+GPR,Composition Only,2,32,0.0,0.0,PASS
+GPR,Composition Only,2,33,0.0,0.0,PASS
+GPR,Composition Only,2,34,0.0,0.0,PASS
+GPR,Composition Only,2,35,0.0,0.0,PASS
+GPR,Composition Only,3,0,0.0,0.0,PASS
+GPR,Composition Only,3,1,0.0,0.0,PASS
+GPR,Composition Only,3,2,0.0,0.0,PASS
+GPR,Composition Only,3,3,0.0,0.0,PASS
+GPR,Composition Only,3,4,0.0,0.0,PASS
+GPR,Composition Only,3,5,0.0,0.0,PASS
+GPR,Composition Only,3,6,0.0,0.0,PASS
+GPR,Composition Only,3,7,0.0,0.0,PASS
+GPR,Composition Only,3,8,0.0,0.0,PASS
+GPR,Composition Only,3,9,0.0,0.0,PASS
+GPR,Composition Only,3,10,0.0,0.0,PASS
+GPR,Composition Only,3,11,0.0,0.0,PASS
+GPR,Composition Only,3,12,0.0,0.0,PASS
+GPR,Composition Only,3,13,0.0,0.0,PASS
+GPR,Composition Only,3,14,0.0,0.0,PASS
+GPR,Composition Only,3,15,0.0,0.0,PASS
+GPR,Composition Only,3,16,0.0,0.0,PASS
+GPR,Composition Only,3,17,0.0,0.0,PASS
+GPR,Composition Only,3,18,0.0,0.0,PASS
+GPR,Composition Only,3,19,0.0,0.0,PASS
+GPR,Composition Only,3,20,0.0,0.0,PASS
+GPR,Composition Only,3,21,0.0,0.0,PASS
+GPR,Composition Only,3,22,0.0,0.0,PASS
+GPR,Composition Only,3,23,0.0,0.0,PASS
+GPR,Composition Only,3,24,0.0,0.0,PASS
+GPR,Composition Only,3,25,0.0,0.0,PASS
+GPR,Composition Only,3,26,0.0,0.0,PASS
+GPR,Composition Only,3,27,0.0,0.0,PASS
+GPR,Composition Only,3,28,0.0,0.0,PASS
+GPR,Composition Only,3,29,0.0,0.0,PASS
+GPR,Composition Only,3,30,0.0,0.0,PASS
+GPR,Composition Only,3,31,0.0,0.0,PASS
+GPR,Composition Only,3,32,0.0,0.0,PASS
+GPR,Composition Only,3,33,0.0,0.0,PASS
+GPR,Composition Only,3,34,0.0,0.0,PASS
+GPR,Composition Only,3,35,0.0,0.0,PASS
+GPR,Composition Only,4,0,0.0,0.0,PASS
+GPR,Composition Only,4,1,0.0,0.0,PASS
+GPR,Composition Only,4,2,0.0,0.0,PASS
+GPR,Composition Only,4,3,0.0,0.0,PASS
+GPR,Composition Only,4,4,0.0,0.0,PASS
+GPR,Composition Only,4,5,0.0,0.0,PASS
+GPR,Composition Only,4,6,0.0,0.0,PASS
+GPR,Composition Only,4,7,0.0,0.0,PASS
+GPR,Composition Only,4,8,0.0,0.0,PASS
+GPR,Composition Only,4,9,0.0,0.0,PASS
+GPR,Composition Only,4,10,0.0,0.0,PASS
+GPR,Composition Only,4,11,0.0,0.0,PASS
+GPR,Composition Only,4,12,0.0,0.0,PASS
+GPR,Composition Only,4,13,0.0,0.0,PASS
+GPR,Composition Only,4,14,0.0,0.0,PASS
+GPR,Composition Only,4,15,0.0,0.0,PASS
+GPR,Composition Only,4,16,0.0,0.0,PASS
+GPR,Composition Only,4,17,0.0,0.0,PASS
+GPR,Composition Only,4,18,0.0,0.0,PASS
+GPR,Composition Only,4,19,0.0,0.0,PASS
+GPR,Composition Only,4,20,0.0,0.0,PASS
+GPR,Composition Only,4,21,0.0,0.0,PASS
+GPR,Composition Only,4,22,0.0,0.0,PASS
+GPR,Composition Only,4,23,0.0,0.0,PASS
+GPR,Composition Only,4,24,0.0,0.0,PASS
+GPR,Composition Only,4,25,0.0,0.0,PASS
+GPR,Composition Only,4,26,0.0,0.0,PASS
+GPR,Composition Only,4,27,0.0,0.0,PASS
+GPR,Composition Only,4,28,0.0,0.0,PASS
+GPR,Composition Only,4,29,0.0,0.0,PASS
+GPR,Composition Only,4,30,0.0,0.0,PASS
+GPR,Composition Only,4,31,0.0,0.0,PASS
+GPR,Composition Only,4,32,0.0,0.0,PASS
+GPR,Composition Only,4,33,0.0,0.0,PASS
+GPR,Composition Only,4,34,0.0,0.0,PASS
+GPR,Composition Only,4,35,0.0,0.0,PASS
+GPR,Composition Only,5,0,0.0,0.0,PASS
+GPR,Composition Only,5,1,0.0,0.0,PASS
+GPR,Composition Only,5,2,0.0,0.0,PASS
+GPR,Composition Only,5,3,0.0,0.0,PASS
+GPR,Composition Only,5,4,0.0,0.0,PASS
+GPR,Composition Only,5,5,0.0,0.0,PASS
+GPR,Composition Only,5,6,0.0,0.0,PASS
+GPR,Composition Only,5,7,0.0,0.0,PASS
+GPR,Composition Only,5,8,0.0,0.0,PASS
+GPR,Composition Only,5,9,0.0,0.0,PASS
+GPR,Composition Only,5,10,0.0,0.0,PASS
+GPR,Composition Only,5,11,0.0,0.0,PASS
+GPR,Composition Only,5,12,0.0,0.0,PASS
+GPR,Composition Only,5,13,0.0,0.0,PASS
+GPR,Composition Only,5,14,0.0,0.0,PASS
+GPR,Composition Only,5,15,0.0,0.0,PASS
+GPR,Composition Only,5,16,0.0,0.0,PASS
+GPR,Composition Only,5,17,0.0,0.0,PASS
+GPR,Composition Only,5,18,0.0,0.0,PASS
+GPR,Composition Only,5,19,0.0,0.0,PASS
+GPR,Composition Only,5,20,0.0,0.0,PASS
+GPR,Composition Only,5,21,0.0,0.0,PASS
+GPR,Composition Only,5,22,0.0,0.0,PASS
+GPR,Composition Only,5,23,0.0,0.0,PASS
+GPR,Composition Only,5,24,0.0,0.0,PASS
+GPR,Composition Only,5,25,0.0,0.0,PASS
+GPR,Composition Only,5,26,0.0,0.0,PASS
+GPR,Composition Only,5,27,0.0,0.0,PASS
+GPR,Composition Only,5,28,0.0,0.0,PASS
+GPR,Composition Only,5,29,0.0,0.0,PASS
+GPR,Composition Only,5,30,0.0,0.0,PASS
+GPR,Composition Only,5,31,0.0,0.0,PASS
+GPR,Composition Only,5,32,0.0,0.0,PASS
+GPR,Composition Only,5,33,0.0,0.0,PASS
+GPR,Composition Only,5,34,0.0,0.0,PASS
+GPR,Composition Only,5,35,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,0,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,1,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,2,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,3,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,4,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,5,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,6,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,7,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,8,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,9,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,10,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,11,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,12,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,13,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,14,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,15,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,16,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,17,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,18,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,19,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,20,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,21,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,22,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,23,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,24,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,25,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,26,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,27,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,28,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,29,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,30,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,31,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,32,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,33,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,34,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,1,35,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,0,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,1,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,2,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,3,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,4,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,5,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,6,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,7,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,8,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,9,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,10,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,11,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,12,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,13,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,14,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,15,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,16,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,17,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,18,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,19,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,20,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,21,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,22,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,23,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,24,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,25,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,26,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,27,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,28,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,29,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,30,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,31,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,32,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,33,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,34,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,2,35,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,0,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,1,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,2,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,3,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,4,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,5,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,6,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,7,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,8,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,9,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,10,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,11,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,12,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,13,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,14,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,15,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,16,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,17,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,18,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,19,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,20,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,21,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,22,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,23,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,24,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,25,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,26,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,27,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,28,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,29,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,30,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,31,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,32,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,33,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,34,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,3,35,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,0,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,1,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,2,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,3,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,4,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,5,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,6,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,7,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,8,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,9,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,10,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,11,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,12,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,13,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,14,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,15,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,16,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,17,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,18,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,19,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,20,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,21,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,22,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,23,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,24,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,25,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,26,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,27,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,28,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,29,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,30,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,31,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,32,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,33,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,34,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,4,35,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,0,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,1,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,2,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,3,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,4,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,5,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,6,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,7,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,8,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,9,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,10,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,11,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,12,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,13,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,14,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,15,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,16,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,17,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,18,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,19,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,20,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,21,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,22,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,23,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,24,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,25,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,26,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,27,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,28,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,29,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,30,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,31,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,32,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,33,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,34,0.0,0.0,PASS
+GPR,Composition and Heat Treatment,5,35,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,0,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,1,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,2,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,3,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,4,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,5,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,6,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,7,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,8,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,9,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,10,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,11,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,12,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,13,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,14,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,15,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,16,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,17,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,18,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,19,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,20,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,21,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,22,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,23,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,24,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,25,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,26,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,27,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,28,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,29,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,30,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,31,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,32,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,33,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,34,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,1,35,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,0,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,1,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,2,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,3,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,4,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,5,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,6,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,7,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,8,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,9,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,10,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,11,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,12,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,13,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,14,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,15,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,16,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,17,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,18,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,19,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,20,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,21,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,22,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,23,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,24,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,25,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,26,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,27,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,28,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,29,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,30,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,31,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,32,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,33,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,34,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,2,35,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,0,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,1,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,2,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,3,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,4,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,5,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,6,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,7,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,8,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,9,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,10,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,11,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,12,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,13,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,14,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,15,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,16,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,17,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,18,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,19,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,20,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,21,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,22,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,23,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,24,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,25,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,26,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,27,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,28,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,29,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,30,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,31,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,32,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,33,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,34,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,3,35,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,0,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,1,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,2,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,3,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,4,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,5,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,6,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,7,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,8,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,9,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,10,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,11,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,12,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,13,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,14,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,15,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,16,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,17,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,18,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,19,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,20,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,21,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,22,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,23,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,24,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,25,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,26,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,27,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,28,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,29,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,30,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,31,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,32,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,33,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,34,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,4,35,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,0,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,1,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,2,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,3,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,4,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,5,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,6,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,7,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,8,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,9,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,10,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,11,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,12,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,13,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,14,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,15,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,16,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,17,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,18,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,19,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,20,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,21,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,22,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,23,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,24,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,25,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,26,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,27,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,28,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,29,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,30,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,31,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,32,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,33,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,34,0.0,0.0,PASS
+GPR,Physics-Guided Augmented,5,35,0.0,0.0,PASS

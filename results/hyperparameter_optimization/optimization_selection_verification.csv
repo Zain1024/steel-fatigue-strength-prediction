@@ -1,0 +1,91 @@
+Model,Feature Configuration,Fold,Selected Candidate ID,Candidates Verified,Status
+Linear Regression,Composition Only,1,0,1,PASS
+Linear Regression,Composition Only,2,0,1,PASS
+Linear Regression,Composition Only,3,0,1,PASS
+Linear Regression,Composition Only,4,0,1,PASS
+Linear Regression,Composition Only,5,0,1,PASS
+Linear Regression,Composition and Heat Treatment,1,0,1,PASS
+Linear Regression,Composition and Heat Treatment,2,0,1,PASS
+Linear Regression,Composition and Heat Treatment,3,0,1,PASS
+Linear Regression,Composition and Heat Treatment,4,0,1,PASS
+Linear Regression,Composition and Heat Treatment,5,0,1,PASS
+Linear Regression,Physics-Guided Augmented,1,0,1,PASS
+Linear Regression,Physics-Guided Augmented,2,0,1,PASS
+Linear Regression,Physics-Guided Augmented,3,0,1,PASS
+Linear Regression,Physics-Guided Augmented,4,0,1,PASS
+Linear Regression,Physics-Guided Augmented,5,0,1,PASS
+Ridge Regression,Composition Only,1,6,9,PASS
+Ridge Regression,Composition Only,2,6,9,PASS
+Ridge Regression,Composition Only,3,6,9,PASS
+Ridge Regression,Composition Only,4,6,9,PASS
+Ridge Regression,Composition Only,5,6,9,PASS
+Ridge Regression,Composition and Heat Treatment,1,4,9,PASS
+Ridge Regression,Composition and Heat Treatment,2,4,9,PASS
+Ridge Regression,Composition and Heat Treatment,3,4,9,PASS
+Ridge Regression,Composition and Heat Treatment,4,0,9,PASS
+Ridge Regression,Composition and Heat Treatment,5,0,9,PASS
+Ridge Regression,Physics-Guided Augmented,1,4,9,PASS
+Ridge Regression,Physics-Guided Augmented,2,4,9,PASS
+Ridge Regression,Physics-Guided Augmented,3,4,9,PASS
+Ridge Regression,Physics-Guided Augmented,4,0,9,PASS
+Ridge Regression,Physics-Guided Augmented,5,0,9,PASS
+Random Forest,Composition Only,1,0,25,PASS
+Random Forest,Composition Only,2,18,25,PASS
+Random Forest,Composition Only,3,6,25,PASS
+Random Forest,Composition Only,4,5,25,PASS
+Random Forest,Composition Only,5,14,25,PASS
+Random Forest,Composition and Heat Treatment,1,4,25,PASS
+Random Forest,Composition and Heat Treatment,2,22,25,PASS
+Random Forest,Composition and Heat Treatment,3,22,25,PASS
+Random Forest,Composition and Heat Treatment,4,22,25,PASS
+Random Forest,Composition and Heat Treatment,5,16,25,PASS
+Random Forest,Physics-Guided Augmented,1,1,25,PASS
+Random Forest,Physics-Guided Augmented,2,4,25,PASS
+Random Forest,Physics-Guided Augmented,3,1,25,PASS
+Random Forest,Physics-Guided Augmented,4,18,25,PASS
+Random Forest,Physics-Guided Augmented,5,0,25,PASS
+XGBoost,Composition Only,1,22,25,PASS
+XGBoost,Composition Only,2,21,25,PASS
+XGBoost,Composition Only,3,21,25,PASS
+XGBoost,Composition Only,4,5,25,PASS
+XGBoost,Composition Only,5,4,25,PASS
+XGBoost,Composition and Heat Treatment,1,15,25,PASS
+XGBoost,Composition and Heat Treatment,2,6,25,PASS
+XGBoost,Composition and Heat Treatment,3,16,25,PASS
+XGBoost,Composition and Heat Treatment,4,5,25,PASS
+XGBoost,Composition and Heat Treatment,5,11,25,PASS
+XGBoost,Physics-Guided Augmented,1,4,25,PASS
+XGBoost,Physics-Guided Augmented,2,12,25,PASS
+XGBoost,Physics-Guided Augmented,3,14,25,PASS
+XGBoost,Physics-Guided Augmented,4,10,25,PASS
+XGBoost,Physics-Guided Augmented,5,14,25,PASS
+SVR,Composition Only,1,35,36,PASS
+SVR,Composition Only,2,26,36,PASS
+SVR,Composition Only,3,28,36,PASS
+SVR,Composition Only,4,18,36,PASS
+SVR,Composition Only,5,33,36,PASS
+SVR,Composition and Heat Treatment,1,19,36,PASS
+SVR,Composition and Heat Treatment,2,22,36,PASS
+SVR,Composition and Heat Treatment,3,19,36,PASS
+SVR,Composition and Heat Treatment,4,19,36,PASS
+SVR,Composition and Heat Treatment,5,19,36,PASS
+SVR,Physics-Guided Augmented,1,19,36,PASS
+SVR,Physics-Guided Augmented,2,19,36,PASS
+SVR,Physics-Guided Augmented,3,19,36,PASS
+SVR,Physics-Guided Augmented,4,11,36,PASS
+SVR,Physics-Guided Augmented,5,19,36,PASS
+GPR,Composition Only,1,24,36,PASS
+GPR,Composition Only,2,24,36,PASS
+GPR,Composition Only,3,19,36,PASS
+GPR,Composition Only,4,19,36,PASS
+GPR,Composition Only,5,18,36,PASS
+GPR,Composition and Heat Treatment,1,25,36,PASS
+GPR,Composition and Heat Treatment,2,31,36,PASS
+GPR,Composition and Heat Treatment,3,30,36,PASS
+GPR,Composition and Heat Treatment,4,24,36,PASS
+GPR,Composition and Heat Treatment,5,25,36,PASS
+GPR,Physics-Guided Augmented,1,25,36,PASS
+GPR,Physics-Guided Augmented,2,31,36,PASS
+GPR,Physics-Guided Augmented,3,31,36,PASS
+GPR,Physics-Guided Augmented,4,24,36,PASS
+GPR,Physics-Guided Augmented,5,24,36,PASS

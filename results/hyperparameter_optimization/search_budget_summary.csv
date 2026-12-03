@@ -1,0 +1,7 @@
+Model,Grid Size,Candidates,Search Method,Inner Fits,Outer Refits
+Linear Regression,1,1,Fixed,45,15
+Ridge Regression,9,9,Exhaustive,405,15
+Random Forest,108,25,Seeded subset,1125,15
+XGBoost,768,25,Seeded subset,1125,15
+SVR,36,36,Exhaustive,1620,15
+GPR,36,36,Exhaustive,1620,15

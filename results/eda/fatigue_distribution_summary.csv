@@ -1,0 +1,17 @@
+Statistic,Value
+Observations,350.0
+Mean (MPa),543.5657142857143
+Median (MPa),499.0
+Standard Deviation (MPa),185.7347215432204
+Minimum (MPa),225.0
+Maximum (MPa),1190.0
+Q1 (MPa),433.5
+Q3 (MPa),570.75
+IQR (MPa),137.25
+Skewness,1.605775554506657
+Excess Kurtosis,2.29301266440594
+Lower IQR Boundary (MPa),227.625
+Upper IQR Boundary (MPa),776.625
+Observations Below Lower Boundary,1.0
+Observations Above Upper Boundary,42.0
+Total IQR-Flagged Observations,43.0

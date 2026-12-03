@@ -1,0 +1,7 @@
+Check,Flagged Observations,Status
+Negative chemical concentration,0,Passed
+Individual concentration above 100%,0,Passed
+Total recorded composition above 100%,0,Passed
+Negative heat-treatment duration,0,Passed
+Temperature at or below absolute zero,0,Passed
+Non-positive fatigue strength,0,Passed

@@ -1,0 +1,31 @@
+Feature Configuration,Feature,Category,Auxiliary R2,VIF,Interpretation
+Composition Only,Cr,Chemical Composition,0.6032190765025485,2.520282455077311,Low multicollinearity
+Composition Only,Mo,Chemical Composition,0.51260041365055,2.0517046546753357,Low multicollinearity
+Composition Only,S,Chemical Composition,0.39006224034525816,1.6395115471553274,Low multicollinearity
+Composition Only,Mn,Chemical Composition,0.3149036346039997,1.4596486720842239,Low multicollinearity
+Composition Only,Ni,Chemical Composition,0.2546009371724933,1.3415632643898436,Low multicollinearity
+Composition Only,Cu,Chemical Composition,0.24104413710183747,1.317599677247873,Low multicollinearity
+Composition Only,C,Chemical Composition,0.24092469335748146,1.3173923473062512,Low multicollinearity
+Composition Only,Si,Chemical Composition,0.22248627791766384,1.2861509341877613,Low multicollinearity
+Composition Only,P,Chemical Composition,0.1856778487905253,1.2280152253192997,Low multicollinearity
+Composition and Heat Treatment,THt,Heat Treatment,1.0,inf,Numerical linear dependence
+Composition and Heat Treatment,CT,Heat Treatment,1.0,inf,Numerical linear dependence
+Composition and Heat Treatment,Tt,Heat Treatment,1.0,inf,Numerical linear dependence
+Composition and Heat Treatment,TCr,Heat Treatment,1.0,inf,Numerical linear dependence
+Composition and Heat Treatment,THT,Heat Treatment,0.9998380664239317,6175.371558387728,High multicollinearity
+Composition and Heat Treatment,DT,Heat Treatment,0.9997638048703267,4233.787552618147,High multicollinearity
+Composition and Heat Treatment,NT,Heat Treatment,0.9883611172188723,85.9188995030942,High multicollinearity
+Composition and Heat Treatment,THQCr,Heat Treatment,0.9745130920286303,39.23583045551601,High multicollinearity
+Composition and Heat Treatment,Cr,Chemical Composition,0.9451601468296749,18.23491388450904,High multicollinearity
+Composition and Heat Treatment,C,Chemical Composition,0.9415195302557542,17.099725846480467,High multicollinearity
+Composition and Heat Treatment,TT,Heat Treatment,0.9347519203614336,15.32612155850986,High multicollinearity
+Composition and Heat Treatment,Dt,Heat Treatment,0.9240868225915119,13.172943540737455,High multicollinearity
+Composition and Heat Treatment,Mn,Chemical Composition,0.9130331650392128,11.498636238180845,High multicollinearity
+Composition and Heat Treatment,Ni,Chemical Composition,0.8705604668017823,7.725615005646277,Moderate multicollinearity
+Composition and Heat Treatment,Ct,Heat Treatment,0.8691109759006836,7.640060019404046,Moderate multicollinearity
+Composition and Heat Treatment,Mo,Chemical Composition,0.7477449442819599,3.964241656737128,Low multicollinearity
+Composition and Heat Treatment,QmT,Heat Treatment,0.7169477411440531,3.532916515281822,Low multicollinearity
+Composition and Heat Treatment,Si,Chemical Composition,0.6591238660694844,2.9336169372416094,Low multicollinearity
+Composition and Heat Treatment,S,Chemical Composition,0.42704803860366536,1.7453470227467438,Low multicollinearity
+Composition and Heat Treatment,Cu,Chemical Composition,0.30063917796954354,1.4298770655992665,Low multicollinearity
+Composition and Heat Treatment,P,Chemical Composition,0.20957696399664427,1.2651453139022057,Low multicollinearity

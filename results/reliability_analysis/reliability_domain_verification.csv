@@ -1,0 +1,235 @@
+Source,Model,Configuration,Status
+Baseline,Linear Regression,Composition Only,PASS
+Baseline,Linear Regression,Composition and Heat Treatment,PASS
+Baseline,Linear Regression,Physics-Guided Augmented,PASS
+Baseline,Ridge Regression,Composition Only,PASS
+Baseline,Ridge Regression,Composition and Heat Treatment,PASS
+Baseline,Ridge Regression,Physics-Guided Augmented,PASS
+Baseline,Random Forest,Composition Only,PASS
+Baseline,Random Forest,Composition and Heat Treatment,PASS
+Baseline,Random Forest,Physics-Guided Augmented,PASS
+Baseline,XGBoost,Composition Only,PASS
+Baseline,XGBoost,Composition and Heat Treatment,PASS
+Baseline,XGBoost,Physics-Guided Augmented,PASS
+Baseline,SVR,Composition Only,PASS
+Baseline,SVR,Composition and Heat Treatment,PASS
+Baseline,SVR,Physics-Guided Augmented,PASS
+Baseline,GPR,Composition Only,PASS
+Baseline,GPR,Composition and Heat Treatment,PASS
+Baseline,GPR,Physics-Guided Augmented,PASS
+Optimized,Linear Regression,Composition Only,PASS
+Optimized,Linear Regression,Composition and Heat Treatment,PASS
+Optimized,Linear Regression,Physics-Guided Augmented,PASS
+Optimized,Ridge Regression,Composition Only,PASS
+Optimized,Ridge Regression,Composition and Heat Treatment,PASS
+Optimized,Ridge Regression,Physics-Guided Augmented,PASS
+Optimized,Random Forest,Composition Only,PASS
+Optimized,Random Forest,Composition and Heat Treatment,PASS
+Optimized,Random Forest,Physics-Guided Augmented,PASS
+Optimized,XGBoost,Composition Only,PASS
+Optimized,XGBoost,Composition and Heat Treatment,PASS
+Optimized,XGBoost,Physics-Guided Augmented,PASS
+Optimized,SVR,Composition Only,PASS
+Optimized,SVR,Composition and Heat Treatment,PASS
+Optimized,SVR,Physics-Guided Augmented,PASS
+Optimized,GPR,Composition Only,PASS
+Optimized,GPR,Composition and Heat Treatment,PASS
+Optimized,GPR,Physics-Guided Augmented,PASS
+Nested,Linear Regression,A00,PASS
+Nested,Linear Regression,A01,PASS
+Nested,Linear Regression,A02,PASS
+Nested,Linear Regression,A03,PASS
+Nested,Linear Regression,A04,PASS
+Nested,Linear Regression,A05,PASS
+Nested,Linear Regression,A06,PASS
+Nested,Linear Regression,A07,PASS
+Nested,Linear Regression,A08,PASS
+Nested,Linear Regression,A09,PASS
+Nested,Linear Regression,A10,PASS
+Nested,Linear Regression,A11,PASS
+Nested,Linear Regression,A12,PASS
+Nested,Linear Regression,A13,PASS
+Nested,Linear Regression,A14,PASS
+Nested,Linear Regression,A15,PASS
+Nested,Ridge Regression,A00,PASS
+Nested,Ridge Regression,A01,PASS
+Nested,Ridge Regression,A02,PASS
+Nested,Ridge Regression,A03,PASS
+Nested,Ridge Regression,A04,PASS
+Nested,Ridge Regression,A05,PASS
+Nested,Ridge Regression,A06,PASS
+Nested,Ridge Regression,A07,PASS
+Nested,Ridge Regression,A08,PASS
+Nested,Ridge Regression,A09,PASS
+Nested,Ridge Regression,A10,PASS
+Nested,Ridge Regression,A11,PASS
+Nested,Ridge Regression,A12,PASS
+Nested,Ridge Regression,A13,PASS
+Nested,Ridge Regression,A14,PASS
+Nested,Ridge Regression,A15,PASS
+Nested,Random Forest,A00,PASS
+Nested,Random Forest,A01,PASS
+Nested,Random Forest,A02,PASS
+Nested,Random Forest,A03,PASS
+Nested,Random Forest,A04,PASS
+Nested,Random Forest,A05,PASS
+Nested,Random Forest,A06,PASS
+Nested,Random Forest,A07,PASS
+Nested,Random Forest,A08,PASS
+Nested,Random Forest,A09,PASS
+Nested,Random Forest,A10,PASS
+Nested,Random Forest,A11,PASS
+Nested,Random Forest,A12,PASS
+Nested,Random Forest,A13,PASS
+Nested,Random Forest,A14,PASS
+Nested,Random Forest,A15,PASS
+Nested,XGBoost,A00,PASS
+Nested,XGBoost,A01,PASS
+Nested,XGBoost,A02,PASS
+Nested,XGBoost,A03,PASS
+Nested,XGBoost,A04,PASS
+Nested,XGBoost,A05,PASS
+Nested,XGBoost,A06,PASS
+Nested,XGBoost,A07,PASS
+Nested,XGBoost,A08,PASS
+Nested,XGBoost,A09,PASS
+Nested,XGBoost,A10,PASS
+Nested,XGBoost,A11,PASS
+Nested,XGBoost,A12,PASS
+Nested,XGBoost,A13,PASS
+Nested,XGBoost,A14,PASS
+Nested,XGBoost,A15,PASS
+Nested,SVR,A00,PASS
+Nested,SVR,A01,PASS
+Nested,SVR,A02,PASS
+Nested,SVR,A03,PASS
+Nested,SVR,A04,PASS
+Nested,SVR,A05,PASS
+Nested,SVR,A06,PASS
+Nested,SVR,A07,PASS
+Nested,SVR,A08,PASS
+Nested,SVR,A09,PASS
+Nested,SVR,A10,PASS
+Nested,SVR,A11,PASS
+Nested,SVR,A12,PASS
+Nested,SVR,A13,PASS
+Nested,SVR,A14,PASS
+Nested,SVR,A15,PASS
+Nested,GPR,A00,PASS
+Nested,GPR,A01,PASS
+Nested,GPR,A02,PASS
+Nested,GPR,A03,PASS
+Nested,GPR,A04,PASS
+Nested,GPR,A05,PASS
+Nested,GPR,A06,PASS
+Nested,GPR,A07,PASS
+Nested,GPR,A08,PASS
+Nested,GPR,A09,PASS
+Nested,GPR,A10,PASS
+Nested,GPR,A11,PASS
+Nested,GPR,A12,PASS
+Nested,GPR,A13,PASS
+Nested,GPR,A14,PASS
+Nested,GPR,A15,PASS
+Controlled,Linear Regression,A00,PASS
+Controlled,Linear Regression,A01,PASS
+Controlled,Linear Regression,A02,PASS
+Controlled,Linear Regression,A03,PASS
+Controlled,Linear Regression,A04,PASS
+Controlled,Linear Regression,A05,PASS
+Controlled,Linear Regression,A06,PASS
+Controlled,Linear Regression,A07,PASS
+Controlled,Linear Regression,A08,PASS
+Controlled,Linear Regression,A09,PASS
+Controlled,Linear Regression,A10,PASS
+Controlled,Linear Regression,A11,PASS
+Controlled,Linear Regression,A12,PASS
+Controlled,Linear Regression,A13,PASS
+Controlled,Linear Regression,A14,PASS
+Controlled,Linear Regression,A15,PASS
+Controlled,Ridge Regression,A00,PASS
+Controlled,Ridge Regression,A01,PASS
+Controlled,Ridge Regression,A02,PASS
+Controlled,Ridge Regression,A03,PASS
+Controlled,Ridge Regression,A04,PASS
+Controlled,Ridge Regression,A05,PASS
+Controlled,Ridge Regression,A06,PASS
+Controlled,Ridge Regression,A07,PASS
+Controlled,Ridge Regression,A08,PASS
+Controlled,Ridge Regression,A09,PASS
+Controlled,Ridge Regression,A10,PASS
+Controlled,Ridge Regression,A11,PASS
+Controlled,Ridge Regression,A12,PASS
+Controlled,Ridge Regression,A13,PASS
+Controlled,Ridge Regression,A14,PASS
+Controlled,Ridge Regression,A15,PASS
+Controlled,Random Forest,A00,PASS
+Controlled,Random Forest,A01,PASS
+Controlled,Random Forest,A02,PASS
+Controlled,Random Forest,A03,PASS
+Controlled,Random Forest,A04,PASS
+Controlled,Random Forest,A05,PASS
+Controlled,Random Forest,A06,PASS
+Controlled,Random Forest,A07,PASS
+Controlled,Random Forest,A08,PASS
+Controlled,Random Forest,A09,PASS
+Controlled,Random Forest,A10,PASS
+Controlled,Random Forest,A11,PASS
+Controlled,Random Forest,A12,PASS
+Controlled,Random Forest,A13,PASS
+Controlled,Random Forest,A14,PASS
+Controlled,Random Forest,A15,PASS
+Controlled,XGBoost,A00,PASS
+Controlled,XGBoost,A01,PASS
+Controlled,XGBoost,A02,PASS
+Controlled,XGBoost,A03,PASS
+Controlled,XGBoost,A04,PASS
+Controlled,XGBoost,A05,PASS
+Controlled,XGBoost,A06,PASS
+Controlled,XGBoost,A07,PASS
+Controlled,XGBoost,A08,PASS
+Controlled,XGBoost,A09,PASS
+Controlled,XGBoost,A10,PASS
+Controlled,XGBoost,A11,PASS
+Controlled,XGBoost,A12,PASS
+Controlled,XGBoost,A13,PASS
+Controlled,XGBoost,A14,PASS
+Controlled,XGBoost,A15,PASS
+Controlled,SVR,A00,PASS
+Controlled,SVR,A01,PASS
+Controlled,SVR,A02,PASS
+Controlled,SVR,A03,PASS
+Controlled,SVR,A04,PASS
+Controlled,SVR,A05,PASS
+Controlled,SVR,A06,PASS
+Controlled,SVR,A07,PASS
+Controlled,SVR,A08,PASS
+Controlled,SVR,A09,PASS
+Controlled,SVR,A10,PASS
+Controlled,SVR,A11,PASS
+Controlled,SVR,A12,PASS
+Controlled,SVR,A13,PASS
+Controlled,SVR,A14,PASS
+Controlled,SVR,A15,PASS
+Controlled,GPR,A00,PASS
+Controlled,GPR,A01,PASS
+Controlled,GPR,A02,PASS
+Controlled,GPR,A03,PASS
+Controlled,GPR,A04,PASS
+Controlled,GPR,A05,PASS
+Controlled,GPR,A06,PASS
+Controlled,GPR,A07,PASS
+Controlled,GPR,A08,PASS
+Controlled,GPR,A09,PASS
+Controlled,GPR,A10,PASS
+Controlled,GPR,A11,PASS
+Controlled,GPR,A12,PASS
+Controlled,GPR,A13,PASS
+Controlled,GPR,A14,PASS
+Controlled,GPR,A15,PASS
+Adaptive,Linear Regression,Fold-adaptive,PASS
+Adaptive,Ridge Regression,Fold-adaptive,PASS
+Adaptive,Random Forest,Fold-adaptive,PASS
+Adaptive,XGBoost,Fold-adaptive,PASS
+Adaptive,SVR,Fold-adaptive,PASS
+Adaptive,GPR,Fold-adaptive,PASS

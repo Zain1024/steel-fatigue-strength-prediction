@@ -1,0 +1,14 @@
+Report,Records,Status
+Subset rankings,192,PASS
+Best fixed subsets,12,PASS
+Feature count summary,60,PASS
+Marginal effects,384,PASS
+Paired marginal fold effects,1920,PASS
+Descriptor summary,48,PASS
+Pairwise interactions,288,PASS
+Interaction summary,72,PASS
+Tuning comparison,96,PASS
+Nested subset selections,30,PASS
+Adaptive OOF predictions,2100,PASS
+Adaptive subset summary,6,PASS
+Subset selection frequency,96,PASS

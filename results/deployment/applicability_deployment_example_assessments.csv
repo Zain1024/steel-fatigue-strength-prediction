@@ -1,0 +1,6 @@
+Example,Row_ID,Input Valid,Treatment Regime,Nearest Distance,Distance Ratio,Domain Category,Validation Warning Count,Domain Warning Count,Verification
+TH + T,124.0,True,TH + T,0.0,0.0,Within reference,0,0,PASS
+C + D + T,405.0,True,C + D + T,0.0,0.0,Within reference,1,0,PASS
+None of four,7.0,True,None of four,0.0,0.0,Within reference,1,0,PASS
+Synthetic distant normalizing input,,True,TH + T,102.79240503066653,42.84425836720891,Both flagged,0,2,PASS
+Invalid negative composition,,False,,,,Not assessed,0,0,PASS

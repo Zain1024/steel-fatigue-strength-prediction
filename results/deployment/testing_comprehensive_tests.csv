@@ -1,0 +1,590 @@
+Test ID,Test Category,Test Name,Expected Result,Observed Result,Actual Model Calls,Synthetic Model Calls,Actual Model Evaluation Rows,Verification
+DT0001,Input container,Null input,INVALID_INPUT_CONTAINER; no prediction,['INVALID_INPUT_CONTAINER']; model calls=0,0,0,0,PASS
+DT0002,Input container,Empty list,INVALID_INPUT_CONTAINER; no prediction,['INVALID_INPUT_CONTAINER']; model calls=0,0,0,0,PASS
+DT0003,Input container,Numeric list,INVALID_INPUT_CONTAINER; no prediction,['INVALID_INPUT_CONTAINER']; model calls=0,0,0,0,PASS
+DT0004,Input container,Tuple,INVALID_INPUT_CONTAINER; no prediction,['INVALID_INPUT_CONTAINER']; model calls=0,0,0,0,PASS
+DT0005,Input container,String,INVALID_INPUT_CONTAINER; no prediction,['INVALID_INPUT_CONTAINER']; model calls=0,0,0,0,PASS
+DT0006,Input container,Integer,INVALID_INPUT_CONTAINER; no prediction,['INVALID_INPUT_CONTAINER']; model calls=0,0,0,0,PASS
+DT0007,Input container,Floating-point number,INVALID_INPUT_CONTAINER; no prediction,['INVALID_INPUT_CONTAINER']; model calls=0,0,0,0,PASS
+DT0008,Input container,Boolean,INVALID_INPUT_CONTAINER; no prediction,['INVALID_INPUT_CONTAINER']; model calls=0,0,0,0,PASS
+DT0009,Input container,NumPy array,INVALID_INPUT_CONTAINER; no prediction,['INVALID_INPUT_CONTAINER']; model calls=0,0,0,0,PASS
+DT0010,Input container,Pandas Series,INVALID_INPUT_CONTAINER; no prediction,['INVALID_INPUT_CONTAINER']; model calls=0,0,0,0,PASS
+DT0011,Input container,Empty dictionary,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0012,Missing feature,Missing C,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0013,Missing feature,Missing Si,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0014,Missing feature,Missing Mn,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0015,Missing feature,Missing P,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0016,Missing feature,Missing S,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0017,Missing feature,Missing Ni,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0018,Missing feature,Missing Cr,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0019,Missing feature,Missing Cu,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0020,Missing feature,Missing Mo,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0021,Missing feature,Missing NT,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0022,Missing feature,Missing THT,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0023,Missing feature,Missing THt,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0024,Missing feature,Missing THQCr,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0025,Missing feature,Missing CT,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0026,Missing feature,Missing Ct,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0027,Missing feature,Missing DT,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0028,Missing feature,Missing Dt,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0029,Missing feature,Missing QmT,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0030,Missing feature,Missing TT,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0031,Missing feature,Missing Tt,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0032,Missing feature,Missing TCr,MISSING_FEATURE; no prediction,['MISSING_FEATURE']; model calls=0,0,0,0,PASS
+DT0033,Unknown feature,Unexpected field: Fatigue Strength,UNKNOWN_FEATURE; no prediction,['UNKNOWN_FEATURE']; model calls=0,0,0,0,PASS
+DT0034,Unknown feature,Unexpected field: fatigue_strength,UNKNOWN_FEATURE; no prediction,['UNKNOWN_FEATURE']; model calls=0,0,0,0,PASS
+DT0035,Unknown feature,Unexpected field: C_equivalent,UNKNOWN_FEATURE; no prediction,['UNKNOWN_FEATURE']; model calls=0,0,0,0,PASS
+DT0036,Unknown feature,Unexpected field: Unexpected_Feature,UNKNOWN_FEATURE; no prediction,['UNKNOWN_FEATURE']; model calls=0,0,0,0,PASS
+DT0037,Unknown feature,Unexpected field: 999,UNKNOWN_FEATURE; no prediction,['UNKNOWN_FEATURE']; model calls=0,0,0,0,PASS
+DT0038,Unknown feature,Incorrect capitalization: C replaced by c,MISSING_FEATURE; no prediction,"['MISSING_FEATURE', 'UNKNOWN_FEATURE']; model calls=0",0,0,0,PASS
+DT0039,Invalid numerical input,C: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0040,Invalid numerical input,C: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0041,Invalid numerical input,C: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0042,Invalid numerical input,C: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0043,Invalid numerical input,C: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0044,Invalid numerical input,C: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0045,Invalid numerical input,C: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0046,Invalid numerical input,C: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0047,Invalid numerical input,C: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0048,Invalid numerical input,C: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0049,Invalid numerical input,C: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0050,Invalid numerical input,C: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0051,Invalid numerical input,C: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0052,Invalid numerical input,C: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0053,Invalid numerical input,C: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0054,Invalid numerical input,Si: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0055,Invalid numerical input,Si: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0056,Invalid numerical input,Si: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0057,Invalid numerical input,Si: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0058,Invalid numerical input,Si: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0059,Invalid numerical input,Si: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0060,Invalid numerical input,Si: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0061,Invalid numerical input,Si: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0062,Invalid numerical input,Si: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0063,Invalid numerical input,Si: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0064,Invalid numerical input,Si: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0065,Invalid numerical input,Si: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0066,Invalid numerical input,Si: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0067,Invalid numerical input,Si: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0068,Invalid numerical input,Si: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0069,Invalid numerical input,Mn: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0070,Invalid numerical input,Mn: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0071,Invalid numerical input,Mn: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0072,Invalid numerical input,Mn: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0073,Invalid numerical input,Mn: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0074,Invalid numerical input,Mn: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0075,Invalid numerical input,Mn: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0076,Invalid numerical input,Mn: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0077,Invalid numerical input,Mn: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0078,Invalid numerical input,Mn: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0079,Invalid numerical input,Mn: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0080,Invalid numerical input,Mn: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0081,Invalid numerical input,Mn: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0082,Invalid numerical input,Mn: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0083,Invalid numerical input,Mn: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0084,Invalid numerical input,P: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0085,Invalid numerical input,P: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0086,Invalid numerical input,P: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0087,Invalid numerical input,P: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0088,Invalid numerical input,P: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0089,Invalid numerical input,P: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0090,Invalid numerical input,P: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0091,Invalid numerical input,P: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0092,Invalid numerical input,P: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0093,Invalid numerical input,P: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0094,Invalid numerical input,P: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0095,Invalid numerical input,P: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0096,Invalid numerical input,P: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0097,Invalid numerical input,P: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0098,Invalid numerical input,P: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0099,Invalid numerical input,S: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0100,Invalid numerical input,S: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0101,Invalid numerical input,S: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0102,Invalid numerical input,S: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0103,Invalid numerical input,S: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0104,Invalid numerical input,S: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0105,Invalid numerical input,S: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0106,Invalid numerical input,S: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0107,Invalid numerical input,S: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0108,Invalid numerical input,S: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0109,Invalid numerical input,S: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0110,Invalid numerical input,S: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0111,Invalid numerical input,S: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0112,Invalid numerical input,S: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0113,Invalid numerical input,S: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0114,Invalid numerical input,Ni: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0115,Invalid numerical input,Ni: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0116,Invalid numerical input,Ni: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0117,Invalid numerical input,Ni: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0118,Invalid numerical input,Ni: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0119,Invalid numerical input,Ni: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0120,Invalid numerical input,Ni: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0121,Invalid numerical input,Ni: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0122,Invalid numerical input,Ni: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0123,Invalid numerical input,Ni: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0124,Invalid numerical input,Ni: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0125,Invalid numerical input,Ni: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0126,Invalid numerical input,Ni: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0127,Invalid numerical input,Ni: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0128,Invalid numerical input,Ni: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0129,Invalid numerical input,Cr: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0130,Invalid numerical input,Cr: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0131,Invalid numerical input,Cr: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0132,Invalid numerical input,Cr: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0133,Invalid numerical input,Cr: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0134,Invalid numerical input,Cr: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0135,Invalid numerical input,Cr: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0136,Invalid numerical input,Cr: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0137,Invalid numerical input,Cr: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0138,Invalid numerical input,Cr: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0139,Invalid numerical input,Cr: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0140,Invalid numerical input,Cr: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0141,Invalid numerical input,Cr: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0142,Invalid numerical input,Cr: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0143,Invalid numerical input,Cr: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0144,Invalid numerical input,Cu: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0145,Invalid numerical input,Cu: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0146,Invalid numerical input,Cu: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0147,Invalid numerical input,Cu: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0148,Invalid numerical input,Cu: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0149,Invalid numerical input,Cu: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0150,Invalid numerical input,Cu: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0151,Invalid numerical input,Cu: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0152,Invalid numerical input,Cu: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0153,Invalid numerical input,Cu: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0154,Invalid numerical input,Cu: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0155,Invalid numerical input,Cu: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0156,Invalid numerical input,Cu: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0157,Invalid numerical input,Cu: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0158,Invalid numerical input,Cu: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0159,Invalid numerical input,Mo: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0160,Invalid numerical input,Mo: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0161,Invalid numerical input,Mo: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0162,Invalid numerical input,Mo: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0163,Invalid numerical input,Mo: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0164,Invalid numerical input,Mo: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0165,Invalid numerical input,Mo: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0166,Invalid numerical input,Mo: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0167,Invalid numerical input,Mo: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0168,Invalid numerical input,Mo: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0169,Invalid numerical input,Mo: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0170,Invalid numerical input,Mo: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0171,Invalid numerical input,Mo: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0172,Invalid numerical input,Mo: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0173,Invalid numerical input,Mo: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0174,Invalid numerical input,NT: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0175,Invalid numerical input,NT: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0176,Invalid numerical input,NT: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0177,Invalid numerical input,NT: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0178,Invalid numerical input,NT: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0179,Invalid numerical input,NT: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0180,Invalid numerical input,NT: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0181,Invalid numerical input,NT: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0182,Invalid numerical input,NT: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0183,Invalid numerical input,NT: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0184,Invalid numerical input,NT: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0185,Invalid numerical input,NT: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0186,Invalid numerical input,NT: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0187,Invalid numerical input,NT: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0188,Invalid numerical input,NT: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0189,Invalid numerical input,THT: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0190,Invalid numerical input,THT: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0191,Invalid numerical input,THT: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0192,Invalid numerical input,THT: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0193,Invalid numerical input,THT: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0194,Invalid numerical input,THT: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0195,Invalid numerical input,THT: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0196,Invalid numerical input,THT: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0197,Invalid numerical input,THT: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0198,Invalid numerical input,THT: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0199,Invalid numerical input,THT: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0200,Invalid numerical input,THT: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0201,Invalid numerical input,THT: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0202,Invalid numerical input,THT: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0203,Invalid numerical input,THT: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0204,Invalid numerical input,THt: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0205,Invalid numerical input,THt: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0206,Invalid numerical input,THt: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0207,Invalid numerical input,THt: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0208,Invalid numerical input,THt: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0209,Invalid numerical input,THt: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0210,Invalid numerical input,THt: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0211,Invalid numerical input,THt: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0212,Invalid numerical input,THt: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0213,Invalid numerical input,THt: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0214,Invalid numerical input,THt: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0215,Invalid numerical input,THt: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0216,Invalid numerical input,THt: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0217,Invalid numerical input,THt: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0218,Invalid numerical input,THt: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0219,Invalid numerical input,THQCr: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0220,Invalid numerical input,THQCr: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0221,Invalid numerical input,THQCr: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0222,Invalid numerical input,THQCr: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0223,Invalid numerical input,THQCr: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0224,Invalid numerical input,THQCr: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0225,Invalid numerical input,THQCr: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0226,Invalid numerical input,THQCr: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0227,Invalid numerical input,THQCr: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0228,Invalid numerical input,THQCr: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0229,Invalid numerical input,THQCr: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0230,Invalid numerical input,THQCr: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0231,Invalid numerical input,THQCr: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0232,Invalid numerical input,THQCr: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0233,Invalid numerical input,THQCr: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0234,Invalid numerical input,CT: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0235,Invalid numerical input,CT: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0236,Invalid numerical input,CT: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0237,Invalid numerical input,CT: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0238,Invalid numerical input,CT: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0239,Invalid numerical input,CT: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0240,Invalid numerical input,CT: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0241,Invalid numerical input,CT: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0242,Invalid numerical input,CT: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0243,Invalid numerical input,CT: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0244,Invalid numerical input,CT: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0245,Invalid numerical input,CT: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0246,Invalid numerical input,CT: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0247,Invalid numerical input,CT: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0248,Invalid numerical input,CT: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0249,Invalid numerical input,Ct: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0250,Invalid numerical input,Ct: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0251,Invalid numerical input,Ct: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0252,Invalid numerical input,Ct: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0253,Invalid numerical input,Ct: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0254,Invalid numerical input,Ct: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0255,Invalid numerical input,Ct: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0256,Invalid numerical input,Ct: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0257,Invalid numerical input,Ct: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0258,Invalid numerical input,Ct: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0259,Invalid numerical input,Ct: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0260,Invalid numerical input,Ct: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0261,Invalid numerical input,Ct: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0262,Invalid numerical input,Ct: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0263,Invalid numerical input,Ct: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0264,Invalid numerical input,DT: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0265,Invalid numerical input,DT: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0266,Invalid numerical input,DT: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0267,Invalid numerical input,DT: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0268,Invalid numerical input,DT: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0269,Invalid numerical input,DT: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0270,Invalid numerical input,DT: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0271,Invalid numerical input,DT: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0272,Invalid numerical input,DT: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0273,Invalid numerical input,DT: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0274,Invalid numerical input,DT: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0275,Invalid numerical input,DT: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0276,Invalid numerical input,DT: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0277,Invalid numerical input,DT: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0278,Invalid numerical input,DT: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0279,Invalid numerical input,Dt: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0280,Invalid numerical input,Dt: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0281,Invalid numerical input,Dt: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0282,Invalid numerical input,Dt: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0283,Invalid numerical input,Dt: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0284,Invalid numerical input,Dt: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0285,Invalid numerical input,Dt: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0286,Invalid numerical input,Dt: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0287,Invalid numerical input,Dt: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0288,Invalid numerical input,Dt: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0289,Invalid numerical input,Dt: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0290,Invalid numerical input,Dt: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0291,Invalid numerical input,Dt: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0292,Invalid numerical input,Dt: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0293,Invalid numerical input,Dt: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0294,Invalid numerical input,QmT: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0295,Invalid numerical input,QmT: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0296,Invalid numerical input,QmT: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0297,Invalid numerical input,QmT: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0298,Invalid numerical input,QmT: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0299,Invalid numerical input,QmT: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0300,Invalid numerical input,QmT: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0301,Invalid numerical input,QmT: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0302,Invalid numerical input,QmT: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0303,Invalid numerical input,QmT: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0304,Invalid numerical input,QmT: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0305,Invalid numerical input,QmT: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0306,Invalid numerical input,QmT: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0307,Invalid numerical input,QmT: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0308,Invalid numerical input,QmT: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0309,Invalid numerical input,TT: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0310,Invalid numerical input,TT: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0311,Invalid numerical input,TT: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0312,Invalid numerical input,TT: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0313,Invalid numerical input,TT: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0314,Invalid numerical input,TT: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0315,Invalid numerical input,TT: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0316,Invalid numerical input,TT: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0317,Invalid numerical input,TT: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0318,Invalid numerical input,TT: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0319,Invalid numerical input,TT: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0320,Invalid numerical input,TT: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0321,Invalid numerical input,TT: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0322,Invalid numerical input,TT: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0323,Invalid numerical input,TT: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0324,Invalid numerical input,Tt: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0325,Invalid numerical input,Tt: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0326,Invalid numerical input,Tt: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0327,Invalid numerical input,Tt: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0328,Invalid numerical input,Tt: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0329,Invalid numerical input,Tt: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0330,Invalid numerical input,Tt: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0331,Invalid numerical input,Tt: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0332,Invalid numerical input,Tt: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0333,Invalid numerical input,Tt: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0334,Invalid numerical input,Tt: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0335,Invalid numerical input,Tt: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0336,Invalid numerical input,Tt: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0337,Invalid numerical input,Tt: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0338,Invalid numerical input,Tt: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0339,Invalid numerical input,TCr: None,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0340,Invalid numerical input,TCr: Numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0341,Invalid numerical input,TCr: Non-numeric string,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0342,Invalid numerical input,TCr: Boolean true,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0343,Invalid numerical input,TCr: Boolean false,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0344,Invalid numerical input,TCr: NumPy Boolean,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0345,Invalid numerical input,TCr: Complex number,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0346,Invalid numerical input,TCr: List,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0347,Invalid numerical input,TCr: Dictionary,INVALID_NUMERIC_TYPE; no prediction,['INVALID_NUMERIC_TYPE']; model calls=0,0,0,0,PASS
+DT0348,Invalid numerical input,TCr: NaN,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0349,Invalid numerical input,TCr: Positive infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0350,Invalid numerical input,TCr: Negative infinity,NONFINITE_VALUE; no prediction,['NONFINITE_VALUE']; model calls=0,0,0,0,PASS
+DT0351,Invalid numerical input,TCr: Excessive magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0352,Invalid numerical input,TCr: Excessive negative magnitude,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0353,Invalid numerical input,TCr: Integer overflow,NUMERIC_MAGNITUDE_EXCEEDED; no prediction,['NUMERIC_MAGNITUDE_EXCEEDED']; model calls=0,0,0,0,PASS
+DT0354,Chemical composition boundary,C: below zero,NEGATIVE_COMPOSITION; no prediction,['NEGATIVE_COMPOSITION']; model calls=0,0,0,0,PASS
+DT0355,Chemical composition boundary,C: exactly zero,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0356,Chemical composition boundary,C: individual upper boundary of 100,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0357,Chemical composition boundary,C: individual value above 100,COMPOSITION_ABOVE_100; no prediction,['COMPOSITION_ABOVE_100']; model calls=0,0,0,0,PASS
+DT0358,Chemical composition boundary,Si: below zero,NEGATIVE_COMPOSITION; no prediction,['NEGATIVE_COMPOSITION']; model calls=0,0,0,0,PASS
+DT0359,Chemical composition boundary,Si: exactly zero,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0360,Chemical composition boundary,Si: individual upper boundary of 100,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0361,Chemical composition boundary,Si: individual value above 100,COMPOSITION_ABOVE_100; no prediction,['COMPOSITION_ABOVE_100']; model calls=0,0,0,0,PASS
+DT0362,Chemical composition boundary,Mn: below zero,NEGATIVE_COMPOSITION; no prediction,['NEGATIVE_COMPOSITION']; model calls=0,0,0,0,PASS
+DT0363,Chemical composition boundary,Mn: exactly zero,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0364,Chemical composition boundary,Mn: individual upper boundary of 100,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0365,Chemical composition boundary,Mn: individual value above 100,COMPOSITION_ABOVE_100; no prediction,['COMPOSITION_ABOVE_100']; model calls=0,0,0,0,PASS
+DT0366,Chemical composition boundary,P: below zero,NEGATIVE_COMPOSITION; no prediction,['NEGATIVE_COMPOSITION']; model calls=0,0,0,0,PASS
+DT0367,Chemical composition boundary,P: exactly zero,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0368,Chemical composition boundary,P: individual upper boundary of 100,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0369,Chemical composition boundary,P: individual value above 100,COMPOSITION_ABOVE_100; no prediction,['COMPOSITION_ABOVE_100']; model calls=0,0,0,0,PASS
+DT0370,Chemical composition boundary,S: below zero,NEGATIVE_COMPOSITION; no prediction,['NEGATIVE_COMPOSITION']; model calls=0,0,0,0,PASS
+DT0371,Chemical composition boundary,S: exactly zero,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0372,Chemical composition boundary,S: individual upper boundary of 100,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0373,Chemical composition boundary,S: individual value above 100,COMPOSITION_ABOVE_100; no prediction,['COMPOSITION_ABOVE_100']; model calls=0,0,0,0,PASS
+DT0374,Chemical composition boundary,Ni: below zero,NEGATIVE_COMPOSITION; no prediction,['NEGATIVE_COMPOSITION']; model calls=0,0,0,0,PASS
+DT0375,Chemical composition boundary,Ni: exactly zero,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0376,Chemical composition boundary,Ni: individual upper boundary of 100,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0377,Chemical composition boundary,Ni: individual value above 100,COMPOSITION_ABOVE_100; no prediction,['COMPOSITION_ABOVE_100']; model calls=0,0,0,0,PASS
+DT0378,Chemical composition boundary,Cr: below zero,NEGATIVE_COMPOSITION; no prediction,['NEGATIVE_COMPOSITION']; model calls=0,0,0,0,PASS
+DT0379,Chemical composition boundary,Cr: exactly zero,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0380,Chemical composition boundary,Cr: individual upper boundary of 100,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0381,Chemical composition boundary,Cr: individual value above 100,COMPOSITION_ABOVE_100; no prediction,['COMPOSITION_ABOVE_100']; model calls=0,0,0,0,PASS
+DT0382,Chemical composition boundary,Cu: below zero,NEGATIVE_COMPOSITION; no prediction,['NEGATIVE_COMPOSITION']; model calls=0,0,0,0,PASS
+DT0383,Chemical composition boundary,Cu: exactly zero,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0384,Chemical composition boundary,Cu: individual upper boundary of 100,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0385,Chemical composition boundary,Cu: individual value above 100,COMPOSITION_ABOVE_100; no prediction,['COMPOSITION_ABOVE_100']; model calls=0,0,0,0,PASS
+DT0386,Chemical composition boundary,Mo: below zero,NEGATIVE_COMPOSITION; no prediction,['NEGATIVE_COMPOSITION']; model calls=0,0,0,0,PASS
+DT0387,Chemical composition boundary,Mo: exactly zero,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0388,Chemical composition boundary,Mo: individual upper boundary of 100,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0389,Chemical composition boundary,Mo: individual value above 100,COMPOSITION_ABOVE_100; no prediction,['COMPOSITION_ABOVE_100']; model calls=0,0,0,0,PASS
+DT0390,Chemical composition total,Recorded composition total equals zero,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0391,Chemical composition total,Total immediately below 100,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0392,Chemical composition total,Total exactly 100,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0393,Chemical composition total,Total within numerical tolerance,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0394,Chemical composition total,Total above numerical tolerance,COMPOSITION_TOTAL_ABOVE_100; no prediction,['COMPOSITION_TOTAL_ABOVE_100']; model calls=0,0,0,0,PASS
+DT0395,Chemical composition total,Total above 100,COMPOSITION_TOTAL_ABOVE_100; no prediction,['COMPOSITION_TOTAL_ABOVE_100']; model calls=0,0,0,0,PASS
+DT0396,Temperature boundary,NT: below absolute zero,TEMPERATURE_BELOW_ABSOLUTE_ZERO; no prediction,['TEMPERATURE_BELOW_ABSOLUTE_ZERO']; model calls=0,0,0,0,PASS
+DT0397,Temperature boundary,NT: absolute-zero numerical boundary,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0398,Temperature boundary,NT: zero Celsius,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0399,Temperature boundary,THT: below absolute zero,TEMPERATURE_BELOW_ABSOLUTE_ZERO; no prediction,['TEMPERATURE_BELOW_ABSOLUTE_ZERO']; model calls=0,0,0,0,PASS
+DT0400,Temperature boundary,THT: absolute-zero numerical boundary,Valid without automatic modification,Valid=True; warnings=['ACTIVE_RECORDING_MISMATCH'],0,0,0,PASS
+DT0401,Temperature boundary,THT: zero Celsius,Valid without automatic modification,Valid=True; warnings=['ACTIVE_RECORDING_MISMATCH'],0,0,0,PASS
+DT0402,Temperature boundary,CT: below absolute zero,TEMPERATURE_BELOW_ABSOLUTE_ZERO; no prediction,['TEMPERATURE_BELOW_ABSOLUTE_ZERO']; model calls=0,0,0,0,PASS
+DT0403,Temperature boundary,CT: absolute-zero numerical boundary,Valid without automatic modification,Valid=True; warnings=['INACTIVE_RECORDING_MISMATCH'],0,0,0,PASS
+DT0404,Temperature boundary,CT: zero Celsius,Valid without automatic modification,Valid=True; warnings=['INACTIVE_RECORDING_MISMATCH'],0,0,0,PASS
+DT0405,Temperature boundary,DT: below absolute zero,TEMPERATURE_BELOW_ABSOLUTE_ZERO; no prediction,['TEMPERATURE_BELOW_ABSOLUTE_ZERO']; model calls=0,0,0,0,PASS
+DT0406,Temperature boundary,DT: absolute-zero numerical boundary,Valid without automatic modification,Valid=True; warnings=['INACTIVE_RECORDING_MISMATCH'],0,0,0,PASS
+DT0407,Temperature boundary,DT: zero Celsius,Valid without automatic modification,Valid=True; warnings=['INACTIVE_RECORDING_MISMATCH'],0,0,0,PASS
+DT0408,Temperature boundary,QmT: below absolute zero,TEMPERATURE_BELOW_ABSOLUTE_ZERO; no prediction,['TEMPERATURE_BELOW_ABSOLUTE_ZERO']; model calls=0,0,0,0,PASS
+DT0409,Temperature boundary,QmT: absolute-zero numerical boundary,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0410,Temperature boundary,QmT: zero Celsius,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0411,Temperature boundary,TT: below absolute zero,TEMPERATURE_BELOW_ABSOLUTE_ZERO; no prediction,['TEMPERATURE_BELOW_ABSOLUTE_ZERO']; model calls=0,0,0,0,PASS
+DT0412,Temperature boundary,TT: absolute-zero numerical boundary,Valid without automatic modification,Valid=True; warnings=['ACTIVE_RECORDING_MISMATCH'],0,0,0,PASS
+DT0413,Temperature boundary,TT: zero Celsius,Valid without automatic modification,Valid=True; warnings=['ACTIVE_RECORDING_MISMATCH'],0,0,0,PASS
+DT0414,Duration boundary,THt: negative duration,NEGATIVE_DURATION; no prediction,['NEGATIVE_DURATION']; model calls=0,0,0,0,PASS
+DT0415,Duration boundary,THt: zero duration,Valid without automatic modification,"Valid=True; warnings=['INACTIVE_RECORDING_MISMATCH', 'UNREPRESENTED_REGIME']",0,0,0,PASS
+DT0416,Duration boundary,THt: small positive duration,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0417,Duration boundary,Ct: negative duration,NEGATIVE_DURATION; no prediction,['NEGATIVE_DURATION']; model calls=0,0,0,0,PASS
+DT0418,Duration boundary,Ct: zero duration,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0419,Duration boundary,Ct: small positive duration,Valid without automatic modification,"Valid=True; warnings=['ACTIVE_RECORDING_MISMATCH', 'UNREPRESENTED_REGIME']",0,0,0,PASS
+DT0420,Duration boundary,Dt: negative duration,NEGATIVE_DURATION; no prediction,['NEGATIVE_DURATION']; model calls=0,0,0,0,PASS
+DT0421,Duration boundary,Dt: zero duration,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0422,Duration boundary,Dt: small positive duration,Valid without automatic modification,"Valid=True; warnings=['ACTIVE_RECORDING_MISMATCH', 'UNREPRESENTED_REGIME']",0,0,0,PASS
+DT0423,Duration boundary,Tt: negative duration,NEGATIVE_DURATION; no prediction,['NEGATIVE_DURATION']; model calls=0,0,0,0,PASS
+DT0424,Duration boundary,Tt: zero duration,Valid without automatic modification,"Valid=True; warnings=['INACTIVE_RECORDING_MISMATCH', 'UNREPRESENTED_REGIME']",0,0,0,PASS
+DT0425,Duration boundary,Tt: small positive duration,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0426,Cooling-rate boundary,THQCr: negative cooling rate,NEGATIVE_COOLING_RATE; no prediction,['NEGATIVE_COOLING_RATE']; model calls=0,0,0,0,PASS
+DT0427,Cooling-rate boundary,THQCr: zero cooling rate,Valid without automatic modification,Valid=True; warnings=['ACTIVE_RECORDING_MISMATCH'],0,0,0,PASS
+DT0428,Cooling-rate boundary,TCr: negative cooling rate,NEGATIVE_COOLING_RATE; no prediction,['NEGATIVE_COOLING_RATE']; model calls=0,0,0,0,PASS
+DT0429,Cooling-rate boundary,TCr: zero cooling rate,Valid without automatic modification,Valid=True; warnings=['ACTIVE_RECORDING_MISMATCH'],0,0,0,PASS
+DT0430,Numeric magnitude boundary,NT: exact maximum allowed numerical magnitude,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0431,Numeric magnitude boundary,THT: exact maximum allowed numerical magnitude,Valid without automatic modification,Valid=True; warnings=['ACTIVE_RECORDING_MISMATCH'],0,0,0,PASS
+DT0432,Numeric magnitude boundary,THt: exact maximum allowed numerical magnitude,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0433,Numeric magnitude boundary,THQCr: exact maximum allowed numerical magnitude,Valid without automatic modification,Valid=True; warnings=['ACTIVE_RECORDING_MISMATCH'],0,0,0,PASS
+DT0434,Numeric magnitude boundary,CT: exact maximum allowed numerical magnitude,Valid without automatic modification,Valid=True; warnings=['INACTIVE_RECORDING_MISMATCH'],0,0,0,PASS
+DT0435,Numeric magnitude boundary,Ct: exact maximum allowed numerical magnitude,Valid without automatic modification,"Valid=True; warnings=['ACTIVE_RECORDING_MISMATCH', 'UNREPRESENTED_REGIME']",0,0,0,PASS
+DT0436,Numeric magnitude boundary,DT: exact maximum allowed numerical magnitude,Valid without automatic modification,Valid=True; warnings=['INACTIVE_RECORDING_MISMATCH'],0,0,0,PASS
+DT0437,Numeric magnitude boundary,Dt: exact maximum allowed numerical magnitude,Valid without automatic modification,"Valid=True; warnings=['ACTIVE_RECORDING_MISMATCH', 'UNREPRESENTED_REGIME']",0,0,0,PASS
+DT0438,Numeric magnitude boundary,QmT: exact maximum allowed numerical magnitude,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0439,Numeric magnitude boundary,TT: exact maximum allowed numerical magnitude,Valid without automatic modification,Valid=True; warnings=['ACTIVE_RECORDING_MISMATCH'],0,0,0,PASS
+DT0440,Numeric magnitude boundary,Tt: exact maximum allowed numerical magnitude,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0441,Numeric magnitude boundary,TCr: exact maximum allowed numerical magnitude,Valid without automatic modification,Valid=True; warnings=['ACTIVE_RECORDING_MISMATCH'],0,0,0,PASS
+DT0442,Accepted numerical type,Python float,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0443,Accepted numerical type,Python integer,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0444,Accepted numerical type,NumPy float64,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0445,Accepted numerical type,NumPy float32,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0446,Accepted numerical type,NumPy int64,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0447,Accepted numerical type,NumPy int32,Valid without automatic modification,Valid=True; warnings=[],0,0,0,PASS
+DT0448,Treatment activation pattern,0000,None of four,None of four,0,0,0,PASS
+DT0449,Treatment activation pattern,0001,Unrepresented treatment combination,Unrepresented treatment combination,0,0,0,PASS
+DT0450,Treatment activation pattern,0010,Unrepresented treatment combination,Unrepresented treatment combination,0,0,0,PASS
+DT0451,Treatment activation pattern,0011,Unrepresented treatment combination,Unrepresented treatment combination,0,0,0,PASS
+DT0452,Treatment activation pattern,0100,Unrepresented treatment combination,Unrepresented treatment combination,0,0,0,PASS
+DT0453,Treatment activation pattern,0101,Unrepresented treatment combination,Unrepresented treatment combination,0,0,0,PASS
+DT0454,Treatment activation pattern,0110,Unrepresented treatment combination,Unrepresented treatment combination,0,0,0,PASS
+DT0455,Treatment activation pattern,0111,C + D + T,C + D + T,0,0,0,PASS
+DT0456,Treatment activation pattern,1000,Unrepresented treatment combination,Unrepresented treatment combination,0,0,0,PASS
+DT0457,Treatment activation pattern,1001,TH + T,TH + T,0,0,0,PASS
+DT0458,Treatment activation pattern,1010,Unrepresented treatment combination,Unrepresented treatment combination,0,0,0,PASS
+DT0459,Treatment activation pattern,1011,Unrepresented treatment combination,Unrepresented treatment combination,0,0,0,PASS
+DT0460,Treatment activation pattern,1100,Unrepresented treatment combination,Unrepresented treatment combination,0,0,0,PASS
+DT0461,Treatment activation pattern,1101,Unrepresented treatment combination,Unrepresented treatment combination,0,0,0,PASS
+DT0462,Treatment activation pattern,1110,Unrepresented treatment combination,Unrepresented treatment combination,0,0,0,PASS
+DT0463,Treatment activation pattern,1111,Unrepresented treatment combination,Unrepresented treatment combination,0,0,0,PASS
+DT0464,Conditional treatment recording,THt: inconsistent inactive recording,Valid with INACTIVE_RECORDING_MISMATCH,"Valid=True; warnings=['INACTIVE_RECORDING_MISMATCH', 'UNREPRESENTED_REGIME']",0,0,0,PASS
+DT0465,Conditional treatment recording,THt: inconsistent active recording,Valid with ACTIVE_RECORDING_MISMATCH,Valid=True; warnings=['ACTIVE_RECORDING_MISMATCH'],0,0,0,PASS
+DT0466,Conditional treatment recording,Ct: inconsistent inactive recording,Valid with INACTIVE_RECORDING_MISMATCH,Valid=True; warnings=['INACTIVE_RECORDING_MISMATCH'],0,0,0,PASS
+DT0467,Conditional treatment recording,Ct: inconsistent active recording,Valid with ACTIVE_RECORDING_MISMATCH,"Valid=True; warnings=['ACTIVE_RECORDING_MISMATCH', 'UNREPRESENTED_REGIME']",0,0,0,PASS
+DT0468,Conditional treatment recording,Dt: inconsistent inactive recording,Valid with INACTIVE_RECORDING_MISMATCH,Valid=True; warnings=['INACTIVE_RECORDING_MISMATCH'],0,0,0,PASS
+DT0469,Conditional treatment recording,Dt: inconsistent active recording,Valid with ACTIVE_RECORDING_MISMATCH,"Valid=True; warnings=['ACTIVE_RECORDING_MISMATCH', 'UNREPRESENTED_REGIME']",0,0,0,PASS
+DT0470,Conditional treatment recording,Tt: inconsistent inactive recording,Valid with INACTIVE_RECORDING_MISMATCH,"Valid=True; warnings=['INACTIVE_RECORDING_MISMATCH', 'UNREPRESENTED_REGIME']",0,0,0,PASS
+DT0471,Conditional treatment recording,Tt: inconsistent active recording,Valid with ACTIVE_RECORDING_MISMATCH,Valid=True; warnings=['ACTIVE_RECORDING_MISMATCH'],0,0,0,PASS
+DT0472,Development range boundary,C: Exact minimum,False,False,0,0,0,PASS
+DT0473,Development range boundary,C: Exact maximum,False,False,0,0,0,PASS
+DT0474,Development range boundary,C: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0475,Development range boundary,C: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0476,Development range boundary,Si: Exact minimum,False,False,0,0,0,PASS
+DT0477,Development range boundary,Si: Exact maximum,False,False,0,0,0,PASS
+DT0478,Development range boundary,Si: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0479,Development range boundary,Si: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0480,Development range boundary,Mn: Exact minimum,False,False,0,0,0,PASS
+DT0481,Development range boundary,Mn: Exact maximum,False,False,0,0,0,PASS
+DT0482,Development range boundary,Mn: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0483,Development range boundary,Mn: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0484,Development range boundary,P: Exact minimum,False,False,0,0,0,PASS
+DT0485,Development range boundary,P: Exact maximum,False,False,0,0,0,PASS
+DT0486,Development range boundary,P: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0487,Development range boundary,P: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0488,Development range boundary,S: Exact minimum,False,False,0,0,0,PASS
+DT0489,Development range boundary,S: Exact maximum,False,False,0,0,0,PASS
+DT0490,Development range boundary,S: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0491,Development range boundary,S: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0492,Development range boundary,Ni: Exact minimum,False,False,0,0,0,PASS
+DT0493,Development range boundary,Ni: Exact maximum,False,False,0,0,0,PASS
+DT0494,Development range boundary,Ni: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0495,Development range boundary,Ni: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0496,Development range boundary,Cr: Exact minimum,False,False,0,0,0,PASS
+DT0497,Development range boundary,Cr: Exact maximum,False,False,0,0,0,PASS
+DT0498,Development range boundary,Cr: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0499,Development range boundary,Cr: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0500,Development range boundary,Cu: Exact minimum,False,False,0,0,0,PASS
+DT0501,Development range boundary,Cu: Exact maximum,False,False,0,0,0,PASS
+DT0502,Development range boundary,Cu: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0503,Development range boundary,Cu: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0504,Development range boundary,Mo: Exact minimum,False,False,0,0,0,PASS
+DT0505,Development range boundary,Mo: Exact maximum,False,False,0,0,0,PASS
+DT0506,Development range boundary,Mo: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0507,Development range boundary,Mo: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0508,Development range boundary,NT: Exact minimum,False,False,0,0,0,PASS
+DT0509,Development range boundary,NT: Exact maximum,False,False,0,0,0,PASS
+DT0510,Development range boundary,NT: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0511,Development range boundary,NT: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0512,Development range boundary,THT: Exact minimum,False,False,0,0,0,PASS
+DT0513,Development range boundary,THT: Exact maximum,False,False,0,0,0,PASS
+DT0514,Development range boundary,THT: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0515,Development range boundary,THT: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0516,Development range boundary,THt: Exact minimum,False,False,0,0,0,PASS
+DT0517,Development range boundary,THt: Exact maximum,False,False,0,0,0,PASS
+DT0518,Development range boundary,THt: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0519,Development range boundary,THt: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0520,Development range boundary,THQCr: Exact minimum,False,False,0,0,0,PASS
+DT0521,Development range boundary,THQCr: Exact maximum,False,False,0,0,0,PASS
+DT0522,Development range boundary,THQCr: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0523,Development range boundary,THQCr: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0524,Development range boundary,CT: Exact minimum,False,False,0,0,0,PASS
+DT0525,Development range boundary,CT: Exact maximum,False,False,0,0,0,PASS
+DT0526,Development range boundary,CT: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0527,Development range boundary,CT: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0528,Development range boundary,Ct: Exact minimum,False,False,0,0,0,PASS
+DT0529,Development range boundary,Ct: Exact maximum,False,False,0,0,0,PASS
+DT0530,Development range boundary,Ct: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0531,Development range boundary,Ct: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0532,Development range boundary,DT: Exact minimum,False,False,0,0,0,PASS
+DT0533,Development range boundary,DT: Exact maximum,False,False,0,0,0,PASS
+DT0534,Development range boundary,DT: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0535,Development range boundary,DT: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0536,Development range boundary,Dt: Exact minimum,False,False,0,0,0,PASS
+DT0537,Development range boundary,Dt: Exact maximum,False,False,0,0,0,PASS
+DT0538,Development range boundary,Dt: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0539,Development range boundary,Dt: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0540,Development range boundary,QmT: Exact minimum,False,False,0,0,0,PASS
+DT0541,Development range boundary,QmT: Exact maximum,False,False,0,0,0,PASS
+DT0542,Development range boundary,QmT: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0543,Development range boundary,QmT: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0544,Development range boundary,TT: Exact minimum,False,False,0,0,0,PASS
+DT0545,Development range boundary,TT: Exact maximum,False,False,0,0,0,PASS
+DT0546,Development range boundary,TT: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0547,Development range boundary,TT: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0548,Development range boundary,Tt: Exact minimum,False,False,0,0,0,PASS
+DT0549,Development range boundary,Tt: Exact maximum,False,False,0,0,0,PASS
+DT0550,Development range boundary,Tt: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0551,Development range boundary,Tt: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0552,Development range boundary,TCr: Exact minimum,False,False,0,0,0,PASS
+DT0553,Development range boundary,TCr: Exact maximum,False,False,0,0,0,PASS
+DT0554,Development range boundary,TCr: Below minimum beyond tolerance,True,True,0,0,0,PASS
+DT0555,Development range boundary,TCr: Above maximum beyond tolerance,True,True,0,0,0,PASS
+DT0556,Applicability distance boundary,Below threshold,Within reference,Within reference,0,0,0,PASS
+DT0557,Applicability distance boundary,Exactly at threshold,Within reference,Within reference,0,0,0,PASS
+DT0558,Applicability distance boundary,Above threshold,Distance flagged only,Distance flagged only,0,0,0,PASS
+DT0559,Applicability distance boundary,Range flagged only,Range flagged only,Range flagged only,0,0,0,PASS
+DT0560,Applicability distance boundary,Both applicability flags,Both flagged,Both flagged,0,0,0,PASS
+DT0561,Applicability distance boundary,Within range tolerance,Within reference,Within reference,0,0,0,PASS
+DT0562,Applicability distance boundary,Outside range tolerance,Range flagged only,Range flagged only,0,0,0,PASS
+DT0563,Prediction failure handling,Prediction execution exception,PREDICTION_EXECUTION_FAILURE,['PREDICTION_EXECUTION_FAILURE'],0,1,0,PASS
+DT0564,Prediction failure handling,Empty prediction array,INVALID_PREDICTION_SHAPE,['INVALID_PREDICTION_SHAPE'],0,1,0,PASS
+DT0565,Prediction failure handling,Multiple prediction values,INVALID_PREDICTION_SHAPE,['INVALID_PREDICTION_SHAPE'],0,1,0,PASS
+DT0566,Prediction failure handling,Two-dimensional prediction,INVALID_PREDICTION_SHAPE,['INVALID_PREDICTION_SHAPE'],0,1,0,PASS
+DT0567,Prediction failure handling,NaN prediction,NONFINITE_PREDICTION,['NONFINITE_PREDICTION'],0,1,0,PASS
+DT0568,Prediction failure handling,Infinite prediction,NONFINITE_PREDICTION,['NONFINITE_PREDICTION'],0,1,0,PASS
+DT0569,Prediction failure handling,Zero prediction,NONPOSITIVE_PREDICTION,['NONPOSITIVE_PREDICTION'],0,1,0,PASS
+DT0570,Prediction failure handling,Negative prediction,NONPOSITIVE_PREDICTION,['NONPOSITIVE_PREDICTION'],0,1,0,PASS
+DT0571,Integrated real-model prediction,TH + T,519.7501999860816,519.7501999860816,1,0,1,PASS
+DT0572,Integrated real-model prediction,C + D + T,1022.0668019111552,1022.0668019111552,1,0,1,PASS
+DT0573,Integrated real-model prediction,None of four,244.80125700483512,244.80125700483512,1,0,1,PASS
+DT0574,Feature order invariance,Reversed input-dictionary ordering,519.7501999860816,519.7501999860816,1,0,1,PASS
+DT0575,Out-of-domain prediction,Previously verified range-and-distance flagged fixture,Prediction with explicit applicability warnings,predicted_with_warnings,1,0,1,PASS
+DT0576,Unsupported treatment prediction,Unrepresented treatment combination,Prediction with an unrepresented-regime warning,predicted_with_warnings,0,1,0,PASS
+DT0577,Explanation eligibility,Rejected input,Explanation withheld; zero model calls,withheld,0,0,0,PASS
+DT0578,Explanation eligibility,Missing applicability assessment,Explanation withheld; zero model calls,withheld,0,0,0,PASS
+DT0579,Explanation eligibility,Actual range-and-distance flagged prediction,Explanation withheld; zero model calls,withheld,0,0,0,PASS
+DT0580,Explanation eligibility,Isolated unsupported treatment warning,Explanation withheld; zero model calls,withheld,0,0,0,PASS
+DT0581,Integrated prediction and explanation,TH + T prediction-to-explanation workflow,21 contributions and reconstructed prediction,21 contributions; reconstructed=519.7501999860816,1,0,2112,PASS
+DT0582,Structured output serialization,Dominant treatment prediction,Lossless strict JSON round trip,JSON round trip,0,0,0,PASS
+DT0583,Structured output serialization,Limited-support treatment prediction,Lossless strict JSON round trip,JSON round trip,0,0,0,PASS
+DT0584,Structured output serialization,Inactive treatment prediction,Lossless strict JSON round trip,JSON round trip,0,0,0,PASS
+DT0585,Structured output serialization,Rejected prediction,Lossless strict JSON round trip,JSON round trip,0,0,0,PASS
+DT0586,Structured output serialization,Flagged prediction,Lossless strict JSON round trip,JSON round trip,0,0,0,PASS
+DT0587,Structured output serialization,Unsupported treatment prediction,Lossless strict JSON round trip,JSON round trip,0,0,0,PASS
+DT0588,Structured output serialization,Integrated explanation,Lossless strict JSON round trip,JSON round trip,0,0,0,PASS
+DT0589,Input and state isolation,Mutation of returned prediction data,Original input and frozen policy unchanged,Input and policy fingerprint comparison,0,1,0,PASS

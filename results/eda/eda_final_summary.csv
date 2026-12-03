@@ -1,0 +1,35 @@
+Parameter,Value
+Partition Version,split_v2
+Partition SHA256,5ed05c4a3b8eef5442a712ae82c6ba3827ece1158eb79d133c27cf281f3537fd
+Training Observations,350
+Excluded Test Observations,87
+Training Composition Groups,124
+Input Features,21
+Chemical Composition Features,9
+Heat-Treatment Features,12
+Missing Values,0
+Constant Input Features,0
+Low-Cardinality Input Features,7
+Mean Fatigue (MPa),543.5657142857143
+Median Fatigue (MPa),499.0
+Standard Deviation of Fatigue (MPa),185.7347215432204
+Minimum Fatigue (MPa),225
+Maximum Fatigue (MPa),1190
+Fatigue Skewness,1.605775554506657
+Fatigue Excess Kurtosis,2.29301266440594
+Fatigue IQR Flags,43
+Strongly Correlated Input Pairs,21
+Composition-Only Matrix Rank,9
+Full Input Matrix Rank,19
+Full Input Rank Deficiency,2
+Features With Infinite VIF,4
+Observations With Any Statistical Flag,224
+Distinct Treatment Regimes,3
+All Regimes Represented Across All CV Folds,True
+Retained Original Holdout Observations,75
+Previously Explored Holdout Observations,12
+Original Test Observations Entering Training,3
+Numerical Reports Verified,23
+Figures Verified,9
+Observations Removed,0
+Input Features Removed,0

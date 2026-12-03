@@ -1,0 +1,7 @@
+Model,Unique_Reconstruction_Fits,Logical_Tasks,Duplicate_Fits_Avoided
+GPR,19,20,1
+Linear Regression,19,20,1
+Random Forest,20,20,0
+Ridge Regression,18,20,2
+SVR,19,20,1
+XGBoost,18,20,2

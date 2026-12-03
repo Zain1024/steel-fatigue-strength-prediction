@@ -1,0 +1,7 @@
+Model,Planned Evaluations,New Fits,Reused Evaluations
+Linear Regression,150,135,15
+Ridge Regression,150,135,15
+Random Forest,150,135,15
+XGBoost,150,135,15
+SVR,150,135,15
+GPR,150,135,15

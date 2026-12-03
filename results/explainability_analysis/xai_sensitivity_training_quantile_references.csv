@@ -1,0 +1,1576 @@
+Fold,Feature,Feature Type,Treatment_Regime,Activity Stratum,Quantile,Reference Value,Reference Available,Training Reference Observations,Training Reference Groups,Quantile Reference Sample Size,Distinct Reference Values
+1,C,Chemical Composition,C + D + T,All composition values,0.1,0.19,True,28,7,7,4
+1,C,Chemical Composition,C + D + T,All composition values,0.25,0.21,True,28,7,7,4
+1,C,Chemical Composition,C + D + T,All composition values,0.5,0.21,True,28,7,7,4
+1,C,Chemical Composition,C + D + T,All composition values,0.75,0.23,True,28,7,7,4
+1,C,Chemical Composition,C + D + T,All composition values,0.9,0.23,True,28,7,7,4
+1,C,Chemical Composition,None of four,All composition values,0.1,0.26,True,7,7,7,4
+1,C,Chemical Composition,None of four,All composition values,0.25,0.26,True,7,7,7,4
+1,C,Chemical Composition,None of four,All composition values,0.5,0.26,True,7,7,7,4
+1,C,Chemical Composition,None of four,All composition values,0.75,0.27,True,7,7,7,4
+1,C,Chemical Composition,None of four,All composition values,0.9,0.27,True,7,7,7,4
+1,C,Chemical Composition,TH + T,All composition values,0.1,0.34,True,243,85,85,28
+1,C,Chemical Composition,TH + T,All composition values,0.25,0.37,True,243,85,85,28
+1,C,Chemical Composition,TH + T,All composition values,0.5,0.41,True,243,85,85,28
+1,C,Chemical Composition,TH + T,All composition values,0.75,0.45,True,243,85,85,28
+1,C,Chemical Composition,TH + T,All composition values,0.9,0.54,True,243,85,85,28
+1,Si,Chemical Composition,C + D + T,All composition values,0.1,0.21,True,28,7,7,6
+1,Si,Chemical Composition,C + D + T,All composition values,0.25,0.25,True,28,7,7,6
+1,Si,Chemical Composition,C + D + T,All composition values,0.5,0.26,True,28,7,7,6
+1,Si,Chemical Composition,C + D + T,All composition values,0.75,0.29,True,28,7,7,6
+1,Si,Chemical Composition,C + D + T,All composition values,0.9,0.29,True,28,7,7,6
+1,Si,Chemical Composition,None of four,All composition values,0.1,0.21,True,7,7,7,6
+1,Si,Chemical Composition,None of four,All composition values,0.25,0.22,True,7,7,7,6
+1,Si,Chemical Composition,None of four,All composition values,0.5,0.23,True,7,7,7,6
+1,Si,Chemical Composition,None of four,All composition values,0.75,0.23,True,7,7,7,6
+1,Si,Chemical Composition,None of four,All composition values,0.9,0.25,True,7,7,7,6
+1,Si,Chemical Composition,TH + T,All composition values,0.1,0.21,True,243,85,85,22
+1,Si,Chemical Composition,TH + T,All composition values,0.25,0.24,True,243,85,85,22
+1,Si,Chemical Composition,TH + T,All composition values,0.5,0.26,True,243,85,85,22
+1,Si,Chemical Composition,TH + T,All composition values,0.75,0.29,True,243,85,85,22
+1,Si,Chemical Composition,TH + T,All composition values,0.9,0.34,True,243,85,85,22
+1,Mn,Chemical Composition,C + D + T,All composition values,0.1,0.62,True,28,7,7,7
+1,Mn,Chemical Composition,C + D + T,All composition values,0.25,0.65,True,28,7,7,7
+1,Mn,Chemical Composition,C + D + T,All composition values,0.5,0.77,True,28,7,7,7
+1,Mn,Chemical Composition,C + D + T,All composition values,0.75,0.79,True,28,7,7,7
+1,Mn,Chemical Composition,C + D + T,All composition values,0.9,0.8,True,28,7,7,7
+1,Mn,Chemical Composition,None of four,All composition values,0.1,0.44,True,7,7,7,6
+1,Mn,Chemical Composition,None of four,All composition values,0.25,0.44,True,7,7,7,6
+1,Mn,Chemical Composition,None of four,All composition values,0.5,0.45,True,7,7,7,6
+1,Mn,Chemical Composition,None of four,All composition values,0.75,0.5,True,7,7,7,6
+1,Mn,Chemical Composition,None of four,All composition values,0.9,0.51,True,7,7,7,6
+1,Mn,Chemical Composition,TH + T,All composition values,0.1,0.69,True,243,85,85,37
+1,Mn,Chemical Composition,TH + T,All composition values,0.25,0.72,True,243,85,85,37
+1,Mn,Chemical Composition,TH + T,All composition values,0.5,0.77,True,243,85,85,37
+1,Mn,Chemical Composition,TH + T,All composition values,0.75,0.82,True,243,85,85,37
+1,Mn,Chemical Composition,TH + T,All composition values,0.9,1.47,True,243,85,85,37
+1,P,Chemical Composition,C + D + T,All composition values,0.1,0.011,True,28,7,7,6
+1,P,Chemical Composition,C + D + T,All composition values,0.25,0.013,True,28,7,7,6
+1,P,Chemical Composition,C + D + T,All composition values,0.5,0.015,True,28,7,7,6
+1,P,Chemical Composition,C + D + T,All composition values,0.75,0.015,True,28,7,7,6
+1,P,Chemical Composition,C + D + T,All composition values,0.9,0.016,True,28,7,7,6
+1,P,Chemical Composition,None of four,All composition values,0.1,0.009,True,7,7,7,7
+1,P,Chemical Composition,None of four,All composition values,0.25,0.017,True,7,7,7,7
+1,P,Chemical Composition,None of four,All composition values,0.5,0.018,True,7,7,7,7
+1,P,Chemical Composition,None of four,All composition values,0.75,0.02,True,7,7,7,7
+1,P,Chemical Composition,None of four,All composition values,0.9,0.021,True,7,7,7,7
+1,P,Chemical Composition,TH + T,All composition values,0.1,0.01,True,243,85,85,22
+1,P,Chemical Composition,TH + T,All composition values,0.25,0.012,True,243,85,85,22
+1,P,Chemical Composition,TH + T,All composition values,0.5,0.016,True,243,85,85,22
+1,P,Chemical Composition,TH + T,All composition values,0.75,0.019,True,243,85,85,22
+1,P,Chemical Composition,TH + T,All composition values,0.9,0.024,True,243,85,85,22
+1,S,Chemical Composition,C + D + T,All composition values,0.1,0.011,True,28,7,7,6
+1,S,Chemical Composition,C + D + T,All composition values,0.25,0.012,True,28,7,7,6
+1,S,Chemical Composition,C + D + T,All composition values,0.5,0.015,True,28,7,7,6
+1,S,Chemical Composition,C + D + T,All composition values,0.75,0.016,True,28,7,7,6
+1,S,Chemical Composition,C + D + T,All composition values,0.9,0.018,True,28,7,7,6
+1,S,Chemical Composition,None of four,All composition values,0.1,0.018,True,7,7,7,7
+1,S,Chemical Composition,None of four,All composition values,0.25,0.021,True,7,7,7,7
+1,S,Chemical Composition,None of four,All composition values,0.5,0.022,True,7,7,7,7
+1,S,Chemical Composition,None of four,All composition values,0.75,0.024,True,7,7,7,7
+1,S,Chemical Composition,None of four,All composition values,0.9,0.026,True,7,7,7,7
+1,S,Chemical Composition,TH + T,All composition values,0.1,0.007,True,243,85,85,25
+1,S,Chemical Composition,TH + T,All composition values,0.25,0.009,True,243,85,85,25
+1,S,Chemical Composition,TH + T,All composition values,0.5,0.015,True,243,85,85,25
+1,S,Chemical Composition,TH + T,All composition values,0.75,0.019,True,243,85,85,25
+1,S,Chemical Composition,TH + T,All composition values,0.9,0.023,True,243,85,85,25
+1,Ni,Chemical Composition,C + D + T,All composition values,0.1,0.04,True,28,7,7,7
+1,Ni,Chemical Composition,C + D + T,All composition values,0.25,0.07,True,28,7,7,7
+1,Ni,Chemical Composition,C + D + T,All composition values,0.5,0.12,True,28,7,7,7
+1,Ni,Chemical Composition,C + D + T,All composition values,0.75,0.44,True,28,7,7,7
+1,Ni,Chemical Composition,C + D + T,All composition values,0.9,1.62,True,28,7,7,7
+1,Ni,Chemical Composition,None of four,All composition values,0.1,0.01,True,7,7,7,4
+1,Ni,Chemical Composition,None of four,All composition values,0.25,0.01,True,7,7,7,4
+1,Ni,Chemical Composition,None of four,All composition values,0.5,0.02,True,7,7,7,4
+1,Ni,Chemical Composition,None of four,All composition values,0.75,0.02,True,7,7,7,4
+1,Ni,Chemical Composition,None of four,All composition values,0.9,0.06,True,7,7,7,4
+1,Ni,Chemical Composition,TH + T,All composition values,0.1,0.01,True,243,85,85,25
+1,Ni,Chemical Composition,TH + T,All composition values,0.25,0.02,True,243,85,85,25
+1,Ni,Chemical Composition,TH + T,All composition values,0.5,0.04,True,243,85,85,25
+1,Ni,Chemical Composition,TH + T,All composition values,0.75,0.09,True,243,85,85,25
+1,Ni,Chemical Composition,TH + T,All composition values,0.9,1.75,True,243,85,85,25
+1,Cr,Chemical Composition,C + D + T,All composition values,0.1,0.59,True,28,7,7,7
+1,Cr,Chemical Composition,C + D + T,All composition values,0.25,0.6,True,28,7,7,7
+1,Cr,Chemical Composition,C + D + T,All composition values,0.5,0.91,True,28,7,7,7
+1,Cr,Chemical Composition,C + D + T,All composition values,0.75,1.02,True,28,7,7,7
+1,Cr,Chemical Composition,C + D + T,All composition values,0.9,1.08,True,28,7,7,7
+1,Cr,Chemical Composition,None of four,All composition values,0.1,0.02,True,7,7,7,5
+1,Cr,Chemical Composition,None of four,All composition values,0.25,0.02,True,7,7,7,5
+1,Cr,Chemical Composition,None of four,All composition values,0.5,0.03,True,7,7,7,5
+1,Cr,Chemical Composition,None of four,All composition values,0.75,0.05,True,7,7,7,5
+1,Cr,Chemical Composition,None of four,All composition values,0.9,0.1,True,7,7,7,5
+1,Cr,Chemical Composition,TH + T,All composition values,0.1,0.04,True,243,85,85,44
+1,Cr,Chemical Composition,TH + T,All composition values,0.25,0.11,True,243,85,85,44
+1,Cr,Chemical Composition,TH + T,All composition values,0.5,0.68,True,243,85,85,44
+1,Cr,Chemical Composition,TH + T,All composition values,0.75,0.96,True,243,85,85,44
+1,Cr,Chemical Composition,TH + T,All composition values,0.9,1.06,True,243,85,85,44
+1,Cu,Chemical Composition,C + D + T,All composition values,0.1,0.07,True,28,7,7,5
+1,Cu,Chemical Composition,C + D + T,All composition values,0.25,0.07,True,28,7,7,5
+1,Cu,Chemical Composition,C + D + T,All composition values,0.5,0.07,True,28,7,7,5
+1,Cu,Chemical Composition,C + D + T,All composition values,0.75,0.08,True,28,7,7,5
+1,Cu,Chemical Composition,C + D + T,All composition values,0.9,0.11,True,28,7,7,5
+1,Cu,Chemical Composition,None of four,All composition values,0.1,0.01,True,7,7,7,5
+1,Cu,Chemical Composition,None of four,All composition values,0.25,0.01,True,7,7,7,5
+1,Cu,Chemical Composition,None of four,All composition values,0.5,0.02,True,7,7,7,5
+1,Cu,Chemical Composition,None of four,All composition values,0.75,0.03,True,7,7,7,5
+1,Cu,Chemical Composition,None of four,All composition values,0.9,0.08,True,7,7,7,5
+1,Cu,Chemical Composition,TH + T,All composition values,0.1,0.01,True,243,85,85,17
+1,Cu,Chemical Composition,TH + T,All composition values,0.25,0.02,True,243,85,85,17
+1,Cu,Chemical Composition,TH + T,All composition values,0.5,0.05,True,243,85,85,17
+1,Cu,Chemical Composition,TH + T,All composition values,0.75,0.1,True,243,85,85,17
+1,Cu,Chemical Composition,TH + T,All composition values,0.9,0.12,True,243,85,85,17
+1,Mo,Chemical Composition,C + D + T,All composition values,0.1,0.05,True,28,7,7,6
+1,Mo,Chemical Composition,C + D + T,All composition values,0.25,0.15,True,28,7,7,6
+1,Mo,Chemical Composition,C + D + T,All composition values,0.5,0.15,True,28,7,7,6
+1,Mo,Chemical Composition,C + D + T,All composition values,0.75,0.16,True,28,7,7,6
+1,Mo,Chemical Composition,C + D + T,All composition values,0.9,0.18,True,28,7,7,6
+1,Mo,Chemical Composition,None of four,All composition values,0.1,0.0,True,7,7,7,1
+1,Mo,Chemical Composition,None of four,All composition values,0.25,0.0,True,7,7,7,1
+1,Mo,Chemical Composition,None of four,All composition values,0.5,0.0,True,7,7,7,1
+1,Mo,Chemical Composition,None of four,All composition values,0.75,0.0,True,7,7,7,1
+1,Mo,Chemical Composition,None of four,All composition values,0.9,0.0,True,7,7,7,1
+1,Mo,Chemical Composition,TH + T,All composition values,0.1,0.0,True,243,85,85,12
+1,Mo,Chemical Composition,TH + T,All composition values,0.25,0.0,True,243,85,85,12
+1,Mo,Chemical Composition,TH + T,All composition values,0.5,0.0,True,243,85,85,12
+1,Mo,Chemical Composition,TH + T,All composition values,0.75,0.16,True,243,85,85,12
+1,Mo,Chemical Composition,TH + T,All composition values,0.9,0.19,True,243,85,85,12
+1,NT,Heat Treatment,C + D + T,Positive,0.1,930.0,True,28,7,28,1
+1,NT,Heat Treatment,C + D + T,Positive,0.25,930.0,True,28,7,28,1
+1,NT,Heat Treatment,C + D + T,Positive,0.5,930.0,True,28,7,28,1
+1,NT,Heat Treatment,C + D + T,Positive,0.75,930.0,True,28,7,28,1
+1,NT,Heat Treatment,C + D + T,Positive,0.9,930.0,True,28,7,28,1
+1,NT,Heat Treatment,None of four,Positive,0.1,885.0,True,7,7,7,1
+1,NT,Heat Treatment,None of four,Positive,0.25,885.0,True,7,7,7,1
+1,NT,Heat Treatment,None of four,Positive,0.5,885.0,True,7,7,7,1
+1,NT,Heat Treatment,None of four,Positive,0.75,885.0,True,7,7,7,1
+1,NT,Heat Treatment,None of four,Positive,0.9,885.0,True,7,7,7,1
+1,NT,Heat Treatment,TH + T,Positive,0.1,845.0,True,243,85,243,5
+1,NT,Heat Treatment,TH + T,Positive,0.25,865.0,True,243,85,243,5
+1,NT,Heat Treatment,TH + T,Positive,0.5,870.0,True,243,85,243,5
+1,NT,Heat Treatment,TH + T,Positive,0.75,870.0,True,243,85,243,5
+1,NT,Heat Treatment,TH + T,Positive,0.9,870.0,True,243,85,243,5
+1,THT,Heat Treatment,C + D + T,Positive,0.1,30.0,True,28,7,28,1
+1,THT,Heat Treatment,C + D + T,Positive,0.25,30.0,True,28,7,28,1
+1,THT,Heat Treatment,C + D + T,Positive,0.5,30.0,True,28,7,28,1
+1,THT,Heat Treatment,C + D + T,Positive,0.75,30.0,True,28,7,28,1
+1,THT,Heat Treatment,C + D + T,Positive,0.9,30.0,True,28,7,28,1
+1,THT,Heat Treatment,None of four,Positive,0.1,30.0,True,7,7,7,1
+1,THT,Heat Treatment,None of four,Positive,0.25,30.0,True,7,7,7,1
+1,THT,Heat Treatment,None of four,Positive,0.5,30.0,True,7,7,7,1
+1,THT,Heat Treatment,None of four,Positive,0.75,30.0,True,7,7,7,1
+1,THT,Heat Treatment,None of four,Positive,0.9,30.0,True,7,7,7,1
+1,THT,Heat Treatment,TH + T,Positive,0.1,845.0,True,243,85,243,4
+1,THT,Heat Treatment,TH + T,Positive,0.25,845.0,True,243,85,243,4
+1,THT,Heat Treatment,TH + T,Positive,0.5,845.0,True,243,85,243,4
+1,THT,Heat Treatment,TH + T,Positive,0.75,855.0,True,243,85,243,4
+1,THT,Heat Treatment,TH + T,Positive,0.9,865.0,True,243,85,243,4
+1,THt,Heat Treatment,C + D + T,Zero,0.1,0.0,True,28,7,28,1
+1,THt,Heat Treatment,C + D + T,Zero,0.25,0.0,True,28,7,28,1
+1,THt,Heat Treatment,C + D + T,Zero,0.5,0.0,True,28,7,28,1
+1,THt,Heat Treatment,C + D + T,Zero,0.75,0.0,True,28,7,28,1
+1,THt,Heat Treatment,C + D + T,Zero,0.9,0.0,True,28,7,28,1
+1,THt,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+1,THt,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+1,THt,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+1,THt,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+1,THt,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+1,THt,Heat Treatment,TH + T,Positive,0.1,30.0,True,243,85,243,1
+1,THt,Heat Treatment,TH + T,Positive,0.25,30.0,True,243,85,243,1
+1,THt,Heat Treatment,TH + T,Positive,0.5,30.0,True,243,85,243,1
+1,THt,Heat Treatment,TH + T,Positive,0.75,30.0,True,243,85,243,1
+1,THt,Heat Treatment,TH + T,Positive,0.9,30.0,True,243,85,243,1
+1,THQCr,Heat Treatment,C + D + T,Zero,0.1,0.0,True,28,7,28,1
+1,THQCr,Heat Treatment,C + D + T,Zero,0.25,0.0,True,28,7,28,1
+1,THQCr,Heat Treatment,C + D + T,Zero,0.5,0.0,True,28,7,28,1
+1,THQCr,Heat Treatment,C + D + T,Zero,0.75,0.0,True,28,7,28,1
+1,THQCr,Heat Treatment,C + D + T,Zero,0.9,0.0,True,28,7,28,1
+1,THQCr,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+1,THQCr,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+1,THQCr,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+1,THQCr,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+1,THQCr,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+1,THQCr,Heat Treatment,TH + T,Positive,0.1,8.0,True,243,85,243,2
+1,THQCr,Heat Treatment,TH + T,Positive,0.25,8.0,True,243,85,243,2
+1,THQCr,Heat Treatment,TH + T,Positive,0.5,8.0,True,243,85,243,2
+1,THQCr,Heat Treatment,TH + T,Positive,0.75,24.0,True,243,85,243,2
+1,THQCr,Heat Treatment,TH + T,Positive,0.9,24.0,True,243,85,243,2
+1,CT,Heat Treatment,C + D + T,Positive,0.1,930.0,True,28,7,28,1
+1,CT,Heat Treatment,C + D + T,Positive,0.25,930.0,True,28,7,28,1
+1,CT,Heat Treatment,C + D + T,Positive,0.5,930.0,True,28,7,28,1
+1,CT,Heat Treatment,C + D + T,Positive,0.75,930.0,True,28,7,28,1
+1,CT,Heat Treatment,C + D + T,Positive,0.9,930.0,True,28,7,28,1
+1,CT,Heat Treatment,None of four,Positive,0.1,30.0,True,7,7,7,1
+1,CT,Heat Treatment,None of four,Positive,0.25,30.0,True,7,7,7,1
+1,CT,Heat Treatment,None of four,Positive,0.5,30.0,True,7,7,7,1
+1,CT,Heat Treatment,None of four,Positive,0.75,30.0,True,7,7,7,1
+1,CT,Heat Treatment,None of four,Positive,0.9,30.0,True,7,7,7,1
+1,CT,Heat Treatment,TH + T,Positive,0.1,30.0,True,243,85,243,1
+1,CT,Heat Treatment,TH + T,Positive,0.25,30.0,True,243,85,243,1
+1,CT,Heat Treatment,TH + T,Positive,0.5,30.0,True,243,85,243,1
+1,CT,Heat Treatment,TH + T,Positive,0.75,30.0,True,243,85,243,1
+1,CT,Heat Treatment,TH + T,Positive,0.9,30.0,True,243,85,243,1
+1,Ct,Heat Treatment,C + D + T,Positive,0.1,100.2,True,28,7,28,11
+1,Ct,Heat Treatment,C + D + T,Positive,0.25,340.2,True,28,7,28,11
+1,Ct,Heat Treatment,C + D + T,Positive,0.5,450.0,True,28,7,28,11
+1,Ct,Heat Treatment,C + D + T,Positive,0.75,499.8,True,28,7,28,11
+1,Ct,Heat Treatment,C + D + T,Positive,0.9,529.8,True,28,7,28,11
+1,Ct,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+1,Ct,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+1,Ct,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+1,Ct,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+1,Ct,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+1,Ct,Heat Treatment,TH + T,Zero,0.1,0.0,True,243,85,243,1
+1,Ct,Heat Treatment,TH + T,Zero,0.25,0.0,True,243,85,243,1
+1,Ct,Heat Treatment,TH + T,Zero,0.5,0.0,True,243,85,243,1
+1,Ct,Heat Treatment,TH + T,Zero,0.75,0.0,True,243,85,243,1
+1,Ct,Heat Treatment,TH + T,Zero,0.9,0.0,True,243,85,243,1
+1,DT,Heat Treatment,C + D + T,Positive,0.1,850.0,True,28,7,28,6
+1,DT,Heat Treatment,C + D + T,Positive,0.25,850.0,True,28,7,28,6
+1,DT,Heat Treatment,C + D + T,Positive,0.5,895.517,True,28,7,28,6
+1,DT,Heat Treatment,C + D + T,Positive,0.75,895.812,True,28,7,28,6
+1,DT,Heat Treatment,C + D + T,Positive,0.9,895.812,True,28,7,28,6
+1,DT,Heat Treatment,None of four,Positive,0.1,30.0,True,7,7,7,1
+1,DT,Heat Treatment,None of four,Positive,0.25,30.0,True,7,7,7,1
+1,DT,Heat Treatment,None of four,Positive,0.5,30.0,True,7,7,7,1
+1,DT,Heat Treatment,None of four,Positive,0.75,30.0,True,7,7,7,1
+1,DT,Heat Treatment,None of four,Positive,0.9,30.0,True,7,7,7,1
+1,DT,Heat Treatment,TH + T,Positive,0.1,30.0,True,243,85,243,1
+1,DT,Heat Treatment,TH + T,Positive,0.25,30.0,True,243,85,243,1
+1,DT,Heat Treatment,TH + T,Positive,0.5,30.0,True,243,85,243,1
+1,DT,Heat Treatment,TH + T,Positive,0.75,30.0,True,243,85,243,1
+1,DT,Heat Treatment,TH + T,Positive,0.9,30.0,True,243,85,243,1
+1,Dt,Heat Treatment,C + D + T,Positive,0.1,15.0,True,28,7,28,6
+1,Dt,Heat Treatment,C + D + T,Positive,0.25,15.0,True,28,7,28,6
+1,Dt,Heat Treatment,C + D + T,Positive,0.5,49.8,True,28,7,28,6
+1,Dt,Heat Treatment,C + D + T,Positive,0.75,70.2,True,28,7,28,6
+1,Dt,Heat Treatment,C + D + T,Positive,0.9,70.2,True,28,7,28,6
+1,Dt,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+1,Dt,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+1,Dt,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+1,Dt,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+1,Dt,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+1,Dt,Heat Treatment,TH + T,Zero,0.1,0.0,True,243,85,243,1
+1,Dt,Heat Treatment,TH + T,Zero,0.25,0.0,True,243,85,243,1
+1,Dt,Heat Treatment,TH + T,Zero,0.5,0.0,True,243,85,243,1
+1,Dt,Heat Treatment,TH + T,Zero,0.75,0.0,True,243,85,243,1
+1,Dt,Heat Treatment,TH + T,Zero,0.9,0.0,True,243,85,243,1
+1,QmT,Heat Treatment,C + D + T,Positive,0.1,60.0,True,28,7,28,2
+1,QmT,Heat Treatment,C + D + T,Positive,0.25,60.0,True,28,7,28,2
+1,QmT,Heat Treatment,C + D + T,Positive,0.5,60.0,True,28,7,28,2
+1,QmT,Heat Treatment,C + D + T,Positive,0.75,60.0,True,28,7,28,2
+1,QmT,Heat Treatment,C + D + T,Positive,0.9,140.0,True,28,7,28,2
+1,QmT,Heat Treatment,None of four,Positive,0.1,30.0,True,7,7,7,1
+1,QmT,Heat Treatment,None of four,Positive,0.25,30.0,True,7,7,7,1
+1,QmT,Heat Treatment,None of four,Positive,0.5,30.0,True,7,7,7,1
+1,QmT,Heat Treatment,None of four,Positive,0.75,30.0,True,7,7,7,1
+1,QmT,Heat Treatment,None of four,Positive,0.9,30.0,True,7,7,7,1
+1,QmT,Heat Treatment,TH + T,Positive,0.1,30.0,True,243,85,243,1
+1,QmT,Heat Treatment,TH + T,Positive,0.25,30.0,True,243,85,243,1
+1,QmT,Heat Treatment,TH + T,Positive,0.5,30.0,True,243,85,243,1
+1,QmT,Heat Treatment,TH + T,Positive,0.75,30.0,True,243,85,243,1
+1,QmT,Heat Treatment,TH + T,Positive,0.9,30.0,True,243,85,243,1
+1,TT,Heat Treatment,C + D + T,Positive,0.1,160.0,True,28,7,28,2
+1,TT,Heat Treatment,C + D + T,Positive,0.25,160.0,True,28,7,28,2
+1,TT,Heat Treatment,C + D + T,Positive,0.5,160.0,True,28,7,28,2
+1,TT,Heat Treatment,C + D + T,Positive,0.75,160.0,True,28,7,28,2
+1,TT,Heat Treatment,C + D + T,Positive,0.9,200.0,True,28,7,28,2
+1,TT,Heat Treatment,None of four,Positive,0.1,30.0,True,7,7,7,1
+1,TT,Heat Treatment,None of four,Positive,0.25,30.0,True,7,7,7,1
+1,TT,Heat Treatment,None of four,Positive,0.5,30.0,True,7,7,7,1
+1,TT,Heat Treatment,None of four,Positive,0.75,30.0,True,7,7,7,1
+1,TT,Heat Treatment,None of four,Positive,0.9,30.0,True,7,7,7,1
+1,TT,Heat Treatment,TH + T,Positive,0.1,550.0,True,243,85,243,10
+1,TT,Heat Treatment,TH + T,Positive,0.25,550.0,True,243,85,243,10
+1,TT,Heat Treatment,TH + T,Positive,0.5,600.0,True,243,85,243,10
+1,TT,Heat Treatment,TH + T,Positive,0.75,650.0,True,243,85,243,10
+1,TT,Heat Treatment,TH + T,Positive,0.9,650.0,True,243,85,243,10
+1,Tt,Heat Treatment,C + D + T,Positive,0.1,120.0,True,28,7,28,1
+1,Tt,Heat Treatment,C + D + T,Positive,0.25,120.0,True,28,7,28,1
+1,Tt,Heat Treatment,C + D + T,Positive,0.5,120.0,True,28,7,28,1
+1,Tt,Heat Treatment,C + D + T,Positive,0.75,120.0,True,28,7,28,1
+1,Tt,Heat Treatment,C + D + T,Positive,0.9,120.0,True,28,7,28,1
+1,Tt,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+1,Tt,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+1,Tt,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+1,Tt,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+1,Tt,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+1,Tt,Heat Treatment,TH + T,Positive,0.1,60.0,True,243,85,243,1
+1,Tt,Heat Treatment,TH + T,Positive,0.25,60.0,True,243,85,243,1
+1,Tt,Heat Treatment,TH + T,Positive,0.5,60.0,True,243,85,243,1
+1,Tt,Heat Treatment,TH + T,Positive,0.75,60.0,True,243,85,243,1
+1,Tt,Heat Treatment,TH + T,Positive,0.9,60.0,True,243,85,243,1
+1,TCr,Heat Treatment,C + D + T,Positive,0.1,0.5,True,28,7,28,1
+1,TCr,Heat Treatment,C + D + T,Positive,0.25,0.5,True,28,7,28,1
+1,TCr,Heat Treatment,C + D + T,Positive,0.5,0.5,True,28,7,28,1
+1,TCr,Heat Treatment,C + D + T,Positive,0.75,0.5,True,28,7,28,1
+1,TCr,Heat Treatment,C + D + T,Positive,0.9,0.5,True,28,7,28,1
+1,TCr,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+1,TCr,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+1,TCr,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+1,TCr,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+1,TCr,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+1,TCr,Heat Treatment,TH + T,Positive,0.1,24.0,True,243,85,243,1
+1,TCr,Heat Treatment,TH + T,Positive,0.25,24.0,True,243,85,243,1
+1,TCr,Heat Treatment,TH + T,Positive,0.5,24.0,True,243,85,243,1
+1,TCr,Heat Treatment,TH + T,Positive,0.75,24.0,True,243,85,243,1
+1,TCr,Heat Treatment,TH + T,Positive,0.9,24.0,True,243,85,243,1
+2,C,Chemical Composition,C + D + T,All composition values,0.1,0.18,True,28,7,7,5
+2,C,Chemical Composition,C + D + T,All composition values,0.25,0.19,True,28,7,7,5
+2,C,Chemical Composition,C + D + T,All composition values,0.5,0.2,True,28,7,7,5
+2,C,Chemical Composition,C + D + T,All composition values,0.75,0.21,True,28,7,7,5
+2,C,Chemical Composition,C + D + T,All composition values,0.9,0.23,True,28,7,7,5
+2,C,Chemical Composition,None of four,All composition values,0.1,0.22,True,7,7,7,4
+2,C,Chemical Composition,None of four,All composition values,0.25,0.25,True,7,7,7,4
+2,C,Chemical Composition,None of four,All composition values,0.5,0.26,True,7,7,7,4
+2,C,Chemical Composition,None of four,All composition values,0.75,0.26,True,7,7,7,4
+2,C,Chemical Composition,None of four,All composition values,0.9,0.27,True,7,7,7,4
+2,C,Chemical Composition,TH + T,All composition values,0.1,0.34,True,248,85,85,28
+2,C,Chemical Composition,TH + T,All composition values,0.25,0.37,True,248,85,85,28
+2,C,Chemical Composition,TH + T,All composition values,0.5,0.42,True,248,85,85,28
+2,C,Chemical Composition,TH + T,All composition values,0.75,0.45,True,248,85,85,28
+2,C,Chemical Composition,TH + T,All composition values,0.9,0.54,True,248,85,85,28
+2,Si,Chemical Composition,C + D + T,All composition values,0.1,0.21,True,28,7,7,6
+2,Si,Chemical Composition,C + D + T,All composition values,0.25,0.25,True,28,7,7,6
+2,Si,Chemical Composition,C + D + T,All composition values,0.5,0.26,True,28,7,7,6
+2,Si,Chemical Composition,C + D + T,All composition values,0.75,0.26,True,28,7,7,6
+2,Si,Chemical Composition,C + D + T,All composition values,0.9,0.32,True,28,7,7,6
+2,Si,Chemical Composition,None of four,All composition values,0.1,0.19,True,7,7,7,6
+2,Si,Chemical Composition,None of four,All composition values,0.25,0.22,True,7,7,7,6
+2,Si,Chemical Composition,None of four,All composition values,0.5,0.23,True,7,7,7,6
+2,Si,Chemical Composition,None of four,All composition values,0.75,0.23,True,7,7,7,6
+2,Si,Chemical Composition,None of four,All composition values,0.9,0.25,True,7,7,7,6
+2,Si,Chemical Composition,TH + T,All composition values,0.1,0.22,True,248,85,85,18
+2,Si,Chemical Composition,TH + T,All composition values,0.25,0.24,True,248,85,85,18
+2,Si,Chemical Composition,TH + T,All composition values,0.5,0.26,True,248,85,85,18
+2,Si,Chemical Composition,TH + T,All composition values,0.75,0.28,True,248,85,85,18
+2,Si,Chemical Composition,TH + T,All composition values,0.9,0.3,True,248,85,85,18
+2,Mn,Chemical Composition,C + D + T,All composition values,0.1,0.65,True,28,7,7,6
+2,Mn,Chemical Composition,C + D + T,All composition values,0.25,0.76,True,28,7,7,6
+2,Mn,Chemical Composition,C + D + T,All composition values,0.5,0.77,True,28,7,7,6
+2,Mn,Chemical Composition,C + D + T,All composition values,0.75,0.77,True,28,7,7,6
+2,Mn,Chemical Composition,C + D + T,All composition values,0.9,0.79,True,28,7,7,6
+2,Mn,Chemical Composition,None of four,All composition values,0.1,0.42,True,7,7,7,7
+2,Mn,Chemical Composition,None of four,All composition values,0.25,0.44,True,7,7,7,7
+2,Mn,Chemical Composition,None of four,All composition values,0.5,0.45,True,7,7,7,7
+2,Mn,Chemical Composition,None of four,All composition values,0.75,0.47,True,7,7,7,7
+2,Mn,Chemical Composition,None of four,All composition values,0.9,0.51,True,7,7,7,7
+2,Mn,Chemical Composition,TH + T,All composition values,0.1,0.69,True,248,85,85,35
+2,Mn,Chemical Composition,TH + T,All composition values,0.25,0.72,True,248,85,85,35
+2,Mn,Chemical Composition,TH + T,All composition values,0.5,0.76,True,248,85,85,35
+2,Mn,Chemical Composition,TH + T,All composition values,0.75,0.82,True,248,85,85,35
+2,Mn,Chemical Composition,TH + T,All composition values,0.9,1.5,True,248,85,85,35
+2,P,Chemical Composition,C + D + T,All composition values,0.1,0.009,True,28,7,7,7
+2,P,Chemical Composition,C + D + T,All composition values,0.25,0.013,True,28,7,7,7
+2,P,Chemical Composition,C + D + T,All composition values,0.5,0.015,True,28,7,7,7
+2,P,Chemical Composition,C + D + T,All composition values,0.75,0.016,True,28,7,7,7
+2,P,Chemical Composition,C + D + T,All composition values,0.9,0.017,True,28,7,7,7
+2,P,Chemical Composition,None of four,All composition values,0.1,0.009,True,7,7,7,6
+2,P,Chemical Composition,None of four,All composition values,0.25,0.018,True,7,7,7,6
+2,P,Chemical Composition,None of four,All composition values,0.5,0.02,True,7,7,7,6
+2,P,Chemical Composition,None of four,All composition values,0.75,0.021,True,7,7,7,6
+2,P,Chemical Composition,None of four,All composition values,0.9,0.026,True,7,7,7,6
+2,P,Chemical Composition,TH + T,All composition values,0.1,0.01,True,248,85,85,22
+2,P,Chemical Composition,TH + T,All composition values,0.25,0.012,True,248,85,85,22
+2,P,Chemical Composition,TH + T,All composition values,0.5,0.015,True,248,85,85,22
+2,P,Chemical Composition,TH + T,All composition values,0.75,0.019,True,248,85,85,22
+2,P,Chemical Composition,TH + T,All composition values,0.9,0.024,True,248,85,85,22
+2,S,Chemical Composition,C + D + T,All composition values,0.1,0.012,True,28,7,7,7
+2,S,Chemical Composition,C + D + T,All composition values,0.25,0.014,True,28,7,7,7
+2,S,Chemical Composition,C + D + T,All composition values,0.5,0.015,True,28,7,7,7
+2,S,Chemical Composition,C + D + T,All composition values,0.75,0.018,True,28,7,7,7
+2,S,Chemical Composition,C + D + T,All composition values,0.9,0.024,True,28,7,7,7
+2,S,Chemical Composition,None of four,All composition values,0.1,0.021,True,7,7,7,7
+2,S,Chemical Composition,None of four,All composition values,0.25,0.022,True,7,7,7,7
+2,S,Chemical Composition,None of four,All composition values,0.5,0.023,True,7,7,7,7
+2,S,Chemical Composition,None of four,All composition values,0.75,0.024,True,7,7,7,7
+2,S,Chemical Composition,None of four,All composition values,0.9,0.026,True,7,7,7,7
+2,S,Chemical Composition,TH + T,All composition values,0.1,0.007,True,248,85,85,24
+2,S,Chemical Composition,TH + T,All composition values,0.25,0.009,True,248,85,85,24
+2,S,Chemical Composition,TH + T,All composition values,0.5,0.015,True,248,85,85,24
+2,S,Chemical Composition,TH + T,All composition values,0.75,0.019,True,248,85,85,24
+2,S,Chemical Composition,TH + T,All composition values,0.9,0.023,True,248,85,85,24
+2,Ni,Chemical Composition,C + D + T,All composition values,0.1,0.04,True,28,7,7,7
+2,Ni,Chemical Composition,C + D + T,All composition values,0.25,0.07,True,28,7,7,7
+2,Ni,Chemical Composition,C + D + T,All composition values,0.5,0.12,True,28,7,7,7
+2,Ni,Chemical Composition,C + D + T,All composition values,0.75,0.46,True,28,7,7,7
+2,Ni,Chemical Composition,C + D + T,All composition values,0.9,0.56,True,28,7,7,7
+2,Ni,Chemical Composition,None of four,All composition values,0.1,0.01,True,7,7,7,4
+2,Ni,Chemical Composition,None of four,All composition values,0.25,0.01,True,7,7,7,4
+2,Ni,Chemical Composition,None of four,All composition values,0.5,0.02,True,7,7,7,4
+2,Ni,Chemical Composition,None of four,All composition values,0.75,0.02,True,7,7,7,4
+2,Ni,Chemical Composition,None of four,All composition values,0.9,0.06,True,7,7,7,4
+2,Ni,Chemical Composition,TH + T,All composition values,0.1,0.01,True,248,85,85,26
+2,Ni,Chemical Composition,TH + T,All composition values,0.25,0.02,True,248,85,85,26
+2,Ni,Chemical Composition,TH + T,All composition values,0.5,0.04,True,248,85,85,26
+2,Ni,Chemical Composition,TH + T,All composition values,0.75,0.1,True,248,85,85,26
+2,Ni,Chemical Composition,TH + T,All composition values,0.9,1.76,True,248,85,85,26
+2,Cr,Chemical Composition,C + D + T,All composition values,0.1,0.55,True,28,7,7,7
+2,Cr,Chemical Composition,C + D + T,All composition values,0.25,0.62,True,28,7,7,7
+2,Cr,Chemical Composition,C + D + T,All composition values,0.5,0.91,True,28,7,7,7
+2,Cr,Chemical Composition,C + D + T,All composition values,0.75,1.02,True,28,7,7,7
+2,Cr,Chemical Composition,C + D + T,All composition values,0.9,1.08,True,28,7,7,7
+2,Cr,Chemical Composition,None of four,All composition values,0.1,0.02,True,7,7,7,4
+2,Cr,Chemical Composition,None of four,All composition values,0.25,0.02,True,7,7,7,4
+2,Cr,Chemical Composition,None of four,All composition values,0.5,0.02,True,7,7,7,4
+2,Cr,Chemical Composition,None of four,All composition values,0.75,0.05,True,7,7,7,4
+2,Cr,Chemical Composition,None of four,All composition values,0.9,0.1,True,7,7,7,4
+2,Cr,Chemical Composition,TH + T,All composition values,0.1,0.04,True,248,85,85,42
+2,Cr,Chemical Composition,TH + T,All composition values,0.25,0.1,True,248,85,85,42
+2,Cr,Chemical Composition,TH + T,All composition values,0.5,0.63,True,248,85,85,42
+2,Cr,Chemical Composition,TH + T,All composition values,0.75,0.96,True,248,85,85,42
+2,Cr,Chemical Composition,TH + T,All composition values,0.9,1.05,True,248,85,85,42
+2,Cu,Chemical Composition,C + D + T,All composition values,0.1,0.07,True,28,7,7,7
+2,Cu,Chemical Composition,C + D + T,All composition values,0.25,0.08,True,28,7,7,7
+2,Cu,Chemical Composition,C + D + T,All composition values,0.5,0.11,True,28,7,7,7
+2,Cu,Chemical Composition,C + D + T,All composition values,0.75,0.12,True,28,7,7,7
+2,Cu,Chemical Composition,C + D + T,All composition values,0.9,0.16,True,28,7,7,7
+2,Cu,Chemical Composition,None of four,All composition values,0.1,0.01,True,7,7,7,5
+2,Cu,Chemical Composition,None of four,All composition values,0.25,0.02,True,7,7,7,5
+2,Cu,Chemical Composition,None of four,All composition values,0.5,0.02,True,7,7,7,5
+2,Cu,Chemical Composition,None of four,All composition values,0.75,0.03,True,7,7,7,5
+2,Cu,Chemical Composition,None of four,All composition values,0.9,0.08,True,7,7,7,5
+2,Cu,Chemical Composition,TH + T,All composition values,0.1,0.01,True,248,85,85,17
+2,Cu,Chemical Composition,TH + T,All composition values,0.25,0.02,True,248,85,85,17
+2,Cu,Chemical Composition,TH + T,All composition values,0.5,0.05,True,248,85,85,17
+2,Cu,Chemical Composition,TH + T,All composition values,0.75,0.09,True,248,85,85,17
+2,Cu,Chemical Composition,TH + T,All composition values,0.9,0.12,True,248,85,85,17
+2,Mo,Chemical Composition,C + D + T,All composition values,0.1,0.05,True,28,7,7,6
+2,Mo,Chemical Composition,C + D + T,All composition values,0.25,0.15,True,28,7,7,6
+2,Mo,Chemical Composition,C + D + T,All composition values,0.5,0.15,True,28,7,7,6
+2,Mo,Chemical Composition,C + D + T,All composition values,0.75,0.17,True,28,7,7,6
+2,Mo,Chemical Composition,C + D + T,All composition values,0.9,0.18,True,28,7,7,6
+2,Mo,Chemical Composition,None of four,All composition values,0.1,0.0,True,7,7,7,1
+2,Mo,Chemical Composition,None of four,All composition values,0.25,0.0,True,7,7,7,1
+2,Mo,Chemical Composition,None of four,All composition values,0.5,0.0,True,7,7,7,1
+2,Mo,Chemical Composition,None of four,All composition values,0.75,0.0,True,7,7,7,1
+2,Mo,Chemical Composition,None of four,All composition values,0.9,0.0,True,7,7,7,1
+2,Mo,Chemical Composition,TH + T,All composition values,0.1,0.0,True,248,85,85,12
+2,Mo,Chemical Composition,TH + T,All composition values,0.25,0.0,True,248,85,85,12
+2,Mo,Chemical Composition,TH + T,All composition values,0.5,0.0,True,248,85,85,12
+2,Mo,Chemical Composition,TH + T,All composition values,0.75,0.16,True,248,85,85,12
+2,Mo,Chemical Composition,TH + T,All composition values,0.9,0.18,True,248,85,85,12
+2,NT,Heat Treatment,C + D + T,Positive,0.1,930.0,True,28,7,28,1
+2,NT,Heat Treatment,C + D + T,Positive,0.25,930.0,True,28,7,28,1
+2,NT,Heat Treatment,C + D + T,Positive,0.5,930.0,True,28,7,28,1
+2,NT,Heat Treatment,C + D + T,Positive,0.75,930.0,True,28,7,28,1
+2,NT,Heat Treatment,C + D + T,Positive,0.9,930.0,True,28,7,28,1
+2,NT,Heat Treatment,None of four,Positive,0.1,885.0,True,7,7,7,1
+2,NT,Heat Treatment,None of four,Positive,0.25,885.0,True,7,7,7,1
+2,NT,Heat Treatment,None of four,Positive,0.5,885.0,True,7,7,7,1
+2,NT,Heat Treatment,None of four,Positive,0.75,885.0,True,7,7,7,1
+2,NT,Heat Treatment,None of four,Positive,0.9,885.0,True,7,7,7,1
+2,NT,Heat Treatment,TH + T,Positive,0.1,845.0,True,248,85,248,5
+2,NT,Heat Treatment,TH + T,Positive,0.25,865.0,True,248,85,248,5
+2,NT,Heat Treatment,TH + T,Positive,0.5,870.0,True,248,85,248,5
+2,NT,Heat Treatment,TH + T,Positive,0.75,870.0,True,248,85,248,5
+2,NT,Heat Treatment,TH + T,Positive,0.9,870.0,True,248,85,248,5
+2,THT,Heat Treatment,C + D + T,Positive,0.1,30.0,True,28,7,28,1
+2,THT,Heat Treatment,C + D + T,Positive,0.25,30.0,True,28,7,28,1
+2,THT,Heat Treatment,C + D + T,Positive,0.5,30.0,True,28,7,28,1
+2,THT,Heat Treatment,C + D + T,Positive,0.75,30.0,True,28,7,28,1
+2,THT,Heat Treatment,C + D + T,Positive,0.9,30.0,True,28,7,28,1
+2,THT,Heat Treatment,None of four,Positive,0.1,30.0,True,7,7,7,1
+2,THT,Heat Treatment,None of four,Positive,0.25,30.0,True,7,7,7,1
+2,THT,Heat Treatment,None of four,Positive,0.5,30.0,True,7,7,7,1
+2,THT,Heat Treatment,None of four,Positive,0.75,30.0,True,7,7,7,1
+2,THT,Heat Treatment,None of four,Positive,0.9,30.0,True,7,7,7,1
+2,THT,Heat Treatment,TH + T,Positive,0.1,845.0,True,248,85,248,4
+2,THT,Heat Treatment,TH + T,Positive,0.25,845.0,True,248,85,248,4
+2,THT,Heat Treatment,TH + T,Positive,0.5,845.0,True,248,85,248,4
+2,THT,Heat Treatment,TH + T,Positive,0.75,855.0,True,248,85,248,4
+2,THT,Heat Treatment,TH + T,Positive,0.9,865.0,True,248,85,248,4
+2,THt,Heat Treatment,C + D + T,Zero,0.1,0.0,True,28,7,28,1
+2,THt,Heat Treatment,C + D + T,Zero,0.25,0.0,True,28,7,28,1
+2,THt,Heat Treatment,C + D + T,Zero,0.5,0.0,True,28,7,28,1
+2,THt,Heat Treatment,C + D + T,Zero,0.75,0.0,True,28,7,28,1
+2,THt,Heat Treatment,C + D + T,Zero,0.9,0.0,True,28,7,28,1
+2,THt,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+2,THt,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+2,THt,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+2,THt,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+2,THt,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+2,THt,Heat Treatment,TH + T,Positive,0.1,30.0,True,248,85,248,1
+2,THt,Heat Treatment,TH + T,Positive,0.25,30.0,True,248,85,248,1
+2,THt,Heat Treatment,TH + T,Positive,0.5,30.0,True,248,85,248,1
+2,THt,Heat Treatment,TH + T,Positive,0.75,30.0,True,248,85,248,1
+2,THt,Heat Treatment,TH + T,Positive,0.9,30.0,True,248,85,248,1
+2,THQCr,Heat Treatment,C + D + T,Zero,0.1,0.0,True,28,7,28,1
+2,THQCr,Heat Treatment,C + D + T,Zero,0.25,0.0,True,28,7,28,1
+2,THQCr,Heat Treatment,C + D + T,Zero,0.5,0.0,True,28,7,28,1
+2,THQCr,Heat Treatment,C + D + T,Zero,0.75,0.0,True,28,7,28,1
+2,THQCr,Heat Treatment,C + D + T,Zero,0.9,0.0,True,28,7,28,1
+2,THQCr,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+2,THQCr,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+2,THQCr,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+2,THQCr,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+2,THQCr,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+2,THQCr,Heat Treatment,TH + T,Positive,0.1,8.0,True,248,85,248,2
+2,THQCr,Heat Treatment,TH + T,Positive,0.25,8.0,True,248,85,248,2
+2,THQCr,Heat Treatment,TH + T,Positive,0.5,8.0,True,248,85,248,2
+2,THQCr,Heat Treatment,TH + T,Positive,0.75,24.0,True,248,85,248,2
+2,THQCr,Heat Treatment,TH + T,Positive,0.9,24.0,True,248,85,248,2
+2,CT,Heat Treatment,C + D + T,Positive,0.1,930.0,True,28,7,28,1
+2,CT,Heat Treatment,C + D + T,Positive,0.25,930.0,True,28,7,28,1
+2,CT,Heat Treatment,C + D + T,Positive,0.5,930.0,True,28,7,28,1
+2,CT,Heat Treatment,C + D + T,Positive,0.75,930.0,True,28,7,28,1
+2,CT,Heat Treatment,C + D + T,Positive,0.9,930.0,True,28,7,28,1
+2,CT,Heat Treatment,None of four,Positive,0.1,30.0,True,7,7,7,1
+2,CT,Heat Treatment,None of four,Positive,0.25,30.0,True,7,7,7,1
+2,CT,Heat Treatment,None of four,Positive,0.5,30.0,True,7,7,7,1
+2,CT,Heat Treatment,None of four,Positive,0.75,30.0,True,7,7,7,1
+2,CT,Heat Treatment,None of four,Positive,0.9,30.0,True,7,7,7,1
+2,CT,Heat Treatment,TH + T,Positive,0.1,30.0,True,248,85,248,1
+2,CT,Heat Treatment,TH + T,Positive,0.25,30.0,True,248,85,248,1
+2,CT,Heat Treatment,TH + T,Positive,0.5,30.0,True,248,85,248,1
+2,CT,Heat Treatment,TH + T,Positive,0.75,30.0,True,248,85,248,1
+2,CT,Heat Treatment,TH + T,Positive,0.9,30.0,True,248,85,248,1
+2,Ct,Heat Treatment,C + D + T,Positive,0.1,100.2,True,28,7,28,11
+2,Ct,Heat Treatment,C + D + T,Positive,0.25,340.2,True,28,7,28,11
+2,Ct,Heat Treatment,C + D + T,Positive,0.5,450.0,True,28,7,28,11
+2,Ct,Heat Treatment,C + D + T,Positive,0.75,499.8,True,28,7,28,11
+2,Ct,Heat Treatment,C + D + T,Positive,0.9,510.0,True,28,7,28,11
+2,Ct,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+2,Ct,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+2,Ct,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+2,Ct,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+2,Ct,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+2,Ct,Heat Treatment,TH + T,Zero,0.1,0.0,True,248,85,248,1
+2,Ct,Heat Treatment,TH + T,Zero,0.25,0.0,True,248,85,248,1
+2,Ct,Heat Treatment,TH + T,Zero,0.5,0.0,True,248,85,248,1
+2,Ct,Heat Treatment,TH + T,Zero,0.75,0.0,True,248,85,248,1
+2,Ct,Heat Treatment,TH + T,Zero,0.9,0.0,True,248,85,248,1
+2,DT,Heat Treatment,C + D + T,Positive,0.1,850.0,True,28,7,28,6
+2,DT,Heat Treatment,C + D + T,Positive,0.25,882.381,True,28,7,28,6
+2,DT,Heat Treatment,C + D + T,Positive,0.5,895.812,True,28,7,28,6
+2,DT,Heat Treatment,C + D + T,Positive,0.75,895.812,True,28,7,28,6
+2,DT,Heat Treatment,C + D + T,Positive,0.9,895.812,True,28,7,28,6
+2,DT,Heat Treatment,None of four,Positive,0.1,30.0,True,7,7,7,1
+2,DT,Heat Treatment,None of four,Positive,0.25,30.0,True,7,7,7,1
+2,DT,Heat Treatment,None of four,Positive,0.5,30.0,True,7,7,7,1
+2,DT,Heat Treatment,None of four,Positive,0.75,30.0,True,7,7,7,1
+2,DT,Heat Treatment,None of four,Positive,0.9,30.0,True,7,7,7,1
+2,DT,Heat Treatment,TH + T,Positive,0.1,30.0,True,248,85,248,1
+2,DT,Heat Treatment,TH + T,Positive,0.25,30.0,True,248,85,248,1
+2,DT,Heat Treatment,TH + T,Positive,0.5,30.0,True,248,85,248,1
+2,DT,Heat Treatment,TH + T,Positive,0.75,30.0,True,248,85,248,1
+2,DT,Heat Treatment,TH + T,Positive,0.9,30.0,True,248,85,248,1
+2,Dt,Heat Treatment,C + D + T,Positive,0.1,15.0,True,28,7,28,6
+2,Dt,Heat Treatment,C + D + T,Positive,0.25,34.8,True,28,7,28,6
+2,Dt,Heat Treatment,C + D + T,Positive,0.5,49.8,True,28,7,28,6
+2,Dt,Heat Treatment,C + D + T,Positive,0.75,70.2,True,28,7,28,6
+2,Dt,Heat Treatment,C + D + T,Positive,0.9,70.2,True,28,7,28,6
+2,Dt,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+2,Dt,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+2,Dt,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+2,Dt,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+2,Dt,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+2,Dt,Heat Treatment,TH + T,Zero,0.1,0.0,True,248,85,248,1
+2,Dt,Heat Treatment,TH + T,Zero,0.25,0.0,True,248,85,248,1
+2,Dt,Heat Treatment,TH + T,Zero,0.5,0.0,True,248,85,248,1
+2,Dt,Heat Treatment,TH + T,Zero,0.75,0.0,True,248,85,248,1
+2,Dt,Heat Treatment,TH + T,Zero,0.9,0.0,True,248,85,248,1
+2,QmT,Heat Treatment,C + D + T,Positive,0.1,60.0,True,28,7,28,2
+2,QmT,Heat Treatment,C + D + T,Positive,0.25,60.0,True,28,7,28,2
+2,QmT,Heat Treatment,C + D + T,Positive,0.5,60.0,True,28,7,28,2
+2,QmT,Heat Treatment,C + D + T,Positive,0.75,60.0,True,28,7,28,2
+2,QmT,Heat Treatment,C + D + T,Positive,0.9,140.0,True,28,7,28,2
+2,QmT,Heat Treatment,None of four,Positive,0.1,30.0,True,7,7,7,1
+2,QmT,Heat Treatment,None of four,Positive,0.25,30.0,True,7,7,7,1
+2,QmT,Heat Treatment,None of four,Positive,0.5,30.0,True,7,7,7,1
+2,QmT,Heat Treatment,None of four,Positive,0.75,30.0,True,7,7,7,1
+2,QmT,Heat Treatment,None of four,Positive,0.9,30.0,True,7,7,7,1
+2,QmT,Heat Treatment,TH + T,Positive,0.1,30.0,True,248,85,248,1
+2,QmT,Heat Treatment,TH + T,Positive,0.25,30.0,True,248,85,248,1
+2,QmT,Heat Treatment,TH + T,Positive,0.5,30.0,True,248,85,248,1
+2,QmT,Heat Treatment,TH + T,Positive,0.75,30.0,True,248,85,248,1
+2,QmT,Heat Treatment,TH + T,Positive,0.9,30.0,True,248,85,248,1
+2,TT,Heat Treatment,C + D + T,Positive,0.1,160.0,True,28,7,28,2
+2,TT,Heat Treatment,C + D + T,Positive,0.25,160.0,True,28,7,28,2
+2,TT,Heat Treatment,C + D + T,Positive,0.5,160.0,True,28,7,28,2
+2,TT,Heat Treatment,C + D + T,Positive,0.75,160.0,True,28,7,28,2
+2,TT,Heat Treatment,C + D + T,Positive,0.9,200.0,True,28,7,28,2
+2,TT,Heat Treatment,None of four,Positive,0.1,30.0,True,7,7,7,1
+2,TT,Heat Treatment,None of four,Positive,0.25,30.0,True,7,7,7,1
+2,TT,Heat Treatment,None of four,Positive,0.5,30.0,True,7,7,7,1
+2,TT,Heat Treatment,None of four,Positive,0.75,30.0,True,7,7,7,1
+2,TT,Heat Treatment,None of four,Positive,0.9,30.0,True,7,7,7,1
+2,TT,Heat Treatment,TH + T,Positive,0.1,550.0,True,248,85,248,10
+2,TT,Heat Treatment,TH + T,Positive,0.25,550.0,True,248,85,248,10
+2,TT,Heat Treatment,TH + T,Positive,0.5,600.0,True,248,85,248,10
+2,TT,Heat Treatment,TH + T,Positive,0.75,650.0,True,248,85,248,10
+2,TT,Heat Treatment,TH + T,Positive,0.9,650.0,True,248,85,248,10
+2,Tt,Heat Treatment,C + D + T,Positive,0.1,120.0,True,28,7,28,1
+2,Tt,Heat Treatment,C + D + T,Positive,0.25,120.0,True,28,7,28,1
+2,Tt,Heat Treatment,C + D + T,Positive,0.5,120.0,True,28,7,28,1
+2,Tt,Heat Treatment,C + D + T,Positive,0.75,120.0,True,28,7,28,1
+2,Tt,Heat Treatment,C + D + T,Positive,0.9,120.0,True,28,7,28,1
+2,Tt,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+2,Tt,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+2,Tt,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+2,Tt,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+2,Tt,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+2,Tt,Heat Treatment,TH + T,Positive,0.1,60.0,True,248,85,248,1
+2,Tt,Heat Treatment,TH + T,Positive,0.25,60.0,True,248,85,248,1
+2,Tt,Heat Treatment,TH + T,Positive,0.5,60.0,True,248,85,248,1
+2,Tt,Heat Treatment,TH + T,Positive,0.75,60.0,True,248,85,248,1
+2,Tt,Heat Treatment,TH + T,Positive,0.9,60.0,True,248,85,248,1
+2,TCr,Heat Treatment,C + D + T,Positive,0.1,0.5,True,28,7,28,1
+2,TCr,Heat Treatment,C + D + T,Positive,0.25,0.5,True,28,7,28,1
+2,TCr,Heat Treatment,C + D + T,Positive,0.5,0.5,True,28,7,28,1
+2,TCr,Heat Treatment,C + D + T,Positive,0.75,0.5,True,28,7,28,1
+2,TCr,Heat Treatment,C + D + T,Positive,0.9,0.5,True,28,7,28,1
+2,TCr,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+2,TCr,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+2,TCr,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+2,TCr,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+2,TCr,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+2,TCr,Heat Treatment,TH + T,Positive,0.1,24.0,True,248,85,248,1
+2,TCr,Heat Treatment,TH + T,Positive,0.25,24.0,True,248,85,248,1
+2,TCr,Heat Treatment,TH + T,Positive,0.5,24.0,True,248,85,248,1
+2,TCr,Heat Treatment,TH + T,Positive,0.75,24.0,True,248,85,248,1
+2,TCr,Heat Treatment,TH + T,Positive,0.9,24.0,True,248,85,248,1
+3,C,Chemical Composition,C + D + T,All composition values,0.1,0.18,True,28,7,7,4
+3,C,Chemical Composition,C + D + T,All composition values,0.25,0.2,True,28,7,7,4
+3,C,Chemical Composition,C + D + T,All composition values,0.5,0.21,True,28,7,7,4
+3,C,Chemical Composition,C + D + T,All composition values,0.75,0.21,True,28,7,7,4
+3,C,Chemical Composition,C + D + T,All composition values,0.9,0.23,True,28,7,7,4
+3,C,Chemical Composition,None of four,All composition values,0.1,0.22,True,7,7,7,4
+3,C,Chemical Composition,None of four,All composition values,0.25,0.26,True,7,7,7,4
+3,C,Chemical Composition,None of four,All composition values,0.5,0.26,True,7,7,7,4
+3,C,Chemical Composition,None of four,All composition values,0.75,0.27,True,7,7,7,4
+3,C,Chemical Composition,None of four,All composition values,0.9,0.27,True,7,7,7,4
+3,C,Chemical Composition,TH + T,All composition values,0.1,0.35,True,245,85,85,27
+3,C,Chemical Composition,TH + T,All composition values,0.25,0.37,True,245,85,85,27
+3,C,Chemical Composition,TH + T,All composition values,0.5,0.41,True,245,85,85,27
+3,C,Chemical Composition,TH + T,All composition values,0.75,0.44,True,245,85,85,27
+3,C,Chemical Composition,TH + T,All composition values,0.9,0.54,True,245,85,85,27
+3,Si,Chemical Composition,C + D + T,All composition values,0.1,0.26,True,28,7,7,5
+3,Si,Chemical Composition,C + D + T,All composition values,0.25,0.26,True,28,7,7,5
+3,Si,Chemical Composition,C + D + T,All composition values,0.5,0.29,True,28,7,7,5
+3,Si,Chemical Composition,C + D + T,All composition values,0.75,0.29,True,28,7,7,5
+3,Si,Chemical Composition,C + D + T,All composition values,0.9,0.32,True,28,7,7,5
+3,Si,Chemical Composition,None of four,All composition values,0.1,0.21,True,7,7,7,6
+3,Si,Chemical Composition,None of four,All composition values,0.25,0.23,True,7,7,7,6
+3,Si,Chemical Composition,None of four,All composition values,0.5,0.23,True,7,7,7,6
+3,Si,Chemical Composition,None of four,All composition values,0.75,0.25,True,7,7,7,6
+3,Si,Chemical Composition,None of four,All composition values,0.9,0.26,True,7,7,7,6
+3,Si,Chemical Composition,TH + T,All composition values,0.1,0.21,True,245,85,85,22
+3,Si,Chemical Composition,TH + T,All composition values,0.25,0.24,True,245,85,85,22
+3,Si,Chemical Composition,TH + T,All composition values,0.5,0.26,True,245,85,85,22
+3,Si,Chemical Composition,TH + T,All composition values,0.75,0.29,True,245,85,85,22
+3,Si,Chemical Composition,TH + T,All composition values,0.9,0.34,True,245,85,85,22
+3,Mn,Chemical Composition,C + D + T,All composition values,0.1,0.62,True,28,7,7,7
+3,Mn,Chemical Composition,C + D + T,All composition values,0.25,0.65,True,28,7,7,7
+3,Mn,Chemical Composition,C + D + T,All composition values,0.5,0.76,True,28,7,7,7
+3,Mn,Chemical Composition,C + D + T,All composition values,0.75,0.77,True,28,7,7,7
+3,Mn,Chemical Composition,C + D + T,All composition values,0.9,0.79,True,28,7,7,7
+3,Mn,Chemical Composition,None of four,All composition values,0.1,0.42,True,7,7,7,7
+3,Mn,Chemical Composition,None of four,All composition values,0.25,0.44,True,7,7,7,7
+3,Mn,Chemical Composition,None of four,All composition values,0.5,0.47,True,7,7,7,7
+3,Mn,Chemical Composition,None of four,All composition values,0.75,0.5,True,7,7,7,7
+3,Mn,Chemical Composition,None of four,All composition values,0.9,0.51,True,7,7,7,7
+3,Mn,Chemical Composition,TH + T,All composition values,0.1,0.69,True,245,85,85,38
+3,Mn,Chemical Composition,TH + T,All composition values,0.25,0.72,True,245,85,85,38
+3,Mn,Chemical Composition,TH + T,All composition values,0.5,0.77,True,245,85,85,38
+3,Mn,Chemical Composition,TH + T,All composition values,0.75,0.83,True,245,85,85,38
+3,Mn,Chemical Composition,TH + T,All composition values,0.9,1.5,True,245,85,85,38
+3,P,Chemical Composition,C + D + T,All composition values,0.1,0.009,True,28,7,7,6
+3,P,Chemical Composition,C + D + T,All composition values,0.25,0.011,True,28,7,7,6
+3,P,Chemical Composition,C + D + T,All composition values,0.5,0.015,True,28,7,7,6
+3,P,Chemical Composition,C + D + T,All composition values,0.75,0.015,True,28,7,7,6
+3,P,Chemical Composition,C + D + T,All composition values,0.9,0.016,True,28,7,7,6
+3,P,Chemical Composition,None of four,All composition values,0.1,0.017,True,7,7,7,6
+3,P,Chemical Composition,None of four,All composition values,0.25,0.018,True,7,7,7,6
+3,P,Chemical Composition,None of four,All composition values,0.5,0.02,True,7,7,7,6
+3,P,Chemical Composition,None of four,All composition values,0.75,0.021,True,7,7,7,6
+3,P,Chemical Composition,None of four,All composition values,0.9,0.021,True,7,7,7,6
+3,P,Chemical Composition,TH + T,All composition values,0.1,0.01,True,245,85,85,20
+3,P,Chemical Composition,TH + T,All composition values,0.25,0.012,True,245,85,85,20
+3,P,Chemical Composition,TH + T,All composition values,0.5,0.016,True,245,85,85,20
+3,P,Chemical Composition,TH + T,All composition values,0.75,0.019,True,245,85,85,20
+3,P,Chemical Composition,TH + T,All composition values,0.9,0.022,True,245,85,85,20
+3,S,Chemical Composition,C + D + T,All composition values,0.1,0.012,True,28,7,7,7
+3,S,Chemical Composition,C + D + T,All composition values,0.25,0.014,True,28,7,7,7
+3,S,Chemical Composition,C + D + T,All composition values,0.5,0.015,True,28,7,7,7
+3,S,Chemical Composition,C + D + T,All composition values,0.75,0.016,True,28,7,7,7
+3,S,Chemical Composition,C + D + T,All composition values,0.9,0.024,True,28,7,7,7
+3,S,Chemical Composition,None of four,All composition values,0.1,0.021,True,7,7,7,6
+3,S,Chemical Composition,None of four,All composition values,0.25,0.022,True,7,7,7,6
+3,S,Chemical Composition,None of four,All composition values,0.5,0.022,True,7,7,7,6
+3,S,Chemical Composition,None of four,All composition values,0.75,0.023,True,7,7,7,6
+3,S,Chemical Composition,None of four,All composition values,0.9,0.024,True,7,7,7,6
+3,S,Chemical Composition,TH + T,All composition values,0.1,0.007,True,245,85,85,26
+3,S,Chemical Composition,TH + T,All composition values,0.25,0.009,True,245,85,85,26
+3,S,Chemical Composition,TH + T,All composition values,0.5,0.015,True,245,85,85,26
+3,S,Chemical Composition,TH + T,All composition values,0.75,0.019,True,245,85,85,26
+3,S,Chemical Composition,TH + T,All composition values,0.9,0.022,True,245,85,85,26
+3,Ni,Chemical Composition,C + D + T,All composition values,0.1,0.07,True,28,7,7,7
+3,Ni,Chemical Composition,C + D + T,All composition values,0.25,0.44,True,28,7,7,7
+3,Ni,Chemical Composition,C + D + T,All composition values,0.5,0.46,True,28,7,7,7
+3,Ni,Chemical Composition,C + D + T,All composition values,0.75,0.56,True,28,7,7,7
+3,Ni,Chemical Composition,C + D + T,All composition values,0.9,1.62,True,28,7,7,7
+3,Ni,Chemical Composition,None of four,All composition values,0.1,0.01,True,7,7,7,3
+3,Ni,Chemical Composition,None of four,All composition values,0.25,0.01,True,7,7,7,3
+3,Ni,Chemical Composition,None of four,All composition values,0.5,0.01,True,7,7,7,3
+3,Ni,Chemical Composition,None of four,All composition values,0.75,0.02,True,7,7,7,3
+3,Ni,Chemical Composition,None of four,All composition values,0.9,0.02,True,7,7,7,3
+3,Ni,Chemical Composition,TH + T,All composition values,0.1,0.01,True,245,85,85,28
+3,Ni,Chemical Composition,TH + T,All composition values,0.25,0.02,True,245,85,85,28
+3,Ni,Chemical Composition,TH + T,All composition values,0.5,0.04,True,245,85,85,28
+3,Ni,Chemical Composition,TH + T,All composition values,0.75,0.12,True,245,85,85,28
+3,Ni,Chemical Composition,TH + T,All composition values,0.9,1.8,True,245,85,85,28
+3,Cr,Chemical Composition,C + D + T,All composition values,0.1,0.55,True,28,7,7,7
+3,Cr,Chemical Composition,C + D + T,All composition values,0.25,0.59,True,28,7,7,7
+3,Cr,Chemical Composition,C + D + T,All composition values,0.5,0.6,True,28,7,7,7
+3,Cr,Chemical Composition,C + D + T,All composition values,0.75,0.62,True,28,7,7,7
+3,Cr,Chemical Composition,C + D + T,All composition values,0.9,0.91,True,28,7,7,7
+3,Cr,Chemical Composition,None of four,All composition values,0.1,0.02,True,7,7,7,3
+3,Cr,Chemical Composition,None of four,All composition values,0.25,0.02,True,7,7,7,3
+3,Cr,Chemical Composition,None of four,All composition values,0.5,0.02,True,7,7,7,3
+3,Cr,Chemical Composition,None of four,All composition values,0.75,0.02,True,7,7,7,3
+3,Cr,Chemical Composition,None of four,All composition values,0.9,0.03,True,7,7,7,3
+3,Cr,Chemical Composition,TH + T,All composition values,0.1,0.04,True,245,85,85,48
+3,Cr,Chemical Composition,TH + T,All composition values,0.25,0.11,True,245,85,85,48
+3,Cr,Chemical Composition,TH + T,All composition values,0.5,0.68,True,245,85,85,48
+3,Cr,Chemical Composition,TH + T,All composition values,0.75,0.96,True,245,85,85,48
+3,Cr,Chemical Composition,TH + T,All composition values,0.9,1.06,True,245,85,85,48
+3,Cu,Chemical Composition,C + D + T,All composition values,0.1,0.07,True,28,7,7,6
+3,Cu,Chemical Composition,C + D + T,All composition values,0.25,0.07,True,28,7,7,6
+3,Cu,Chemical Composition,C + D + T,All composition values,0.5,0.08,True,28,7,7,6
+3,Cu,Chemical Composition,C + D + T,All composition values,0.75,0.11,True,28,7,7,6
+3,Cu,Chemical Composition,C + D + T,All composition values,0.9,0.12,True,28,7,7,6
+3,Cu,Chemical Composition,None of four,All composition values,0.1,0.01,True,7,7,7,3
+3,Cu,Chemical Composition,None of four,All composition values,0.25,0.01,True,7,7,7,3
+3,Cu,Chemical Composition,None of four,All composition values,0.5,0.01,True,7,7,7,3
+3,Cu,Chemical Composition,None of four,All composition values,0.75,0.02,True,7,7,7,3
+3,Cu,Chemical Composition,None of four,All composition values,0.9,0.02,True,7,7,7,3
+3,Cu,Chemical Composition,TH + T,All composition values,0.1,0.01,True,245,85,85,18
+3,Cu,Chemical Composition,TH + T,All composition values,0.25,0.02,True,245,85,85,18
+3,Cu,Chemical Composition,TH + T,All composition values,0.5,0.05,True,245,85,85,18
+3,Cu,Chemical Composition,TH + T,All composition values,0.75,0.1,True,245,85,85,18
+3,Cu,Chemical Composition,TH + T,All composition values,0.9,0.12,True,245,85,85,18
+3,Mo,Chemical Composition,C + D + T,All composition values,0.1,0.15,True,28,7,7,6
+3,Mo,Chemical Composition,C + D + T,All composition values,0.25,0.16,True,28,7,7,6
+3,Mo,Chemical Composition,C + D + T,All composition values,0.5,0.17,True,28,7,7,6
+3,Mo,Chemical Composition,C + D + T,All composition values,0.75,0.18,True,28,7,7,6
+3,Mo,Chemical Composition,C + D + T,All composition values,0.9,0.19,True,28,7,7,6
+3,Mo,Chemical Composition,None of four,All composition values,0.1,0.0,True,7,7,7,1
+3,Mo,Chemical Composition,None of four,All composition values,0.25,0.0,True,7,7,7,1
+3,Mo,Chemical Composition,None of four,All composition values,0.5,0.0,True,7,7,7,1
+3,Mo,Chemical Composition,None of four,All composition values,0.75,0.0,True,7,7,7,1
+3,Mo,Chemical Composition,None of four,All composition values,0.9,0.0,True,7,7,7,1
+3,Mo,Chemical Composition,TH + T,All composition values,0.1,0.0,True,245,85,85,12
+3,Mo,Chemical Composition,TH + T,All composition values,0.25,0.0,True,245,85,85,12
+3,Mo,Chemical Composition,TH + T,All composition values,0.5,0.0,True,245,85,85,12
+3,Mo,Chemical Composition,TH + T,All composition values,0.75,0.16,True,245,85,85,12
+3,Mo,Chemical Composition,TH + T,All composition values,0.9,0.19,True,245,85,85,12
+3,NT,Heat Treatment,C + D + T,Positive,0.1,930.0,True,28,7,28,1
+3,NT,Heat Treatment,C + D + T,Positive,0.25,930.0,True,28,7,28,1
+3,NT,Heat Treatment,C + D + T,Positive,0.5,930.0,True,28,7,28,1
+3,NT,Heat Treatment,C + D + T,Positive,0.75,930.0,True,28,7,28,1
+3,NT,Heat Treatment,C + D + T,Positive,0.9,930.0,True,28,7,28,1
+3,NT,Heat Treatment,None of four,Positive,0.1,885.0,True,7,7,7,1
+3,NT,Heat Treatment,None of four,Positive,0.25,885.0,True,7,7,7,1
+3,NT,Heat Treatment,None of four,Positive,0.5,885.0,True,7,7,7,1
+3,NT,Heat Treatment,None of four,Positive,0.75,885.0,True,7,7,7,1
+3,NT,Heat Treatment,None of four,Positive,0.9,885.0,True,7,7,7,1
+3,NT,Heat Treatment,TH + T,Positive,0.1,845.0,True,245,85,245,5
+3,NT,Heat Treatment,TH + T,Positive,0.25,865.0,True,245,85,245,5
+3,NT,Heat Treatment,TH + T,Positive,0.5,870.0,True,245,85,245,5
+3,NT,Heat Treatment,TH + T,Positive,0.75,870.0,True,245,85,245,5
+3,NT,Heat Treatment,TH + T,Positive,0.9,870.0,True,245,85,245,5
+3,THT,Heat Treatment,C + D + T,Positive,0.1,30.0,True,28,7,28,1
+3,THT,Heat Treatment,C + D + T,Positive,0.25,30.0,True,28,7,28,1
+3,THT,Heat Treatment,C + D + T,Positive,0.5,30.0,True,28,7,28,1
+3,THT,Heat Treatment,C + D + T,Positive,0.75,30.0,True,28,7,28,1
+3,THT,Heat Treatment,C + D + T,Positive,0.9,30.0,True,28,7,28,1
+3,THT,Heat Treatment,None of four,Positive,0.1,30.0,True,7,7,7,1
+3,THT,Heat Treatment,None of four,Positive,0.25,30.0,True,7,7,7,1
+3,THT,Heat Treatment,None of four,Positive,0.5,30.0,True,7,7,7,1
+3,THT,Heat Treatment,None of four,Positive,0.75,30.0,True,7,7,7,1
+3,THT,Heat Treatment,None of four,Positive,0.9,30.0,True,7,7,7,1
+3,THT,Heat Treatment,TH + T,Positive,0.1,845.0,True,245,85,245,4
+3,THT,Heat Treatment,TH + T,Positive,0.25,845.0,True,245,85,245,4
+3,THT,Heat Treatment,TH + T,Positive,0.5,845.0,True,245,85,245,4
+3,THT,Heat Treatment,TH + T,Positive,0.75,855.0,True,245,85,245,4
+3,THT,Heat Treatment,TH + T,Positive,0.9,865.0,True,245,85,245,4
+3,THt,Heat Treatment,C + D + T,Zero,0.1,0.0,True,28,7,28,1
+3,THt,Heat Treatment,C + D + T,Zero,0.25,0.0,True,28,7,28,1
+3,THt,Heat Treatment,C + D + T,Zero,0.5,0.0,True,28,7,28,1
+3,THt,Heat Treatment,C + D + T,Zero,0.75,0.0,True,28,7,28,1
+3,THt,Heat Treatment,C + D + T,Zero,0.9,0.0,True,28,7,28,1
+3,THt,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+3,THt,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+3,THt,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+3,THt,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+3,THt,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+3,THt,Heat Treatment,TH + T,Positive,0.1,30.0,True,245,85,245,1
+3,THt,Heat Treatment,TH + T,Positive,0.25,30.0,True,245,85,245,1
+3,THt,Heat Treatment,TH + T,Positive,0.5,30.0,True,245,85,245,1
+3,THt,Heat Treatment,TH + T,Positive,0.75,30.0,True,245,85,245,1
+3,THt,Heat Treatment,TH + T,Positive,0.9,30.0,True,245,85,245,1
+3,THQCr,Heat Treatment,C + D + T,Zero,0.1,0.0,True,28,7,28,1
+3,THQCr,Heat Treatment,C + D + T,Zero,0.25,0.0,True,28,7,28,1
+3,THQCr,Heat Treatment,C + D + T,Zero,0.5,0.0,True,28,7,28,1
+3,THQCr,Heat Treatment,C + D + T,Zero,0.75,0.0,True,28,7,28,1
+3,THQCr,Heat Treatment,C + D + T,Zero,0.9,0.0,True,28,7,28,1
+3,THQCr,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+3,THQCr,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+3,THQCr,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+3,THQCr,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+3,THQCr,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+3,THQCr,Heat Treatment,TH + T,Positive,0.1,8.0,True,245,85,245,2
+3,THQCr,Heat Treatment,TH + T,Positive,0.25,8.0,True,245,85,245,2
+3,THQCr,Heat Treatment,TH + T,Positive,0.5,8.0,True,245,85,245,2
+3,THQCr,Heat Treatment,TH + T,Positive,0.75,24.0,True,245,85,245,2
+3,THQCr,Heat Treatment,TH + T,Positive,0.9,24.0,True,245,85,245,2
+3,CT,Heat Treatment,C + D + T,Positive,0.1,930.0,True,28,7,28,1
+3,CT,Heat Treatment,C + D + T,Positive,0.25,930.0,True,28,7,28,1
+3,CT,Heat Treatment,C + D + T,Positive,0.5,930.0,True,28,7,28,1
+3,CT,Heat Treatment,C + D + T,Positive,0.75,930.0,True,28,7,28,1
+3,CT,Heat Treatment,C + D + T,Positive,0.9,930.0,True,28,7,28,1
+3,CT,Heat Treatment,None of four,Positive,0.1,30.0,True,7,7,7,1
+3,CT,Heat Treatment,None of four,Positive,0.25,30.0,True,7,7,7,1
+3,CT,Heat Treatment,None of four,Positive,0.5,30.0,True,7,7,7,1
+3,CT,Heat Treatment,None of four,Positive,0.75,30.0,True,7,7,7,1
+3,CT,Heat Treatment,None of four,Positive,0.9,30.0,True,7,7,7,1
+3,CT,Heat Treatment,TH + T,Positive,0.1,30.0,True,245,85,245,1
+3,CT,Heat Treatment,TH + T,Positive,0.25,30.0,True,245,85,245,1
+3,CT,Heat Treatment,TH + T,Positive,0.5,30.0,True,245,85,245,1
+3,CT,Heat Treatment,TH + T,Positive,0.75,30.0,True,245,85,245,1
+3,CT,Heat Treatment,TH + T,Positive,0.9,30.0,True,245,85,245,1
+3,Ct,Heat Treatment,C + D + T,Positive,0.1,130.2,True,28,7,28,8
+3,Ct,Heat Treatment,C + D + T,Positive,0.25,340.2,True,28,7,28,8
+3,Ct,Heat Treatment,C + D + T,Positive,0.5,450.0,True,28,7,28,8
+3,Ct,Heat Treatment,C + D + T,Positive,0.75,469.8,True,28,7,28,8
+3,Ct,Heat Treatment,C + D + T,Positive,0.9,510.0,True,28,7,28,8
+3,Ct,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+3,Ct,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+3,Ct,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+3,Ct,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+3,Ct,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+3,Ct,Heat Treatment,TH + T,Zero,0.1,0.0,True,245,85,245,1
+3,Ct,Heat Treatment,TH + T,Zero,0.25,0.0,True,245,85,245,1
+3,Ct,Heat Treatment,TH + T,Zero,0.5,0.0,True,245,85,245,1
+3,Ct,Heat Treatment,TH + T,Zero,0.75,0.0,True,245,85,245,1
+3,Ct,Heat Treatment,TH + T,Zero,0.9,0.0,True,245,85,245,1
+3,DT,Heat Treatment,C + D + T,Positive,0.1,850.0,True,28,7,28,6
+3,DT,Heat Treatment,C + D + T,Positive,0.25,850.0,True,28,7,28,6
+3,DT,Heat Treatment,C + D + T,Positive,0.5,895.517,True,28,7,28,6
+3,DT,Heat Treatment,C + D + T,Positive,0.75,895.812,True,28,7,28,6
+3,DT,Heat Treatment,C + D + T,Positive,0.9,895.812,True,28,7,28,6
+3,DT,Heat Treatment,None of four,Positive,0.1,30.0,True,7,7,7,1
+3,DT,Heat Treatment,None of four,Positive,0.25,30.0,True,7,7,7,1
+3,DT,Heat Treatment,None of four,Positive,0.5,30.0,True,7,7,7,1
+3,DT,Heat Treatment,None of four,Positive,0.75,30.0,True,7,7,7,1
+3,DT,Heat Treatment,None of four,Positive,0.9,30.0,True,7,7,7,1
+3,DT,Heat Treatment,TH + T,Positive,0.1,30.0,True,245,85,245,1
+3,DT,Heat Treatment,TH + T,Positive,0.25,30.0,True,245,85,245,1
+3,DT,Heat Treatment,TH + T,Positive,0.5,30.0,True,245,85,245,1
+3,DT,Heat Treatment,TH + T,Positive,0.75,30.0,True,245,85,245,1
+3,DT,Heat Treatment,TH + T,Positive,0.9,30.0,True,245,85,245,1
+3,Dt,Heat Treatment,C + D + T,Positive,0.1,15.0,True,28,7,28,6
+3,Dt,Heat Treatment,C + D + T,Positive,0.25,15.0,True,28,7,28,6
+3,Dt,Heat Treatment,C + D + T,Positive,0.5,34.8,True,28,7,28,6
+3,Dt,Heat Treatment,C + D + T,Positive,0.75,49.8,True,28,7,28,6
+3,Dt,Heat Treatment,C + D + T,Positive,0.9,70.2,True,28,7,28,6
+3,Dt,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+3,Dt,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+3,Dt,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+3,Dt,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+3,Dt,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+3,Dt,Heat Treatment,TH + T,Zero,0.1,0.0,True,245,85,245,1
+3,Dt,Heat Treatment,TH + T,Zero,0.25,0.0,True,245,85,245,1
+3,Dt,Heat Treatment,TH + T,Zero,0.5,0.0,True,245,85,245,1
+3,Dt,Heat Treatment,TH + T,Zero,0.75,0.0,True,245,85,245,1
+3,Dt,Heat Treatment,TH + T,Zero,0.9,0.0,True,245,85,245,1
+3,QmT,Heat Treatment,C + D + T,Positive,0.1,60.0,True,28,7,28,2
+3,QmT,Heat Treatment,C + D + T,Positive,0.25,60.0,True,28,7,28,2
+3,QmT,Heat Treatment,C + D + T,Positive,0.5,60.0,True,28,7,28,2
+3,QmT,Heat Treatment,C + D + T,Positive,0.75,60.0,True,28,7,28,2
+3,QmT,Heat Treatment,C + D + T,Positive,0.9,140.0,True,28,7,28,2
+3,QmT,Heat Treatment,None of four,Positive,0.1,30.0,True,7,7,7,1
+3,QmT,Heat Treatment,None of four,Positive,0.25,30.0,True,7,7,7,1
+3,QmT,Heat Treatment,None of four,Positive,0.5,30.0,True,7,7,7,1
+3,QmT,Heat Treatment,None of four,Positive,0.75,30.0,True,7,7,7,1
+3,QmT,Heat Treatment,None of four,Positive,0.9,30.0,True,7,7,7,1
+3,QmT,Heat Treatment,TH + T,Positive,0.1,30.0,True,245,85,245,1
+3,QmT,Heat Treatment,TH + T,Positive,0.25,30.0,True,245,85,245,1
+3,QmT,Heat Treatment,TH + T,Positive,0.5,30.0,True,245,85,245,1
+3,QmT,Heat Treatment,TH + T,Positive,0.75,30.0,True,245,85,245,1
+3,QmT,Heat Treatment,TH + T,Positive,0.9,30.0,True,245,85,245,1
+3,TT,Heat Treatment,C + D + T,Positive,0.1,160.0,True,28,7,28,2
+3,TT,Heat Treatment,C + D + T,Positive,0.25,160.0,True,28,7,28,2
+3,TT,Heat Treatment,C + D + T,Positive,0.5,160.0,True,28,7,28,2
+3,TT,Heat Treatment,C + D + T,Positive,0.75,160.0,True,28,7,28,2
+3,TT,Heat Treatment,C + D + T,Positive,0.9,200.0,True,28,7,28,2
+3,TT,Heat Treatment,None of four,Positive,0.1,30.0,True,7,7,7,1
+3,TT,Heat Treatment,None of four,Positive,0.25,30.0,True,7,7,7,1
+3,TT,Heat Treatment,None of four,Positive,0.5,30.0,True,7,7,7,1
+3,TT,Heat Treatment,None of four,Positive,0.75,30.0,True,7,7,7,1
+3,TT,Heat Treatment,None of four,Positive,0.9,30.0,True,7,7,7,1
+3,TT,Heat Treatment,TH + T,Positive,0.1,550.0,True,245,85,245,10
+3,TT,Heat Treatment,TH + T,Positive,0.25,550.0,True,245,85,245,10
+3,TT,Heat Treatment,TH + T,Positive,0.5,600.0,True,245,85,245,10
+3,TT,Heat Treatment,TH + T,Positive,0.75,650.0,True,245,85,245,10
+3,TT,Heat Treatment,TH + T,Positive,0.9,650.0,True,245,85,245,10
+3,Tt,Heat Treatment,C + D + T,Positive,0.1,120.0,True,28,7,28,1
+3,Tt,Heat Treatment,C + D + T,Positive,0.25,120.0,True,28,7,28,1
+3,Tt,Heat Treatment,C + D + T,Positive,0.5,120.0,True,28,7,28,1
+3,Tt,Heat Treatment,C + D + T,Positive,0.75,120.0,True,28,7,28,1
+3,Tt,Heat Treatment,C + D + T,Positive,0.9,120.0,True,28,7,28,1
+3,Tt,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+3,Tt,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+3,Tt,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+3,Tt,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+3,Tt,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+3,Tt,Heat Treatment,TH + T,Positive,0.1,60.0,True,245,85,245,1
+3,Tt,Heat Treatment,TH + T,Positive,0.25,60.0,True,245,85,245,1
+3,Tt,Heat Treatment,TH + T,Positive,0.5,60.0,True,245,85,245,1
+3,Tt,Heat Treatment,TH + T,Positive,0.75,60.0,True,245,85,245,1
+3,Tt,Heat Treatment,TH + T,Positive,0.9,60.0,True,245,85,245,1
+3,TCr,Heat Treatment,C + D + T,Positive,0.1,0.5,True,28,7,28,1
+3,TCr,Heat Treatment,C + D + T,Positive,0.25,0.5,True,28,7,28,1
+3,TCr,Heat Treatment,C + D + T,Positive,0.5,0.5,True,28,7,28,1
+3,TCr,Heat Treatment,C + D + T,Positive,0.75,0.5,True,28,7,28,1
+3,TCr,Heat Treatment,C + D + T,Positive,0.9,0.5,True,28,7,28,1
+3,TCr,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+3,TCr,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+3,TCr,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+3,TCr,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+3,TCr,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+3,TCr,Heat Treatment,TH + T,Positive,0.1,24.0,True,245,85,245,1
+3,TCr,Heat Treatment,TH + T,Positive,0.25,24.0,True,245,85,245,1
+3,TCr,Heat Treatment,TH + T,Positive,0.5,24.0,True,245,85,245,1
+3,TCr,Heat Treatment,TH + T,Positive,0.75,24.0,True,245,85,245,1
+3,TCr,Heat Treatment,TH + T,Positive,0.9,24.0,True,245,85,245,1
+4,C,Chemical Composition,C + D + T,All composition values,0.1,0.19,True,28,7,7,5
+4,C,Chemical Composition,C + D + T,All composition values,0.25,0.2,True,28,7,7,5
+4,C,Chemical Composition,C + D + T,All composition values,0.5,0.21,True,28,7,7,5
+4,C,Chemical Composition,C + D + T,All composition values,0.75,0.21,True,28,7,7,5
+4,C,Chemical Composition,C + D + T,All composition values,0.9,0.23,True,28,7,7,5
+4,C,Chemical Composition,None of four,All composition values,0.1,0.22,True,8,8,8,5
+4,C,Chemical Composition,None of four,All composition values,0.25,0.25,True,8,8,8,5
+4,C,Chemical Composition,None of four,All composition values,0.5,0.26,True,8,8,8,5
+4,C,Chemical Composition,None of four,All composition values,0.75,0.26,True,8,8,8,5
+4,C,Chemical Composition,None of four,All composition values,0.9,0.27,True,8,8,8,5
+4,C,Chemical Composition,TH + T,All composition values,0.1,0.34,True,239,84,84,30
+4,C,Chemical Composition,TH + T,All composition values,0.25,0.37,True,239,84,84,30
+4,C,Chemical Composition,TH + T,All composition values,0.5,0.41,True,239,84,84,30
+4,C,Chemical Composition,TH + T,All composition values,0.75,0.45,True,239,84,84,30
+4,C,Chemical Composition,TH + T,All composition values,0.9,0.54,True,239,84,84,30
+4,Si,Chemical Composition,C + D + T,All composition values,0.1,0.21,True,28,7,7,5
+4,Si,Chemical Composition,C + D + T,All composition values,0.25,0.26,True,28,7,7,5
+4,Si,Chemical Composition,C + D + T,All composition values,0.5,0.26,True,28,7,7,5
+4,Si,Chemical Composition,C + D + T,All composition values,0.75,0.29,True,28,7,7,5
+4,Si,Chemical Composition,C + D + T,All composition values,0.9,0.29,True,28,7,7,5
+4,Si,Chemical Composition,None of four,All composition values,0.1,0.19,True,8,8,8,7
+4,Si,Chemical Composition,None of four,All composition values,0.25,0.21,True,8,8,8,7
+4,Si,Chemical Composition,None of four,All composition values,0.5,0.23,True,8,8,8,7
+4,Si,Chemical Composition,None of four,All composition values,0.75,0.23,True,8,8,8,7
+4,Si,Chemical Composition,None of four,All composition values,0.9,0.26,True,8,8,8,7
+4,Si,Chemical Composition,TH + T,All composition values,0.1,0.21,True,239,84,84,22
+4,Si,Chemical Composition,TH + T,All composition values,0.25,0.24,True,239,84,84,22
+4,Si,Chemical Composition,TH + T,All composition values,0.5,0.26,True,239,84,84,22
+4,Si,Chemical Composition,TH + T,All composition values,0.75,0.29,True,239,84,84,22
+4,Si,Chemical Composition,TH + T,All composition values,0.9,0.34,True,239,84,84,22
+4,Mn,Chemical Composition,C + D + T,All composition values,0.1,0.65,True,28,7,7,6
+4,Mn,Chemical Composition,C + D + T,All composition values,0.25,0.76,True,28,7,7,6
+4,Mn,Chemical Composition,C + D + T,All composition values,0.5,0.77,True,28,7,7,6
+4,Mn,Chemical Composition,C + D + T,All composition values,0.75,0.77,True,28,7,7,6
+4,Mn,Chemical Composition,C + D + T,All composition values,0.9,0.8,True,28,7,7,6
+4,Mn,Chemical Composition,None of four,All composition values,0.1,0.42,True,8,8,8,7
+4,Mn,Chemical Composition,None of four,All composition values,0.25,0.44,True,8,8,8,7
+4,Mn,Chemical Composition,None of four,All composition values,0.5,0.45,True,8,8,8,7
+4,Mn,Chemical Composition,None of four,All composition values,0.75,0.47,True,8,8,8,7
+4,Mn,Chemical Composition,None of four,All composition values,0.9,0.5,True,8,8,8,7
+4,Mn,Chemical Composition,TH + T,All composition values,0.1,0.69,True,239,84,84,35
+4,Mn,Chemical Composition,TH + T,All composition values,0.25,0.72,True,239,84,84,35
+4,Mn,Chemical Composition,TH + T,All composition values,0.5,0.76,True,239,84,84,35
+4,Mn,Chemical Composition,TH + T,All composition values,0.75,0.82,True,239,84,84,35
+4,Mn,Chemical Composition,TH + T,All composition values,0.9,1.38,True,239,84,84,35
+4,P,Chemical Composition,C + D + T,All composition values,0.1,0.011,True,28,7,7,6
+4,P,Chemical Composition,C + D + T,All composition values,0.25,0.013,True,28,7,7,6
+4,P,Chemical Composition,C + D + T,All composition values,0.5,0.015,True,28,7,7,6
+4,P,Chemical Composition,C + D + T,All composition values,0.75,0.015,True,28,7,7,6
+4,P,Chemical Composition,C + D + T,All composition values,0.9,0.017,True,28,7,7,6
+4,P,Chemical Composition,None of four,All composition values,0.1,0.009,True,8,8,8,6
+4,P,Chemical Composition,None of four,All composition values,0.25,0.017,True,8,8,8,6
+4,P,Chemical Composition,None of four,All composition values,0.5,0.021,True,8,8,8,6
+4,P,Chemical Composition,None of four,All composition values,0.75,0.021,True,8,8,8,6
+4,P,Chemical Composition,None of four,All composition values,0.9,0.026,True,8,8,8,6
+4,P,Chemical Composition,TH + T,All composition values,0.1,0.01,True,239,84,84,21
+4,P,Chemical Composition,TH + T,All composition values,0.25,0.012,True,239,84,84,21
+4,P,Chemical Composition,TH + T,All composition values,0.5,0.016,True,239,84,84,21
+4,P,Chemical Composition,TH + T,All composition values,0.75,0.019,True,239,84,84,21
+4,P,Chemical Composition,TH + T,All composition values,0.9,0.023,True,239,84,84,21
+4,S,Chemical Composition,C + D + T,All composition values,0.1,0.011,True,28,7,7,6
+4,S,Chemical Composition,C + D + T,All composition values,0.25,0.014,True,28,7,7,6
+4,S,Chemical Composition,C + D + T,All composition values,0.5,0.016,True,28,7,7,6
+4,S,Chemical Composition,C + D + T,All composition values,0.75,0.018,True,28,7,7,6
+4,S,Chemical Composition,C + D + T,All composition values,0.9,0.024,True,28,7,7,6
+4,S,Chemical Composition,None of four,All composition values,0.1,0.018,True,8,8,8,7
+4,S,Chemical Composition,None of four,All composition values,0.25,0.022,True,8,8,8,7
+4,S,Chemical Composition,None of four,All composition values,0.5,0.023,True,8,8,8,7
+4,S,Chemical Composition,None of four,All composition values,0.75,0.024,True,8,8,8,7
+4,S,Chemical Composition,None of four,All composition values,0.9,0.026,True,8,8,8,7
+4,S,Chemical Composition,TH + T,All composition values,0.1,0.007,True,239,84,84,25
+4,S,Chemical Composition,TH + T,All composition values,0.25,0.009,True,239,84,84,25
+4,S,Chemical Composition,TH + T,All composition values,0.5,0.015,True,239,84,84,25
+4,S,Chemical Composition,TH + T,All composition values,0.75,0.019,True,239,84,84,25
+4,S,Chemical Composition,TH + T,All composition values,0.9,0.023,True,239,84,84,25
+4,Ni,Chemical Composition,C + D + T,All composition values,0.1,0.04,True,28,7,7,7
+4,Ni,Chemical Composition,C + D + T,All composition values,0.25,0.12,True,28,7,7,7
+4,Ni,Chemical Composition,C + D + T,All composition values,0.5,0.44,True,28,7,7,7
+4,Ni,Chemical Composition,C + D + T,All composition values,0.75,0.46,True,28,7,7,7
+4,Ni,Chemical Composition,C + D + T,All composition values,0.9,0.56,True,28,7,7,7
+4,Ni,Chemical Composition,None of four,All composition values,0.1,0.01,True,8,8,8,4
+4,Ni,Chemical Composition,None of four,All composition values,0.25,0.01,True,8,8,8,4
+4,Ni,Chemical Composition,None of four,All composition values,0.5,0.02,True,8,8,8,4
+4,Ni,Chemical Composition,None of four,All composition values,0.75,0.02,True,8,8,8,4
+4,Ni,Chemical Composition,None of four,All composition values,0.9,0.06,True,8,8,8,4
+4,Ni,Chemical Composition,TH + T,All composition values,0.1,0.01,True,239,84,84,27
+4,Ni,Chemical Composition,TH + T,All composition values,0.25,0.02,True,239,84,84,27
+4,Ni,Chemical Composition,TH + T,All composition values,0.5,0.04,True,239,84,84,27
+4,Ni,Chemical Composition,TH + T,All composition values,0.75,0.11,True,239,84,84,27
+4,Ni,Chemical Composition,TH + T,All composition values,0.9,1.75,True,239,84,84,27
+4,Cr,Chemical Composition,C + D + T,All composition values,0.1,0.59,True,28,7,7,7
+4,Cr,Chemical Composition,C + D + T,All composition values,0.25,0.6,True,28,7,7,7
+4,Cr,Chemical Composition,C + D + T,All composition values,0.5,0.62,True,28,7,7,7
+4,Cr,Chemical Composition,C + D + T,All composition values,0.75,0.91,True,28,7,7,7
+4,Cr,Chemical Composition,C + D + T,All composition values,0.9,1.02,True,28,7,7,7
+4,Cr,Chemical Composition,None of four,All composition values,0.1,0.02,True,8,8,8,5
+4,Cr,Chemical Composition,None of four,All composition values,0.25,0.02,True,8,8,8,5
+4,Cr,Chemical Composition,None of four,All composition values,0.5,0.03,True,8,8,8,5
+4,Cr,Chemical Composition,None of four,All composition values,0.75,0.05,True,8,8,8,5
+4,Cr,Chemical Composition,None of four,All composition values,0.9,0.1,True,8,8,8,5
+4,Cr,Chemical Composition,TH + T,All composition values,0.1,0.03,True,239,84,84,49
+4,Cr,Chemical Composition,TH + T,All composition values,0.25,0.1,True,239,84,84,49
+4,Cr,Chemical Composition,TH + T,All composition values,0.5,0.64,True,239,84,84,49
+4,Cr,Chemical Composition,TH + T,All composition values,0.75,0.96,True,239,84,84,49
+4,Cr,Chemical Composition,TH + T,All composition values,0.9,1.05,True,239,84,84,49
+4,Cu,Chemical Composition,C + D + T,All composition values,0.1,0.07,True,28,7,7,5
+4,Cu,Chemical Composition,C + D + T,All composition values,0.25,0.07,True,28,7,7,5
+4,Cu,Chemical Composition,C + D + T,All composition values,0.5,0.07,True,28,7,7,5
+4,Cu,Chemical Composition,C + D + T,All composition values,0.75,0.12,True,28,7,7,5
+4,Cu,Chemical Composition,C + D + T,All composition values,0.9,0.16,True,28,7,7,5
+4,Cu,Chemical Composition,None of four,All composition values,0.1,0.01,True,8,8,8,5
+4,Cu,Chemical Composition,None of four,All composition values,0.25,0.01,True,8,8,8,5
+4,Cu,Chemical Composition,None of four,All composition values,0.5,0.02,True,8,8,8,5
+4,Cu,Chemical Composition,None of four,All composition values,0.75,0.03,True,8,8,8,5
+4,Cu,Chemical Composition,None of four,All composition values,0.9,0.08,True,8,8,8,5
+4,Cu,Chemical Composition,TH + T,All composition values,0.1,0.01,True,239,84,84,17
+4,Cu,Chemical Composition,TH + T,All composition values,0.25,0.02,True,239,84,84,17
+4,Cu,Chemical Composition,TH + T,All composition values,0.5,0.06,True,239,84,84,17
+4,Cu,Chemical Composition,TH + T,All composition values,0.75,0.1,True,239,84,84,17
+4,Cu,Chemical Composition,TH + T,All composition values,0.9,0.12,True,239,84,84,17
+4,Mo,Chemical Composition,C + D + T,All composition values,0.1,0.05,True,28,7,7,7
+4,Mo,Chemical Composition,C + D + T,All composition values,0.25,0.15,True,28,7,7,7
+4,Mo,Chemical Composition,C + D + T,All composition values,0.5,0.16,True,28,7,7,7
+4,Mo,Chemical Composition,C + D + T,All composition values,0.75,0.17,True,28,7,7,7
+4,Mo,Chemical Composition,C + D + T,All composition values,0.9,0.19,True,28,7,7,7
+4,Mo,Chemical Composition,None of four,All composition values,0.1,0.0,True,8,8,8,1
+4,Mo,Chemical Composition,None of four,All composition values,0.25,0.0,True,8,8,8,1
+4,Mo,Chemical Composition,None of four,All composition values,0.5,0.0,True,8,8,8,1
+4,Mo,Chemical Composition,None of four,All composition values,0.75,0.0,True,8,8,8,1
+4,Mo,Chemical Composition,None of four,All composition values,0.9,0.0,True,8,8,8,1
+4,Mo,Chemical Composition,TH + T,All composition values,0.1,0.0,True,239,84,84,10
+4,Mo,Chemical Composition,TH + T,All composition values,0.25,0.0,True,239,84,84,10
+4,Mo,Chemical Composition,TH + T,All composition values,0.5,0.0,True,239,84,84,10
+4,Mo,Chemical Composition,TH + T,All composition values,0.75,0.16,True,239,84,84,10
+4,Mo,Chemical Composition,TH + T,All composition values,0.9,0.18,True,239,84,84,10
+4,NT,Heat Treatment,C + D + T,Positive,0.1,930.0,True,28,7,28,1
+4,NT,Heat Treatment,C + D + T,Positive,0.25,930.0,True,28,7,28,1
+4,NT,Heat Treatment,C + D + T,Positive,0.5,930.0,True,28,7,28,1
+4,NT,Heat Treatment,C + D + T,Positive,0.75,930.0,True,28,7,28,1
+4,NT,Heat Treatment,C + D + T,Positive,0.9,930.0,True,28,7,28,1
+4,NT,Heat Treatment,None of four,Positive,0.1,885.0,True,8,8,8,1
+4,NT,Heat Treatment,None of four,Positive,0.25,885.0,True,8,8,8,1
+4,NT,Heat Treatment,None of four,Positive,0.5,885.0,True,8,8,8,1
+4,NT,Heat Treatment,None of four,Positive,0.75,885.0,True,8,8,8,1
+4,NT,Heat Treatment,None of four,Positive,0.9,885.0,True,8,8,8,1
+4,NT,Heat Treatment,TH + T,Positive,0.1,845.0,True,239,84,239,5
+4,NT,Heat Treatment,TH + T,Positive,0.25,845.0,True,239,84,239,5
+4,NT,Heat Treatment,TH + T,Positive,0.5,870.0,True,239,84,239,5
+4,NT,Heat Treatment,TH + T,Positive,0.75,870.0,True,239,84,239,5
+4,NT,Heat Treatment,TH + T,Positive,0.9,870.0,True,239,84,239,5
+4,THT,Heat Treatment,C + D + T,Positive,0.1,30.0,True,28,7,28,1
+4,THT,Heat Treatment,C + D + T,Positive,0.25,30.0,True,28,7,28,1
+4,THT,Heat Treatment,C + D + T,Positive,0.5,30.0,True,28,7,28,1
+4,THT,Heat Treatment,C + D + T,Positive,0.75,30.0,True,28,7,28,1
+4,THT,Heat Treatment,C + D + T,Positive,0.9,30.0,True,28,7,28,1
+4,THT,Heat Treatment,None of four,Positive,0.1,30.0,True,8,8,8,1
+4,THT,Heat Treatment,None of four,Positive,0.25,30.0,True,8,8,8,1
+4,THT,Heat Treatment,None of four,Positive,0.5,30.0,True,8,8,8,1
+4,THT,Heat Treatment,None of four,Positive,0.75,30.0,True,8,8,8,1
+4,THT,Heat Treatment,None of four,Positive,0.9,30.0,True,8,8,8,1
+4,THT,Heat Treatment,TH + T,Positive,0.1,845.0,True,239,84,239,4
+4,THT,Heat Treatment,TH + T,Positive,0.25,845.0,True,239,84,239,4
+4,THT,Heat Treatment,TH + T,Positive,0.5,845.0,True,239,84,239,4
+4,THT,Heat Treatment,TH + T,Positive,0.75,855.0,True,239,84,239,4
+4,THT,Heat Treatment,TH + T,Positive,0.9,865.0,True,239,84,239,4
+4,THt,Heat Treatment,C + D + T,Zero,0.1,0.0,True,28,7,28,1
+4,THt,Heat Treatment,C + D + T,Zero,0.25,0.0,True,28,7,28,1
+4,THt,Heat Treatment,C + D + T,Zero,0.5,0.0,True,28,7,28,1
+4,THt,Heat Treatment,C + D + T,Zero,0.75,0.0,True,28,7,28,1
+4,THt,Heat Treatment,C + D + T,Zero,0.9,0.0,True,28,7,28,1
+4,THt,Heat Treatment,None of four,Zero,0.1,0.0,True,8,8,8,1
+4,THt,Heat Treatment,None of four,Zero,0.25,0.0,True,8,8,8,1
+4,THt,Heat Treatment,None of four,Zero,0.5,0.0,True,8,8,8,1
+4,THt,Heat Treatment,None of four,Zero,0.75,0.0,True,8,8,8,1
+4,THt,Heat Treatment,None of four,Zero,0.9,0.0,True,8,8,8,1
+4,THt,Heat Treatment,TH + T,Positive,0.1,30.0,True,239,84,239,1
+4,THt,Heat Treatment,TH + T,Positive,0.25,30.0,True,239,84,239,1
+4,THt,Heat Treatment,TH + T,Positive,0.5,30.0,True,239,84,239,1
+4,THt,Heat Treatment,TH + T,Positive,0.75,30.0,True,239,84,239,1
+4,THt,Heat Treatment,TH + T,Positive,0.9,30.0,True,239,84,239,1
+4,THQCr,Heat Treatment,C + D + T,Zero,0.1,0.0,True,28,7,28,1
+4,THQCr,Heat Treatment,C + D + T,Zero,0.25,0.0,True,28,7,28,1
+4,THQCr,Heat Treatment,C + D + T,Zero,0.5,0.0,True,28,7,28,1
+4,THQCr,Heat Treatment,C + D + T,Zero,0.75,0.0,True,28,7,28,1
+4,THQCr,Heat Treatment,C + D + T,Zero,0.9,0.0,True,28,7,28,1
+4,THQCr,Heat Treatment,None of four,Zero,0.1,0.0,True,8,8,8,1
+4,THQCr,Heat Treatment,None of four,Zero,0.25,0.0,True,8,8,8,1
+4,THQCr,Heat Treatment,None of four,Zero,0.5,0.0,True,8,8,8,1
+4,THQCr,Heat Treatment,None of four,Zero,0.75,0.0,True,8,8,8,1
+4,THQCr,Heat Treatment,None of four,Zero,0.9,0.0,True,8,8,8,1
+4,THQCr,Heat Treatment,TH + T,Positive,0.1,8.0,True,239,84,239,2
+4,THQCr,Heat Treatment,TH + T,Positive,0.25,8.0,True,239,84,239,2
+4,THQCr,Heat Treatment,TH + T,Positive,0.5,8.0,True,239,84,239,2
+4,THQCr,Heat Treatment,TH + T,Positive,0.75,24.0,True,239,84,239,2
+4,THQCr,Heat Treatment,TH + T,Positive,0.9,24.0,True,239,84,239,2
+4,CT,Heat Treatment,C + D + T,Positive,0.1,930.0,True,28,7,28,1
+4,CT,Heat Treatment,C + D + T,Positive,0.25,930.0,True,28,7,28,1
+4,CT,Heat Treatment,C + D + T,Positive,0.5,930.0,True,28,7,28,1
+4,CT,Heat Treatment,C + D + T,Positive,0.75,930.0,True,28,7,28,1
+4,CT,Heat Treatment,C + D + T,Positive,0.9,930.0,True,28,7,28,1
+4,CT,Heat Treatment,None of four,Positive,0.1,30.0,True,8,8,8,1
+4,CT,Heat Treatment,None of four,Positive,0.25,30.0,True,8,8,8,1
+4,CT,Heat Treatment,None of four,Positive,0.5,30.0,True,8,8,8,1
+4,CT,Heat Treatment,None of four,Positive,0.75,30.0,True,8,8,8,1
+4,CT,Heat Treatment,None of four,Positive,0.9,30.0,True,8,8,8,1
+4,CT,Heat Treatment,TH + T,Positive,0.1,30.0,True,239,84,239,1
+4,CT,Heat Treatment,TH + T,Positive,0.25,30.0,True,239,84,239,1
+4,CT,Heat Treatment,TH + T,Positive,0.5,30.0,True,239,84,239,1
+4,CT,Heat Treatment,TH + T,Positive,0.75,30.0,True,239,84,239,1
+4,CT,Heat Treatment,TH + T,Positive,0.9,30.0,True,239,84,239,1
+4,Ct,Heat Treatment,C + D + T,Positive,0.1,130.2,True,28,7,28,11
+4,Ct,Heat Treatment,C + D + T,Positive,0.25,340.2,True,28,7,28,11
+4,Ct,Heat Treatment,C + D + T,Positive,0.5,450.0,True,28,7,28,11
+4,Ct,Heat Treatment,C + D + T,Positive,0.75,499.8,True,28,7,28,11
+4,Ct,Heat Treatment,C + D + T,Positive,0.9,510.0,True,28,7,28,11
+4,Ct,Heat Treatment,None of four,Zero,0.1,0.0,True,8,8,8,1
+4,Ct,Heat Treatment,None of four,Zero,0.25,0.0,True,8,8,8,1
+4,Ct,Heat Treatment,None of four,Zero,0.5,0.0,True,8,8,8,1
+4,Ct,Heat Treatment,None of four,Zero,0.75,0.0,True,8,8,8,1
+4,Ct,Heat Treatment,None of four,Zero,0.9,0.0,True,8,8,8,1
+4,Ct,Heat Treatment,TH + T,Zero,0.1,0.0,True,239,84,239,1
+4,Ct,Heat Treatment,TH + T,Zero,0.25,0.0,True,239,84,239,1
+4,Ct,Heat Treatment,TH + T,Zero,0.5,0.0,True,239,84,239,1
+4,Ct,Heat Treatment,TH + T,Zero,0.75,0.0,True,239,84,239,1
+4,Ct,Heat Treatment,TH + T,Zero,0.9,0.0,True,239,84,239,1
+4,DT,Heat Treatment,C + D + T,Positive,0.1,850.0,True,28,7,28,6
+4,DT,Heat Treatment,C + D + T,Positive,0.25,882.381,True,28,7,28,6
+4,DT,Heat Treatment,C + D + T,Positive,0.5,895.517,True,28,7,28,6
+4,DT,Heat Treatment,C + D + T,Positive,0.75,895.812,True,28,7,28,6
+4,DT,Heat Treatment,C + D + T,Positive,0.9,895.812,True,28,7,28,6
+4,DT,Heat Treatment,None of four,Positive,0.1,30.0,True,8,8,8,1
+4,DT,Heat Treatment,None of four,Positive,0.25,30.0,True,8,8,8,1
+4,DT,Heat Treatment,None of four,Positive,0.5,30.0,True,8,8,8,1
+4,DT,Heat Treatment,None of four,Positive,0.75,30.0,True,8,8,8,1
+4,DT,Heat Treatment,None of four,Positive,0.9,30.0,True,8,8,8,1
+4,DT,Heat Treatment,TH + T,Positive,0.1,30.0,True,239,84,239,1
+4,DT,Heat Treatment,TH + T,Positive,0.25,30.0,True,239,84,239,1
+4,DT,Heat Treatment,TH + T,Positive,0.5,30.0,True,239,84,239,1
+4,DT,Heat Treatment,TH + T,Positive,0.75,30.0,True,239,84,239,1
+4,DT,Heat Treatment,TH + T,Positive,0.9,30.0,True,239,84,239,1
+4,Dt,Heat Treatment,C + D + T,Positive,0.1,15.0,True,28,7,28,6
+4,Dt,Heat Treatment,C + D + T,Positive,0.25,34.8,True,28,7,28,6
+4,Dt,Heat Treatment,C + D + T,Positive,0.5,34.8,True,28,7,28,6
+4,Dt,Heat Treatment,C + D + T,Positive,0.75,70.2,True,28,7,28,6
+4,Dt,Heat Treatment,C + D + T,Positive,0.9,70.2,True,28,7,28,6
+4,Dt,Heat Treatment,None of four,Zero,0.1,0.0,True,8,8,8,1
+4,Dt,Heat Treatment,None of four,Zero,0.25,0.0,True,8,8,8,1
+4,Dt,Heat Treatment,None of four,Zero,0.5,0.0,True,8,8,8,1
+4,Dt,Heat Treatment,None of four,Zero,0.75,0.0,True,8,8,8,1
+4,Dt,Heat Treatment,None of four,Zero,0.9,0.0,True,8,8,8,1
+4,Dt,Heat Treatment,TH + T,Zero,0.1,0.0,True,239,84,239,1
+4,Dt,Heat Treatment,TH + T,Zero,0.25,0.0,True,239,84,239,1
+4,Dt,Heat Treatment,TH + T,Zero,0.5,0.0,True,239,84,239,1
+4,Dt,Heat Treatment,TH + T,Zero,0.75,0.0,True,239,84,239,1
+4,Dt,Heat Treatment,TH + T,Zero,0.9,0.0,True,239,84,239,1
+4,QmT,Heat Treatment,C + D + T,Positive,0.1,60.0,True,28,7,28,2
+4,QmT,Heat Treatment,C + D + T,Positive,0.25,60.0,True,28,7,28,2
+4,QmT,Heat Treatment,C + D + T,Positive,0.5,60.0,True,28,7,28,2
+4,QmT,Heat Treatment,C + D + T,Positive,0.75,60.0,True,28,7,28,2
+4,QmT,Heat Treatment,C + D + T,Positive,0.9,140.0,True,28,7,28,2
+4,QmT,Heat Treatment,None of four,Positive,0.1,30.0,True,8,8,8,1
+4,QmT,Heat Treatment,None of four,Positive,0.25,30.0,True,8,8,8,1
+4,QmT,Heat Treatment,None of four,Positive,0.5,30.0,True,8,8,8,1
+4,QmT,Heat Treatment,None of four,Positive,0.75,30.0,True,8,8,8,1
+4,QmT,Heat Treatment,None of four,Positive,0.9,30.0,True,8,8,8,1
+4,QmT,Heat Treatment,TH + T,Positive,0.1,30.0,True,239,84,239,1
+4,QmT,Heat Treatment,TH + T,Positive,0.25,30.0,True,239,84,239,1
+4,QmT,Heat Treatment,TH + T,Positive,0.5,30.0,True,239,84,239,1
+4,QmT,Heat Treatment,TH + T,Positive,0.75,30.0,True,239,84,239,1
+4,QmT,Heat Treatment,TH + T,Positive,0.9,30.0,True,239,84,239,1
+4,TT,Heat Treatment,C + D + T,Positive,0.1,160.0,True,28,7,28,2
+4,TT,Heat Treatment,C + D + T,Positive,0.25,160.0,True,28,7,28,2
+4,TT,Heat Treatment,C + D + T,Positive,0.5,160.0,True,28,7,28,2
+4,TT,Heat Treatment,C + D + T,Positive,0.75,160.0,True,28,7,28,2
+4,TT,Heat Treatment,C + D + T,Positive,0.9,200.0,True,28,7,28,2
+4,TT,Heat Treatment,None of four,Positive,0.1,30.0,True,8,8,8,1
+4,TT,Heat Treatment,None of four,Positive,0.25,30.0,True,8,8,8,1
+4,TT,Heat Treatment,None of four,Positive,0.5,30.0,True,8,8,8,1
+4,TT,Heat Treatment,None of four,Positive,0.75,30.0,True,8,8,8,1
+4,TT,Heat Treatment,None of four,Positive,0.9,30.0,True,8,8,8,1
+4,TT,Heat Treatment,TH + T,Positive,0.1,550.0,True,239,84,239,10
+4,TT,Heat Treatment,TH + T,Positive,0.25,550.0,True,239,84,239,10
+4,TT,Heat Treatment,TH + T,Positive,0.5,600.0,True,239,84,239,10
+4,TT,Heat Treatment,TH + T,Positive,0.75,650.0,True,239,84,239,10
+4,TT,Heat Treatment,TH + T,Positive,0.9,650.0,True,239,84,239,10
+4,Tt,Heat Treatment,C + D + T,Positive,0.1,120.0,True,28,7,28,1
+4,Tt,Heat Treatment,C + D + T,Positive,0.25,120.0,True,28,7,28,1
+4,Tt,Heat Treatment,C + D + T,Positive,0.5,120.0,True,28,7,28,1
+4,Tt,Heat Treatment,C + D + T,Positive,0.75,120.0,True,28,7,28,1
+4,Tt,Heat Treatment,C + D + T,Positive,0.9,120.0,True,28,7,28,1
+4,Tt,Heat Treatment,None of four,Zero,0.1,0.0,True,8,8,8,1
+4,Tt,Heat Treatment,None of four,Zero,0.25,0.0,True,8,8,8,1
+4,Tt,Heat Treatment,None of four,Zero,0.5,0.0,True,8,8,8,1
+4,Tt,Heat Treatment,None of four,Zero,0.75,0.0,True,8,8,8,1
+4,Tt,Heat Treatment,None of four,Zero,0.9,0.0,True,8,8,8,1
+4,Tt,Heat Treatment,TH + T,Positive,0.1,60.0,True,239,84,239,1
+4,Tt,Heat Treatment,TH + T,Positive,0.25,60.0,True,239,84,239,1
+4,Tt,Heat Treatment,TH + T,Positive,0.5,60.0,True,239,84,239,1
+4,Tt,Heat Treatment,TH + T,Positive,0.75,60.0,True,239,84,239,1
+4,Tt,Heat Treatment,TH + T,Positive,0.9,60.0,True,239,84,239,1
+4,TCr,Heat Treatment,C + D + T,Positive,0.1,0.5,True,28,7,28,1
+4,TCr,Heat Treatment,C + D + T,Positive,0.25,0.5,True,28,7,28,1
+4,TCr,Heat Treatment,C + D + T,Positive,0.5,0.5,True,28,7,28,1
+4,TCr,Heat Treatment,C + D + T,Positive,0.75,0.5,True,28,7,28,1
+4,TCr,Heat Treatment,C + D + T,Positive,0.9,0.5,True,28,7,28,1
+4,TCr,Heat Treatment,None of four,Zero,0.1,0.0,True,8,8,8,1
+4,TCr,Heat Treatment,None of four,Zero,0.25,0.0,True,8,8,8,1
+4,TCr,Heat Treatment,None of four,Zero,0.5,0.0,True,8,8,8,1
+4,TCr,Heat Treatment,None of four,Zero,0.75,0.0,True,8,8,8,1
+4,TCr,Heat Treatment,None of four,Zero,0.9,0.0,True,8,8,8,1
+4,TCr,Heat Treatment,TH + T,Positive,0.1,24.0,True,239,84,239,1
+4,TCr,Heat Treatment,TH + T,Positive,0.25,24.0,True,239,84,239,1
+4,TCr,Heat Treatment,TH + T,Positive,0.5,24.0,True,239,84,239,1
+4,TCr,Heat Treatment,TH + T,Positive,0.75,24.0,True,239,84,239,1
+4,TCr,Heat Treatment,TH + T,Positive,0.9,24.0,True,239,84,239,1
+5,C,Chemical Composition,C + D + T,All composition values,0.1,0.18,True,32,8,8,5
+5,C,Chemical Composition,C + D + T,All composition values,0.25,0.19,True,32,8,8,5
+5,C,Chemical Composition,C + D + T,All composition values,0.5,0.21,True,32,8,8,5
+5,C,Chemical Composition,C + D + T,All composition values,0.75,0.23,True,32,8,8,5
+5,C,Chemical Composition,C + D + T,All composition values,0.9,0.23,True,32,8,8,5
+5,C,Chemical Composition,None of four,All composition values,0.1,0.22,True,7,7,7,5
+5,C,Chemical Composition,None of four,All composition values,0.25,0.25,True,7,7,7,5
+5,C,Chemical Composition,None of four,All composition values,0.5,0.26,True,7,7,7,5
+5,C,Chemical Composition,None of four,All composition values,0.75,0.26,True,7,7,7,5
+5,C,Chemical Composition,None of four,All composition values,0.9,0.27,True,7,7,7,5
+5,C,Chemical Composition,TH + T,All composition values,0.1,0.34,True,245,85,85,28
+5,C,Chemical Composition,TH + T,All composition values,0.25,0.37,True,245,85,85,28
+5,C,Chemical Composition,TH + T,All composition values,0.5,0.41,True,245,85,85,28
+5,C,Chemical Composition,TH + T,All composition values,0.75,0.45,True,245,85,85,28
+5,C,Chemical Composition,TH + T,All composition values,0.9,0.54,True,245,85,85,28
+5,Si,Chemical Composition,C + D + T,All composition values,0.1,0.21,True,32,8,8,7
+5,Si,Chemical Composition,C + D + T,All composition values,0.25,0.25,True,32,8,8,7
+5,Si,Chemical Composition,C + D + T,All composition values,0.5,0.29,True,32,8,8,7
+5,Si,Chemical Composition,C + D + T,All composition values,0.75,0.29,True,32,8,8,7
+5,Si,Chemical Composition,C + D + T,All composition values,0.9,0.32,True,32,8,8,7
+5,Si,Chemical Composition,None of four,All composition values,0.1,0.19,True,7,7,7,7
+5,Si,Chemical Composition,None of four,All composition values,0.25,0.21,True,7,7,7,7
+5,Si,Chemical Composition,None of four,All composition values,0.5,0.22,True,7,7,7,7
+5,Si,Chemical Composition,None of four,All composition values,0.75,0.25,True,7,7,7,7
+5,Si,Chemical Composition,None of four,All composition values,0.9,0.26,True,7,7,7,7
+5,Si,Chemical Composition,TH + T,All composition values,0.1,0.22,True,245,85,85,23
+5,Si,Chemical Composition,TH + T,All composition values,0.25,0.24,True,245,85,85,23
+5,Si,Chemical Composition,TH + T,All composition values,0.5,0.26,True,245,85,85,23
+5,Si,Chemical Composition,TH + T,All composition values,0.75,0.28,True,245,85,85,23
+5,Si,Chemical Composition,TH + T,All composition values,0.9,0.33,True,245,85,85,23
+5,Mn,Chemical Composition,C + D + T,All composition values,0.1,0.62,True,32,8,8,7
+5,Mn,Chemical Composition,C + D + T,All composition values,0.25,0.76,True,32,8,8,7
+5,Mn,Chemical Composition,C + D + T,All composition values,0.5,0.77,True,32,8,8,7
+5,Mn,Chemical Composition,C + D + T,All composition values,0.75,0.79,True,32,8,8,7
+5,Mn,Chemical Composition,C + D + T,All composition values,0.9,0.8,True,32,8,8,7
+5,Mn,Chemical Composition,None of four,All composition values,0.1,0.44,True,7,7,7,6
+5,Mn,Chemical Composition,None of four,All composition values,0.25,0.44,True,7,7,7,6
+5,Mn,Chemical Composition,None of four,All composition values,0.5,0.45,True,7,7,7,6
+5,Mn,Chemical Composition,None of four,All composition values,0.75,0.47,True,7,7,7,6
+5,Mn,Chemical Composition,None of four,All composition values,0.9,0.5,True,7,7,7,6
+5,Mn,Chemical Composition,TH + T,All composition values,0.1,0.68,True,245,85,85,39
+5,Mn,Chemical Composition,TH + T,All composition values,0.25,0.71,True,245,85,85,39
+5,Mn,Chemical Composition,TH + T,All composition values,0.5,0.76,True,245,85,85,39
+5,Mn,Chemical Composition,TH + T,All composition values,0.75,0.82,True,245,85,85,39
+5,Mn,Chemical Composition,TH + T,All composition values,0.9,1.5,True,245,85,85,39
+5,P,Chemical Composition,C + D + T,All composition values,0.1,0.009,True,32,8,8,8
+5,P,Chemical Composition,C + D + T,All composition values,0.25,0.011,True,32,8,8,8
+5,P,Chemical Composition,C + D + T,All composition values,0.5,0.015,True,32,8,8,8
+5,P,Chemical Composition,C + D + T,All composition values,0.75,0.016,True,32,8,8,8
+5,P,Chemical Composition,C + D + T,All composition values,0.9,0.017,True,32,8,8,8
+5,P,Chemical Composition,None of four,All composition values,0.1,0.017,True,7,7,7,5
+5,P,Chemical Composition,None of four,All composition values,0.25,0.02,True,7,7,7,5
+5,P,Chemical Composition,None of four,All composition values,0.5,0.021,True,7,7,7,5
+5,P,Chemical Composition,None of four,All composition values,0.75,0.021,True,7,7,7,5
+5,P,Chemical Composition,None of four,All composition values,0.9,0.026,True,7,7,7,5
+5,P,Chemical Composition,TH + T,All composition values,0.1,0.01,True,245,85,85,21
+5,P,Chemical Composition,TH + T,All composition values,0.25,0.012,True,245,85,85,21
+5,P,Chemical Composition,TH + T,All composition values,0.5,0.016,True,245,85,85,21
+5,P,Chemical Composition,TH + T,All composition values,0.75,0.019,True,245,85,85,21
+5,P,Chemical Composition,TH + T,All composition values,0.9,0.022,True,245,85,85,21
+5,S,Chemical Composition,C + D + T,All composition values,0.1,0.011,True,32,8,8,7
+5,S,Chemical Composition,C + D + T,All composition values,0.25,0.012,True,32,8,8,7
+5,S,Chemical Composition,C + D + T,All composition values,0.5,0.015,True,32,8,8,7
+5,S,Chemical Composition,C + D + T,All composition values,0.75,0.016,True,32,8,8,7
+5,S,Chemical Composition,C + D + T,All composition values,0.9,0.018,True,32,8,8,7
+5,S,Chemical Composition,None of four,All composition values,0.1,0.018,True,7,7,7,6
+5,S,Chemical Composition,None of four,All composition values,0.25,0.021,True,7,7,7,6
+5,S,Chemical Composition,None of four,All composition values,0.5,0.022,True,7,7,7,6
+5,S,Chemical Composition,None of four,All composition values,0.75,0.022,True,7,7,7,6
+5,S,Chemical Composition,None of four,All composition values,0.9,0.023,True,7,7,7,6
+5,S,Chemical Composition,TH + T,All composition values,0.1,0.007,True,245,85,85,24
+5,S,Chemical Composition,TH + T,All composition values,0.25,0.009,True,245,85,85,24
+5,S,Chemical Composition,TH + T,All composition values,0.5,0.015,True,245,85,85,24
+5,S,Chemical Composition,TH + T,All composition values,0.75,0.019,True,245,85,85,24
+5,S,Chemical Composition,TH + T,All composition values,0.9,0.022,True,245,85,85,24
+5,Ni,Chemical Composition,C + D + T,All composition values,0.1,0.07,True,32,8,8,8
+5,Ni,Chemical Composition,C + D + T,All composition values,0.25,0.12,True,32,8,8,8
+5,Ni,Chemical Composition,C + D + T,All composition values,0.5,0.46,True,32,8,8,8
+5,Ni,Chemical Composition,C + D + T,All composition values,0.75,0.56,True,32,8,8,8
+5,Ni,Chemical Composition,C + D + T,All composition values,0.9,1.62,True,32,8,8,8
+5,Ni,Chemical Composition,None of four,All composition values,0.1,0.01,True,7,7,7,3
+5,Ni,Chemical Composition,None of four,All composition values,0.25,0.01,True,7,7,7,3
+5,Ni,Chemical Composition,None of four,All composition values,0.5,0.02,True,7,7,7,3
+5,Ni,Chemical Composition,None of four,All composition values,0.75,0.02,True,7,7,7,3
+5,Ni,Chemical Composition,None of four,All composition values,0.9,0.02,True,7,7,7,3
+5,Ni,Chemical Composition,TH + T,All composition values,0.1,0.01,True,245,85,85,30
+5,Ni,Chemical Composition,TH + T,All composition values,0.25,0.02,True,245,85,85,30
+5,Ni,Chemical Composition,TH + T,All composition values,0.5,0.04,True,245,85,85,30
+5,Ni,Chemical Composition,TH + T,All composition values,0.75,0.12,True,245,85,85,30
+5,Ni,Chemical Composition,TH + T,All composition values,0.9,1.8,True,245,85,85,30
+5,Cr,Chemical Composition,C + D + T,All composition values,0.1,0.55,True,32,8,8,8
+5,Cr,Chemical Composition,C + D + T,All composition values,0.25,0.59,True,32,8,8,8
+5,Cr,Chemical Composition,C + D + T,All composition values,0.5,0.62,True,32,8,8,8
+5,Cr,Chemical Composition,C + D + T,All composition values,0.75,1.02,True,32,8,8,8
+5,Cr,Chemical Composition,C + D + T,All composition values,0.9,1.08,True,32,8,8,8
+5,Cr,Chemical Composition,None of four,All composition values,0.1,0.02,True,7,7,7,4
+5,Cr,Chemical Composition,None of four,All composition values,0.25,0.02,True,7,7,7,4
+5,Cr,Chemical Composition,None of four,All composition values,0.5,0.02,True,7,7,7,4
+5,Cr,Chemical Composition,None of four,All composition values,0.75,0.03,True,7,7,7,4
+5,Cr,Chemical Composition,None of four,All composition values,0.9,0.05,True,7,7,7,4
+5,Cr,Chemical Composition,TH + T,All composition values,0.1,0.04,True,245,85,85,45
+5,Cr,Chemical Composition,TH + T,All composition values,0.25,0.1,True,245,85,85,45
+5,Cr,Chemical Composition,TH + T,All composition values,0.5,0.68,True,245,85,85,45
+5,Cr,Chemical Composition,TH + T,All composition values,0.75,0.96,True,245,85,85,45
+5,Cr,Chemical Composition,TH + T,All composition values,0.9,1.06,True,245,85,85,45
+5,Cu,Chemical Composition,C + D + T,All composition values,0.1,0.07,True,32,8,8,6
+5,Cu,Chemical Composition,C + D + T,All composition values,0.25,0.07,True,32,8,8,6
+5,Cu,Chemical Composition,C + D + T,All composition values,0.5,0.11,True,32,8,8,6
+5,Cu,Chemical Composition,C + D + T,All composition values,0.75,0.12,True,32,8,8,6
+5,Cu,Chemical Composition,C + D + T,All composition values,0.9,0.16,True,32,8,8,6
+5,Cu,Chemical Composition,None of four,All composition values,0.1,0.01,True,7,7,7,4
+5,Cu,Chemical Composition,None of four,All composition values,0.25,0.01,True,7,7,7,4
+5,Cu,Chemical Composition,None of four,All composition values,0.5,0.02,True,7,7,7,4
+5,Cu,Chemical Composition,None of four,All composition values,0.75,0.02,True,7,7,7,4
+5,Cu,Chemical Composition,None of four,All composition values,0.9,0.03,True,7,7,7,4
+5,Cu,Chemical Composition,TH + T,All composition values,0.1,0.01,True,245,85,85,17
+5,Cu,Chemical Composition,TH + T,All composition values,0.25,0.02,True,245,85,85,17
+5,Cu,Chemical Composition,TH + T,All composition values,0.5,0.05,True,245,85,85,17
+5,Cu,Chemical Composition,TH + T,All composition values,0.75,0.09,True,245,85,85,17
+5,Cu,Chemical Composition,TH + T,All composition values,0.9,0.12,True,245,85,85,17
+5,Mo,Chemical Composition,C + D + T,All composition values,0.1,0.05,True,32,8,8,8
+5,Mo,Chemical Composition,C + D + T,All composition values,0.25,0.15,True,32,8,8,8
+5,Mo,Chemical Composition,C + D + T,All composition values,0.5,0.17,True,32,8,8,8
+5,Mo,Chemical Composition,C + D + T,All composition values,0.75,0.18,True,32,8,8,8
+5,Mo,Chemical Composition,C + D + T,All composition values,0.9,0.19,True,32,8,8,8
+5,Mo,Chemical Composition,None of four,All composition values,0.1,0.0,True,7,7,7,1
+5,Mo,Chemical Composition,None of four,All composition values,0.25,0.0,True,7,7,7,1
+5,Mo,Chemical Composition,None of four,All composition values,0.5,0.0,True,7,7,7,1
+5,Mo,Chemical Composition,None of four,All composition values,0.75,0.0,True,7,7,7,1
+5,Mo,Chemical Composition,None of four,All composition values,0.9,0.0,True,7,7,7,1
+5,Mo,Chemical Composition,TH + T,All composition values,0.1,0.0,True,245,85,85,12
+5,Mo,Chemical Composition,TH + T,All composition values,0.25,0.0,True,245,85,85,12
+5,Mo,Chemical Composition,TH + T,All composition values,0.5,0.0,True,245,85,85,12
+5,Mo,Chemical Composition,TH + T,All composition values,0.75,0.16,True,245,85,85,12
+5,Mo,Chemical Composition,TH + T,All composition values,0.9,0.19,True,245,85,85,12
+5,NT,Heat Treatment,C + D + T,Positive,0.1,930.0,True,32,8,32,1
+5,NT,Heat Treatment,C + D + T,Positive,0.25,930.0,True,32,8,32,1
+5,NT,Heat Treatment,C + D + T,Positive,0.5,930.0,True,32,8,32,1
+5,NT,Heat Treatment,C + D + T,Positive,0.75,930.0,True,32,8,32,1
+5,NT,Heat Treatment,C + D + T,Positive,0.9,930.0,True,32,8,32,1
+5,NT,Heat Treatment,None of four,Positive,0.1,885.0,True,7,7,7,1
+5,NT,Heat Treatment,None of four,Positive,0.25,885.0,True,7,7,7,1
+5,NT,Heat Treatment,None of four,Positive,0.5,885.0,True,7,7,7,1
+5,NT,Heat Treatment,None of four,Positive,0.75,885.0,True,7,7,7,1
+5,NT,Heat Treatment,None of four,Positive,0.9,885.0,True,7,7,7,1
+5,NT,Heat Treatment,TH + T,Positive,0.1,845.0,True,245,85,245,5
+5,NT,Heat Treatment,TH + T,Positive,0.25,865.0,True,245,85,245,5
+5,NT,Heat Treatment,TH + T,Positive,0.5,870.0,True,245,85,245,5
+5,NT,Heat Treatment,TH + T,Positive,0.75,870.0,True,245,85,245,5
+5,NT,Heat Treatment,TH + T,Positive,0.9,870.0,True,245,85,245,5
+5,THT,Heat Treatment,C + D + T,Positive,0.1,30.0,True,32,8,32,1
+5,THT,Heat Treatment,C + D + T,Positive,0.25,30.0,True,32,8,32,1
+5,THT,Heat Treatment,C + D + T,Positive,0.5,30.0,True,32,8,32,1
+5,THT,Heat Treatment,C + D + T,Positive,0.75,30.0,True,32,8,32,1
+5,THT,Heat Treatment,C + D + T,Positive,0.9,30.0,True,32,8,32,1
+5,THT,Heat Treatment,None of four,Positive,0.1,30.0,True,7,7,7,1
+5,THT,Heat Treatment,None of four,Positive,0.25,30.0,True,7,7,7,1
+5,THT,Heat Treatment,None of four,Positive,0.5,30.0,True,7,7,7,1
+5,THT,Heat Treatment,None of four,Positive,0.75,30.0,True,7,7,7,1
+5,THT,Heat Treatment,None of four,Positive,0.9,30.0,True,7,7,7,1
+5,THT,Heat Treatment,TH + T,Positive,0.1,845.0,True,245,85,245,4
+5,THT,Heat Treatment,TH + T,Positive,0.25,845.0,True,245,85,245,4
+5,THT,Heat Treatment,TH + T,Positive,0.5,845.0,True,245,85,245,4
+5,THT,Heat Treatment,TH + T,Positive,0.75,855.0,True,245,85,245,4
+5,THT,Heat Treatment,TH + T,Positive,0.9,865.0,True,245,85,245,4
+5,THt,Heat Treatment,C + D + T,Zero,0.1,0.0,True,32,8,32,1
+5,THt,Heat Treatment,C + D + T,Zero,0.25,0.0,True,32,8,32,1
+5,THt,Heat Treatment,C + D + T,Zero,0.5,0.0,True,32,8,32,1
+5,THt,Heat Treatment,C + D + T,Zero,0.75,0.0,True,32,8,32,1
+5,THt,Heat Treatment,C + D + T,Zero,0.9,0.0,True,32,8,32,1
+5,THt,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+5,THt,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+5,THt,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+5,THt,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+5,THt,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+5,THt,Heat Treatment,TH + T,Positive,0.1,30.0,True,245,85,245,1
+5,THt,Heat Treatment,TH + T,Positive,0.25,30.0,True,245,85,245,1
+5,THt,Heat Treatment,TH + T,Positive,0.5,30.0,True,245,85,245,1
+5,THt,Heat Treatment,TH + T,Positive,0.75,30.0,True,245,85,245,1
+5,THt,Heat Treatment,TH + T,Positive,0.9,30.0,True,245,85,245,1
+5,THQCr,Heat Treatment,C + D + T,Zero,0.1,0.0,True,32,8,32,1
+5,THQCr,Heat Treatment,C + D + T,Zero,0.25,0.0,True,32,8,32,1
+5,THQCr,Heat Treatment,C + D + T,Zero,0.5,0.0,True,32,8,32,1
+5,THQCr,Heat Treatment,C + D + T,Zero,0.75,0.0,True,32,8,32,1
+5,THQCr,Heat Treatment,C + D + T,Zero,0.9,0.0,True,32,8,32,1
+5,THQCr,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+5,THQCr,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+5,THQCr,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+5,THQCr,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+5,THQCr,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+5,THQCr,Heat Treatment,TH + T,Positive,0.1,8.0,True,245,85,245,2
+5,THQCr,Heat Treatment,TH + T,Positive,0.25,8.0,True,245,85,245,2
+5,THQCr,Heat Treatment,TH + T,Positive,0.5,8.0,True,245,85,245,2
+5,THQCr,Heat Treatment,TH + T,Positive,0.75,24.0,True,245,85,245,2
+5,THQCr,Heat Treatment,TH + T,Positive,0.9,24.0,True,245,85,245,2
+5,CT,Heat Treatment,C + D + T,Positive,0.1,930.0,True,32,8,32,1
+5,CT,Heat Treatment,C + D + T,Positive,0.25,930.0,True,32,8,32,1
+5,CT,Heat Treatment,C + D + T,Positive,0.5,930.0,True,32,8,32,1
+5,CT,Heat Treatment,C + D + T,Positive,0.75,930.0,True,32,8,32,1
+5,CT,Heat Treatment,C + D + T,Positive,0.9,930.0,True,32,8,32,1
+5,CT,Heat Treatment,None of four,Positive,0.1,30.0,True,7,7,7,1
+5,CT,Heat Treatment,None of four,Positive,0.25,30.0,True,7,7,7,1
+5,CT,Heat Treatment,None of four,Positive,0.5,30.0,True,7,7,7,1
+5,CT,Heat Treatment,None of four,Positive,0.75,30.0,True,7,7,7,1
+5,CT,Heat Treatment,None of four,Positive,0.9,30.0,True,7,7,7,1
+5,CT,Heat Treatment,TH + T,Positive,0.1,30.0,True,245,85,245,1
+5,CT,Heat Treatment,TH + T,Positive,0.25,30.0,True,245,85,245,1
+5,CT,Heat Treatment,TH + T,Positive,0.5,30.0,True,245,85,245,1
+5,CT,Heat Treatment,TH + T,Positive,0.75,30.0,True,245,85,245,1
+5,CT,Heat Treatment,TH + T,Positive,0.9,30.0,True,245,85,245,1
+5,Ct,Heat Treatment,C + D + T,Positive,0.1,130.2,True,32,8,32,11
+5,Ct,Heat Treatment,C + D + T,Positive,0.25,340.2,True,32,8,32,11
+5,Ct,Heat Treatment,C + D + T,Positive,0.5,450.0,True,32,8,32,11
+5,Ct,Heat Treatment,C + D + T,Positive,0.75,499.8,True,32,8,32,11
+5,Ct,Heat Treatment,C + D + T,Positive,0.9,529.8,True,32,8,32,11
+5,Ct,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+5,Ct,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+5,Ct,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+5,Ct,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+5,Ct,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+5,Ct,Heat Treatment,TH + T,Zero,0.1,0.0,True,245,85,245,1
+5,Ct,Heat Treatment,TH + T,Zero,0.25,0.0,True,245,85,245,1
+5,Ct,Heat Treatment,TH + T,Zero,0.5,0.0,True,245,85,245,1
+5,Ct,Heat Treatment,TH + T,Zero,0.75,0.0,True,245,85,245,1
+5,Ct,Heat Treatment,TH + T,Zero,0.9,0.0,True,245,85,245,1
+5,DT,Heat Treatment,C + D + T,Positive,0.1,850.0,True,32,8,32,6
+5,DT,Heat Treatment,C + D + T,Positive,0.25,881.807,True,32,8,32,6
+5,DT,Heat Treatment,C + D + T,Positive,0.5,895.517,True,32,8,32,6
+5,DT,Heat Treatment,C + D + T,Positive,0.75,895.812,True,32,8,32,6
+5,DT,Heat Treatment,C + D + T,Positive,0.9,895.812,True,32,8,32,6
+5,DT,Heat Treatment,None of four,Positive,0.1,30.0,True,7,7,7,1
+5,DT,Heat Treatment,None of four,Positive,0.25,30.0,True,7,7,7,1
+5,DT,Heat Treatment,None of four,Positive,0.5,30.0,True,7,7,7,1
+5,DT,Heat Treatment,None of four,Positive,0.75,30.0,True,7,7,7,1
+5,DT,Heat Treatment,None of four,Positive,0.9,30.0,True,7,7,7,1
+5,DT,Heat Treatment,TH + T,Positive,0.1,30.0,True,245,85,245,1
+5,DT,Heat Treatment,TH + T,Positive,0.25,30.0,True,245,85,245,1
+5,DT,Heat Treatment,TH + T,Positive,0.5,30.0,True,245,85,245,1
+5,DT,Heat Treatment,TH + T,Positive,0.75,30.0,True,245,85,245,1
+5,DT,Heat Treatment,TH + T,Positive,0.9,30.0,True,245,85,245,1
+5,Dt,Heat Treatment,C + D + T,Positive,0.1,15.0,True,32,8,32,6
+5,Dt,Heat Treatment,C + D + T,Positive,0.25,25.2,True,32,8,32,6
+5,Dt,Heat Treatment,C + D + T,Positive,0.5,34.8,True,32,8,32,6
+5,Dt,Heat Treatment,C + D + T,Positive,0.75,70.2,True,32,8,32,6
+5,Dt,Heat Treatment,C + D + T,Positive,0.9,70.2,True,32,8,32,6
+5,Dt,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+5,Dt,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+5,Dt,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+5,Dt,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+5,Dt,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+5,Dt,Heat Treatment,TH + T,Zero,0.1,0.0,True,245,85,245,1
+5,Dt,Heat Treatment,TH + T,Zero,0.25,0.0,True,245,85,245,1
+5,Dt,Heat Treatment,TH + T,Zero,0.5,0.0,True,245,85,245,1
+5,Dt,Heat Treatment,TH + T,Zero,0.75,0.0,True,245,85,245,1
+5,Dt,Heat Treatment,TH + T,Zero,0.9,0.0,True,245,85,245,1
+5,QmT,Heat Treatment,C + D + T,Positive,0.1,60.0,True,32,8,32,2
+5,QmT,Heat Treatment,C + D + T,Positive,0.25,60.0,True,32,8,32,2
+5,QmT,Heat Treatment,C + D + T,Positive,0.5,60.0,True,32,8,32,2
+5,QmT,Heat Treatment,C + D + T,Positive,0.75,60.0,True,32,8,32,2
+5,QmT,Heat Treatment,C + D + T,Positive,0.9,140.0,True,32,8,32,2
+5,QmT,Heat Treatment,None of four,Positive,0.1,30.0,True,7,7,7,1
+5,QmT,Heat Treatment,None of four,Positive,0.25,30.0,True,7,7,7,1
+5,QmT,Heat Treatment,None of four,Positive,0.5,30.0,True,7,7,7,1
+5,QmT,Heat Treatment,None of four,Positive,0.75,30.0,True,7,7,7,1
+5,QmT,Heat Treatment,None of four,Positive,0.9,30.0,True,7,7,7,1
+5,QmT,Heat Treatment,TH + T,Positive,0.1,30.0,True,245,85,245,1
+5,QmT,Heat Treatment,TH + T,Positive,0.25,30.0,True,245,85,245,1
+5,QmT,Heat Treatment,TH + T,Positive,0.5,30.0,True,245,85,245,1
+5,QmT,Heat Treatment,TH + T,Positive,0.75,30.0,True,245,85,245,1
+5,QmT,Heat Treatment,TH + T,Positive,0.9,30.0,True,245,85,245,1
+5,TT,Heat Treatment,C + D + T,Positive,0.1,160.0,True,32,8,32,2
+5,TT,Heat Treatment,C + D + T,Positive,0.25,160.0,True,32,8,32,2
+5,TT,Heat Treatment,C + D + T,Positive,0.5,160.0,True,32,8,32,2
+5,TT,Heat Treatment,C + D + T,Positive,0.75,160.0,True,32,8,32,2
+5,TT,Heat Treatment,C + D + T,Positive,0.9,200.0,True,32,8,32,2
+5,TT,Heat Treatment,None of four,Positive,0.1,30.0,True,7,7,7,1
+5,TT,Heat Treatment,None of four,Positive,0.25,30.0,True,7,7,7,1
+5,TT,Heat Treatment,None of four,Positive,0.5,30.0,True,7,7,7,1
+5,TT,Heat Treatment,None of four,Positive,0.75,30.0,True,7,7,7,1
+5,TT,Heat Treatment,None of four,Positive,0.9,30.0,True,7,7,7,1
+5,TT,Heat Treatment,TH + T,Positive,0.1,550.0,True,245,85,245,10
+5,TT,Heat Treatment,TH + T,Positive,0.25,550.0,True,245,85,245,10
+5,TT,Heat Treatment,TH + T,Positive,0.5,600.0,True,245,85,245,10
+5,TT,Heat Treatment,TH + T,Positive,0.75,650.0,True,245,85,245,10
+5,TT,Heat Treatment,TH + T,Positive,0.9,650.0,True,245,85,245,10
+5,Tt,Heat Treatment,C + D + T,Positive,0.1,120.0,True,32,8,32,1
+5,Tt,Heat Treatment,C + D + T,Positive,0.25,120.0,True,32,8,32,1
+5,Tt,Heat Treatment,C + D + T,Positive,0.5,120.0,True,32,8,32,1
+5,Tt,Heat Treatment,C + D + T,Positive,0.75,120.0,True,32,8,32,1
+5,Tt,Heat Treatment,C + D + T,Positive,0.9,120.0,True,32,8,32,1
+5,Tt,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+5,Tt,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+5,Tt,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+5,Tt,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+5,Tt,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+5,Tt,Heat Treatment,TH + T,Positive,0.1,60.0,True,245,85,245,1
+5,Tt,Heat Treatment,TH + T,Positive,0.25,60.0,True,245,85,245,1
+5,Tt,Heat Treatment,TH + T,Positive,0.5,60.0,True,245,85,245,1
+5,Tt,Heat Treatment,TH + T,Positive,0.75,60.0,True,245,85,245,1
+5,Tt,Heat Treatment,TH + T,Positive,0.9,60.0,True,245,85,245,1
+5,TCr,Heat Treatment,C + D + T,Positive,0.1,0.5,True,32,8,32,1
+5,TCr,Heat Treatment,C + D + T,Positive,0.25,0.5,True,32,8,32,1
+5,TCr,Heat Treatment,C + D + T,Positive,0.5,0.5,True,32,8,32,1
+5,TCr,Heat Treatment,C + D + T,Positive,0.75,0.5,True,32,8,32,1
+5,TCr,Heat Treatment,C + D + T,Positive,0.9,0.5,True,32,8,32,1
+5,TCr,Heat Treatment,None of four,Zero,0.1,0.0,True,7,7,7,1
+5,TCr,Heat Treatment,None of four,Zero,0.25,0.0,True,7,7,7,1
+5,TCr,Heat Treatment,None of four,Zero,0.5,0.0,True,7,7,7,1
+5,TCr,Heat Treatment,None of four,Zero,0.75,0.0,True,7,7,7,1
+5,TCr,Heat Treatment,None of four,Zero,0.9,0.0,True,7,7,7,1
+5,TCr,Heat Treatment,TH + T,Positive,0.1,24.0,True,245,85,245,1
+5,TCr,Heat Treatment,TH + T,Positive,0.25,24.0,True,245,85,245,1
+5,TCr,Heat Treatment,TH + T,Positive,0.5,24.0,True,245,85,245,1
+5,TCr,Heat Treatment,TH + T,Positive,0.75,24.0,True,245,85,245,1
+5,TCr,Heat Treatment,TH + T,Positive,0.9,24.0,True,245,85,245,1

@@ -1,0 +1,30 @@
+Parameter,Value
+Training Observations,359
+Excluded Test Observations,78
+Training Composition Groups,124
+Input Features,21
+Chemical Composition Features,9
+Heat-Treatment Features,12
+Missing Values,0
+Constant Input Features,0
+Low-Cardinality Input Features,7
+Mean Fatigue (MPa),561.2534818941505
+Median Fatigue (MPa),502.0
+Standard Deviation of Fatigue (MPa),199.22241250839167
+Minimum Fatigue (MPa),232
+Maximum Fatigue (MPa),1190
+Fatigue Skewness,1.482364444199926
+Fatigue Excess Kurtosis,1.4270411853176344
+Fatigue IQR Flags,52
+Strongly Correlated Input Pairs,34
+Composition-Only Matrix Rank,9
+Full Input Matrix Rank,19
+Full Input Rank Deficiency,2
+Features With Infinite VIF,4
+Observations With Any Statistical Flag,233
+Distinct Treatment Regimes,3
+All Regimes Represented Across All CV Folds,True
+Numerical Reports Verified,23
+Figures Verified,9
+Observations Removed,0
+Input Features Removed,0

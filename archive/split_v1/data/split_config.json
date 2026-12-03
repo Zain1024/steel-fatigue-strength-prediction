@@ -1,0 +1,65 @@
+{
+    "dataset": {
+        "path": "data/raw/Fatigue-Dataset.csv",
+        "sha256": "b7438823ff6c03686d894e5d9e40cd4021abb30119599fdeac423e8f8e91fda4",
+        "total_observations": 437,
+        "input_features": [
+            "C",
+            "Si",
+            "Mn",
+            "P",
+            "S",
+            "Ni",
+            "Cr",
+            "Cu",
+            "Mo",
+            "NT",
+            "THT",
+            "THt",
+            "THQCr",
+            "CT",
+            "Ct",
+            "DT",
+            "Dt",
+            "QmT",
+            "TT",
+            "Tt",
+            "TCr"
+        ],
+        "target": "Fatigue",
+        "composition_groups": 155
+    },
+    "train_test_split": {
+        "method": "GroupShuffleSplit",
+        "random_state": 42,
+        "requested_test_group_fraction": 0.2,
+        "grouping_features": [
+            "C",
+            "Si",
+            "Mn",
+            "P",
+            "S",
+            "Ni",
+            "Cr",
+            "Cu",
+            "Mo"
+        ],
+        "training_observations": 359,
+        "testing_observations": 78,
+        "training_groups": 124,
+        "testing_groups": 31
+    },
+    "cross_validation": {
+        "method": "GroupKFold",
+        "n_splits": 5,
+        "training_partition_only": true,
+        "validation_fold_numbering": "1 to 5",
+        "test_fold_identifier": -1
+    },
+    "software_versions": {
+        "python": "3.12.10",
+        "pandas": "3.1.1",
+        "numpy": "2.5.5",
+        "scikit_learn": "1.9.1"
+    }
+}

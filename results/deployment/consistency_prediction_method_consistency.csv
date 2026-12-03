@@ -1,0 +1,5 @@
+Prediction Method,Reference Observations,Matched Predictions,Failed Predictions,Mean Absolute Difference (MPa),Maximum Absolute Difference (MPa),Relative Tolerance,Absolute Tolerance,Verification
+Individual deployment,350,350,0,0.0,0.0,1e-10,1e-08,PASS
+Fresh pipeline batch,350,350,0,0.0,0.0,1e-10,1e-08,PASS
+Shuffled pipeline batch,350,350,0,0.0,0.0,1e-10,1e-08,PASS
+Independent RBF reconstruction,350,350,0,4.7535715046771134e-12,1.7962520360015333e-11,1e-10,1e-08,PASS

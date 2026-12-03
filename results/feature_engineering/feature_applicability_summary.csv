@@ -1,0 +1,11 @@
+Descriptor,Condition,Observations,Eligible Observations,Percentage,Composition Groups,Eligible Composition Groups
+CET,Outside recorded limits,305,350,87.14285714285714,110,124
+CET,Within recorded limits only,45,350,12.857142857142858,14,124
+CET,Full applicability unverified,350,350,100.0,124,124
+Ms,Outside reported composition limits,6,350,1.7142857142857142,3,124
+Ms,Within reported composition limits,344,350,98.28571428571429,121,124
+Ms,Carburization caution,36,350,10.285714285714286,9,124
+HJP,Active tempering,341,350,97.42857142857143,115,124
+HJP,Inactive encoding,9,350,2.5714285714285716,9,124
+HJP,Outside reference carbon band for C_HJ=19.5,59,341,17.302052785923753,24,115
+TRAC,Within physical composition-sum bounds,350,350,100.0,124,124

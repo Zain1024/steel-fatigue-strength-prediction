@@ -1,0 +1,10 @@
+Analysis ID,Analysis,Purpose
+XAI01,Global SHAP importance,Quantify global model-input attribution
+XAI02,Local SHAP explanations,Explain individual out-of-fold predictions
+XAI03,Permutation feature importance,Measure predictive feature dependence
+XAI04,Grouped permutation importance,Assess physically related feature blocks
+XAI05,Physics-guided descriptor interpretation,Assess derived descriptor attribution
+XAI06,Feature importance stability,Evaluate consistency across outer folds
+XAI07,Treatment-regime interpretation,Compare explanations across treatment regimes
+XAI08,Physical sensitivity analysis,Assess responses to supported input perturbations
+XAI09,Cross-model explanation agreement,Compare feature importance across algorithms

@@ -1,0 +1,901 @@
+Experiment ID,Subset ID,Model,Feature Configuration,Features,Outer Fold,Repetition,Target Fraction (%),Training Observations,Training Groups,Validation Observations,Validation Groups,Execution Mode,New Model Fits
+LC-0001,LC-F01-R01-P025,Linear Regression,Composition Only,9,1,1,25,75,26,72,25,New fit,1
+LC-0002,LC-F01-R01-P025,Linear Regression,Composition and Heat Treatment,21,1,1,25,75,26,72,25,New fit,1
+LC-0003,LC-F01-R01-P025,Linear Regression,Physics-Guided Augmented,25,1,1,25,75,26,72,25,New fit,1
+LC-0004,LC-F01-R01-P025,Ridge Regression,Composition Only,9,1,1,25,75,26,72,25,New fit,1
+LC-0005,LC-F01-R01-P025,Ridge Regression,Composition and Heat Treatment,21,1,1,25,75,26,72,25,New fit,1
+LC-0006,LC-F01-R01-P025,Ridge Regression,Physics-Guided Augmented,25,1,1,25,75,26,72,25,New fit,1
+LC-0007,LC-F01-R01-P025,Random Forest,Composition Only,9,1,1,25,75,26,72,25,New fit,1
+LC-0008,LC-F01-R01-P025,Random Forest,Composition and Heat Treatment,21,1,1,25,75,26,72,25,New fit,1
+LC-0009,LC-F01-R01-P025,Random Forest,Physics-Guided Augmented,25,1,1,25,75,26,72,25,New fit,1
+LC-0010,LC-F01-R01-P025,XGBoost,Composition Only,9,1,1,25,75,26,72,25,New fit,1
+LC-0011,LC-F01-R01-P025,XGBoost,Composition and Heat Treatment,21,1,1,25,75,26,72,25,New fit,1
+LC-0012,LC-F01-R01-P025,XGBoost,Physics-Guided Augmented,25,1,1,25,75,26,72,25,New fit,1
+LC-0013,LC-F01-R01-P025,SVR,Composition Only,9,1,1,25,75,26,72,25,New fit,1
+LC-0014,LC-F01-R01-P025,SVR,Composition and Heat Treatment,21,1,1,25,75,26,72,25,New fit,1
+LC-0015,LC-F01-R01-P025,SVR,Physics-Guided Augmented,25,1,1,25,75,26,72,25,New fit,1
+LC-0016,LC-F01-R01-P025,GPR,Composition Only,9,1,1,25,75,26,72,25,New fit,1
+LC-0017,LC-F01-R01-P025,GPR,Composition and Heat Treatment,21,1,1,25,75,26,72,25,New fit,1
+LC-0018,LC-F01-R01-P025,GPR,Physics-Guided Augmented,25,1,1,25,75,26,72,25,New fit,1
+LC-0019,LC-F01-R01-P050,Linear Regression,Composition Only,9,1,1,50,144,51,72,25,New fit,1
+LC-0020,LC-F01-R01-P050,Linear Regression,Composition and Heat Treatment,21,1,1,50,144,51,72,25,New fit,1
+LC-0021,LC-F01-R01-P050,Linear Regression,Physics-Guided Augmented,25,1,1,50,144,51,72,25,New fit,1
+LC-0022,LC-F01-R01-P050,Ridge Regression,Composition Only,9,1,1,50,144,51,72,25,New fit,1
+LC-0023,LC-F01-R01-P050,Ridge Regression,Composition and Heat Treatment,21,1,1,50,144,51,72,25,New fit,1
+LC-0024,LC-F01-R01-P050,Ridge Regression,Physics-Guided Augmented,25,1,1,50,144,51,72,25,New fit,1
+LC-0025,LC-F01-R01-P050,Random Forest,Composition Only,9,1,1,50,144,51,72,25,New fit,1
+LC-0026,LC-F01-R01-P050,Random Forest,Composition and Heat Treatment,21,1,1,50,144,51,72,25,New fit,1
+LC-0027,LC-F01-R01-P050,Random Forest,Physics-Guided Augmented,25,1,1,50,144,51,72,25,New fit,1
+LC-0028,LC-F01-R01-P050,XGBoost,Composition Only,9,1,1,50,144,51,72,25,New fit,1
+LC-0029,LC-F01-R01-P050,XGBoost,Composition and Heat Treatment,21,1,1,50,144,51,72,25,New fit,1
+LC-0030,LC-F01-R01-P050,XGBoost,Physics-Guided Augmented,25,1,1,50,144,51,72,25,New fit,1
+LC-0031,LC-F01-R01-P050,SVR,Composition Only,9,1,1,50,144,51,72,25,New fit,1
+LC-0032,LC-F01-R01-P050,SVR,Composition and Heat Treatment,21,1,1,50,144,51,72,25,New fit,1
+LC-0033,LC-F01-R01-P050,SVR,Physics-Guided Augmented,25,1,1,50,144,51,72,25,New fit,1
+LC-0034,LC-F01-R01-P050,GPR,Composition Only,9,1,1,50,144,51,72,25,New fit,1
+LC-0035,LC-F01-R01-P050,GPR,Composition and Heat Treatment,21,1,1,50,144,51,72,25,New fit,1
+LC-0036,LC-F01-R01-P050,GPR,Physics-Guided Augmented,25,1,1,50,144,51,72,25,New fit,1
+LC-0037,LC-F01-R01-P075,Linear Regression,Composition Only,9,1,1,75,217,76,72,25,New fit,1
+LC-0038,LC-F01-R01-P075,Linear Regression,Composition and Heat Treatment,21,1,1,75,217,76,72,25,New fit,1
+LC-0039,LC-F01-R01-P075,Linear Regression,Physics-Guided Augmented,25,1,1,75,217,76,72,25,New fit,1
+LC-0040,LC-F01-R01-P075,Ridge Regression,Composition Only,9,1,1,75,217,76,72,25,New fit,1
+LC-0041,LC-F01-R01-P075,Ridge Regression,Composition and Heat Treatment,21,1,1,75,217,76,72,25,New fit,1
+LC-0042,LC-F01-R01-P075,Ridge Regression,Physics-Guided Augmented,25,1,1,75,217,76,72,25,New fit,1
+LC-0043,LC-F01-R01-P075,Random Forest,Composition Only,9,1,1,75,217,76,72,25,New fit,1
+LC-0044,LC-F01-R01-P075,Random Forest,Composition and Heat Treatment,21,1,1,75,217,76,72,25,New fit,1
+LC-0045,LC-F01-R01-P075,Random Forest,Physics-Guided Augmented,25,1,1,75,217,76,72,25,New fit,1
+LC-0046,LC-F01-R01-P075,XGBoost,Composition Only,9,1,1,75,217,76,72,25,New fit,1
+LC-0047,LC-F01-R01-P075,XGBoost,Composition and Heat Treatment,21,1,1,75,217,76,72,25,New fit,1
+LC-0048,LC-F01-R01-P075,XGBoost,Physics-Guided Augmented,25,1,1,75,217,76,72,25,New fit,1
+LC-0049,LC-F01-R01-P075,SVR,Composition Only,9,1,1,75,217,76,72,25,New fit,1
+LC-0050,LC-F01-R01-P075,SVR,Composition and Heat Treatment,21,1,1,75,217,76,72,25,New fit,1
+LC-0051,LC-F01-R01-P075,SVR,Physics-Guided Augmented,25,1,1,75,217,76,72,25,New fit,1
+LC-0052,LC-F01-R01-P075,GPR,Composition Only,9,1,1,75,217,76,72,25,New fit,1
+LC-0053,LC-F01-R01-P075,GPR,Composition and Heat Treatment,21,1,1,75,217,76,72,25,New fit,1
+LC-0054,LC-F01-R01-P075,GPR,Physics-Guided Augmented,25,1,1,75,217,76,72,25,New fit,1
+LC-0055,LC-F01-R02-P025,Linear Regression,Composition Only,9,1,2,25,71,26,72,25,New fit,1
+LC-0056,LC-F01-R02-P025,Linear Regression,Composition and Heat Treatment,21,1,2,25,71,26,72,25,New fit,1
+LC-0057,LC-F01-R02-P025,Linear Regression,Physics-Guided Augmented,25,1,2,25,71,26,72,25,New fit,1
+LC-0058,LC-F01-R02-P025,Ridge Regression,Composition Only,9,1,2,25,71,26,72,25,New fit,1
+LC-0059,LC-F01-R02-P025,Ridge Regression,Composition and Heat Treatment,21,1,2,25,71,26,72,25,New fit,1
+LC-0060,LC-F01-R02-P025,Ridge Regression,Physics-Guided Augmented,25,1,2,25,71,26,72,25,New fit,1
+LC-0061,LC-F01-R02-P025,Random Forest,Composition Only,9,1,2,25,71,26,72,25,New fit,1
+LC-0062,LC-F01-R02-P025,Random Forest,Composition and Heat Treatment,21,1,2,25,71,26,72,25,New fit,1
+LC-0063,LC-F01-R02-P025,Random Forest,Physics-Guided Augmented,25,1,2,25,71,26,72,25,New fit,1
+LC-0064,LC-F01-R02-P025,XGBoost,Composition Only,9,1,2,25,71,26,72,25,New fit,1
+LC-0065,LC-F01-R02-P025,XGBoost,Composition and Heat Treatment,21,1,2,25,71,26,72,25,New fit,1
+LC-0066,LC-F01-R02-P025,XGBoost,Physics-Guided Augmented,25,1,2,25,71,26,72,25,New fit,1
+LC-0067,LC-F01-R02-P025,SVR,Composition Only,9,1,2,25,71,26,72,25,New fit,1
+LC-0068,LC-F01-R02-P025,SVR,Composition and Heat Treatment,21,1,2,25,71,26,72,25,New fit,1
+LC-0069,LC-F01-R02-P025,SVR,Physics-Guided Augmented,25,1,2,25,71,26,72,25,New fit,1
+LC-0070,LC-F01-R02-P025,GPR,Composition Only,9,1,2,25,71,26,72,25,New fit,1
+LC-0071,LC-F01-R02-P025,GPR,Composition and Heat Treatment,21,1,2,25,71,26,72,25,New fit,1
+LC-0072,LC-F01-R02-P025,GPR,Physics-Guided Augmented,25,1,2,25,71,26,72,25,New fit,1
+LC-0073,LC-F01-R02-P050,Linear Regression,Composition Only,9,1,2,50,144,51,72,25,New fit,1
+LC-0074,LC-F01-R02-P050,Linear Regression,Composition and Heat Treatment,21,1,2,50,144,51,72,25,New fit,1
+LC-0075,LC-F01-R02-P050,Linear Regression,Physics-Guided Augmented,25,1,2,50,144,51,72,25,New fit,1
+LC-0076,LC-F01-R02-P050,Ridge Regression,Composition Only,9,1,2,50,144,51,72,25,New fit,1
+LC-0077,LC-F01-R02-P050,Ridge Regression,Composition and Heat Treatment,21,1,2,50,144,51,72,25,New fit,1
+LC-0078,LC-F01-R02-P050,Ridge Regression,Physics-Guided Augmented,25,1,2,50,144,51,72,25,New fit,1
+LC-0079,LC-F01-R02-P050,Random Forest,Composition Only,9,1,2,50,144,51,72,25,New fit,1
+LC-0080,LC-F01-R02-P050,Random Forest,Composition and Heat Treatment,21,1,2,50,144,51,72,25,New fit,1
+LC-0081,LC-F01-R02-P050,Random Forest,Physics-Guided Augmented,25,1,2,50,144,51,72,25,New fit,1
+LC-0082,LC-F01-R02-P050,XGBoost,Composition Only,9,1,2,50,144,51,72,25,New fit,1
+LC-0083,LC-F01-R02-P050,XGBoost,Composition and Heat Treatment,21,1,2,50,144,51,72,25,New fit,1
+LC-0084,LC-F01-R02-P050,XGBoost,Physics-Guided Augmented,25,1,2,50,144,51,72,25,New fit,1
+LC-0085,LC-F01-R02-P050,SVR,Composition Only,9,1,2,50,144,51,72,25,New fit,1
+LC-0086,LC-F01-R02-P050,SVR,Composition and Heat Treatment,21,1,2,50,144,51,72,25,New fit,1
+LC-0087,LC-F01-R02-P050,SVR,Physics-Guided Augmented,25,1,2,50,144,51,72,25,New fit,1
+LC-0088,LC-F01-R02-P050,GPR,Composition Only,9,1,2,50,144,51,72,25,New fit,1
+LC-0089,LC-F01-R02-P050,GPR,Composition and Heat Treatment,21,1,2,50,144,51,72,25,New fit,1
+LC-0090,LC-F01-R02-P050,GPR,Physics-Guided Augmented,25,1,2,50,144,51,72,25,New fit,1
+LC-0091,LC-F01-R02-P075,Linear Regression,Composition Only,9,1,2,75,217,76,72,25,New fit,1
+LC-0092,LC-F01-R02-P075,Linear Regression,Composition and Heat Treatment,21,1,2,75,217,76,72,25,New fit,1
+LC-0093,LC-F01-R02-P075,Linear Regression,Physics-Guided Augmented,25,1,2,75,217,76,72,25,New fit,1
+LC-0094,LC-F01-R02-P075,Ridge Regression,Composition Only,9,1,2,75,217,76,72,25,New fit,1
+LC-0095,LC-F01-R02-P075,Ridge Regression,Composition and Heat Treatment,21,1,2,75,217,76,72,25,New fit,1
+LC-0096,LC-F01-R02-P075,Ridge Regression,Physics-Guided Augmented,25,1,2,75,217,76,72,25,New fit,1
+LC-0097,LC-F01-R02-P075,Random Forest,Composition Only,9,1,2,75,217,76,72,25,New fit,1
+LC-0098,LC-F01-R02-P075,Random Forest,Composition and Heat Treatment,21,1,2,75,217,76,72,25,New fit,1
+LC-0099,LC-F01-R02-P075,Random Forest,Physics-Guided Augmented,25,1,2,75,217,76,72,25,New fit,1
+LC-0100,LC-F01-R02-P075,XGBoost,Composition Only,9,1,2,75,217,76,72,25,New fit,1
+LC-0101,LC-F01-R02-P075,XGBoost,Composition and Heat Treatment,21,1,2,75,217,76,72,25,New fit,1
+LC-0102,LC-F01-R02-P075,XGBoost,Physics-Guided Augmented,25,1,2,75,217,76,72,25,New fit,1
+LC-0103,LC-F01-R02-P075,SVR,Composition Only,9,1,2,75,217,76,72,25,New fit,1
+LC-0104,LC-F01-R02-P075,SVR,Composition and Heat Treatment,21,1,2,75,217,76,72,25,New fit,1
+LC-0105,LC-F01-R02-P075,SVR,Physics-Guided Augmented,25,1,2,75,217,76,72,25,New fit,1
+LC-0106,LC-F01-R02-P075,GPR,Composition Only,9,1,2,75,217,76,72,25,New fit,1
+LC-0107,LC-F01-R02-P075,GPR,Composition and Heat Treatment,21,1,2,75,217,76,72,25,New fit,1
+LC-0108,LC-F01-R02-P075,GPR,Physics-Guided Augmented,25,1,2,75,217,76,72,25,New fit,1
+LC-0109,LC-F01-R03-P025,Linear Regression,Composition Only,9,1,3,25,70,26,72,25,New fit,1
+LC-0110,LC-F01-R03-P025,Linear Regression,Composition and Heat Treatment,21,1,3,25,70,26,72,25,New fit,1
+LC-0111,LC-F01-R03-P025,Linear Regression,Physics-Guided Augmented,25,1,3,25,70,26,72,25,New fit,1
+LC-0112,LC-F01-R03-P025,Ridge Regression,Composition Only,9,1,3,25,70,26,72,25,New fit,1
+LC-0113,LC-F01-R03-P025,Ridge Regression,Composition and Heat Treatment,21,1,3,25,70,26,72,25,New fit,1
+LC-0114,LC-F01-R03-P025,Ridge Regression,Physics-Guided Augmented,25,1,3,25,70,26,72,25,New fit,1
+LC-0115,LC-F01-R03-P025,Random Forest,Composition Only,9,1,3,25,70,26,72,25,New fit,1
+LC-0116,LC-F01-R03-P025,Random Forest,Composition and Heat Treatment,21,1,3,25,70,26,72,25,New fit,1
+LC-0117,LC-F01-R03-P025,Random Forest,Physics-Guided Augmented,25,1,3,25,70,26,72,25,New fit,1
+LC-0118,LC-F01-R03-P025,XGBoost,Composition Only,9,1,3,25,70,26,72,25,New fit,1
+LC-0119,LC-F01-R03-P025,XGBoost,Composition and Heat Treatment,21,1,3,25,70,26,72,25,New fit,1
+LC-0120,LC-F01-R03-P025,XGBoost,Physics-Guided Augmented,25,1,3,25,70,26,72,25,New fit,1
+LC-0121,LC-F01-R03-P025,SVR,Composition Only,9,1,3,25,70,26,72,25,New fit,1
+LC-0122,LC-F01-R03-P025,SVR,Composition and Heat Treatment,21,1,3,25,70,26,72,25,New fit,1
+LC-0123,LC-F01-R03-P025,SVR,Physics-Guided Augmented,25,1,3,25,70,26,72,25,New fit,1
+LC-0124,LC-F01-R03-P025,GPR,Composition Only,9,1,3,25,70,26,72,25,New fit,1
+LC-0125,LC-F01-R03-P025,GPR,Composition and Heat Treatment,21,1,3,25,70,26,72,25,New fit,1
+LC-0126,LC-F01-R03-P025,GPR,Physics-Guided Augmented,25,1,3,25,70,26,72,25,New fit,1
+LC-0127,LC-F01-R03-P050,Linear Regression,Composition Only,9,1,3,50,142,51,72,25,New fit,1
+LC-0128,LC-F01-R03-P050,Linear Regression,Composition and Heat Treatment,21,1,3,50,142,51,72,25,New fit,1
+LC-0129,LC-F01-R03-P050,Linear Regression,Physics-Guided Augmented,25,1,3,50,142,51,72,25,New fit,1
+LC-0130,LC-F01-R03-P050,Ridge Regression,Composition Only,9,1,3,50,142,51,72,25,New fit,1
+LC-0131,LC-F01-R03-P050,Ridge Regression,Composition and Heat Treatment,21,1,3,50,142,51,72,25,New fit,1
+LC-0132,LC-F01-R03-P050,Ridge Regression,Physics-Guided Augmented,25,1,3,50,142,51,72,25,New fit,1
+LC-0133,LC-F01-R03-P050,Random Forest,Composition Only,9,1,3,50,142,51,72,25,New fit,1
+LC-0134,LC-F01-R03-P050,Random Forest,Composition and Heat Treatment,21,1,3,50,142,51,72,25,New fit,1
+LC-0135,LC-F01-R03-P050,Random Forest,Physics-Guided Augmented,25,1,3,50,142,51,72,25,New fit,1
+LC-0136,LC-F01-R03-P050,XGBoost,Composition Only,9,1,3,50,142,51,72,25,New fit,1
+LC-0137,LC-F01-R03-P050,XGBoost,Composition and Heat Treatment,21,1,3,50,142,51,72,25,New fit,1
+LC-0138,LC-F01-R03-P050,XGBoost,Physics-Guided Augmented,25,1,3,50,142,51,72,25,New fit,1
+LC-0139,LC-F01-R03-P050,SVR,Composition Only,9,1,3,50,142,51,72,25,New fit,1
+LC-0140,LC-F01-R03-P050,SVR,Composition and Heat Treatment,21,1,3,50,142,51,72,25,New fit,1
+LC-0141,LC-F01-R03-P050,SVR,Physics-Guided Augmented,25,1,3,50,142,51,72,25,New fit,1
+LC-0142,LC-F01-R03-P050,GPR,Composition Only,9,1,3,50,142,51,72,25,New fit,1
+LC-0143,LC-F01-R03-P050,GPR,Composition and Heat Treatment,21,1,3,50,142,51,72,25,New fit,1
+LC-0144,LC-F01-R03-P050,GPR,Physics-Guided Augmented,25,1,3,50,142,51,72,25,New fit,1
+LC-0145,LC-F01-R03-P075,Linear Regression,Composition Only,9,1,3,75,212,76,72,25,New fit,1
+LC-0146,LC-F01-R03-P075,Linear Regression,Composition and Heat Treatment,21,1,3,75,212,76,72,25,New fit,1
+LC-0147,LC-F01-R03-P075,Linear Regression,Physics-Guided Augmented,25,1,3,75,212,76,72,25,New fit,1
+LC-0148,LC-F01-R03-P075,Ridge Regression,Composition Only,9,1,3,75,212,76,72,25,New fit,1
+LC-0149,LC-F01-R03-P075,Ridge Regression,Composition and Heat Treatment,21,1,3,75,212,76,72,25,New fit,1
+LC-0150,LC-F01-R03-P075,Ridge Regression,Physics-Guided Augmented,25,1,3,75,212,76,72,25,New fit,1
+LC-0151,LC-F01-R03-P075,Random Forest,Composition Only,9,1,3,75,212,76,72,25,New fit,1
+LC-0152,LC-F01-R03-P075,Random Forest,Composition and Heat Treatment,21,1,3,75,212,76,72,25,New fit,1
+LC-0153,LC-F01-R03-P075,Random Forest,Physics-Guided Augmented,25,1,3,75,212,76,72,25,New fit,1
+LC-0154,LC-F01-R03-P075,XGBoost,Composition Only,9,1,3,75,212,76,72,25,New fit,1
+LC-0155,LC-F01-R03-P075,XGBoost,Composition and Heat Treatment,21,1,3,75,212,76,72,25,New fit,1
+LC-0156,LC-F01-R03-P075,XGBoost,Physics-Guided Augmented,25,1,3,75,212,76,72,25,New fit,1
+LC-0157,LC-F01-R03-P075,SVR,Composition Only,9,1,3,75,212,76,72,25,New fit,1
+LC-0158,LC-F01-R03-P075,SVR,Composition and Heat Treatment,21,1,3,75,212,76,72,25,New fit,1
+LC-0159,LC-F01-R03-P075,SVR,Physics-Guided Augmented,25,1,3,75,212,76,72,25,New fit,1
+LC-0160,LC-F01-R03-P075,GPR,Composition Only,9,1,3,75,212,76,72,25,New fit,1
+LC-0161,LC-F01-R03-P075,GPR,Composition and Heat Treatment,21,1,3,75,212,76,72,25,New fit,1
+LC-0162,LC-F01-R03-P075,GPR,Physics-Guided Augmented,25,1,3,75,212,76,72,25,New fit,1
+LC-0163,LC-F01-R00-P100,Linear Regression,Composition Only,9,1,0,100,278,99,72,25,Reuse baseline,0
+LC-0164,LC-F01-R00-P100,Linear Regression,Composition and Heat Treatment,21,1,0,100,278,99,72,25,Reuse baseline,0
+LC-0165,LC-F01-R00-P100,Linear Regression,Physics-Guided Augmented,25,1,0,100,278,99,72,25,Reuse baseline,0
+LC-0166,LC-F01-R00-P100,Ridge Regression,Composition Only,9,1,0,100,278,99,72,25,Reuse baseline,0
+LC-0167,LC-F01-R00-P100,Ridge Regression,Composition and Heat Treatment,21,1,0,100,278,99,72,25,Reuse baseline,0
+LC-0168,LC-F01-R00-P100,Ridge Regression,Physics-Guided Augmented,25,1,0,100,278,99,72,25,Reuse baseline,0
+LC-0169,LC-F01-R00-P100,Random Forest,Composition Only,9,1,0,100,278,99,72,25,Reuse baseline,0
+LC-0170,LC-F01-R00-P100,Random Forest,Composition and Heat Treatment,21,1,0,100,278,99,72,25,Reuse baseline,0
+LC-0171,LC-F01-R00-P100,Random Forest,Physics-Guided Augmented,25,1,0,100,278,99,72,25,Reuse baseline,0
+LC-0172,LC-F01-R00-P100,XGBoost,Composition Only,9,1,0,100,278,99,72,25,Reuse baseline,0
+LC-0173,LC-F01-R00-P100,XGBoost,Composition and Heat Treatment,21,1,0,100,278,99,72,25,Reuse baseline,0
+LC-0174,LC-F01-R00-P100,XGBoost,Physics-Guided Augmented,25,1,0,100,278,99,72,25,Reuse baseline,0
+LC-0175,LC-F01-R00-P100,SVR,Composition Only,9,1,0,100,278,99,72,25,Reuse baseline,0
+LC-0176,LC-F01-R00-P100,SVR,Composition and Heat Treatment,21,1,0,100,278,99,72,25,Reuse baseline,0
+LC-0177,LC-F01-R00-P100,SVR,Physics-Guided Augmented,25,1,0,100,278,99,72,25,Reuse baseline,0
+LC-0178,LC-F01-R00-P100,GPR,Composition Only,9,1,0,100,278,99,72,25,Reuse baseline,0
+LC-0179,LC-F01-R00-P100,GPR,Composition and Heat Treatment,21,1,0,100,278,99,72,25,Reuse baseline,0
+LC-0180,LC-F01-R00-P100,GPR,Physics-Guided Augmented,25,1,0,100,278,99,72,25,Reuse baseline,0
+LC-0181,LC-F02-R01-P025,Linear Regression,Composition Only,9,2,1,25,76,26,67,25,New fit,1
+LC-0182,LC-F02-R01-P025,Linear Regression,Composition and Heat Treatment,21,2,1,25,76,26,67,25,New fit,1
+LC-0183,LC-F02-R01-P025,Linear Regression,Physics-Guided Augmented,25,2,1,25,76,26,67,25,New fit,1
+LC-0184,LC-F02-R01-P025,Ridge Regression,Composition Only,9,2,1,25,76,26,67,25,New fit,1
+LC-0185,LC-F02-R01-P025,Ridge Regression,Composition and Heat Treatment,21,2,1,25,76,26,67,25,New fit,1
+LC-0186,LC-F02-R01-P025,Ridge Regression,Physics-Guided Augmented,25,2,1,25,76,26,67,25,New fit,1
+LC-0187,LC-F02-R01-P025,Random Forest,Composition Only,9,2,1,25,76,26,67,25,New fit,1
+LC-0188,LC-F02-R01-P025,Random Forest,Composition and Heat Treatment,21,2,1,25,76,26,67,25,New fit,1
+LC-0189,LC-F02-R01-P025,Random Forest,Physics-Guided Augmented,25,2,1,25,76,26,67,25,New fit,1
+LC-0190,LC-F02-R01-P025,XGBoost,Composition Only,9,2,1,25,76,26,67,25,New fit,1
+LC-0191,LC-F02-R01-P025,XGBoost,Composition and Heat Treatment,21,2,1,25,76,26,67,25,New fit,1
+LC-0192,LC-F02-R01-P025,XGBoost,Physics-Guided Augmented,25,2,1,25,76,26,67,25,New fit,1
+LC-0193,LC-F02-R01-P025,SVR,Composition Only,9,2,1,25,76,26,67,25,New fit,1
+LC-0194,LC-F02-R01-P025,SVR,Composition and Heat Treatment,21,2,1,25,76,26,67,25,New fit,1
+LC-0195,LC-F02-R01-P025,SVR,Physics-Guided Augmented,25,2,1,25,76,26,67,25,New fit,1
+LC-0196,LC-F02-R01-P025,GPR,Composition Only,9,2,1,25,76,26,67,25,New fit,1
+LC-0197,LC-F02-R01-P025,GPR,Composition and Heat Treatment,21,2,1,25,76,26,67,25,New fit,1
+LC-0198,LC-F02-R01-P025,GPR,Physics-Guided Augmented,25,2,1,25,76,26,67,25,New fit,1
+LC-0199,LC-F02-R01-P050,Linear Regression,Composition Only,9,2,1,50,146,51,67,25,New fit,1
+LC-0200,LC-F02-R01-P050,Linear Regression,Composition and Heat Treatment,21,2,1,50,146,51,67,25,New fit,1
+LC-0201,LC-F02-R01-P050,Linear Regression,Physics-Guided Augmented,25,2,1,50,146,51,67,25,New fit,1
+LC-0202,LC-F02-R01-P050,Ridge Regression,Composition Only,9,2,1,50,146,51,67,25,New fit,1
+LC-0203,LC-F02-R01-P050,Ridge Regression,Composition and Heat Treatment,21,2,1,50,146,51,67,25,New fit,1
+LC-0204,LC-F02-R01-P050,Ridge Regression,Physics-Guided Augmented,25,2,1,50,146,51,67,25,New fit,1
+LC-0205,LC-F02-R01-P050,Random Forest,Composition Only,9,2,1,50,146,51,67,25,New fit,1
+LC-0206,LC-F02-R01-P050,Random Forest,Composition and Heat Treatment,21,2,1,50,146,51,67,25,New fit,1
+LC-0207,LC-F02-R01-P050,Random Forest,Physics-Guided Augmented,25,2,1,50,146,51,67,25,New fit,1
+LC-0208,LC-F02-R01-P050,XGBoost,Composition Only,9,2,1,50,146,51,67,25,New fit,1
+LC-0209,LC-F02-R01-P050,XGBoost,Composition and Heat Treatment,21,2,1,50,146,51,67,25,New fit,1
+LC-0210,LC-F02-R01-P050,XGBoost,Physics-Guided Augmented,25,2,1,50,146,51,67,25,New fit,1
+LC-0211,LC-F02-R01-P050,SVR,Composition Only,9,2,1,50,146,51,67,25,New fit,1
+LC-0212,LC-F02-R01-P050,SVR,Composition and Heat Treatment,21,2,1,50,146,51,67,25,New fit,1
+LC-0213,LC-F02-R01-P050,SVR,Physics-Guided Augmented,25,2,1,50,146,51,67,25,New fit,1
+LC-0214,LC-F02-R01-P050,GPR,Composition Only,9,2,1,50,146,51,67,25,New fit,1
+LC-0215,LC-F02-R01-P050,GPR,Composition and Heat Treatment,21,2,1,50,146,51,67,25,New fit,1
+LC-0216,LC-F02-R01-P050,GPR,Physics-Guided Augmented,25,2,1,50,146,51,67,25,New fit,1
+LC-0217,LC-F02-R01-P075,Linear Regression,Composition Only,9,2,1,75,217,76,67,25,New fit,1
+LC-0218,LC-F02-R01-P075,Linear Regression,Composition and Heat Treatment,21,2,1,75,217,76,67,25,New fit,1
+LC-0219,LC-F02-R01-P075,Linear Regression,Physics-Guided Augmented,25,2,1,75,217,76,67,25,New fit,1
+LC-0220,LC-F02-R01-P075,Ridge Regression,Composition Only,9,2,1,75,217,76,67,25,New fit,1
+LC-0221,LC-F02-R01-P075,Ridge Regression,Composition and Heat Treatment,21,2,1,75,217,76,67,25,New fit,1
+LC-0222,LC-F02-R01-P075,Ridge Regression,Physics-Guided Augmented,25,2,1,75,217,76,67,25,New fit,1
+LC-0223,LC-F02-R01-P075,Random Forest,Composition Only,9,2,1,75,217,76,67,25,New fit,1
+LC-0224,LC-F02-R01-P075,Random Forest,Composition and Heat Treatment,21,2,1,75,217,76,67,25,New fit,1
+LC-0225,LC-F02-R01-P075,Random Forest,Physics-Guided Augmented,25,2,1,75,217,76,67,25,New fit,1
+LC-0226,LC-F02-R01-P075,XGBoost,Composition Only,9,2,1,75,217,76,67,25,New fit,1
+LC-0227,LC-F02-R01-P075,XGBoost,Composition and Heat Treatment,21,2,1,75,217,76,67,25,New fit,1
+LC-0228,LC-F02-R01-P075,XGBoost,Physics-Guided Augmented,25,2,1,75,217,76,67,25,New fit,1
+LC-0229,LC-F02-R01-P075,SVR,Composition Only,9,2,1,75,217,76,67,25,New fit,1
+LC-0230,LC-F02-R01-P075,SVR,Composition and Heat Treatment,21,2,1,75,217,76,67,25,New fit,1
+LC-0231,LC-F02-R01-P075,SVR,Physics-Guided Augmented,25,2,1,75,217,76,67,25,New fit,1
+LC-0232,LC-F02-R01-P075,GPR,Composition Only,9,2,1,75,217,76,67,25,New fit,1
+LC-0233,LC-F02-R01-P075,GPR,Composition and Heat Treatment,21,2,1,75,217,76,67,25,New fit,1
+LC-0234,LC-F02-R01-P075,GPR,Physics-Guided Augmented,25,2,1,75,217,76,67,25,New fit,1
+LC-0235,LC-F02-R02-P025,Linear Regression,Composition Only,9,2,2,25,75,26,67,25,New fit,1
+LC-0236,LC-F02-R02-P025,Linear Regression,Composition and Heat Treatment,21,2,2,25,75,26,67,25,New fit,1
+LC-0237,LC-F02-R02-P025,Linear Regression,Physics-Guided Augmented,25,2,2,25,75,26,67,25,New fit,1
+LC-0238,LC-F02-R02-P025,Ridge Regression,Composition Only,9,2,2,25,75,26,67,25,New fit,1
+LC-0239,LC-F02-R02-P025,Ridge Regression,Composition and Heat Treatment,21,2,2,25,75,26,67,25,New fit,1
+LC-0240,LC-F02-R02-P025,Ridge Regression,Physics-Guided Augmented,25,2,2,25,75,26,67,25,New fit,1
+LC-0241,LC-F02-R02-P025,Random Forest,Composition Only,9,2,2,25,75,26,67,25,New fit,1
+LC-0242,LC-F02-R02-P025,Random Forest,Composition and Heat Treatment,21,2,2,25,75,26,67,25,New fit,1
+LC-0243,LC-F02-R02-P025,Random Forest,Physics-Guided Augmented,25,2,2,25,75,26,67,25,New fit,1
+LC-0244,LC-F02-R02-P025,XGBoost,Composition Only,9,2,2,25,75,26,67,25,New fit,1
+LC-0245,LC-F02-R02-P025,XGBoost,Composition and Heat Treatment,21,2,2,25,75,26,67,25,New fit,1
+LC-0246,LC-F02-R02-P025,XGBoost,Physics-Guided Augmented,25,2,2,25,75,26,67,25,New fit,1
+LC-0247,LC-F02-R02-P025,SVR,Composition Only,9,2,2,25,75,26,67,25,New fit,1
+LC-0248,LC-F02-R02-P025,SVR,Composition and Heat Treatment,21,2,2,25,75,26,67,25,New fit,1
+LC-0249,LC-F02-R02-P025,SVR,Physics-Guided Augmented,25,2,2,25,75,26,67,25,New fit,1
+LC-0250,LC-F02-R02-P025,GPR,Composition Only,9,2,2,25,75,26,67,25,New fit,1
+LC-0251,LC-F02-R02-P025,GPR,Composition and Heat Treatment,21,2,2,25,75,26,67,25,New fit,1
+LC-0252,LC-F02-R02-P025,GPR,Physics-Guided Augmented,25,2,2,25,75,26,67,25,New fit,1
+LC-0253,LC-F02-R02-P050,Linear Regression,Composition Only,9,2,2,50,148,51,67,25,New fit,1
+LC-0254,LC-F02-R02-P050,Linear Regression,Composition and Heat Treatment,21,2,2,50,148,51,67,25,New fit,1
+LC-0255,LC-F02-R02-P050,Linear Regression,Physics-Guided Augmented,25,2,2,50,148,51,67,25,New fit,1
+LC-0256,LC-F02-R02-P050,Ridge Regression,Composition Only,9,2,2,50,148,51,67,25,New fit,1
+LC-0257,LC-F02-R02-P050,Ridge Regression,Composition and Heat Treatment,21,2,2,50,148,51,67,25,New fit,1
+LC-0258,LC-F02-R02-P050,Ridge Regression,Physics-Guided Augmented,25,2,2,50,148,51,67,25,New fit,1
+LC-0259,LC-F02-R02-P050,Random Forest,Composition Only,9,2,2,50,148,51,67,25,New fit,1
+LC-0260,LC-F02-R02-P050,Random Forest,Composition and Heat Treatment,21,2,2,50,148,51,67,25,New fit,1
+LC-0261,LC-F02-R02-P050,Random Forest,Physics-Guided Augmented,25,2,2,50,148,51,67,25,New fit,1
+LC-0262,LC-F02-R02-P050,XGBoost,Composition Only,9,2,2,50,148,51,67,25,New fit,1
+LC-0263,LC-F02-R02-P050,XGBoost,Composition and Heat Treatment,21,2,2,50,148,51,67,25,New fit,1
+LC-0264,LC-F02-R02-P050,XGBoost,Physics-Guided Augmented,25,2,2,50,148,51,67,25,New fit,1
+LC-0265,LC-F02-R02-P050,SVR,Composition Only,9,2,2,50,148,51,67,25,New fit,1
+LC-0266,LC-F02-R02-P050,SVR,Composition and Heat Treatment,21,2,2,50,148,51,67,25,New fit,1
+LC-0267,LC-F02-R02-P050,SVR,Physics-Guided Augmented,25,2,2,50,148,51,67,25,New fit,1
+LC-0268,LC-F02-R02-P050,GPR,Composition Only,9,2,2,50,148,51,67,25,New fit,1
+LC-0269,LC-F02-R02-P050,GPR,Composition and Heat Treatment,21,2,2,50,148,51,67,25,New fit,1
+LC-0270,LC-F02-R02-P050,GPR,Physics-Guided Augmented,25,2,2,50,148,51,67,25,New fit,1
+LC-0271,LC-F02-R02-P075,Linear Regression,Composition Only,9,2,2,75,220,76,67,25,New fit,1
+LC-0272,LC-F02-R02-P075,Linear Regression,Composition and Heat Treatment,21,2,2,75,220,76,67,25,New fit,1
+LC-0273,LC-F02-R02-P075,Linear Regression,Physics-Guided Augmented,25,2,2,75,220,76,67,25,New fit,1
+LC-0274,LC-F02-R02-P075,Ridge Regression,Composition Only,9,2,2,75,220,76,67,25,New fit,1
+LC-0275,LC-F02-R02-P075,Ridge Regression,Composition and Heat Treatment,21,2,2,75,220,76,67,25,New fit,1
+LC-0276,LC-F02-R02-P075,Ridge Regression,Physics-Guided Augmented,25,2,2,75,220,76,67,25,New fit,1
+LC-0277,LC-F02-R02-P075,Random Forest,Composition Only,9,2,2,75,220,76,67,25,New fit,1
+LC-0278,LC-F02-R02-P075,Random Forest,Composition and Heat Treatment,21,2,2,75,220,76,67,25,New fit,1
+LC-0279,LC-F02-R02-P075,Random Forest,Physics-Guided Augmented,25,2,2,75,220,76,67,25,New fit,1
+LC-0280,LC-F02-R02-P075,XGBoost,Composition Only,9,2,2,75,220,76,67,25,New fit,1
+LC-0281,LC-F02-R02-P075,XGBoost,Composition and Heat Treatment,21,2,2,75,220,76,67,25,New fit,1
+LC-0282,LC-F02-R02-P075,XGBoost,Physics-Guided Augmented,25,2,2,75,220,76,67,25,New fit,1
+LC-0283,LC-F02-R02-P075,SVR,Composition Only,9,2,2,75,220,76,67,25,New fit,1
+LC-0284,LC-F02-R02-P075,SVR,Composition and Heat Treatment,21,2,2,75,220,76,67,25,New fit,1
+LC-0285,LC-F02-R02-P075,SVR,Physics-Guided Augmented,25,2,2,75,220,76,67,25,New fit,1
+LC-0286,LC-F02-R02-P075,GPR,Composition Only,9,2,2,75,220,76,67,25,New fit,1
+LC-0287,LC-F02-R02-P075,GPR,Composition and Heat Treatment,21,2,2,75,220,76,67,25,New fit,1
+LC-0288,LC-F02-R02-P075,GPR,Physics-Guided Augmented,25,2,2,75,220,76,67,25,New fit,1
+LC-0289,LC-F02-R03-P025,Linear Regression,Composition Only,9,2,3,25,73,26,67,25,New fit,1
+LC-0290,LC-F02-R03-P025,Linear Regression,Composition and Heat Treatment,21,2,3,25,73,26,67,25,New fit,1
+LC-0291,LC-F02-R03-P025,Linear Regression,Physics-Guided Augmented,25,2,3,25,73,26,67,25,New fit,1
+LC-0292,LC-F02-R03-P025,Ridge Regression,Composition Only,9,2,3,25,73,26,67,25,New fit,1
+LC-0293,LC-F02-R03-P025,Ridge Regression,Composition and Heat Treatment,21,2,3,25,73,26,67,25,New fit,1
+LC-0294,LC-F02-R03-P025,Ridge Regression,Physics-Guided Augmented,25,2,3,25,73,26,67,25,New fit,1
+LC-0295,LC-F02-R03-P025,Random Forest,Composition Only,9,2,3,25,73,26,67,25,New fit,1
+LC-0296,LC-F02-R03-P025,Random Forest,Composition and Heat Treatment,21,2,3,25,73,26,67,25,New fit,1
+LC-0297,LC-F02-R03-P025,Random Forest,Physics-Guided Augmented,25,2,3,25,73,26,67,25,New fit,1
+LC-0298,LC-F02-R03-P025,XGBoost,Composition Only,9,2,3,25,73,26,67,25,New fit,1
+LC-0299,LC-F02-R03-P025,XGBoost,Composition and Heat Treatment,21,2,3,25,73,26,67,25,New fit,1
+LC-0300,LC-F02-R03-P025,XGBoost,Physics-Guided Augmented,25,2,3,25,73,26,67,25,New fit,1
+LC-0301,LC-F02-R03-P025,SVR,Composition Only,9,2,3,25,73,26,67,25,New fit,1
+LC-0302,LC-F02-R03-P025,SVR,Composition and Heat Treatment,21,2,3,25,73,26,67,25,New fit,1
+LC-0303,LC-F02-R03-P025,SVR,Physics-Guided Augmented,25,2,3,25,73,26,67,25,New fit,1
+LC-0304,LC-F02-R03-P025,GPR,Composition Only,9,2,3,25,73,26,67,25,New fit,1
+LC-0305,LC-F02-R03-P025,GPR,Composition and Heat Treatment,21,2,3,25,73,26,67,25,New fit,1
+LC-0306,LC-F02-R03-P025,GPR,Physics-Guided Augmented,25,2,3,25,73,26,67,25,New fit,1
+LC-0307,LC-F02-R03-P050,Linear Regression,Composition Only,9,2,3,50,146,51,67,25,New fit,1
+LC-0308,LC-F02-R03-P050,Linear Regression,Composition and Heat Treatment,21,2,3,50,146,51,67,25,New fit,1
+LC-0309,LC-F02-R03-P050,Linear Regression,Physics-Guided Augmented,25,2,3,50,146,51,67,25,New fit,1
+LC-0310,LC-F02-R03-P050,Ridge Regression,Composition Only,9,2,3,50,146,51,67,25,New fit,1
+LC-0311,LC-F02-R03-P050,Ridge Regression,Composition and Heat Treatment,21,2,3,50,146,51,67,25,New fit,1
+LC-0312,LC-F02-R03-P050,Ridge Regression,Physics-Guided Augmented,25,2,3,50,146,51,67,25,New fit,1
+LC-0313,LC-F02-R03-P050,Random Forest,Composition Only,9,2,3,50,146,51,67,25,New fit,1
+LC-0314,LC-F02-R03-P050,Random Forest,Composition and Heat Treatment,21,2,3,50,146,51,67,25,New fit,1
+LC-0315,LC-F02-R03-P050,Random Forest,Physics-Guided Augmented,25,2,3,50,146,51,67,25,New fit,1
+LC-0316,LC-F02-R03-P050,XGBoost,Composition Only,9,2,3,50,146,51,67,25,New fit,1
+LC-0317,LC-F02-R03-P050,XGBoost,Composition and Heat Treatment,21,2,3,50,146,51,67,25,New fit,1
+LC-0318,LC-F02-R03-P050,XGBoost,Physics-Guided Augmented,25,2,3,50,146,51,67,25,New fit,1
+LC-0319,LC-F02-R03-P050,SVR,Composition Only,9,2,3,50,146,51,67,25,New fit,1
+LC-0320,LC-F02-R03-P050,SVR,Composition and Heat Treatment,21,2,3,50,146,51,67,25,New fit,1
+LC-0321,LC-F02-R03-P050,SVR,Physics-Guided Augmented,25,2,3,50,146,51,67,25,New fit,1
+LC-0322,LC-F02-R03-P050,GPR,Composition Only,9,2,3,50,146,51,67,25,New fit,1
+LC-0323,LC-F02-R03-P050,GPR,Composition and Heat Treatment,21,2,3,50,146,51,67,25,New fit,1
+LC-0324,LC-F02-R03-P050,GPR,Physics-Guided Augmented,25,2,3,50,146,51,67,25,New fit,1
+LC-0325,LC-F02-R03-P075,Linear Regression,Composition Only,9,2,3,75,216,76,67,25,New fit,1
+LC-0326,LC-F02-R03-P075,Linear Regression,Composition and Heat Treatment,21,2,3,75,216,76,67,25,New fit,1
+LC-0327,LC-F02-R03-P075,Linear Regression,Physics-Guided Augmented,25,2,3,75,216,76,67,25,New fit,1
+LC-0328,LC-F02-R03-P075,Ridge Regression,Composition Only,9,2,3,75,216,76,67,25,New fit,1
+LC-0329,LC-F02-R03-P075,Ridge Regression,Composition and Heat Treatment,21,2,3,75,216,76,67,25,New fit,1
+LC-0330,LC-F02-R03-P075,Ridge Regression,Physics-Guided Augmented,25,2,3,75,216,76,67,25,New fit,1
+LC-0331,LC-F02-R03-P075,Random Forest,Composition Only,9,2,3,75,216,76,67,25,New fit,1
+LC-0332,LC-F02-R03-P075,Random Forest,Composition and Heat Treatment,21,2,3,75,216,76,67,25,New fit,1
+LC-0333,LC-F02-R03-P075,Random Forest,Physics-Guided Augmented,25,2,3,75,216,76,67,25,New fit,1
+LC-0334,LC-F02-R03-P075,XGBoost,Composition Only,9,2,3,75,216,76,67,25,New fit,1
+LC-0335,LC-F02-R03-P075,XGBoost,Composition and Heat Treatment,21,2,3,75,216,76,67,25,New fit,1
+LC-0336,LC-F02-R03-P075,XGBoost,Physics-Guided Augmented,25,2,3,75,216,76,67,25,New fit,1
+LC-0337,LC-F02-R03-P075,SVR,Composition Only,9,2,3,75,216,76,67,25,New fit,1
+LC-0338,LC-F02-R03-P075,SVR,Composition and Heat Treatment,21,2,3,75,216,76,67,25,New fit,1
+LC-0339,LC-F02-R03-P075,SVR,Physics-Guided Augmented,25,2,3,75,216,76,67,25,New fit,1
+LC-0340,LC-F02-R03-P075,GPR,Composition Only,9,2,3,75,216,76,67,25,New fit,1
+LC-0341,LC-F02-R03-P075,GPR,Composition and Heat Treatment,21,2,3,75,216,76,67,25,New fit,1
+LC-0342,LC-F02-R03-P075,GPR,Physics-Guided Augmented,25,2,3,75,216,76,67,25,New fit,1
+LC-0343,LC-F02-R00-P100,Linear Regression,Composition Only,9,2,0,100,283,99,67,25,Reuse baseline,0
+LC-0344,LC-F02-R00-P100,Linear Regression,Composition and Heat Treatment,21,2,0,100,283,99,67,25,Reuse baseline,0
+LC-0345,LC-F02-R00-P100,Linear Regression,Physics-Guided Augmented,25,2,0,100,283,99,67,25,Reuse baseline,0
+LC-0346,LC-F02-R00-P100,Ridge Regression,Composition Only,9,2,0,100,283,99,67,25,Reuse baseline,0
+LC-0347,LC-F02-R00-P100,Ridge Regression,Composition and Heat Treatment,21,2,0,100,283,99,67,25,Reuse baseline,0
+LC-0348,LC-F02-R00-P100,Ridge Regression,Physics-Guided Augmented,25,2,0,100,283,99,67,25,Reuse baseline,0
+LC-0349,LC-F02-R00-P100,Random Forest,Composition Only,9,2,0,100,283,99,67,25,Reuse baseline,0
+LC-0350,LC-F02-R00-P100,Random Forest,Composition and Heat Treatment,21,2,0,100,283,99,67,25,Reuse baseline,0
+LC-0351,LC-F02-R00-P100,Random Forest,Physics-Guided Augmented,25,2,0,100,283,99,67,25,Reuse baseline,0
+LC-0352,LC-F02-R00-P100,XGBoost,Composition Only,9,2,0,100,283,99,67,25,Reuse baseline,0
+LC-0353,LC-F02-R00-P100,XGBoost,Composition and Heat Treatment,21,2,0,100,283,99,67,25,Reuse baseline,0
+LC-0354,LC-F02-R00-P100,XGBoost,Physics-Guided Augmented,25,2,0,100,283,99,67,25,Reuse baseline,0
+LC-0355,LC-F02-R00-P100,SVR,Composition Only,9,2,0,100,283,99,67,25,Reuse baseline,0
+LC-0356,LC-F02-R00-P100,SVR,Composition and Heat Treatment,21,2,0,100,283,99,67,25,Reuse baseline,0
+LC-0357,LC-F02-R00-P100,SVR,Physics-Guided Augmented,25,2,0,100,283,99,67,25,Reuse baseline,0
+LC-0358,LC-F02-R00-P100,GPR,Composition Only,9,2,0,100,283,99,67,25,Reuse baseline,0
+LC-0359,LC-F02-R00-P100,GPR,Composition and Heat Treatment,21,2,0,100,283,99,67,25,Reuse baseline,0
+LC-0360,LC-F02-R00-P100,GPR,Physics-Guided Augmented,25,2,0,100,283,99,67,25,Reuse baseline,0
+LC-0361,LC-F03-R01-P025,Linear Regression,Composition Only,9,3,1,25,73,26,70,25,New fit,1
+LC-0362,LC-F03-R01-P025,Linear Regression,Composition and Heat Treatment,21,3,1,25,73,26,70,25,New fit,1
+LC-0363,LC-F03-R01-P025,Linear Regression,Physics-Guided Augmented,25,3,1,25,73,26,70,25,New fit,1
+LC-0364,LC-F03-R01-P025,Ridge Regression,Composition Only,9,3,1,25,73,26,70,25,New fit,1
+LC-0365,LC-F03-R01-P025,Ridge Regression,Composition and Heat Treatment,21,3,1,25,73,26,70,25,New fit,1
+LC-0366,LC-F03-R01-P025,Ridge Regression,Physics-Guided Augmented,25,3,1,25,73,26,70,25,New fit,1
+LC-0367,LC-F03-R01-P025,Random Forest,Composition Only,9,3,1,25,73,26,70,25,New fit,1
+LC-0368,LC-F03-R01-P025,Random Forest,Composition and Heat Treatment,21,3,1,25,73,26,70,25,New fit,1
+LC-0369,LC-F03-R01-P025,Random Forest,Physics-Guided Augmented,25,3,1,25,73,26,70,25,New fit,1
+LC-0370,LC-F03-R01-P025,XGBoost,Composition Only,9,3,1,25,73,26,70,25,New fit,1
+LC-0371,LC-F03-R01-P025,XGBoost,Composition and Heat Treatment,21,3,1,25,73,26,70,25,New fit,1
+LC-0372,LC-F03-R01-P025,XGBoost,Physics-Guided Augmented,25,3,1,25,73,26,70,25,New fit,1
+LC-0373,LC-F03-R01-P025,SVR,Composition Only,9,3,1,25,73,26,70,25,New fit,1
+LC-0374,LC-F03-R01-P025,SVR,Composition and Heat Treatment,21,3,1,25,73,26,70,25,New fit,1
+LC-0375,LC-F03-R01-P025,SVR,Physics-Guided Augmented,25,3,1,25,73,26,70,25,New fit,1
+LC-0376,LC-F03-R01-P025,GPR,Composition Only,9,3,1,25,73,26,70,25,New fit,1
+LC-0377,LC-F03-R01-P025,GPR,Composition and Heat Treatment,21,3,1,25,73,26,70,25,New fit,1
+LC-0378,LC-F03-R01-P025,GPR,Physics-Guided Augmented,25,3,1,25,73,26,70,25,New fit,1
+LC-0379,LC-F03-R01-P050,Linear Regression,Composition Only,9,3,1,50,144,51,70,25,New fit,1
+LC-0380,LC-F03-R01-P050,Linear Regression,Composition and Heat Treatment,21,3,1,50,144,51,70,25,New fit,1
+LC-0381,LC-F03-R01-P050,Linear Regression,Physics-Guided Augmented,25,3,1,50,144,51,70,25,New fit,1
+LC-0382,LC-F03-R01-P050,Ridge Regression,Composition Only,9,3,1,50,144,51,70,25,New fit,1
+LC-0383,LC-F03-R01-P050,Ridge Regression,Composition and Heat Treatment,21,3,1,50,144,51,70,25,New fit,1
+LC-0384,LC-F03-R01-P050,Ridge Regression,Physics-Guided Augmented,25,3,1,50,144,51,70,25,New fit,1
+LC-0385,LC-F03-R01-P050,Random Forest,Composition Only,9,3,1,50,144,51,70,25,New fit,1
+LC-0386,LC-F03-R01-P050,Random Forest,Composition and Heat Treatment,21,3,1,50,144,51,70,25,New fit,1
+LC-0387,LC-F03-R01-P050,Random Forest,Physics-Guided Augmented,25,3,1,50,144,51,70,25,New fit,1
+LC-0388,LC-F03-R01-P050,XGBoost,Composition Only,9,3,1,50,144,51,70,25,New fit,1
+LC-0389,LC-F03-R01-P050,XGBoost,Composition and Heat Treatment,21,3,1,50,144,51,70,25,New fit,1
+LC-0390,LC-F03-R01-P050,XGBoost,Physics-Guided Augmented,25,3,1,50,144,51,70,25,New fit,1
+LC-0391,LC-F03-R01-P050,SVR,Composition Only,9,3,1,50,144,51,70,25,New fit,1
+LC-0392,LC-F03-R01-P050,SVR,Composition and Heat Treatment,21,3,1,50,144,51,70,25,New fit,1
+LC-0393,LC-F03-R01-P050,SVR,Physics-Guided Augmented,25,3,1,50,144,51,70,25,New fit,1
+LC-0394,LC-F03-R01-P050,GPR,Composition Only,9,3,1,50,144,51,70,25,New fit,1
+LC-0395,LC-F03-R01-P050,GPR,Composition and Heat Treatment,21,3,1,50,144,51,70,25,New fit,1
+LC-0396,LC-F03-R01-P050,GPR,Physics-Guided Augmented,25,3,1,50,144,51,70,25,New fit,1
+LC-0397,LC-F03-R01-P075,Linear Regression,Composition Only,9,3,1,75,216,76,70,25,New fit,1
+LC-0398,LC-F03-R01-P075,Linear Regression,Composition and Heat Treatment,21,3,1,75,216,76,70,25,New fit,1
+LC-0399,LC-F03-R01-P075,Linear Regression,Physics-Guided Augmented,25,3,1,75,216,76,70,25,New fit,1
+LC-0400,LC-F03-R01-P075,Ridge Regression,Composition Only,9,3,1,75,216,76,70,25,New fit,1
+LC-0401,LC-F03-R01-P075,Ridge Regression,Composition and Heat Treatment,21,3,1,75,216,76,70,25,New fit,1
+LC-0402,LC-F03-R01-P075,Ridge Regression,Physics-Guided Augmented,25,3,1,75,216,76,70,25,New fit,1
+LC-0403,LC-F03-R01-P075,Random Forest,Composition Only,9,3,1,75,216,76,70,25,New fit,1
+LC-0404,LC-F03-R01-P075,Random Forest,Composition and Heat Treatment,21,3,1,75,216,76,70,25,New fit,1
+LC-0405,LC-F03-R01-P075,Random Forest,Physics-Guided Augmented,25,3,1,75,216,76,70,25,New fit,1
+LC-0406,LC-F03-R01-P075,XGBoost,Composition Only,9,3,1,75,216,76,70,25,New fit,1
+LC-0407,LC-F03-R01-P075,XGBoost,Composition and Heat Treatment,21,3,1,75,216,76,70,25,New fit,1
+LC-0408,LC-F03-R01-P075,XGBoost,Physics-Guided Augmented,25,3,1,75,216,76,70,25,New fit,1
+LC-0409,LC-F03-R01-P075,SVR,Composition Only,9,3,1,75,216,76,70,25,New fit,1
+LC-0410,LC-F03-R01-P075,SVR,Composition and Heat Treatment,21,3,1,75,216,76,70,25,New fit,1
+LC-0411,LC-F03-R01-P075,SVR,Physics-Guided Augmented,25,3,1,75,216,76,70,25,New fit,1
+LC-0412,LC-F03-R01-P075,GPR,Composition Only,9,3,1,75,216,76,70,25,New fit,1
+LC-0413,LC-F03-R01-P075,GPR,Composition and Heat Treatment,21,3,1,75,216,76,70,25,New fit,1
+LC-0414,LC-F03-R01-P075,GPR,Physics-Guided Augmented,25,3,1,75,216,76,70,25,New fit,1
+LC-0415,LC-F03-R02-P025,Linear Regression,Composition Only,9,3,2,25,76,26,70,25,New fit,1
+LC-0416,LC-F03-R02-P025,Linear Regression,Composition and Heat Treatment,21,3,2,25,76,26,70,25,New fit,1
+LC-0417,LC-F03-R02-P025,Linear Regression,Physics-Guided Augmented,25,3,2,25,76,26,70,25,New fit,1
+LC-0418,LC-F03-R02-P025,Ridge Regression,Composition Only,9,3,2,25,76,26,70,25,New fit,1
+LC-0419,LC-F03-R02-P025,Ridge Regression,Composition and Heat Treatment,21,3,2,25,76,26,70,25,New fit,1
+LC-0420,LC-F03-R02-P025,Ridge Regression,Physics-Guided Augmented,25,3,2,25,76,26,70,25,New fit,1
+LC-0421,LC-F03-R02-P025,Random Forest,Composition Only,9,3,2,25,76,26,70,25,New fit,1
+LC-0422,LC-F03-R02-P025,Random Forest,Composition and Heat Treatment,21,3,2,25,76,26,70,25,New fit,1
+LC-0423,LC-F03-R02-P025,Random Forest,Physics-Guided Augmented,25,3,2,25,76,26,70,25,New fit,1
+LC-0424,LC-F03-R02-P025,XGBoost,Composition Only,9,3,2,25,76,26,70,25,New fit,1
+LC-0425,LC-F03-R02-P025,XGBoost,Composition and Heat Treatment,21,3,2,25,76,26,70,25,New fit,1
+LC-0426,LC-F03-R02-P025,XGBoost,Physics-Guided Augmented,25,3,2,25,76,26,70,25,New fit,1
+LC-0427,LC-F03-R02-P025,SVR,Composition Only,9,3,2,25,76,26,70,25,New fit,1
+LC-0428,LC-F03-R02-P025,SVR,Composition and Heat Treatment,21,3,2,25,76,26,70,25,New fit,1
+LC-0429,LC-F03-R02-P025,SVR,Physics-Guided Augmented,25,3,2,25,76,26,70,25,New fit,1
+LC-0430,LC-F03-R02-P025,GPR,Composition Only,9,3,2,25,76,26,70,25,New fit,1
+LC-0431,LC-F03-R02-P025,GPR,Composition and Heat Treatment,21,3,2,25,76,26,70,25,New fit,1
+LC-0432,LC-F03-R02-P025,GPR,Physics-Guided Augmented,25,3,2,25,76,26,70,25,New fit,1
+LC-0433,LC-F03-R02-P050,Linear Regression,Composition Only,9,3,2,50,146,51,70,25,New fit,1
+LC-0434,LC-F03-R02-P050,Linear Regression,Composition and Heat Treatment,21,3,2,50,146,51,70,25,New fit,1
+LC-0435,LC-F03-R02-P050,Linear Regression,Physics-Guided Augmented,25,3,2,50,146,51,70,25,New fit,1
+LC-0436,LC-F03-R02-P050,Ridge Regression,Composition Only,9,3,2,50,146,51,70,25,New fit,1
+LC-0437,LC-F03-R02-P050,Ridge Regression,Composition and Heat Treatment,21,3,2,50,146,51,70,25,New fit,1
+LC-0438,LC-F03-R02-P050,Ridge Regression,Physics-Guided Augmented,25,3,2,50,146,51,70,25,New fit,1
+LC-0439,LC-F03-R02-P050,Random Forest,Composition Only,9,3,2,50,146,51,70,25,New fit,1
+LC-0440,LC-F03-R02-P050,Random Forest,Composition and Heat Treatment,21,3,2,50,146,51,70,25,New fit,1
+LC-0441,LC-F03-R02-P050,Random Forest,Physics-Guided Augmented,25,3,2,50,146,51,70,25,New fit,1
+LC-0442,LC-F03-R02-P050,XGBoost,Composition Only,9,3,2,50,146,51,70,25,New fit,1
+LC-0443,LC-F03-R02-P050,XGBoost,Composition and Heat Treatment,21,3,2,50,146,51,70,25,New fit,1
+LC-0444,LC-F03-R02-P050,XGBoost,Physics-Guided Augmented,25,3,2,50,146,51,70,25,New fit,1
+LC-0445,LC-F03-R02-P050,SVR,Composition Only,9,3,2,50,146,51,70,25,New fit,1
+LC-0446,LC-F03-R02-P050,SVR,Composition and Heat Treatment,21,3,2,50,146,51,70,25,New fit,1
+LC-0447,LC-F03-R02-P050,SVR,Physics-Guided Augmented,25,3,2,50,146,51,70,25,New fit,1
+LC-0448,LC-F03-R02-P050,GPR,Composition Only,9,3,2,50,146,51,70,25,New fit,1
+LC-0449,LC-F03-R02-P050,GPR,Composition and Heat Treatment,21,3,2,50,146,51,70,25,New fit,1
+LC-0450,LC-F03-R02-P050,GPR,Physics-Guided Augmented,25,3,2,50,146,51,70,25,New fit,1
+LC-0451,LC-F03-R02-P075,Linear Regression,Composition Only,9,3,2,75,217,76,70,25,New fit,1
+LC-0452,LC-F03-R02-P075,Linear Regression,Composition and Heat Treatment,21,3,2,75,217,76,70,25,New fit,1
+LC-0453,LC-F03-R02-P075,Linear Regression,Physics-Guided Augmented,25,3,2,75,217,76,70,25,New fit,1
+LC-0454,LC-F03-R02-P075,Ridge Regression,Composition Only,9,3,2,75,217,76,70,25,New fit,1
+LC-0455,LC-F03-R02-P075,Ridge Regression,Composition and Heat Treatment,21,3,2,75,217,76,70,25,New fit,1
+LC-0456,LC-F03-R02-P075,Ridge Regression,Physics-Guided Augmented,25,3,2,75,217,76,70,25,New fit,1
+LC-0457,LC-F03-R02-P075,Random Forest,Composition Only,9,3,2,75,217,76,70,25,New fit,1
+LC-0458,LC-F03-R02-P075,Random Forest,Composition and Heat Treatment,21,3,2,75,217,76,70,25,New fit,1
+LC-0459,LC-F03-R02-P075,Random Forest,Physics-Guided Augmented,25,3,2,75,217,76,70,25,New fit,1
+LC-0460,LC-F03-R02-P075,XGBoost,Composition Only,9,3,2,75,217,76,70,25,New fit,1
+LC-0461,LC-F03-R02-P075,XGBoost,Composition and Heat Treatment,21,3,2,75,217,76,70,25,New fit,1
+LC-0462,LC-F03-R02-P075,XGBoost,Physics-Guided Augmented,25,3,2,75,217,76,70,25,New fit,1
+LC-0463,LC-F03-R02-P075,SVR,Composition Only,9,3,2,75,217,76,70,25,New fit,1
+LC-0464,LC-F03-R02-P075,SVR,Composition and Heat Treatment,21,3,2,75,217,76,70,25,New fit,1
+LC-0465,LC-F03-R02-P075,SVR,Physics-Guided Augmented,25,3,2,75,217,76,70,25,New fit,1
+LC-0466,LC-F03-R02-P075,GPR,Composition Only,9,3,2,75,217,76,70,25,New fit,1
+LC-0467,LC-F03-R02-P075,GPR,Composition and Heat Treatment,21,3,2,75,217,76,70,25,New fit,1
+LC-0468,LC-F03-R02-P075,GPR,Physics-Guided Augmented,25,3,2,75,217,76,70,25,New fit,1
+LC-0469,LC-F03-R03-P025,Linear Regression,Composition Only,9,3,3,25,74,26,70,25,New fit,1
+LC-0470,LC-F03-R03-P025,Linear Regression,Composition and Heat Treatment,21,3,3,25,74,26,70,25,New fit,1
+LC-0471,LC-F03-R03-P025,Linear Regression,Physics-Guided Augmented,25,3,3,25,74,26,70,25,New fit,1
+LC-0472,LC-F03-R03-P025,Ridge Regression,Composition Only,9,3,3,25,74,26,70,25,New fit,1
+LC-0473,LC-F03-R03-P025,Ridge Regression,Composition and Heat Treatment,21,3,3,25,74,26,70,25,New fit,1
+LC-0474,LC-F03-R03-P025,Ridge Regression,Physics-Guided Augmented,25,3,3,25,74,26,70,25,New fit,1
+LC-0475,LC-F03-R03-P025,Random Forest,Composition Only,9,3,3,25,74,26,70,25,New fit,1
+LC-0476,LC-F03-R03-P025,Random Forest,Composition and Heat Treatment,21,3,3,25,74,26,70,25,New fit,1
+LC-0477,LC-F03-R03-P025,Random Forest,Physics-Guided Augmented,25,3,3,25,74,26,70,25,New fit,1
+LC-0478,LC-F03-R03-P025,XGBoost,Composition Only,9,3,3,25,74,26,70,25,New fit,1
+LC-0479,LC-F03-R03-P025,XGBoost,Composition and Heat Treatment,21,3,3,25,74,26,70,25,New fit,1
+LC-0480,LC-F03-R03-P025,XGBoost,Physics-Guided Augmented,25,3,3,25,74,26,70,25,New fit,1
+LC-0481,LC-F03-R03-P025,SVR,Composition Only,9,3,3,25,74,26,70,25,New fit,1
+LC-0482,LC-F03-R03-P025,SVR,Composition and Heat Treatment,21,3,3,25,74,26,70,25,New fit,1
+LC-0483,LC-F03-R03-P025,SVR,Physics-Guided Augmented,25,3,3,25,74,26,70,25,New fit,1
+LC-0484,LC-F03-R03-P025,GPR,Composition Only,9,3,3,25,74,26,70,25,New fit,1
+LC-0485,LC-F03-R03-P025,GPR,Composition and Heat Treatment,21,3,3,25,74,26,70,25,New fit,1
+LC-0486,LC-F03-R03-P025,GPR,Physics-Guided Augmented,25,3,3,25,74,26,70,25,New fit,1
+LC-0487,LC-F03-R03-P050,Linear Regression,Composition Only,9,3,3,50,143,51,70,25,New fit,1
+LC-0488,LC-F03-R03-P050,Linear Regression,Composition and Heat Treatment,21,3,3,50,143,51,70,25,New fit,1
+LC-0489,LC-F03-R03-P050,Linear Regression,Physics-Guided Augmented,25,3,3,50,143,51,70,25,New fit,1
+LC-0490,LC-F03-R03-P050,Ridge Regression,Composition Only,9,3,3,50,143,51,70,25,New fit,1
+LC-0491,LC-F03-R03-P050,Ridge Regression,Composition and Heat Treatment,21,3,3,50,143,51,70,25,New fit,1
+LC-0492,LC-F03-R03-P050,Ridge Regression,Physics-Guided Augmented,25,3,3,50,143,51,70,25,New fit,1
+LC-0493,LC-F03-R03-P050,Random Forest,Composition Only,9,3,3,50,143,51,70,25,New fit,1
+LC-0494,LC-F03-R03-P050,Random Forest,Composition and Heat Treatment,21,3,3,50,143,51,70,25,New fit,1
+LC-0495,LC-F03-R03-P050,Random Forest,Physics-Guided Augmented,25,3,3,50,143,51,70,25,New fit,1
+LC-0496,LC-F03-R03-P050,XGBoost,Composition Only,9,3,3,50,143,51,70,25,New fit,1
+LC-0497,LC-F03-R03-P050,XGBoost,Composition and Heat Treatment,21,3,3,50,143,51,70,25,New fit,1
+LC-0498,LC-F03-R03-P050,XGBoost,Physics-Guided Augmented,25,3,3,50,143,51,70,25,New fit,1
+LC-0499,LC-F03-R03-P050,SVR,Composition Only,9,3,3,50,143,51,70,25,New fit,1
+LC-0500,LC-F03-R03-P050,SVR,Composition and Heat Treatment,21,3,3,50,143,51,70,25,New fit,1
+LC-0501,LC-F03-R03-P050,SVR,Physics-Guided Augmented,25,3,3,50,143,51,70,25,New fit,1
+LC-0502,LC-F03-R03-P050,GPR,Composition Only,9,3,3,50,143,51,70,25,New fit,1
+LC-0503,LC-F03-R03-P050,GPR,Composition and Heat Treatment,21,3,3,50,143,51,70,25,New fit,1
+LC-0504,LC-F03-R03-P050,GPR,Physics-Guided Augmented,25,3,3,50,143,51,70,25,New fit,1
+LC-0505,LC-F03-R03-P075,Linear Regression,Composition Only,9,3,3,75,213,76,70,25,New fit,1
+LC-0506,LC-F03-R03-P075,Linear Regression,Composition and Heat Treatment,21,3,3,75,213,76,70,25,New fit,1
+LC-0507,LC-F03-R03-P075,Linear Regression,Physics-Guided Augmented,25,3,3,75,213,76,70,25,New fit,1
+LC-0508,LC-F03-R03-P075,Ridge Regression,Composition Only,9,3,3,75,213,76,70,25,New fit,1
+LC-0509,LC-F03-R03-P075,Ridge Regression,Composition and Heat Treatment,21,3,3,75,213,76,70,25,New fit,1
+LC-0510,LC-F03-R03-P075,Ridge Regression,Physics-Guided Augmented,25,3,3,75,213,76,70,25,New fit,1
+LC-0511,LC-F03-R03-P075,Random Forest,Composition Only,9,3,3,75,213,76,70,25,New fit,1
+LC-0512,LC-F03-R03-P075,Random Forest,Composition and Heat Treatment,21,3,3,75,213,76,70,25,New fit,1
+LC-0513,LC-F03-R03-P075,Random Forest,Physics-Guided Augmented,25,3,3,75,213,76,70,25,New fit,1
+LC-0514,LC-F03-R03-P075,XGBoost,Composition Only,9,3,3,75,213,76,70,25,New fit,1
+LC-0515,LC-F03-R03-P075,XGBoost,Composition and Heat Treatment,21,3,3,75,213,76,70,25,New fit,1
+LC-0516,LC-F03-R03-P075,XGBoost,Physics-Guided Augmented,25,3,3,75,213,76,70,25,New fit,1
+LC-0517,LC-F03-R03-P075,SVR,Composition Only,9,3,3,75,213,76,70,25,New fit,1
+LC-0518,LC-F03-R03-P075,SVR,Composition and Heat Treatment,21,3,3,75,213,76,70,25,New fit,1
+LC-0519,LC-F03-R03-P075,SVR,Physics-Guided Augmented,25,3,3,75,213,76,70,25,New fit,1
+LC-0520,LC-F03-R03-P075,GPR,Composition Only,9,3,3,75,213,76,70,25,New fit,1
+LC-0521,LC-F03-R03-P075,GPR,Composition and Heat Treatment,21,3,3,75,213,76,70,25,New fit,1
+LC-0522,LC-F03-R03-P075,GPR,Physics-Guided Augmented,25,3,3,75,213,76,70,25,New fit,1
+LC-0523,LC-F03-R00-P100,Linear Regression,Composition Only,9,3,0,100,280,99,70,25,Reuse baseline,0
+LC-0524,LC-F03-R00-P100,Linear Regression,Composition and Heat Treatment,21,3,0,100,280,99,70,25,Reuse baseline,0
+LC-0525,LC-F03-R00-P100,Linear Regression,Physics-Guided Augmented,25,3,0,100,280,99,70,25,Reuse baseline,0
+LC-0526,LC-F03-R00-P100,Ridge Regression,Composition Only,9,3,0,100,280,99,70,25,Reuse baseline,0
+LC-0527,LC-F03-R00-P100,Ridge Regression,Composition and Heat Treatment,21,3,0,100,280,99,70,25,Reuse baseline,0
+LC-0528,LC-F03-R00-P100,Ridge Regression,Physics-Guided Augmented,25,3,0,100,280,99,70,25,Reuse baseline,0
+LC-0529,LC-F03-R00-P100,Random Forest,Composition Only,9,3,0,100,280,99,70,25,Reuse baseline,0
+LC-0530,LC-F03-R00-P100,Random Forest,Composition and Heat Treatment,21,3,0,100,280,99,70,25,Reuse baseline,0
+LC-0531,LC-F03-R00-P100,Random Forest,Physics-Guided Augmented,25,3,0,100,280,99,70,25,Reuse baseline,0
+LC-0532,LC-F03-R00-P100,XGBoost,Composition Only,9,3,0,100,280,99,70,25,Reuse baseline,0
+LC-0533,LC-F03-R00-P100,XGBoost,Composition and Heat Treatment,21,3,0,100,280,99,70,25,Reuse baseline,0
+LC-0534,LC-F03-R00-P100,XGBoost,Physics-Guided Augmented,25,3,0,100,280,99,70,25,Reuse baseline,0
+LC-0535,LC-F03-R00-P100,SVR,Composition Only,9,3,0,100,280,99,70,25,Reuse baseline,0
+LC-0536,LC-F03-R00-P100,SVR,Composition and Heat Treatment,21,3,0,100,280,99,70,25,Reuse baseline,0
+LC-0537,LC-F03-R00-P100,SVR,Physics-Guided Augmented,25,3,0,100,280,99,70,25,Reuse baseline,0
+LC-0538,LC-F03-R00-P100,GPR,Composition Only,9,3,0,100,280,99,70,25,Reuse baseline,0
+LC-0539,LC-F03-R00-P100,GPR,Composition and Heat Treatment,21,3,0,100,280,99,70,25,Reuse baseline,0
+LC-0540,LC-F03-R00-P100,GPR,Physics-Guided Augmented,25,3,0,100,280,99,70,25,Reuse baseline,0
+LC-0541,LC-F04-R01-P025,Linear Regression,Composition Only,9,4,1,25,66,25,75,25,New fit,1
+LC-0542,LC-F04-R01-P025,Linear Regression,Composition and Heat Treatment,21,4,1,25,66,25,75,25,New fit,1
+LC-0543,LC-F04-R01-P025,Linear Regression,Physics-Guided Augmented,25,4,1,25,66,25,75,25,New fit,1
+LC-0544,LC-F04-R01-P025,Ridge Regression,Composition Only,9,4,1,25,66,25,75,25,New fit,1
+LC-0545,LC-F04-R01-P025,Ridge Regression,Composition and Heat Treatment,21,4,1,25,66,25,75,25,New fit,1
+LC-0546,LC-F04-R01-P025,Ridge Regression,Physics-Guided Augmented,25,4,1,25,66,25,75,25,New fit,1
+LC-0547,LC-F04-R01-P025,Random Forest,Composition Only,9,4,1,25,66,25,75,25,New fit,1
+LC-0548,LC-F04-R01-P025,Random Forest,Composition and Heat Treatment,21,4,1,25,66,25,75,25,New fit,1
+LC-0549,LC-F04-R01-P025,Random Forest,Physics-Guided Augmented,25,4,1,25,66,25,75,25,New fit,1
+LC-0550,LC-F04-R01-P025,XGBoost,Composition Only,9,4,1,25,66,25,75,25,New fit,1
+LC-0551,LC-F04-R01-P025,XGBoost,Composition and Heat Treatment,21,4,1,25,66,25,75,25,New fit,1
+LC-0552,LC-F04-R01-P025,XGBoost,Physics-Guided Augmented,25,4,1,25,66,25,75,25,New fit,1
+LC-0553,LC-F04-R01-P025,SVR,Composition Only,9,4,1,25,66,25,75,25,New fit,1
+LC-0554,LC-F04-R01-P025,SVR,Composition and Heat Treatment,21,4,1,25,66,25,75,25,New fit,1
+LC-0555,LC-F04-R01-P025,SVR,Physics-Guided Augmented,25,4,1,25,66,25,75,25,New fit,1
+LC-0556,LC-F04-R01-P025,GPR,Composition Only,9,4,1,25,66,25,75,25,New fit,1
+LC-0557,LC-F04-R01-P025,GPR,Composition and Heat Treatment,21,4,1,25,66,25,75,25,New fit,1
+LC-0558,LC-F04-R01-P025,GPR,Physics-Guided Augmented,25,4,1,25,66,25,75,25,New fit,1
+LC-0559,LC-F04-R01-P050,Linear Regression,Composition Only,9,4,1,50,139,50,75,25,New fit,1
+LC-0560,LC-F04-R01-P050,Linear Regression,Composition and Heat Treatment,21,4,1,50,139,50,75,25,New fit,1
+LC-0561,LC-F04-R01-P050,Linear Regression,Physics-Guided Augmented,25,4,1,50,139,50,75,25,New fit,1
+LC-0562,LC-F04-R01-P050,Ridge Regression,Composition Only,9,4,1,50,139,50,75,25,New fit,1
+LC-0563,LC-F04-R01-P050,Ridge Regression,Composition and Heat Treatment,21,4,1,50,139,50,75,25,New fit,1
+LC-0564,LC-F04-R01-P050,Ridge Regression,Physics-Guided Augmented,25,4,1,50,139,50,75,25,New fit,1
+LC-0565,LC-F04-R01-P050,Random Forest,Composition Only,9,4,1,50,139,50,75,25,New fit,1
+LC-0566,LC-F04-R01-P050,Random Forest,Composition and Heat Treatment,21,4,1,50,139,50,75,25,New fit,1
+LC-0567,LC-F04-R01-P050,Random Forest,Physics-Guided Augmented,25,4,1,50,139,50,75,25,New fit,1
+LC-0568,LC-F04-R01-P050,XGBoost,Composition Only,9,4,1,50,139,50,75,25,New fit,1
+LC-0569,LC-F04-R01-P050,XGBoost,Composition and Heat Treatment,21,4,1,50,139,50,75,25,New fit,1
+LC-0570,LC-F04-R01-P050,XGBoost,Physics-Guided Augmented,25,4,1,50,139,50,75,25,New fit,1
+LC-0571,LC-F04-R01-P050,SVR,Composition Only,9,4,1,50,139,50,75,25,New fit,1
+LC-0572,LC-F04-R01-P050,SVR,Composition and Heat Treatment,21,4,1,50,139,50,75,25,New fit,1
+LC-0573,LC-F04-R01-P050,SVR,Physics-Guided Augmented,25,4,1,50,139,50,75,25,New fit,1
+LC-0574,LC-F04-R01-P050,GPR,Composition Only,9,4,1,50,139,50,75,25,New fit,1
+LC-0575,LC-F04-R01-P050,GPR,Composition and Heat Treatment,21,4,1,50,139,50,75,25,New fit,1
+LC-0576,LC-F04-R01-P050,GPR,Physics-Guided Augmented,25,4,1,50,139,50,75,25,New fit,1
+LC-0577,LC-F04-R01-P075,Linear Regression,Composition Only,9,4,1,75,209,75,75,25,New fit,1
+LC-0578,LC-F04-R01-P075,Linear Regression,Composition and Heat Treatment,21,4,1,75,209,75,75,25,New fit,1
+LC-0579,LC-F04-R01-P075,Linear Regression,Physics-Guided Augmented,25,4,1,75,209,75,75,25,New fit,1
+LC-0580,LC-F04-R01-P075,Ridge Regression,Composition Only,9,4,1,75,209,75,75,25,New fit,1
+LC-0581,LC-F04-R01-P075,Ridge Regression,Composition and Heat Treatment,21,4,1,75,209,75,75,25,New fit,1
+LC-0582,LC-F04-R01-P075,Ridge Regression,Physics-Guided Augmented,25,4,1,75,209,75,75,25,New fit,1
+LC-0583,LC-F04-R01-P075,Random Forest,Composition Only,9,4,1,75,209,75,75,25,New fit,1
+LC-0584,LC-F04-R01-P075,Random Forest,Composition and Heat Treatment,21,4,1,75,209,75,75,25,New fit,1
+LC-0585,LC-F04-R01-P075,Random Forest,Physics-Guided Augmented,25,4,1,75,209,75,75,25,New fit,1
+LC-0586,LC-F04-R01-P075,XGBoost,Composition Only,9,4,1,75,209,75,75,25,New fit,1
+LC-0587,LC-F04-R01-P075,XGBoost,Composition and Heat Treatment,21,4,1,75,209,75,75,25,New fit,1
+LC-0588,LC-F04-R01-P075,XGBoost,Physics-Guided Augmented,25,4,1,75,209,75,75,25,New fit,1
+LC-0589,LC-F04-R01-P075,SVR,Composition Only,9,4,1,75,209,75,75,25,New fit,1
+LC-0590,LC-F04-R01-P075,SVR,Composition and Heat Treatment,21,4,1,75,209,75,75,25,New fit,1
+LC-0591,LC-F04-R01-P075,SVR,Physics-Guided Augmented,25,4,1,75,209,75,75,25,New fit,1
+LC-0592,LC-F04-R01-P075,GPR,Composition Only,9,4,1,75,209,75,75,25,New fit,1
+LC-0593,LC-F04-R01-P075,GPR,Composition and Heat Treatment,21,4,1,75,209,75,75,25,New fit,1
+LC-0594,LC-F04-R01-P075,GPR,Physics-Guided Augmented,25,4,1,75,209,75,75,25,New fit,1
+LC-0595,LC-F04-R02-P025,Linear Regression,Composition Only,9,4,2,25,71,25,75,25,New fit,1
+LC-0596,LC-F04-R02-P025,Linear Regression,Composition and Heat Treatment,21,4,2,25,71,25,75,25,New fit,1
+LC-0597,LC-F04-R02-P025,Linear Regression,Physics-Guided Augmented,25,4,2,25,71,25,75,25,New fit,1
+LC-0598,LC-F04-R02-P025,Ridge Regression,Composition Only,9,4,2,25,71,25,75,25,New fit,1
+LC-0599,LC-F04-R02-P025,Ridge Regression,Composition and Heat Treatment,21,4,2,25,71,25,75,25,New fit,1
+LC-0600,LC-F04-R02-P025,Ridge Regression,Physics-Guided Augmented,25,4,2,25,71,25,75,25,New fit,1
+LC-0601,LC-F04-R02-P025,Random Forest,Composition Only,9,4,2,25,71,25,75,25,New fit,1
+LC-0602,LC-F04-R02-P025,Random Forest,Composition and Heat Treatment,21,4,2,25,71,25,75,25,New fit,1
+LC-0603,LC-F04-R02-P025,Random Forest,Physics-Guided Augmented,25,4,2,25,71,25,75,25,New fit,1
+LC-0604,LC-F04-R02-P025,XGBoost,Composition Only,9,4,2,25,71,25,75,25,New fit,1
+LC-0605,LC-F04-R02-P025,XGBoost,Composition and Heat Treatment,21,4,2,25,71,25,75,25,New fit,1
+LC-0606,LC-F04-R02-P025,XGBoost,Physics-Guided Augmented,25,4,2,25,71,25,75,25,New fit,1
+LC-0607,LC-F04-R02-P025,SVR,Composition Only,9,4,2,25,71,25,75,25,New fit,1
+LC-0608,LC-F04-R02-P025,SVR,Composition and Heat Treatment,21,4,2,25,71,25,75,25,New fit,1
+LC-0609,LC-F04-R02-P025,SVR,Physics-Guided Augmented,25,4,2,25,71,25,75,25,New fit,1
+LC-0610,LC-F04-R02-P025,GPR,Composition Only,9,4,2,25,71,25,75,25,New fit,1
+LC-0611,LC-F04-R02-P025,GPR,Composition and Heat Treatment,21,4,2,25,71,25,75,25,New fit,1
+LC-0612,LC-F04-R02-P025,GPR,Physics-Guided Augmented,25,4,2,25,71,25,75,25,New fit,1
+LC-0613,LC-F04-R02-P050,Linear Regression,Composition Only,9,4,2,50,144,50,75,25,New fit,1
+LC-0614,LC-F04-R02-P050,Linear Regression,Composition and Heat Treatment,21,4,2,50,144,50,75,25,New fit,1
+LC-0615,LC-F04-R02-P050,Linear Regression,Physics-Guided Augmented,25,4,2,50,144,50,75,25,New fit,1
+LC-0616,LC-F04-R02-P050,Ridge Regression,Composition Only,9,4,2,50,144,50,75,25,New fit,1
+LC-0617,LC-F04-R02-P050,Ridge Regression,Composition and Heat Treatment,21,4,2,50,144,50,75,25,New fit,1
+LC-0618,LC-F04-R02-P050,Ridge Regression,Physics-Guided Augmented,25,4,2,50,144,50,75,25,New fit,1
+LC-0619,LC-F04-R02-P050,Random Forest,Composition Only,9,4,2,50,144,50,75,25,New fit,1
+LC-0620,LC-F04-R02-P050,Random Forest,Composition and Heat Treatment,21,4,2,50,144,50,75,25,New fit,1
+LC-0621,LC-F04-R02-P050,Random Forest,Physics-Guided Augmented,25,4,2,50,144,50,75,25,New fit,1
+LC-0622,LC-F04-R02-P050,XGBoost,Composition Only,9,4,2,50,144,50,75,25,New fit,1
+LC-0623,LC-F04-R02-P050,XGBoost,Composition and Heat Treatment,21,4,2,50,144,50,75,25,New fit,1
+LC-0624,LC-F04-R02-P050,XGBoost,Physics-Guided Augmented,25,4,2,50,144,50,75,25,New fit,1
+LC-0625,LC-F04-R02-P050,SVR,Composition Only,9,4,2,50,144,50,75,25,New fit,1
+LC-0626,LC-F04-R02-P050,SVR,Composition and Heat Treatment,21,4,2,50,144,50,75,25,New fit,1
+LC-0627,LC-F04-R02-P050,SVR,Physics-Guided Augmented,25,4,2,50,144,50,75,25,New fit,1
+LC-0628,LC-F04-R02-P050,GPR,Composition Only,9,4,2,50,144,50,75,25,New fit,1
+LC-0629,LC-F04-R02-P050,GPR,Composition and Heat Treatment,21,4,2,50,144,50,75,25,New fit,1
+LC-0630,LC-F04-R02-P050,GPR,Physics-Guided Augmented,25,4,2,50,144,50,75,25,New fit,1
+LC-0631,LC-F04-R02-P075,Linear Regression,Composition Only,9,4,2,75,212,75,75,25,New fit,1
+LC-0632,LC-F04-R02-P075,Linear Regression,Composition and Heat Treatment,21,4,2,75,212,75,75,25,New fit,1
+LC-0633,LC-F04-R02-P075,Linear Regression,Physics-Guided Augmented,25,4,2,75,212,75,75,25,New fit,1
+LC-0634,LC-F04-R02-P075,Ridge Regression,Composition Only,9,4,2,75,212,75,75,25,New fit,1
+LC-0635,LC-F04-R02-P075,Ridge Regression,Composition and Heat Treatment,21,4,2,75,212,75,75,25,New fit,1
+LC-0636,LC-F04-R02-P075,Ridge Regression,Physics-Guided Augmented,25,4,2,75,212,75,75,25,New fit,1
+LC-0637,LC-F04-R02-P075,Random Forest,Composition Only,9,4,2,75,212,75,75,25,New fit,1
+LC-0638,LC-F04-R02-P075,Random Forest,Composition and Heat Treatment,21,4,2,75,212,75,75,25,New fit,1
+LC-0639,LC-F04-R02-P075,Random Forest,Physics-Guided Augmented,25,4,2,75,212,75,75,25,New fit,1
+LC-0640,LC-F04-R02-P075,XGBoost,Composition Only,9,4,2,75,212,75,75,25,New fit,1
+LC-0641,LC-F04-R02-P075,XGBoost,Composition and Heat Treatment,21,4,2,75,212,75,75,25,New fit,1
+LC-0642,LC-F04-R02-P075,XGBoost,Physics-Guided Augmented,25,4,2,75,212,75,75,25,New fit,1
+LC-0643,LC-F04-R02-P075,SVR,Composition Only,9,4,2,75,212,75,75,25,New fit,1
+LC-0644,LC-F04-R02-P075,SVR,Composition and Heat Treatment,21,4,2,75,212,75,75,25,New fit,1
+LC-0645,LC-F04-R02-P075,SVR,Physics-Guided Augmented,25,4,2,75,212,75,75,25,New fit,1
+LC-0646,LC-F04-R02-P075,GPR,Composition Only,9,4,2,75,212,75,75,25,New fit,1
+LC-0647,LC-F04-R02-P075,GPR,Composition and Heat Treatment,21,4,2,75,212,75,75,25,New fit,1
+LC-0648,LC-F04-R02-P075,GPR,Physics-Guided Augmented,25,4,2,75,212,75,75,25,New fit,1
+LC-0649,LC-F04-R03-P025,Linear Regression,Composition Only,9,4,3,25,69,25,75,25,New fit,1
+LC-0650,LC-F04-R03-P025,Linear Regression,Composition and Heat Treatment,21,4,3,25,69,25,75,25,New fit,1
+LC-0651,LC-F04-R03-P025,Linear Regression,Physics-Guided Augmented,25,4,3,25,69,25,75,25,New fit,1
+LC-0652,LC-F04-R03-P025,Ridge Regression,Composition Only,9,4,3,25,69,25,75,25,New fit,1
+LC-0653,LC-F04-R03-P025,Ridge Regression,Composition and Heat Treatment,21,4,3,25,69,25,75,25,New fit,1
+LC-0654,LC-F04-R03-P025,Ridge Regression,Physics-Guided Augmented,25,4,3,25,69,25,75,25,New fit,1
+LC-0655,LC-F04-R03-P025,Random Forest,Composition Only,9,4,3,25,69,25,75,25,New fit,1
+LC-0656,LC-F04-R03-P025,Random Forest,Composition and Heat Treatment,21,4,3,25,69,25,75,25,New fit,1
+LC-0657,LC-F04-R03-P025,Random Forest,Physics-Guided Augmented,25,4,3,25,69,25,75,25,New fit,1
+LC-0658,LC-F04-R03-P025,XGBoost,Composition Only,9,4,3,25,69,25,75,25,New fit,1
+LC-0659,LC-F04-R03-P025,XGBoost,Composition and Heat Treatment,21,4,3,25,69,25,75,25,New fit,1
+LC-0660,LC-F04-R03-P025,XGBoost,Physics-Guided Augmented,25,4,3,25,69,25,75,25,New fit,1
+LC-0661,LC-F04-R03-P025,SVR,Composition Only,9,4,3,25,69,25,75,25,New fit,1
+LC-0662,LC-F04-R03-P025,SVR,Composition and Heat Treatment,21,4,3,25,69,25,75,25,New fit,1
+LC-0663,LC-F04-R03-P025,SVR,Physics-Guided Augmented,25,4,3,25,69,25,75,25,New fit,1
+LC-0664,LC-F04-R03-P025,GPR,Composition Only,9,4,3,25,69,25,75,25,New fit,1
+LC-0665,LC-F04-R03-P025,GPR,Composition and Heat Treatment,21,4,3,25,69,25,75,25,New fit,1
+LC-0666,LC-F04-R03-P025,GPR,Physics-Guided Augmented,25,4,3,25,69,25,75,25,New fit,1
+LC-0667,LC-F04-R03-P050,Linear Regression,Composition Only,9,4,3,50,140,50,75,25,New fit,1
+LC-0668,LC-F04-R03-P050,Linear Regression,Composition and Heat Treatment,21,4,3,50,140,50,75,25,New fit,1
+LC-0669,LC-F04-R03-P050,Linear Regression,Physics-Guided Augmented,25,4,3,50,140,50,75,25,New fit,1
+LC-0670,LC-F04-R03-P050,Ridge Regression,Composition Only,9,4,3,50,140,50,75,25,New fit,1
+LC-0671,LC-F04-R03-P050,Ridge Regression,Composition and Heat Treatment,21,4,3,50,140,50,75,25,New fit,1
+LC-0672,LC-F04-R03-P050,Ridge Regression,Physics-Guided Augmented,25,4,3,50,140,50,75,25,New fit,1
+LC-0673,LC-F04-R03-P050,Random Forest,Composition Only,9,4,3,50,140,50,75,25,New fit,1
+LC-0674,LC-F04-R03-P050,Random Forest,Composition and Heat Treatment,21,4,3,50,140,50,75,25,New fit,1
+LC-0675,LC-F04-R03-P050,Random Forest,Physics-Guided Augmented,25,4,3,50,140,50,75,25,New fit,1
+LC-0676,LC-F04-R03-P050,XGBoost,Composition Only,9,4,3,50,140,50,75,25,New fit,1
+LC-0677,LC-F04-R03-P050,XGBoost,Composition and Heat Treatment,21,4,3,50,140,50,75,25,New fit,1
+LC-0678,LC-F04-R03-P050,XGBoost,Physics-Guided Augmented,25,4,3,50,140,50,75,25,New fit,1
+LC-0679,LC-F04-R03-P050,SVR,Composition Only,9,4,3,50,140,50,75,25,New fit,1
+LC-0680,LC-F04-R03-P050,SVR,Composition and Heat Treatment,21,4,3,50,140,50,75,25,New fit,1
+LC-0681,LC-F04-R03-P050,SVR,Physics-Guided Augmented,25,4,3,50,140,50,75,25,New fit,1
+LC-0682,LC-F04-R03-P050,GPR,Composition Only,9,4,3,50,140,50,75,25,New fit,1
+LC-0683,LC-F04-R03-P050,GPR,Composition and Heat Treatment,21,4,3,50,140,50,75,25,New fit,1
+LC-0684,LC-F04-R03-P050,GPR,Physics-Guided Augmented,25,4,3,50,140,50,75,25,New fit,1
+LC-0685,LC-F04-R03-P075,Linear Regression,Composition Only,9,4,3,75,211,75,75,25,New fit,1
+LC-0686,LC-F04-R03-P075,Linear Regression,Composition and Heat Treatment,21,4,3,75,211,75,75,25,New fit,1
+LC-0687,LC-F04-R03-P075,Linear Regression,Physics-Guided Augmented,25,4,3,75,211,75,75,25,New fit,1
+LC-0688,LC-F04-R03-P075,Ridge Regression,Composition Only,9,4,3,75,211,75,75,25,New fit,1
+LC-0689,LC-F04-R03-P075,Ridge Regression,Composition and Heat Treatment,21,4,3,75,211,75,75,25,New fit,1
+LC-0690,LC-F04-R03-P075,Ridge Regression,Physics-Guided Augmented,25,4,3,75,211,75,75,25,New fit,1
+LC-0691,LC-F04-R03-P075,Random Forest,Composition Only,9,4,3,75,211,75,75,25,New fit,1
+LC-0692,LC-F04-R03-P075,Random Forest,Composition and Heat Treatment,21,4,3,75,211,75,75,25,New fit,1
+LC-0693,LC-F04-R03-P075,Random Forest,Physics-Guided Augmented,25,4,3,75,211,75,75,25,New fit,1
+LC-0694,LC-F04-R03-P075,XGBoost,Composition Only,9,4,3,75,211,75,75,25,New fit,1
+LC-0695,LC-F04-R03-P075,XGBoost,Composition and Heat Treatment,21,4,3,75,211,75,75,25,New fit,1
+LC-0696,LC-F04-R03-P075,XGBoost,Physics-Guided Augmented,25,4,3,75,211,75,75,25,New fit,1
+LC-0697,LC-F04-R03-P075,SVR,Composition Only,9,4,3,75,211,75,75,25,New fit,1
+LC-0698,LC-F04-R03-P075,SVR,Composition and Heat Treatment,21,4,3,75,211,75,75,25,New fit,1
+LC-0699,LC-F04-R03-P075,SVR,Physics-Guided Augmented,25,4,3,75,211,75,75,25,New fit,1
+LC-0700,LC-F04-R03-P075,GPR,Composition Only,9,4,3,75,211,75,75,25,New fit,1
+LC-0701,LC-F04-R03-P075,GPR,Composition and Heat Treatment,21,4,3,75,211,75,75,25,New fit,1
+LC-0702,LC-F04-R03-P075,GPR,Physics-Guided Augmented,25,4,3,75,211,75,75,25,New fit,1
+LC-0703,LC-F04-R00-P100,Linear Regression,Composition Only,9,4,0,100,275,99,75,25,Reuse baseline,0
+LC-0704,LC-F04-R00-P100,Linear Regression,Composition and Heat Treatment,21,4,0,100,275,99,75,25,Reuse baseline,0
+LC-0705,LC-F04-R00-P100,Linear Regression,Physics-Guided Augmented,25,4,0,100,275,99,75,25,Reuse baseline,0
+LC-0706,LC-F04-R00-P100,Ridge Regression,Composition Only,9,4,0,100,275,99,75,25,Reuse baseline,0
+LC-0707,LC-F04-R00-P100,Ridge Regression,Composition and Heat Treatment,21,4,0,100,275,99,75,25,Reuse baseline,0
+LC-0708,LC-F04-R00-P100,Ridge Regression,Physics-Guided Augmented,25,4,0,100,275,99,75,25,Reuse baseline,0
+LC-0709,LC-F04-R00-P100,Random Forest,Composition Only,9,4,0,100,275,99,75,25,Reuse baseline,0
+LC-0710,LC-F04-R00-P100,Random Forest,Composition and Heat Treatment,21,4,0,100,275,99,75,25,Reuse baseline,0
+LC-0711,LC-F04-R00-P100,Random Forest,Physics-Guided Augmented,25,4,0,100,275,99,75,25,Reuse baseline,0
+LC-0712,LC-F04-R00-P100,XGBoost,Composition Only,9,4,0,100,275,99,75,25,Reuse baseline,0
+LC-0713,LC-F04-R00-P100,XGBoost,Composition and Heat Treatment,21,4,0,100,275,99,75,25,Reuse baseline,0
+LC-0714,LC-F04-R00-P100,XGBoost,Physics-Guided Augmented,25,4,0,100,275,99,75,25,Reuse baseline,0
+LC-0715,LC-F04-R00-P100,SVR,Composition Only,9,4,0,100,275,99,75,25,Reuse baseline,0
+LC-0716,LC-F04-R00-P100,SVR,Composition and Heat Treatment,21,4,0,100,275,99,75,25,Reuse baseline,0
+LC-0717,LC-F04-R00-P100,SVR,Physics-Guided Augmented,25,4,0,100,275,99,75,25,Reuse baseline,0
+LC-0718,LC-F04-R00-P100,GPR,Composition Only,9,4,0,100,275,99,75,25,Reuse baseline,0
+LC-0719,LC-F04-R00-P100,GPR,Composition and Heat Treatment,21,4,0,100,275,99,75,25,Reuse baseline,0
+LC-0720,LC-F04-R00-P100,GPR,Physics-Guided Augmented,25,4,0,100,275,99,75,25,Reuse baseline,0
+LC-0721,LC-F05-R01-P025,Linear Regression,Composition Only,9,5,1,25,74,26,66,24,New fit,1
+LC-0722,LC-F05-R01-P025,Linear Regression,Composition and Heat Treatment,21,5,1,25,74,26,66,24,New fit,1
+LC-0723,LC-F05-R01-P025,Linear Regression,Physics-Guided Augmented,25,5,1,25,74,26,66,24,New fit,1
+LC-0724,LC-F05-R01-P025,Ridge Regression,Composition Only,9,5,1,25,74,26,66,24,New fit,1
+LC-0725,LC-F05-R01-P025,Ridge Regression,Composition and Heat Treatment,21,5,1,25,74,26,66,24,New fit,1
+LC-0726,LC-F05-R01-P025,Ridge Regression,Physics-Guided Augmented,25,5,1,25,74,26,66,24,New fit,1
+LC-0727,LC-F05-R01-P025,Random Forest,Composition Only,9,5,1,25,74,26,66,24,New fit,1
+LC-0728,LC-F05-R01-P025,Random Forest,Composition and Heat Treatment,21,5,1,25,74,26,66,24,New fit,1
+LC-0729,LC-F05-R01-P025,Random Forest,Physics-Guided Augmented,25,5,1,25,74,26,66,24,New fit,1
+LC-0730,LC-F05-R01-P025,XGBoost,Composition Only,9,5,1,25,74,26,66,24,New fit,1
+LC-0731,LC-F05-R01-P025,XGBoost,Composition and Heat Treatment,21,5,1,25,74,26,66,24,New fit,1
+LC-0732,LC-F05-R01-P025,XGBoost,Physics-Guided Augmented,25,5,1,25,74,26,66,24,New fit,1
+LC-0733,LC-F05-R01-P025,SVR,Composition Only,9,5,1,25,74,26,66,24,New fit,1
+LC-0734,LC-F05-R01-P025,SVR,Composition and Heat Treatment,21,5,1,25,74,26,66,24,New fit,1
+LC-0735,LC-F05-R01-P025,SVR,Physics-Guided Augmented,25,5,1,25,74,26,66,24,New fit,1
+LC-0736,LC-F05-R01-P025,GPR,Composition Only,9,5,1,25,74,26,66,24,New fit,1
+LC-0737,LC-F05-R01-P025,GPR,Composition and Heat Treatment,21,5,1,25,74,26,66,24,New fit,1
+LC-0738,LC-F05-R01-P025,GPR,Physics-Guided Augmented,25,5,1,25,74,26,66,24,New fit,1
+LC-0739,LC-F05-R01-P050,Linear Regression,Composition Only,9,5,1,50,142,51,66,24,New fit,1
+LC-0740,LC-F05-R01-P050,Linear Regression,Composition and Heat Treatment,21,5,1,50,142,51,66,24,New fit,1
+LC-0741,LC-F05-R01-P050,Linear Regression,Physics-Guided Augmented,25,5,1,50,142,51,66,24,New fit,1
+LC-0742,LC-F05-R01-P050,Ridge Regression,Composition Only,9,5,1,50,142,51,66,24,New fit,1
+LC-0743,LC-F05-R01-P050,Ridge Regression,Composition and Heat Treatment,21,5,1,50,142,51,66,24,New fit,1
+LC-0744,LC-F05-R01-P050,Ridge Regression,Physics-Guided Augmented,25,5,1,50,142,51,66,24,New fit,1
+LC-0745,LC-F05-R01-P050,Random Forest,Composition Only,9,5,1,50,142,51,66,24,New fit,1
+LC-0746,LC-F05-R01-P050,Random Forest,Composition and Heat Treatment,21,5,1,50,142,51,66,24,New fit,1
+LC-0747,LC-F05-R01-P050,Random Forest,Physics-Guided Augmented,25,5,1,50,142,51,66,24,New fit,1
+LC-0748,LC-F05-R01-P050,XGBoost,Composition Only,9,5,1,50,142,51,66,24,New fit,1
+LC-0749,LC-F05-R01-P050,XGBoost,Composition and Heat Treatment,21,5,1,50,142,51,66,24,New fit,1
+LC-0750,LC-F05-R01-P050,XGBoost,Physics-Guided Augmented,25,5,1,50,142,51,66,24,New fit,1
+LC-0751,LC-F05-R01-P050,SVR,Composition Only,9,5,1,50,142,51,66,24,New fit,1
+LC-0752,LC-F05-R01-P050,SVR,Composition and Heat Treatment,21,5,1,50,142,51,66,24,New fit,1
+LC-0753,LC-F05-R01-P050,SVR,Physics-Guided Augmented,25,5,1,50,142,51,66,24,New fit,1
+LC-0754,LC-F05-R01-P050,GPR,Composition Only,9,5,1,50,142,51,66,24,New fit,1
+LC-0755,LC-F05-R01-P050,GPR,Composition and Heat Treatment,21,5,1,50,142,51,66,24,New fit,1
+LC-0756,LC-F05-R01-P050,GPR,Physics-Guided Augmented,25,5,1,50,142,51,66,24,New fit,1
+LC-0757,LC-F05-R01-P075,Linear Regression,Composition Only,9,5,1,75,215,76,66,24,New fit,1
+LC-0758,LC-F05-R01-P075,Linear Regression,Composition and Heat Treatment,21,5,1,75,215,76,66,24,New fit,1
+LC-0759,LC-F05-R01-P075,Linear Regression,Physics-Guided Augmented,25,5,1,75,215,76,66,24,New fit,1
+LC-0760,LC-F05-R01-P075,Ridge Regression,Composition Only,9,5,1,75,215,76,66,24,New fit,1
+LC-0761,LC-F05-R01-P075,Ridge Regression,Composition and Heat Treatment,21,5,1,75,215,76,66,24,New fit,1
+LC-0762,LC-F05-R01-P075,Ridge Regression,Physics-Guided Augmented,25,5,1,75,215,76,66,24,New fit,1
+LC-0763,LC-F05-R01-P075,Random Forest,Composition Only,9,5,1,75,215,76,66,24,New fit,1
+LC-0764,LC-F05-R01-P075,Random Forest,Composition and Heat Treatment,21,5,1,75,215,76,66,24,New fit,1
+LC-0765,LC-F05-R01-P075,Random Forest,Physics-Guided Augmented,25,5,1,75,215,76,66,24,New fit,1
+LC-0766,LC-F05-R01-P075,XGBoost,Composition Only,9,5,1,75,215,76,66,24,New fit,1
+LC-0767,LC-F05-R01-P075,XGBoost,Composition and Heat Treatment,21,5,1,75,215,76,66,24,New fit,1
+LC-0768,LC-F05-R01-P075,XGBoost,Physics-Guided Augmented,25,5,1,75,215,76,66,24,New fit,1
+LC-0769,LC-F05-R01-P075,SVR,Composition Only,9,5,1,75,215,76,66,24,New fit,1
+LC-0770,LC-F05-R01-P075,SVR,Composition and Heat Treatment,21,5,1,75,215,76,66,24,New fit,1
+LC-0771,LC-F05-R01-P075,SVR,Physics-Guided Augmented,25,5,1,75,215,76,66,24,New fit,1
+LC-0772,LC-F05-R01-P075,GPR,Composition Only,9,5,1,75,215,76,66,24,New fit,1
+LC-0773,LC-F05-R01-P075,GPR,Composition and Heat Treatment,21,5,1,75,215,76,66,24,New fit,1
+LC-0774,LC-F05-R01-P075,GPR,Physics-Guided Augmented,25,5,1,75,215,76,66,24,New fit,1
+LC-0775,LC-F05-R02-P025,Linear Regression,Composition Only,9,5,2,25,71,26,66,24,New fit,1
+LC-0776,LC-F05-R02-P025,Linear Regression,Composition and Heat Treatment,21,5,2,25,71,26,66,24,New fit,1
+LC-0777,LC-F05-R02-P025,Linear Regression,Physics-Guided Augmented,25,5,2,25,71,26,66,24,New fit,1
+LC-0778,LC-F05-R02-P025,Ridge Regression,Composition Only,9,5,2,25,71,26,66,24,New fit,1
+LC-0779,LC-F05-R02-P025,Ridge Regression,Composition and Heat Treatment,21,5,2,25,71,26,66,24,New fit,1
+LC-0780,LC-F05-R02-P025,Ridge Regression,Physics-Guided Augmented,25,5,2,25,71,26,66,24,New fit,1
+LC-0781,LC-F05-R02-P025,Random Forest,Composition Only,9,5,2,25,71,26,66,24,New fit,1
+LC-0782,LC-F05-R02-P025,Random Forest,Composition and Heat Treatment,21,5,2,25,71,26,66,24,New fit,1
+LC-0783,LC-F05-R02-P025,Random Forest,Physics-Guided Augmented,25,5,2,25,71,26,66,24,New fit,1
+LC-0784,LC-F05-R02-P025,XGBoost,Composition Only,9,5,2,25,71,26,66,24,New fit,1
+LC-0785,LC-F05-R02-P025,XGBoost,Composition and Heat Treatment,21,5,2,25,71,26,66,24,New fit,1
+LC-0786,LC-F05-R02-P025,XGBoost,Physics-Guided Augmented,25,5,2,25,71,26,66,24,New fit,1
+LC-0787,LC-F05-R02-P025,SVR,Composition Only,9,5,2,25,71,26,66,24,New fit,1
+LC-0788,LC-F05-R02-P025,SVR,Composition and Heat Treatment,21,5,2,25,71,26,66,24,New fit,1
+LC-0789,LC-F05-R02-P025,SVR,Physics-Guided Augmented,25,5,2,25,71,26,66,24,New fit,1
+LC-0790,LC-F05-R02-P025,GPR,Composition Only,9,5,2,25,71,26,66,24,New fit,1
+LC-0791,LC-F05-R02-P025,GPR,Composition and Heat Treatment,21,5,2,25,71,26,66,24,New fit,1
+LC-0792,LC-F05-R02-P025,GPR,Physics-Guided Augmented,25,5,2,25,71,26,66,24,New fit,1
+LC-0793,LC-F05-R02-P050,Linear Regression,Composition Only,9,5,2,50,141,51,66,24,New fit,1
+LC-0794,LC-F05-R02-P050,Linear Regression,Composition and Heat Treatment,21,5,2,50,141,51,66,24,New fit,1
+LC-0795,LC-F05-R02-P050,Linear Regression,Physics-Guided Augmented,25,5,2,50,141,51,66,24,New fit,1
+LC-0796,LC-F05-R02-P050,Ridge Regression,Composition Only,9,5,2,50,141,51,66,24,New fit,1
+LC-0797,LC-F05-R02-P050,Ridge Regression,Composition and Heat Treatment,21,5,2,50,141,51,66,24,New fit,1
+LC-0798,LC-F05-R02-P050,Ridge Regression,Physics-Guided Augmented,25,5,2,50,141,51,66,24,New fit,1
+LC-0799,LC-F05-R02-P050,Random Forest,Composition Only,9,5,2,50,141,51,66,24,New fit,1
+LC-0800,LC-F05-R02-P050,Random Forest,Composition and Heat Treatment,21,5,2,50,141,51,66,24,New fit,1
+LC-0801,LC-F05-R02-P050,Random Forest,Physics-Guided Augmented,25,5,2,50,141,51,66,24,New fit,1
+LC-0802,LC-F05-R02-P050,XGBoost,Composition Only,9,5,2,50,141,51,66,24,New fit,1
+LC-0803,LC-F05-R02-P050,XGBoost,Composition and Heat Treatment,21,5,2,50,141,51,66,24,New fit,1
+LC-0804,LC-F05-R02-P050,XGBoost,Physics-Guided Augmented,25,5,2,50,141,51,66,24,New fit,1
+LC-0805,LC-F05-R02-P050,SVR,Composition Only,9,5,2,50,141,51,66,24,New fit,1
+LC-0806,LC-F05-R02-P050,SVR,Composition and Heat Treatment,21,5,2,50,141,51,66,24,New fit,1
+LC-0807,LC-F05-R02-P050,SVR,Physics-Guided Augmented,25,5,2,50,141,51,66,24,New fit,1
+LC-0808,LC-F05-R02-P050,GPR,Composition Only,9,5,2,50,141,51,66,24,New fit,1
+LC-0809,LC-F05-R02-P050,GPR,Composition and Heat Treatment,21,5,2,50,141,51,66,24,New fit,1
+LC-0810,LC-F05-R02-P050,GPR,Physics-Guided Augmented,25,5,2,50,141,51,66,24,New fit,1
+LC-0811,LC-F05-R02-P075,Linear Regression,Composition Only,9,5,2,75,213,76,66,24,New fit,1
+LC-0812,LC-F05-R02-P075,Linear Regression,Composition and Heat Treatment,21,5,2,75,213,76,66,24,New fit,1
+LC-0813,LC-F05-R02-P075,Linear Regression,Physics-Guided Augmented,25,5,2,75,213,76,66,24,New fit,1
+LC-0814,LC-F05-R02-P075,Ridge Regression,Composition Only,9,5,2,75,213,76,66,24,New fit,1
+LC-0815,LC-F05-R02-P075,Ridge Regression,Composition and Heat Treatment,21,5,2,75,213,76,66,24,New fit,1
+LC-0816,LC-F05-R02-P075,Ridge Regression,Physics-Guided Augmented,25,5,2,75,213,76,66,24,New fit,1
+LC-0817,LC-F05-R02-P075,Random Forest,Composition Only,9,5,2,75,213,76,66,24,New fit,1
+LC-0818,LC-F05-R02-P075,Random Forest,Composition and Heat Treatment,21,5,2,75,213,76,66,24,New fit,1
+LC-0819,LC-F05-R02-P075,Random Forest,Physics-Guided Augmented,25,5,2,75,213,76,66,24,New fit,1
+LC-0820,LC-F05-R02-P075,XGBoost,Composition Only,9,5,2,75,213,76,66,24,New fit,1
+LC-0821,LC-F05-R02-P075,XGBoost,Composition and Heat Treatment,21,5,2,75,213,76,66,24,New fit,1
+LC-0822,LC-F05-R02-P075,XGBoost,Physics-Guided Augmented,25,5,2,75,213,76,66,24,New fit,1
+LC-0823,LC-F05-R02-P075,SVR,Composition Only,9,5,2,75,213,76,66,24,New fit,1
+LC-0824,LC-F05-R02-P075,SVR,Composition and Heat Treatment,21,5,2,75,213,76,66,24,New fit,1
+LC-0825,LC-F05-R02-P075,SVR,Physics-Guided Augmented,25,5,2,75,213,76,66,24,New fit,1
+LC-0826,LC-F05-R02-P075,GPR,Composition Only,9,5,2,75,213,76,66,24,New fit,1
+LC-0827,LC-F05-R02-P075,GPR,Composition and Heat Treatment,21,5,2,75,213,76,66,24,New fit,1
+LC-0828,LC-F05-R02-P075,GPR,Physics-Guided Augmented,25,5,2,75,213,76,66,24,New fit,1
+LC-0829,LC-F05-R03-P025,Linear Regression,Composition Only,9,5,3,25,75,26,66,24,New fit,1
+LC-0830,LC-F05-R03-P025,Linear Regression,Composition and Heat Treatment,21,5,3,25,75,26,66,24,New fit,1
+LC-0831,LC-F05-R03-P025,Linear Regression,Physics-Guided Augmented,25,5,3,25,75,26,66,24,New fit,1
+LC-0832,LC-F05-R03-P025,Ridge Regression,Composition Only,9,5,3,25,75,26,66,24,New fit,1
+LC-0833,LC-F05-R03-P025,Ridge Regression,Composition and Heat Treatment,21,5,3,25,75,26,66,24,New fit,1
+LC-0834,LC-F05-R03-P025,Ridge Regression,Physics-Guided Augmented,25,5,3,25,75,26,66,24,New fit,1
+LC-0835,LC-F05-R03-P025,Random Forest,Composition Only,9,5,3,25,75,26,66,24,New fit,1
+LC-0836,LC-F05-R03-P025,Random Forest,Composition and Heat Treatment,21,5,3,25,75,26,66,24,New fit,1
+LC-0837,LC-F05-R03-P025,Random Forest,Physics-Guided Augmented,25,5,3,25,75,26,66,24,New fit,1
+LC-0838,LC-F05-R03-P025,XGBoost,Composition Only,9,5,3,25,75,26,66,24,New fit,1
+LC-0839,LC-F05-R03-P025,XGBoost,Composition and Heat Treatment,21,5,3,25,75,26,66,24,New fit,1
+LC-0840,LC-F05-R03-P025,XGBoost,Physics-Guided Augmented,25,5,3,25,75,26,66,24,New fit,1
+LC-0841,LC-F05-R03-P025,SVR,Composition Only,9,5,3,25,75,26,66,24,New fit,1
+LC-0842,LC-F05-R03-P025,SVR,Composition and Heat Treatment,21,5,3,25,75,26,66,24,New fit,1
+LC-0843,LC-F05-R03-P025,SVR,Physics-Guided Augmented,25,5,3,25,75,26,66,24,New fit,1
+LC-0844,LC-F05-R03-P025,GPR,Composition Only,9,5,3,25,75,26,66,24,New fit,1
+LC-0845,LC-F05-R03-P025,GPR,Composition and Heat Treatment,21,5,3,25,75,26,66,24,New fit,1
+LC-0846,LC-F05-R03-P025,GPR,Physics-Guided Augmented,25,5,3,25,75,26,66,24,New fit,1
+LC-0847,LC-F05-R03-P050,Linear Regression,Composition Only,9,5,3,50,145,51,66,24,New fit,1
+LC-0848,LC-F05-R03-P050,Linear Regression,Composition and Heat Treatment,21,5,3,50,145,51,66,24,New fit,1
+LC-0849,LC-F05-R03-P050,Linear Regression,Physics-Guided Augmented,25,5,3,50,145,51,66,24,New fit,1
+LC-0850,LC-F05-R03-P050,Ridge Regression,Composition Only,9,5,3,50,145,51,66,24,New fit,1
+LC-0851,LC-F05-R03-P050,Ridge Regression,Composition and Heat Treatment,21,5,3,50,145,51,66,24,New fit,1
+LC-0852,LC-F05-R03-P050,Ridge Regression,Physics-Guided Augmented,25,5,3,50,145,51,66,24,New fit,1
+LC-0853,LC-F05-R03-P050,Random Forest,Composition Only,9,5,3,50,145,51,66,24,New fit,1
+LC-0854,LC-F05-R03-P050,Random Forest,Composition and Heat Treatment,21,5,3,50,145,51,66,24,New fit,1
+LC-0855,LC-F05-R03-P050,Random Forest,Physics-Guided Augmented,25,5,3,50,145,51,66,24,New fit,1
+LC-0856,LC-F05-R03-P050,XGBoost,Composition Only,9,5,3,50,145,51,66,24,New fit,1
+LC-0857,LC-F05-R03-P050,XGBoost,Composition and Heat Treatment,21,5,3,50,145,51,66,24,New fit,1
+LC-0858,LC-F05-R03-P050,XGBoost,Physics-Guided Augmented,25,5,3,50,145,51,66,24,New fit,1
+LC-0859,LC-F05-R03-P050,SVR,Composition Only,9,5,3,50,145,51,66,24,New fit,1
+LC-0860,LC-F05-R03-P050,SVR,Composition and Heat Treatment,21,5,3,50,145,51,66,24,New fit,1
+LC-0861,LC-F05-R03-P050,SVR,Physics-Guided Augmented,25,5,3,50,145,51,66,24,New fit,1
+LC-0862,LC-F05-R03-P050,GPR,Composition Only,9,5,3,50,145,51,66,24,New fit,1
+LC-0863,LC-F05-R03-P050,GPR,Composition and Heat Treatment,21,5,3,50,145,51,66,24,New fit,1
+LC-0864,LC-F05-R03-P050,GPR,Physics-Guided Augmented,25,5,3,50,145,51,66,24,New fit,1
+LC-0865,LC-F05-R03-P075,Linear Regression,Composition Only,9,5,3,75,217,76,66,24,New fit,1
+LC-0866,LC-F05-R03-P075,Linear Regression,Composition and Heat Treatment,21,5,3,75,217,76,66,24,New fit,1
+LC-0867,LC-F05-R03-P075,Linear Regression,Physics-Guided Augmented,25,5,3,75,217,76,66,24,New fit,1
+LC-0868,LC-F05-R03-P075,Ridge Regression,Composition Only,9,5,3,75,217,76,66,24,New fit,1
+LC-0869,LC-F05-R03-P075,Ridge Regression,Composition and Heat Treatment,21,5,3,75,217,76,66,24,New fit,1
+LC-0870,LC-F05-R03-P075,Ridge Regression,Physics-Guided Augmented,25,5,3,75,217,76,66,24,New fit,1
+LC-0871,LC-F05-R03-P075,Random Forest,Composition Only,9,5,3,75,217,76,66,24,New fit,1
+LC-0872,LC-F05-R03-P075,Random Forest,Composition and Heat Treatment,21,5,3,75,217,76,66,24,New fit,1
+LC-0873,LC-F05-R03-P075,Random Forest,Physics-Guided Augmented,25,5,3,75,217,76,66,24,New fit,1
+LC-0874,LC-F05-R03-P075,XGBoost,Composition Only,9,5,3,75,217,76,66,24,New fit,1
+LC-0875,LC-F05-R03-P075,XGBoost,Composition and Heat Treatment,21,5,3,75,217,76,66,24,New fit,1
+LC-0876,LC-F05-R03-P075,XGBoost,Physics-Guided Augmented,25,5,3,75,217,76,66,24,New fit,1
+LC-0877,LC-F05-R03-P075,SVR,Composition Only,9,5,3,75,217,76,66,24,New fit,1
+LC-0878,LC-F05-R03-P075,SVR,Composition and Heat Treatment,21,5,3,75,217,76,66,24,New fit,1
+LC-0879,LC-F05-R03-P075,SVR,Physics-Guided Augmented,25,5,3,75,217,76,66,24,New fit,1
+LC-0880,LC-F05-R03-P075,GPR,Composition Only,9,5,3,75,217,76,66,24,New fit,1
+LC-0881,LC-F05-R03-P075,GPR,Composition and Heat Treatment,21,5,3,75,217,76,66,24,New fit,1
+LC-0882,LC-F05-R03-P075,GPR,Physics-Guided Augmented,25,5,3,75,217,76,66,24,New fit,1
+LC-0883,LC-F05-R00-P100,Linear Regression,Composition Only,9,5,0,100,284,100,66,24,Reuse baseline,0
+LC-0884,LC-F05-R00-P100,Linear Regression,Composition and Heat Treatment,21,5,0,100,284,100,66,24,Reuse baseline,0
+LC-0885,LC-F05-R00-P100,Linear Regression,Physics-Guided Augmented,25,5,0,100,284,100,66,24,Reuse baseline,0
+LC-0886,LC-F05-R00-P100,Ridge Regression,Composition Only,9,5,0,100,284,100,66,24,Reuse baseline,0
+LC-0887,LC-F05-R00-P100,Ridge Regression,Composition and Heat Treatment,21,5,0,100,284,100,66,24,Reuse baseline,0
+LC-0888,LC-F05-R00-P100,Ridge Regression,Physics-Guided Augmented,25,5,0,100,284,100,66,24,Reuse baseline,0
+LC-0889,LC-F05-R00-P100,Random Forest,Composition Only,9,5,0,100,284,100,66,24,Reuse baseline,0
+LC-0890,LC-F05-R00-P100,Random Forest,Composition and Heat Treatment,21,5,0,100,284,100,66,24,Reuse baseline,0
+LC-0891,LC-F05-R00-P100,Random Forest,Physics-Guided Augmented,25,5,0,100,284,100,66,24,Reuse baseline,0
+LC-0892,LC-F05-R00-P100,XGBoost,Composition Only,9,5,0,100,284,100,66,24,Reuse baseline,0
+LC-0893,LC-F05-R00-P100,XGBoost,Composition and Heat Treatment,21,5,0,100,284,100,66,24,Reuse baseline,0
+LC-0894,LC-F05-R00-P100,XGBoost,Physics-Guided Augmented,25,5,0,100,284,100,66,24,Reuse baseline,0
+LC-0895,LC-F05-R00-P100,SVR,Composition Only,9,5,0,100,284,100,66,24,Reuse baseline,0
+LC-0896,LC-F05-R00-P100,SVR,Composition and Heat Treatment,21,5,0,100,284,100,66,24,Reuse baseline,0
+LC-0897,LC-F05-R00-P100,SVR,Physics-Guided Augmented,25,5,0,100,284,100,66,24,Reuse baseline,0
+LC-0898,LC-F05-R00-P100,GPR,Composition Only,9,5,0,100,284,100,66,24,Reuse baseline,0
+LC-0899,LC-F05-R00-P100,GPR,Composition and Heat Treatment,21,5,0,100,284,100,66,24,Reuse baseline,0
+LC-0900,LC-F05-R00-P100,GPR,Physics-Guided Augmented,25,5,0,100,284,100,66,24,Reuse baseline,0

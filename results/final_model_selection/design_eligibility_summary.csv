@@ -1,0 +1,7 @@
+Source,Eligibility Category,Configurations
+Adaptive,Diagnostic only,6
+Baseline,Diagnostic only,18
+Controlled,Diagnostic only,96
+Nested,Duplicate endpoint,12
+Nested,Eligible,84
+Optimized,Eligible,18
