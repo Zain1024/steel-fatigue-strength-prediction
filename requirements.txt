@@ -1,0 +1,4 @@
+# Application environment (Python 3.12.10)
+# Exact frozen prediction-runtime dependencies are maintained separately.
+-r deployment/requirements-runtime.txt
+streamlit==1.68.0
